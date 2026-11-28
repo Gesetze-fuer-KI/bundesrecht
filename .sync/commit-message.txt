@@ -1,11 +1,7 @@
-Stand 2026-11-27: 9 geändert, 0 neu, 0 entfernt
+Stand 2026-11-28: 5 geändert, 0 neu, 0 entfernt
 
-- 4. BImSchV: geändert
-- AltZertG: Zuletzt geändert durch Art. 7 G v. 26.5.2026 I Nr. 156
-- BÄO: zuletzt geändert durch Art. 1 G v. 22.7.2026 I Nr. 225
 - BArtSchV: Zuletzt geändert durch Art. 10 G v. 21.1.2013 I 95
-- EGovG: Zuletzt geändert durch Art. 11 G v. 2.12.2025 I Nr. 301
+- BMLEHBGebV: Zuletzt geändert durch Art. 1 V v. 9.6.2026 I Nr. 169
+- FuAG: Zuletzt geändert durch Art. 2 G v. 20.7.2026 I Nr. 214
 - LuftVZO: Neufassung durch Bek. v. 10.7.2008 I 1229;
-- USG: Zuletzt geändert durch Art. 6 G v. 22.12.2025 I Nr. 370
-- VAG: Zuletzt geändert durch Art. 3 G v. 25.9.2026 I Nr. 275
-- WaffGHZAOWiV: Zuletzt geändert durch Art. 8 G v. 11.10.2002 I 3970; 2003 I 1957
+- ZPO: zuletzt geändert Art. 3 G v. 20.5.2026 I Nr. 152

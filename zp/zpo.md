@@ -2,16 +2,16 @@
 abkuerzung: ZPO
 jurabk: ZPO
 titel: Zivilprozessordnung
-stand: zuletzt geändert Art. 2 G v. 22.12.2025 I Nr. 349
+stand: zuletzt geändert Art. 3 G v. 20.5.2026 I Nr. 152
 ausfertigung: '1950-09-12'
 quelle: https://www.gesetze-im-internet.de/zpo/
 doknr: BJNR005330950
-builddate: '20260930215513'
+builddate: '20261127215504'
 ---
 
 # Zivilprozessordnung (ZPO)
 
-Stand: zuletzt geändert Art. 2 G v. 22.12.2025 I Nr. 349
+Stand: zuletzt geändert Art. 3 G v. 20.5.2026 I Nr. 152
 
 Quelle: <https://www.gesetze-im-internet.de/zpo/>
 

@@ -3,16 +3,16 @@ abkuerzung: FuAG
 jurabk: FuAG
 titel: Gesetz über die Bereitstellung von Funkanlagen auf dem Markt
 kurztitel: Funkanlagengesetz
-stand: Zuletzt geändert durch Art. 1 G v. 6.5.2024 I Nr. 148
+stand: Zuletzt geändert durch Art. 2 G v. 20.7.2026 I Nr. 214
 ausfertigung: '2017-06-27'
 quelle: https://www.gesetze-im-internet.de/fuag/
 doknr: BJNR194710017
-builddate: '20260723215508'
+builddate: '20261127215506'
 ---
 
 # Gesetz über die Bereitstellung von Funkanlagen auf dem Markt (FuAG)
 
-Stand: Zuletzt geändert durch Art. 1 G v. 6.5.2024 I Nr. 148
+Stand: Zuletzt geändert durch Art. 2 G v. 20.7.2026 I Nr. 214
 
 Quelle: <https://www.gesetze-im-internet.de/fuag/>
 
@@ -26,6 +26,8 @@ Quelle: <https://www.gesetze-im-internet.de/fuag/>
 > (+++ Amtlicher Hinweis des Normgebers auf EG-Recht:
 > Umsetzung der
 > EURL 53/2014 (CELEX Nr: 32014L0053) +++)
+>
+> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 20.7.2026 I Nr. 214 +++)
 > ```
 >
 > Das G wurde als Art. 1 des G v. 27.6.2017 I 1947 vom Bundestag beschlossen. Es ist gem. Art. 4 Satz 1 dieses G am 4.7.2017 in Kraft getreten.

@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 1 V v. 9.6.2026 I Nr. 169
 ausfertigung: '2021-07-13'
 quelle: https://www.gesetze-im-internet.de/bmelbgebv/
 doknr: BJNR287400021
-builddate: '20261119215529'
+builddate: '20261127215507'
 ---
 
 # Besondere Gebührenverordnung des Bundesministeriums für Landwirtschaft, Ernährung und Heimat für individuell zurechenbare öffentliche Leistungen in dessen Zuständigkeitsbereich (BMLEHBGebV)
