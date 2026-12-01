@@ -3,13 +3,16 @@ abkuerzung: RStruktFV
 jurabk: RStruktFV 2015
 titel: Verordnung über die Erhebung der Beiträge zum Restrukturierungsfonds für Kreditinstitute
 kurztitel: Restrukturierungsfonds-Verordnung
+stand: Geändert durch Art. 9 G v. 23.12.2016 I 3171
 ausfertigung: '2015-07-14'
 quelle: https://www.gesetze-im-internet.de/rstruktfv_2015/
 doknr: BJNR126800015
-builddate: '20171231215249'
+builddate: '20261130215512'
 ---
 
 # Verordnung über die Erhebung der Beiträge zum Restrukturierungsfonds für Kreditinstitute (RStruktFV)
+
+Stand: Geändert durch Art. 9 G v. 23.12.2016 I 3171
 
 Quelle: <https://www.gesetze-im-internet.de/rstruktfv_2015/>
 

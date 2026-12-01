@@ -3,13 +3,16 @@ abkuerzung: TrZollV
 jurabk: TrZollV
 titel: Verordnung zur Durchführung des Truppenzollgesetzes
 kurztitel: Truppenzollverordnung
+stand: Geändert durch Art. 9 Abs. 11 G v. 3.12.2015 I 2178
 ausfertigung: '2009-08-24'
 quelle: https://www.gesetze-im-internet.de/trzollv/
 doknr: BJNR294700009
-builddate: '20160202215542'
+builddate: '20261130215515'
 ---
 
 # Verordnung zur Durchführung des Truppenzollgesetzes (TrZollV)
+
+Stand: Geändert durch Art. 9 Abs. 11 G v. 3.12.2015 I 2178
 
 Quelle: <https://www.gesetze-im-internet.de/trzollv/>
 

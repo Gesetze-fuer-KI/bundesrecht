@@ -3,16 +3,16 @@ abkuerzung: SeeFischG
 jurabk: SeeFischG
 titel: Gesetz zur Regelung der Seefischerei und zur Durchführung des Fischereirechts der Europäischen Union
 kurztitel: Seefischereigesetz
-stand: zuletzt geändert durch Art. 2 Abs. 31 G v. 20.12.2022 I 2752
+stand: zuletzt geändert durch Art. 8 G v. 18.6.2026 I Nr. 184
 ausfertigung: '1984-07-12'
 quelle: https://www.gesetze-im-internet.de/seefischg/
 doknr: BJNR008760984
-builddate: '20260630215514'
+builddate: '20261130215511'
 ---
 
 # Gesetz zur Regelung der Seefischerei und zur Durchführung des Fischereirechts der Europäischen Union (SeeFischG)
 
-Stand: zuletzt geändert durch Art. 2 Abs. 31 G v. 20.12.2022 I 2752
+Stand: zuletzt geändert durch Art. 8 G v. 18.6.2026 I Nr. 184
 
 Quelle: <https://www.gesetze-im-internet.de/seefischg/>
 

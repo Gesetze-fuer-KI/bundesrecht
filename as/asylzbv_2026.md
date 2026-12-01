@@ -2,13 +2,16 @@
 abkuerzung: AsylZBV
 jurabk: AsylZBV 2026
 titel: Asylzuständigkeitsbestimmungsverordnung
+stand: Geändert durch Art. 2 V v. 30.4.2026 I Nr. 127
 ausfertigung: '2026-04-30'
 quelle: https://www.gesetze-im-internet.de/asylzbv_2026/
 doknr: BJNR07F0B0026
-builddate: '20260611215520'
+builddate: '20261130215511'
 ---
 
 # Asylzuständigkeitsbestimmungsverordnung (AsylZBV)
+
+Stand: Geändert durch Art. 2 V v. 30.4.2026 I Nr. 127
 
 Quelle: <https://www.gesetze-im-internet.de/asylzbv_2026/>
 

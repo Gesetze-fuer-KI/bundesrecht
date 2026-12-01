@@ -1,4 +1,19 @@
-Stand 2026-11-30: 2 geändert, 0 neu, 0 entfernt
+Stand 2026-12-01: 14 geändert, 2 neu, 1 entfernt
 
+- AsylZBV: Geändert durch Art. 2 V v. 30.4.2026 I Nr. 127
+- BAProRWFPrV: geändert
 - BArtSchV: Zuletzt geändert durch Art. 10 G v. 21.1.2013 I 95
+- BErpG: geändert
+- BKAG: Zuletzt geändert durch Art. 2 G v. 22.10.2026 I Nr. 320
+- DPAGÜbertrAnO: Zuletzt geändert durch Art. 1 AnO v. 18.9.2025 I Nr. 217
+- EMVG: Zuletzt geändert durch Art. 1 G v. 20.7.2026 I Nr. 214
+- GVG: zuletzt geändert durch Art. 3 G v. 22.10.2026 I Nr. 320
 - LuftVZO: Neufassung durch Bek. v. 10.7.2008 I 1229;
+- RStruktFV: Geändert durch Art. 9 G v. 23.12.2016 I 3171
+- SeeFischG: zuletzt geändert durch Art. 8 G v. 18.6.2026 I Nr. 184
+- StPO: zuletzt geändert durch Art. 4 G v. 22.10.2026 I Nr. 320
+- TrZollV: Geändert durch Art. 9 Abs. 11 G v. 3.12.2015 I 2178
+- ZPO: zuletzt geändert durch Art. 3 G v. 20.5.2026 I Nr. 152
+- neu: BAProFinBFPrV (Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss mit der Bezeichnung Geprüfter Fachwirt für Finanzberatung – Bachelor Professional in Finanzberatung oder Geprüfte Fachwirtin für Finanzberatung – Bachelor Professional in Finanzberatung)
+- neu: FinDFachbFPrV (Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss mit der Bezeichnung Geprüfter Fachberater für Finanzdienstleistungen – Geprüfter Berufsspezialist für die Finanzberatung von privaten Haushalten oder Geprüfte Fachberaterin für Finanzdienstleistungen – Geprüfte Berufsspezialistin für die Finanzberatung von privaten Haushalten)
+- entfernt: findprv

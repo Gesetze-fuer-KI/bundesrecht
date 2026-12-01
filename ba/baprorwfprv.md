@@ -6,7 +6,7 @@ kurztitel: Bachelor-Professional-Rechtswesen-Fortbildungsprüfungsverordnung
 ausfertigung: '2026-08-24'
 quelle: https://www.gesetze-im-internet.de/baprorwfprv/
 doknr: BJNR0F40B0026
-builddate: '20260902215507'
+builddate: '20261130215512'
 ---
 
 # Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss mit der Bezeichnung Bachelor Professional im Rechtswesen, Fachrichtung Recht und über die Prüfung zum anerkannten Fortbildungsabschluss mit der Bezeichnung Bachelor Professional im Rechtswesen, Fachrichtung Gewerblicher Rechtsschutz (BAProRWFPrV)
@@ -16,7 +16,7 @@ Quelle: <https://www.gesetze-im-internet.de/baprorwfprv/>
 > **Fußnote**
 >
 > ```text
-> (+++ Nachgewiesener Text noch nicht dokumentarisch bearbeitet +++)
+> (+++ Textnachweis ab: 3.9.2026 +++)
 > ```
 >
 > Die V wurde als Artikel 1 der V v. 24.8.2026 I Nr. 244 vom Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend im Einvernehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz und nach Anhörung des Hauptausschusses des Bundesinstituts für Berufsbildung erlassen. Sie tritt gem. Art. 3 dieser V am 3.9.2026 in Kraft.

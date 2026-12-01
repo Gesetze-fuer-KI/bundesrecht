@@ -2,13 +2,16 @@
 abkuerzung: DPAGÜbertrAnO
 jurabk: DPAGÜbertrAnO 2016
 titel: Anordnung zur Übertragung beamtenrechtlicher Befugnisse und Zuständigkeiten im Bereich der Deutschen Post AG
+stand: Zuletzt geändert durch Art. 1 AnO v. 18.9.2025 I Nr. 217
 ausfertigung: '2015-12-03'
 quelle: https://www.gesetze-im-internet.de/dpag_bertrano_2016/
 doknr: BJNR218900015
-builddate: '20260506175743'
+builddate: '20261130215514'
 ---
 
 # Anordnung zur Übertragung beamtenrechtlicher Befugnisse und Zuständigkeiten im Bereich der Deutschen Post AG (DPAGÜbertrAnO)
+
+Stand: Zuletzt geändert durch Art. 1 AnO v. 18.9.2025 I Nr. 217
 
 Quelle: <https://www.gesetze-im-internet.de/dpag_bertrano_2016/>
 

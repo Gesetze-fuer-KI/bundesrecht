@@ -6,7 +6,7 @@ kurztitel: Bundeserprobungsgesetz
 ausfertigung: '2026-10-06'
 quelle: https://www.gesetze-im-internet.de/berpg/
 doknr: BJNR1210B0026
-builddate: '20261009215512'
+builddate: '20261130215512'
 ---
 
 # Gesetz zur Förderung der Erprobung von Innovationen und neuer Verwaltungsverfahren in Reallaboren und zur Förderung des regulatorischen Lernens (BErpG)
@@ -16,7 +16,7 @@ Quelle: <https://www.gesetze-im-internet.de/berpg/>
 > **Fußnote**
 >
 > ```text
-> (+++ Nachgewiesener Text noch nicht dokumentarisch bearbeitet +++)
+> (+++ Textnachweis ab: 10.10.2026 +++)
 > ```
 >
 > Das G wurde als Artikel 1 des G v. 6.10.2026 I Nr. 289 vom Bundestag mit Zustimmung des Bundesrates beschlossen.. Es ist gem. Art. 8 dieses G am 10.10.2026 in Kraft getreten.
@@ -32,7 +32,7 @@ Quelle: <https://www.gesetze-im-internet.de/berpg/>
 - 1\. trägt dazu bei, Maßnahmen zur zeitlichen Optimierung oder zur Senkung der Kosten von Verwaltungs- und Genehmigungsverfahren oder zur Verwaltungsdigitalisierung zu erproben und auszuwerten, um sie bei positiver Bewertung anschließend bundesweit als Regelung vorzuschlagen,
 - 2\. fördert Innovationen, indem Rahmenbedingungen für die praktische Erprobung innovativer Technologien, Produkte, Dienstleistungen oder Ansätze in Reallaboren verbessert werden,
 - 3\. trägt zur Verbesserung und Beschleunigung des regulatorischen Lernens bei, für das die Evaluation von Reallaboren eine wichtige Voraussetzung ist,
-- 4\. schafft die rechtlichen Grundlagen für einen strukturierten Wissenstransfer im Zusammenhang mit Reallaboren,
+- 4\. schafft die rechtlichen Grundlagen für einen strukturierten Wissenstransfer im Zusammenhang mit Reallaboren.
 
 (2) Dieses Gesetz gilt für bundesrechtliche Regelungen und für Reallabore, die aufgrund bundesrechtlicher Regelungen ermöglicht werden.
 
