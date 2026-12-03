@@ -3,13 +3,16 @@ abkuerzung: AHStatG
 jurabk: AHStatG
 titel: Gesetz über die Statistik des Warenverkehrs mit dem Ausland
 kurztitel: Außenhandelsstatistikgesetz
+stand: Geändert durch Art. 1 G v. 27.2.2025 I Nr. 71
 ausfertigung: '2021-06-14'
 quelle: https://www.gesetze-im-internet.de/ahstatg/
 doknr: BJNR175110021
-builddate: '20260506175537'
+builddate: '20261201215508'
 ---
 
 # Gesetz über die Statistik des Warenverkehrs mit dem Ausland (AHStatG)
+
+Stand: Geändert durch Art. 1 G v. 27.2.2025 I Nr. 71
 
 Quelle: <https://www.gesetze-im-internet.de/ahstatg/>
 

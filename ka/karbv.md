@@ -3,13 +3,16 @@ abkuerzung: KARBV
 jurabk: KARBV
 titel: Verordnung über Inhalt, Umfang und Darstellung der Rechnungslegung von Sondervermögen, Investmentaktiengesellschaften und Investmentkommanditgesellschaften sowie über die Bewertung der zu dem Investmentvermögen gehörenden Vermögensgegenstände
 kurztitel: Kapitalanlage-Rechnungslegungs- und -Bewertungsverordnung
+stand: Geändert durch Art. 18 Abs. 2 G v. 3.6.2021 I 1498
 ausfertigung: '2013-07-16'
 quelle: https://www.gesetze-im-internet.de/karbv/
 doknr: BJNR248300013
-builddate: '20260506175820'
+builddate: '20261201215509'
 ---
 
 # Verordnung über Inhalt, Umfang und Darstellung der Rechnungslegung von Sondervermögen, Investmentaktiengesellschaften und Investmentkommanditgesellschaften sowie über die Bewertung der zu dem Investmentvermögen gehörenden Vermögensgegenstände (KARBV)
+
+Stand: Geändert durch Art. 18 Abs. 2 G v. 3.6.2021 I 1498
 
 Quelle: <https://www.gesetze-im-internet.de/karbv/>
 

@@ -2,13 +2,16 @@
 abkuerzung: EhefZeugnÜbkG
 jurabk: EhefZeugnÜbkG
 titel: Gesetz zu dem Übereinkommen vom 5. September 1980 über die Ausstellung von Ehefähigkeitszeugnissen
+stand: Zuletzt geändert durch Art. 183 V v. 19.6.2020 I 1328
 ausfertigung: '1997-06-05'
 quelle: https://www.gesetze-im-internet.de/ehefzeugn_bkg/
 doknr: BJNR108620997
-builddate: '20260506175333'
+builddate: '20261201215505'
 ---
 
 # Gesetz zu dem Übereinkommen vom 5. September 1980 über die Ausstellung von Ehefähigkeitszeugnissen (EhefZeugnÜbkG)
+
+Stand: Zuletzt geändert durch Art. 183 V v. 19.6.2020 I 1328
 
 Quelle: <https://www.gesetze-im-internet.de/ehefzeugn_bkg/>
 

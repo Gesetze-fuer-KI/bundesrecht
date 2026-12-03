@@ -2,16 +2,16 @@
 abkuerzung: BApO
 jurabk: BApO
 titel: Bundes-Apothekerordnung
-stand: zuletzt geändert durch Art. 8 Abs. 3a G v. 27.9.2021 I 4530
+stand: zuletzt geändert durch Art. 2 G v. 22.7.2026 I Nr. 225
 ausfertigung: '1968-06-05'
 quelle: https://www.gesetze-im-internet.de/bapo/
 doknr: BJNR006010968
-builddate: '20261031220002'
+builddate: '20261202215518'
 ---
 
 # Bundes-Apothekerordnung (BApO)
 
-Stand: zuletzt geändert durch Art. 8 Abs. 3a G v. 27.9.2021 I 4530
+Stand: zuletzt geändert durch Art. 2 G v. 22.7.2026 I Nr. 225
 
 Quelle: <https://www.gesetze-im-internet.de/bapo/>
 
@@ -19,6 +19,8 @@ Quelle: <https://www.gesetze-im-internet.de/bapo/>
 >
 > ```text
 > (+++ Textnachweis Geltung ab: 20.8.1982 +++)
+>
+> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.7.2026 I Nr. 225 +++)
 > ```
 >
 > (+++ Änderungen aufgrund EinigVtr vgl. §§ 4, 12 u. 14 +++)

@@ -2,16 +2,16 @@
 abkuerzung: BGB
 jurabk: BGB
 titel: Bürgerliches Gesetzbuch
-stand: zuletzt geändert durch Art. 6 G v. 23.7.2026 I Nr. 226
+stand: zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 361
 ausfertigung: '1896-08-18'
 quelle: https://www.gesetze-im-internet.de/bgb/
 doknr: BJNR001950896
-builddate: '20261120220010'
+builddate: '20261202215508'
 ---
 
 # Bürgerliches Gesetzbuch (BGB)
 
-Stand: zuletzt geändert durch Art. 6 G v. 23.7.2026 I Nr. 226
+Stand: zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 361
 
 Quelle: <https://www.gesetze-im-internet.de/bgb/>
 

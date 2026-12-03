@@ -3,13 +3,16 @@ abkuerzung: DL-InfoV
 jurabk: DLInfoV
 titel: Verordnung über Informationspflichten für Dienstleistungserbringer
 kurztitel: Dienstleistungs-Informationspflichten-Verordnung
+stand: Zuletzt geändert durch Art. 3 G v. 12.5.2026 I Nr. 138
 ausfertigung: '2010-03-12'
 quelle: https://www.gesetze-im-internet.de/dlinfov/
 doknr: BJNR026700010
-builddate: '20260630215530'
+builddate: '20261201215502'
 ---
 
 # Verordnung über Informationspflichten für Dienstleistungserbringer (DL-InfoV)
+
+Stand: Zuletzt geändert durch Art. 3 G v. 12.5.2026 I Nr. 138
 
 Quelle: <https://www.gesetze-im-internet.de/dlinfov/>
 

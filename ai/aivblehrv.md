@@ -5,7 +5,7 @@ titel: Verordnung über die besondere Lehrverpflichtung des hauptberuflichen wis
 ausfertigung: '2026-09-17'
 quelle: https://www.gesetze-im-internet.de/aivblehrv/
 doknr: BJNR1100A0026
-builddate: '20260924220006'
+builddate: '20261201215506'
 ---
 
 # Verordnung über die besondere Lehrverpflichtung des hauptberuflichen wissenschaftlichen Personals im Fachbereich Allgemeine Innere Verwaltung der Hochschule des Bundes für öffentliche Verwaltung (AIVBLehrV)
@@ -15,7 +15,7 @@ Quelle: <https://www.gesetze-im-internet.de/aivblehrv/>
 > **Fußnote**
 >
 > ```text
-> (+++ Nachgewiesener Text dokumentarisch noch nicht bearbeitet +++)
+> (+++ Textnachweis ab: 25.9.2026 +++)
 > ```
 
 <!-- norm id="BJNE000100000" -->
@@ -96,7 +96,7 @@ Im Fachbereich Allgemeine Innere Verwaltung ist die Verordnung über den Vorbere
 
 Die Anrechnungen nach Satz 1 sind auf 3 Prozent des Gesamtumfangs der Jahreslehrverpflichtung des hauptberuflichen wissenschaftlichen Personals am Fachbereich Allgemeine Innere Verwaltung begrenzt (§ 4 Absatz 4 Satz 2 der Allgemeinen Lehrverpflichtungsverordnung). Über die Anrechnung im Einzelfall entscheidet die Dekanin oder der Dekan des Fachbereichs Allgemeine Innere Verwaltung. Die Anrechnung kann nur einmalig bei der Erstellung der Lehrformate nach Satz 1 erfolgen. Für die Erstellung des Lehrformats nach Satz 1 kann entsprechend der vorgesehenen zeitlichen Nutzungsdauer des jeweilig erstellten Lehrformats nicht mehr angerechnet werden als das Doppelte einer Präsenzveranstaltung mit vergleichbarer zeitlicher Dauer.
 
-(2) IT-Anwendungen werden nach § 5 Absatz 1 Nummer 3 der Allgemeinen Lehrverpflichtungsverordnung als Modulprüfungen angerechnet.
+(2) IT-Anwendungen werden nach *§ 5 Absatz 1 Satz 1 Nummer 3 der Allgemeinen Lehrverpflichtungsverordnung* als Modulprüfungen angerechnet.
 
 (3) Die Korrektur von Probeklausuren, die im Zusammenhang mit der Abnahme laufbahnrechtlicher Prüfungsleistungen angeboten werden, werden grundsätzlich mit 0,1 Lehrveranstaltungsstunden je Bearbeiterstunde und Klausur auf die Jahreslehrverpflichtung angerechnet.
 
@@ -117,6 +117,10 @@ Die Anrechnungen nach Satz 1 sind auf 3 Prozent des Gesamtumfangs der Jahreslehr
 (11) Bei Dienstreisen nach § 11 Nummer 3 der Allgemeinen Lehrverpflichtungsverordnung, die zu Präsenzlehrveranstaltungen der Studiengänge außerhalb der Hochschule stattfinden, können für die Fahrzeit pauschale Anrechnungen erfolgen.
 
 (12) Doppelanrechnungen sind nicht zulässig.
+
+> **Fußnote**
+>
+> § 6 Abs. 2 Kursivdruck: Auf Grund offensichtlicher Unrichtigkeit wird die Angabe "§ 5 Absatz 1 Nummer 3 der Allgemeinen Lehrverpflichtungsverordnung" durch die Angabe "§ 5 Absatz 1 Satz 1 Nummer 3 der Allgemeinen Lehrverpflichtungsverordnung" ersetzt.
 
 <!-- norm id="BJNE000800000" -->
 ## § 7 Verfahren bei Über- und Unterschreitung der Jahreslehrverpflichtung

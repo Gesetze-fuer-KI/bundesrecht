@@ -2,13 +2,16 @@
 abkuerzung: KredWGUSAFreistV
 jurabk: KredWGUSAFreistV
 titel: Verordnung über die Freistellung der Zweigstellen von Kreditinstituten mit Sitz in den Vereinigten Staaten von Amerika von Vorschriften des Gesetzes über das Kreditwesen
+stand: Zuletzt geändert durch Art. 11 Abs. 1 G v. 9.12.2020 I 2773
 ausfertigung: '2014-01-30'
 quelle: https://www.gesetze-im-internet.de/kredwgusafreistv/
 doknr: BJNR032210014
-builddate: '20221231214159'
+builddate: '20261201215503'
 ---
 
 # Verordnung über die Freistellung der Zweigstellen von Kreditinstituten mit Sitz in den Vereinigten Staaten von Amerika von Vorschriften des Gesetzes über das Kreditwesen (KredWGUSAFreistV)
+
+Stand: Zuletzt geändert durch Art. 11 Abs. 1 G v. 9.12.2020 I 2773
 
 Quelle: <https://www.gesetze-im-internet.de/kredwgusafreistv/>
 

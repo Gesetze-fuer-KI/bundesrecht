@@ -3,13 +3,16 @@ abkuerzung: BBFestV 2019
 jurabk: BBFestV 2019
 titel: Verordnung zur Festlegung und Anpassung der Bundesbeteiligung an den Leistungen für Unterkunft und Heizung für das Jahr 2019
 kurztitel: Bundesbeteiligungs-Festlegungsverordnung 2019
+stand: Geändert durch Art. 4 G v. 9.12.2019 I 2051
 ausfertigung: '2019-07-01'
 quelle: https://www.gesetze-im-internet.de/bbfestv_2019/
 doknr: BJNR090600019
-builddate: '20200514213019'
+builddate: '20261201215504'
 ---
 
 # Verordnung zur Festlegung und Anpassung der Bundesbeteiligung an den Leistungen für Unterkunft und Heizung für das Jahr 2019 (BBFestV 2019)
+
+Stand: Geändert durch Art. 4 G v. 9.12.2019 I 2051
 
 Quelle: <https://www.gesetze-im-internet.de/bbfestv_2019/>
 

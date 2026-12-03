@@ -3,13 +3,16 @@ abkuerzung: AHStatDV
 jurabk: AHStatDV 2022
 titel: Verordnung zur Durchführung des Gesetzes über die Statistik des Warenverkehrs mit dem Ausland
 kurztitel: Außenhandelsstatistik-Durchführungsverordnung
+stand: Geändert durch Art. 1 V v. 6.3.2025 I Nr. 74
 ausfertigung: '2021-07-07'
 quelle: https://www.gesetze-im-internet.de/ahstatdv_2022/
 doknr: BJNR258000021
-builddate: '20260506175830'
+builddate: '20261201215510'
 ---
 
 # Verordnung zur Durchführung des Gesetzes über die Statistik des Warenverkehrs mit dem Ausland (AHStatDV)
+
+Stand: Geändert durch Art. 1 V v. 6.3.2025 I Nr. 74
 
 Quelle: <https://www.gesetze-im-internet.de/ahstatdv_2022/>
 

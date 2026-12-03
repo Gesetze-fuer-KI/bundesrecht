@@ -3,13 +3,16 @@ abkuerzung: SGB V-ÜbV
 jurabk: SGB5ÜbV
 titel: Verordnung zur Übertragung der Befugnis zum Erlass von Rechtsverordnungen nach dem Fünften Buch Sozialgesetzbuch auf das Bundesamt für Soziale Sicherung
 kurztitel: SGB V-Übertragungsverordnung
+stand: Zuletzt geändert durch Art. 8 G v. 22.3.2020 I 604
 ausfertigung: '2010-02-12'
 quelle: https://www.gesetze-im-internet.de/sgb5_bv/
 doknr: BJNR008800010
-builddate: '20260506174848'
+builddate: '20261201215501'
 ---
 
 # Verordnung zur Übertragung der Befugnis zum Erlass von Rechtsverordnungen nach dem Fünften Buch Sozialgesetzbuch auf das Bundesamt für Soziale Sicherung (SGB V-ÜbV)
+
+Stand: Zuletzt geändert durch Art. 8 G v. 22.3.2020 I 604
 
 Quelle: <https://www.gesetze-im-internet.de/sgb5_bv/>
 

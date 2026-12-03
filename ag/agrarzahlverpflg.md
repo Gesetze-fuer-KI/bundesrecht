@@ -3,13 +3,16 @@ abkuerzung: AgrarZahlVerpflG
 jurabk: AgrarZahlVerpflG
 titel: Gesetz zur Regelung der Einhaltung von Anforderungen und Standards im Rahmen unionsrechtlicher Vorschriften über Agrarzahlungen
 kurztitel: Agrarzahlungen-Verpflichtungengesetz
+stand: Zuletzt geändert durch Art. 2 Abs. 28 G v. 20.12.2022 I 2752
 ausfertigung: '2014-12-02'
 quelle: https://www.gesetze-im-internet.de/agrarzahlverpflg/
 doknr: BJNR192810014
-builddate: '20230106214018'
+builddate: '20261201215508'
 ---
 
 # Gesetz zur Regelung der Einhaltung von Anforderungen und Standards im Rahmen unionsrechtlicher Vorschriften über Agrarzahlungen (AgrarZahlVerpflG)
+
+Stand: Zuletzt geändert durch Art. 2 Abs. 28 G v. 20.12.2022 I 2752
 
 Quelle: <https://www.gesetze-im-internet.de/agrarzahlverpflg/>
 

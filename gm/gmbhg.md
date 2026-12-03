@@ -2,16 +2,16 @@
 abkuerzung: GmbHG
 jurabk: GmbHG
 titel: Gesetz betreffend die Gesellschaften mit beschränkter Haftung
-stand: Zuletzt geändert durch Art. 21 G v. 23.10.2024 I Nr. 323
+stand: Zuletzt geändert durch Art. 5 G v. 30.11.2026 I Nr. 361
 ausfertigung: '1892-04-20'
 quelle: https://www.gesetze-im-internet.de/gmbhg/
 doknr: BJNR004770892
-builddate: '20241231222042'
+builddate: '20261202215516'
 ---
 
 # Gesetz betreffend die Gesellschaften mit beschränkter Haftung (GmbHG)
 
-Stand: Zuletzt geändert durch Art. 21 G v. 23.10.2024 I Nr. 323
+Stand: Zuletzt geändert durch Art. 5 G v. 30.11.2026 I Nr. 361
 
 Quelle: <https://www.gesetze-im-internet.de/gmbhg/>
 

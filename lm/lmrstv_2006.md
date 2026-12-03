@@ -3,13 +3,16 @@ abkuerzung: LMRStV 2006
 jurabk: LMRStV 2006
 titel: Verordnung zur Durchsetzung lebensmittelrechtlicher Rechtsakte der Europäischen Gemeinschaft
 kurztitel: Lebensmittelrechtliche Straf- und Bußgeldverordnung
+stand: Zuletzt geändert durch Art. 1 V v. 19.4.2023 I Nr. 114
 ausfertigung: '2006-09-19'
 quelle: https://www.gesetze-im-internet.de/lmrstv_2006/
 doknr: BJNR213600006
-builddate: '20230428213012'
+builddate: '20261202215532'
 ---
 
 # Verordnung zur Durchsetzung lebensmittelrechtlicher Rechtsakte der Europäischen Gemeinschaft (LMRStV 2006)
+
+Stand: Zuletzt geändert durch Art. 1 V v. 19.4.2023 I Nr. 114
 
 Quelle: <https://www.gesetze-im-internet.de/lmrstv_2006/>
 

@@ -1,19 +1,55 @@
-Stand 2026-12-01: 14 geändert, 2 neu, 1 entfernt
+Stand 2026-12-03: 53 geändert, 0 neu, 0 entfernt
 
-- AsylZBV: Geändert durch Art. 2 V v. 30.4.2026 I Nr. 127
-- BAProRWFPrV: geändert
+- AgrarZahlVerpflG: Zuletzt geändert durch Art. 2 Abs. 28 G v. 20.12.2022 I 2752
+- AHStatDV: Geändert durch Art. 1 V v. 6.3.2025 I Nr. 74
+- AHStatG: Geändert durch Art. 1 G v. 27.2.2025 I Nr. 71
+- AIVBLehrV: geändert
+- AktG: Zuletzt geändert durch Art. 4 G v. 30.11.2026 I Nr. 361
+- BApO: zuletzt geändert durch Art. 2 G v. 22.7.2026 I Nr. 225
 - BArtSchV: Zuletzt geändert durch Art. 10 G v. 21.1.2013 I 95
-- BErpG: geändert
-- BKAG: Zuletzt geändert durch Art. 2 G v. 22.10.2026 I Nr. 320
-- DPAGÜbertrAnO: Zuletzt geändert durch Art. 1 AnO v. 18.9.2025 I Nr. 217
-- EMVG: Zuletzt geändert durch Art. 1 G v. 20.7.2026 I Nr. 214
-- GVG: zuletzt geändert durch Art. 3 G v. 22.10.2026 I Nr. 320
+- BBFestV 2019: Geändert durch Art. 4 G v. 9.12.2019 I 2051
+- BEDV: Zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 359
+- BEHG: Zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 359
+- BEHV: Zuletzt geändert durch Art. 2 G v. 30.11.2026 I Nr. 359
+- BGB: zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 361
+- BGleiSV: Zuletzt geändert durch Art. 10 G v. 2.6.2021 I 1387
+- BGVPLTErG: Zuletzt geändert durch Art. 16 G v. 12.6.2020 I 1248
+- BKAG: Zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 364
+- BPolG: geändert
+- BSIG: Zuletzt geändert durch Art. 2 G v. 30.11.2026 I Nr. 364
+- BSInsoFPrV: geändert
+- DDG: Zuletzt geändert durch Art. 1 G v. 12.5.2026 I Nr. 138
+- DiPAV: Zuletzt geändert durch Art. 1 V v. 22.6.2026 I Nr. 190
+- DL-InfoV: Zuletzt geändert durch Art. 3 G v. 12.5.2026 I Nr. 138
+- EBeV 2022: Geändert durch Art. 2 V v. 20.2.2023 I Nr. 47
+- EhefZeugnÜbkG: Zuletzt geändert durch Art. 183 V v. 19.6.2020 I 1328
+- EnWG: Zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 362
+- EVV: Geändert durch Art. 16 G v. 16.1.2026 I Nr. 14
+- EWKFondsV: Geändert durch Art. 1 V v. 24.11.2026 I Nr. 363
+- GmbHG: Zuletzt geändert durch Art. 5 G v. 30.11.2026 I Nr. 361
+- GVG: zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 360
+- HGB: Zuletzt geändert durch Art. 3 G v. 3011.2026 I Nr. 361
+- HkNRG: Geändert durch Art. 2 G v. 5.2.2024 I Nr. 32
+- KARBV: Geändert durch Art. 18 Abs. 2 G v. 3.6.2021 I 1498
+- KOVZusVtrAUTG: Zuletzt geändert durch Art. 22 G v. 20.8.2021 I 3932
+- KrArchG: Geändert durch Art. 155 V v. 19.6.2020 I 1328
+- KredWGAUSFreistV: Zuletzt geändert durch Art. 11 Abs. 2 G v. 9.12.2020 I 2773
+- KredWGUSAFreistV: Zuletzt geändert durch Art. 11 Abs. 1 G v. 9.12.2020 I 2773
+- LMRStV 2006: Zuletzt geändert durch Art. 1 V v. 19.4.2023 I Nr. 114
 - LuftVZO: Neufassung durch Bek. v. 10.7.2008 I 1229;
-- RStruktFV: Geändert durch Art. 9 G v. 23.12.2016 I 3171
-- SeeFischG: zuletzt geändert durch Art. 8 G v. 18.6.2026 I Nr. 184
-- StPO: zuletzt geändert durch Art. 4 G v. 22.10.2026 I Nr. 320
-- TrZollV: Geändert durch Art. 9 Abs. 11 G v. 3.12.2015 I 2178
-- ZPO: zuletzt geändert durch Art. 3 G v. 20.5.2026 I Nr. 152
-- neu: BAProFinBFPrV (Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss mit der Bezeichnung Geprüfter Fachwirt für Finanzberatung – Bachelor Professional in Finanzberatung oder Geprüfte Fachwirtin für Finanzberatung – Bachelor Professional in Finanzberatung)
-- neu: FinDFachbFPrV (Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss mit der Bezeichnung Geprüfter Fachberater für Finanzdienstleistungen – Geprüfter Berufsspezialist für die Finanzberatung von privaten Haushalten oder Geprüfte Fachberaterin für Finanzdienstleistungen – Geprüfte Berufsspezialistin für die Finanzberatung von privaten Haushalten)
-- entfernt: findprv
+- OpfBG: Zuletzt geändert durch Art. 12 G v. 22.12.2023 I Nr. 414
+- PauschAV: Geändert durch Art. 57 Abs. 25 G v. 12.12.2019 I 2652
+- PsychPbG: Geändert durch Art. 2 G v. 30.11.2026 I Nr. 360
+- SEDDiktStiftG: Geändert durch Art. 156 V v. 19.6.2020 I 1328
+- SGB V-ÜbV: Zuletzt geändert durch Art. 8 G v. 22.3.2020 I 604
+- SGB5§252PrüfV: Geändert durch Art. 57 Abs. 30 G v. 12.12.2019 I 2652
+- StiftRG: Zuletzt geändert durch Art. 2 G v. 30.11.2026 I Nr. 361
+- StPO: zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 360
+- SVLFG-AltRückV: Geändert durch Art. 57 Abs. 35 G v. 12.12.2019 I 2652
+- SVLFGGÜbV: Geändert durch Art. 57 Abs. 34 G v. 12.12.2019 I 2652
+- TAMG: geändert
+- TDDDG: Zuletzt geändert durch Art. 4 G v. 30.11.2026 I Nr. 364
+- UMS-VO: geändert
+- VergStatVO: Zuletzt geändert durch Art. 12 G v. 12.5.2026 I Nr. 137
+- ZIdPrüfV: Zuletzt geändert durch Art. 14 Abs. 6 G v. 17.7.2017 I 2446
+- ZLBBLehrV: geändert

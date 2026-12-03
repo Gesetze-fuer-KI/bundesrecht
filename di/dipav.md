@@ -3,13 +3,16 @@ abkuerzung: DiPAV
 jurabk: DiPAV
 titel: Verordnung zur Prüfung der Erstattungsfähigkeit digitaler Pflegeanwendungen nach dem Elften Buch Sozialgesetzbuch
 kurztitel: Digitale Pflegeanwendungen-Verordnung
+stand: Zuletzt geändert durch Art. 1 V v. 22.6.2026 I Nr. 190
 ausfertigung: '2022-09-29'
 quelle: https://www.gesetze-im-internet.de/dipav/
 doknr: BJNR156800022
-builddate: '20260921215503'
+builddate: '20261201215507'
 ---
 
 # Verordnung zur Prüfung der Erstattungsfähigkeit digitaler Pflegeanwendungen nach dem Elften Buch Sozialgesetzbuch (DiPAV)
+
+Stand: Zuletzt geändert durch Art. 1 V v. 22.6.2026 I Nr. 190
 
 Quelle: <https://www.gesetze-im-internet.de/dipav/>
 

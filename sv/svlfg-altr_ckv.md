@@ -3,13 +3,16 @@ abkuerzung: SVLFG-AltRückV
 jurabk: SVLFG-AltRückV
 titel: Verordnung zur Bildung von Altersrückstellungen durch die Sozialversicherung für Landwirtschaft, Forsten und Gartenbau
 kurztitel: SVLFG-Altersrückstellungsverordnung
+stand: Geändert durch Art. 57 Abs. 35 G v. 12.12.2019 I 2652
 ausfertigung: '2017-11-06'
 quelle: https://www.gesetze-im-internet.de/svlfg-altr_ckv/
 doknr: BJNR376500017
-builddate: '20200527212521'
+builddate: '20261201215511'
 ---
 
 # Verordnung zur Bildung von Altersrückstellungen durch die Sozialversicherung für Landwirtschaft, Forsten und Gartenbau (SVLFG-AltRückV)
+
+Stand: Geändert durch Art. 57 Abs. 35 G v. 12.12.2019 I 2652
 
 Quelle: <https://www.gesetze-im-internet.de/svlfg-altr_ckv/>
 

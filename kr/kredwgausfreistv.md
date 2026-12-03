@@ -2,13 +2,16 @@
 abkuerzung: KredWGAUSFreistV
 jurabk: KredWGAUSFreistV
 titel: Verordnung über die Freistellung der Zweigstellen von Kreditinstituten mit Sitz in Australien von Vorschriften des Gesetzes über das Kreditwesen
+stand: Zuletzt geändert durch Art. 11 Abs. 2 G v. 9.12.2020 I 2773
 ausfertigung: '2014-01-30'
 quelle: https://www.gesetze-im-internet.de/kredwgausfreistv/
 doknr: BJNR032310014
-builddate: '20260506175104'
+builddate: '20261201215503'
 ---
 
 # Verordnung über die Freistellung der Zweigstellen von Kreditinstituten mit Sitz in Australien von Vorschriften des Gesetzes über das Kreditwesen (KredWGAUSFreistV)
+
+Stand: Zuletzt geändert durch Art. 11 Abs. 2 G v. 9.12.2020 I 2773
 
 Quelle: <https://www.gesetze-im-internet.de/kredwgausfreistv/>
 

@@ -3,13 +3,16 @@ abkuerzung: ZIdPrüfV
 jurabk: ZIdPrüfV
 titel: Verordnung über die Bestimmung von Dokumenten, die zur Überprüfung der Identität einer nach dem Geldwäschegesetz zu identifizierenden Person zum Zwecke des Abschlusses eines Zahlungskontovertrags zugelassen werden
 kurztitel: Zahlungskonto-Identitätsprüfungsverordnung
+stand: Zuletzt geändert durch Art. 14 Abs. 6 G v. 17.7.2017 I 2446
 ausfertigung: '2016-07-05'
 quelle: https://www.gesetze-im-internet.de/zidpr_fv/
 doknr: BJNR618800016
-builddate: '20260506180024'
+builddate: '20261201215511'
 ---
 
 # Verordnung über die Bestimmung von Dokumenten, die zur Überprüfung der Identität einer nach dem Geldwäschegesetz zu identifizierenden Person zum Zwecke des Abschlusses eines Zahlungskontovertrags zugelassen werden (ZIdPrüfV)
+
+Stand: Zuletzt geändert durch Art. 14 Abs. 6 G v. 17.7.2017 I 2446
 
 Quelle: <https://www.gesetze-im-internet.de/zidpr_fv/>
 

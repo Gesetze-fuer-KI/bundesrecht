@@ -2,16 +2,16 @@
 abkuerzung: StPO
 jurabk: StPO
 titel: Strafprozeßordnung
-stand: zuletzt geändert durch Art. 4 G v. 22.10.2026 I Nr. 320
+stand: zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 360
 ausfertigung: '1950-09-12'
 quelle: https://www.gesetze-im-internet.de/stpo/
 doknr: BJNR006290950
-builddate: '20261130215509'
+builddate: '20261202215520'
 ---
 
 # Strafprozeßordnung (StPO)
 
-Stand: zuletzt geändert durch Art. 4 G v. 22.10.2026 I Nr. 320
+Stand: zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 360
 
 Quelle: <https://www.gesetze-im-internet.de/stpo/>
 
@@ -31,7 +31,9 @@ Quelle: <https://www.gesetze-im-internet.de/stpo/>
 > EURL 2016/680 (CELEX Nr: 32016L0680) vgl. Art. 1 G v. 20.11.2019 I 1724
 > EURL 2016/800 (CELEX Nr: 32016L0800) vgl. Art. 1 G v. 10.12.2019 I 2128
 > und Nr. 3 Bek. v. 27.2.2024 I
-> Nr. 69 +++)
+> Nr. 69
+> EURL 2024/1385 (CELEX Nr: 32025L1385 vgl. Art. 1 G v. 30.11.2026 I Nr.
+> 360 +++)
 >
 > (+++ Zur Anwendung d. § 100c vgl. OrgKVerbG Art. 5 +++)
 > ```

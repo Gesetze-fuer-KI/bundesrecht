@@ -3,13 +3,16 @@ abkuerzung: HkNRG
 jurabk: HkNRG
 titel: Gesetz zur Ausstellung, Übertragung und Entwertung von Herkunftsnachweisen sowie zur Schaffung von Herkunftsnachweisregistern für Gas, Wärme oder Kälte aus erneuerbaren Energien
 kurztitel: Herkunftsnachweisregistergesetz
+stand: Geändert durch Art. 2 G v. 5.2.2024 I Nr. 32
 ausfertigung: '2023-01-04'
 quelle: https://www.gesetze-im-internet.de/hknrg/
 doknr: BJNR0090B0023
-builddate: '20240221214002'
+builddate: '20261201215502'
 ---
 
 # Gesetz zur Ausstellung, Übertragung und Entwertung von Herkunftsnachweisen sowie zur Schaffung von Herkunftsnachweisregistern für Gas, Wärme oder Kälte aus erneuerbaren Energien (HkNRG)
+
+Stand: Geändert durch Art. 2 G v. 5.2.2024 I Nr. 32
 
 Quelle: <https://www.gesetze-im-internet.de/hknrg/>
 

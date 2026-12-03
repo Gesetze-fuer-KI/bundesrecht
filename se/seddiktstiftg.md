@@ -2,13 +2,16 @@
 abkuerzung: SEDDiktStiftG
 jurabk: SEDDiktStiftG
 titel: Gesetz über die Errichtung einer Stiftung zur Aufarbeitung der SED-Diktatur
+stand: Geändert durch Art. 156 V v. 19.6.2020 I 1328
 ausfertigung: '1998-06-05'
 quelle: https://www.gesetze-im-internet.de/seddiktstiftg/
 doknr: BJNR122600998
-builddate: '20200709212520'
+builddate: '20261202215526'
 ---
 
 # Gesetz über die Errichtung einer Stiftung zur Aufarbeitung der SED-Diktatur (SEDDiktStiftG)
+
+Stand: Geändert durch Art. 156 V v. 19.6.2020 I 1328
 
 Quelle: <https://www.gesetze-im-internet.de/seddiktstiftg/>
 

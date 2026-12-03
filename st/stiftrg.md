@@ -2,16 +2,16 @@
 abkuerzung: StiftRG
 jurabk: StiftRG
 titel: Stiftungsregistergesetz
-stand: Geändert durch Art. 34 G v. 8.12.2025 I Nr. 319
+stand: Zuletzt geändert durch Art. 2 G v. 30.11.2026 I Nr. 361
 ausfertigung: '2021-07-16'
 quelle: https://www.gesetze-im-internet.de/stiftrg/
 doknr: BJNR295300021
-builddate: '20260506175902'
+builddate: '20261202215533'
 ---
 
 # Stiftungsregistergesetz (StiftRG)
 
-Stand: Geändert durch Art. 34 G v. 8.12.2025 I Nr. 319
+Stand: Zuletzt geändert durch Art. 2 G v. 30.11.2026 I Nr. 361
 
 Quelle: <https://www.gesetze-im-internet.de/stiftrg/>
 

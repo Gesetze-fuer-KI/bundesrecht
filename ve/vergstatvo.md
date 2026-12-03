@@ -3,13 +3,16 @@ abkuerzung: VergStatVO
 jurabk: VergStatVO
 titel: Verordnung zur Statistik über die Vergabe öffentlicher Aufträge und Konzessionen
 kurztitel: Vergabestatistikverordnung
+stand: Zuletzt geändert durch Art. 12 G v. 12.5.2026 I Nr. 137
 ausfertigung: '2016-04-12'
 quelle: https://www.gesetze-im-internet.de/vergstatvo/
 doknr: BJNR069100016
-builddate: '20260630215537'
+builddate: '20261201215504'
 ---
 
 # Verordnung zur Statistik über die Vergabe öffentlicher Aufträge und Konzessionen (VergStatVO)
+
+Stand: Zuletzt geändert durch Art. 12 G v. 12.5.2026 I Nr. 137
 
 Quelle: <https://www.gesetze-im-internet.de/vergstatvo/>
 

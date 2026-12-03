@@ -2,13 +2,16 @@
 abkuerzung: PsychPbG
 jurabk: PsychPbG
 titel: Gesetz über die psychosoziale Prozessbegleitung im Strafverfahren
+stand: Geändert durch Art. 2 G v. 30.11.2026 I Nr. 360
 ausfertigung: '2015-12-21'
 quelle: https://www.gesetze-im-internet.de/psychpbg/
 doknr: BJNR252900015
-builddate: '20260506175825'
+builddate: '20261202215532'
 ---
 
 # Gesetz über die psychosoziale Prozessbegleitung im Strafverfahren (PsychPbG)
+
+Stand: Geändert durch Art. 2 G v. 30.11.2026 I Nr. 360
 
 Quelle: <https://www.gesetze-im-internet.de/psychpbg/>
 

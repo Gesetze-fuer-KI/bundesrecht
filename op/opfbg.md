@@ -3,13 +3,16 @@ abkuerzung: OpfBG
 jurabk: OpfBG
 titel: Gesetz über die Bundesbeauftragte oder den Bundesbeauftragten für die Opfer der SED-Diktatur beim Deutschen Bundestag
 kurztitel: SED-Opferbeauftragtengesetz
+stand: Zuletzt geändert durch Art. 12 G v. 22.12.2023 I Nr. 414
 ausfertigung: '2021-04-09'
 quelle: https://www.gesetze-im-internet.de/opfbg/
 doknr: BJNR075700021
-builddate: '20241231222221'
+builddate: '20261202215524'
 ---
 
 # Gesetz über die Bundesbeauftragte oder den Bundesbeauftragten für die Opfer der SED-Diktatur beim Deutschen Bundestag (OpfBG)
+
+Stand: Zuletzt geändert durch Art. 12 G v. 22.12.2023 I Nr. 414
 
 Quelle: <https://www.gesetze-im-internet.de/opfbg/>
 

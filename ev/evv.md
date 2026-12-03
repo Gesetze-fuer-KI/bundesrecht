@@ -3,13 +3,16 @@ abkuerzung: EVV
 jurabk: EVV
 titel: Verordnung zur Berechnung von Einkommen sowie zur Nichtberücksichtigung von Einkommen und Vermögen bei den Besonderen Leistungen im Einzelfall im Sozialen Entschädigungsrecht
 kurztitel: Verordnung zum Einkommen und Vermögen im SGB XIV
+stand: Geändert durch Art. 16 G v. 16.1.2026 I Nr. 14
 ausfertigung: '2023-11-06'
 quelle: https://www.gesetze-im-internet.de/evv/
 doknr: BJNR12E0A0023
-builddate: '20260506174607'
+builddate: '20261201215506'
 ---
 
 # Verordnung zur Berechnung von Einkommen sowie zur Nichtberücksichtigung von Einkommen und Vermögen bei den Besonderen Leistungen im Einzelfall im Sozialen Entschädigungsrecht (EVV)
+
+Stand: Geändert durch Art. 16 G v. 16.1.2026 I Nr. 14
 
 Quelle: <https://www.gesetze-im-internet.de/evv/>
 

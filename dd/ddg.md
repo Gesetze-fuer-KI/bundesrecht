@@ -2,16 +2,16 @@
 abkuerzung: DDG
 jurabk: DDG
 titel: Digitale-Dienste-Gesetz
-stand: Zuletzt geändert durch Art. 26 Abs. 2 G v. 25.3.2026 I Nr. 81
+stand: Zuletzt geändert durch Art. 1 G v. 12.5.2026 I Nr. 138
 ausfertigung: '2024-05-06'
 quelle: https://www.gesetze-im-internet.de/ddg/
 doknr: BJNR0950B0024
-builddate: '20260630215539'
+builddate: '20261201215505'
 ---
 
 # Digitale-Dienste-Gesetz (DDG)
 
-Stand: Zuletzt geändert durch Art. 26 Abs. 2 G v. 25.3.2026 I Nr. 81
+Stand: Zuletzt geändert durch Art. 1 G v. 12.5.2026 I Nr. 138
 
 Quelle: <https://www.gesetze-im-internet.de/ddg/>
 
@@ -573,10 +573,6 @@ Das Abhilfeverlangen nach Satz 1 Nummer 2 kann nur gleichzeitig mit der Anordnun
 (3) Die Absätze 1 und 2 *gelten* entsprechend für die Bundesnetzagentur, sofern diese nach § 22, § 22b Absatz 1 oder § 22c Absatz 1 zuständig ist.
 
 (4) Sofern die Bundesnetzagentur nach § 22 Absatz 1 oder nach § 22c Absatz 1 zuständig ist, kann sie nach § 30 Absatz 4 erhaltene Zusagen, einen Verstoß einzustellen, veröffentlichen. Dies kann auch die Offenlegung der Identität des für den Verstoß verantwortlichen Unternehmens unter Wahrung des Schutzes personenbezogener Daten im Übrigen umfassen. Soweit bei der Veröffentlichung einer Zusage durch die Offenlegung der Identität des für den Verstoß verantwortlichen Unternehmens personenbezogene Daten betroffen sind, ist die Veröffentlichung der Zusage in der Regel nach spätestens 12 Monaten zu löschen.
-
-> **Fußnote**
->
-> § 28 Abs. 3 Kursivdruck: Auf Grund offensichtlicher Unrichtigkeit wurde das Wort "geltend" durch das Wort "gelten" ersetzt
 
 <!-- norm id="BJNE002900000" -->
 ### § 29 Maßnahmen nach Artikel 51 Absatz 3 der Verordnung (EU) 2022/2065

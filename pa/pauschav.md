@@ -3,20 +3,23 @@ abkuerzung: PauschAV
 jurabk: PauschAV
 titel: Verordnung über die Verteilung der pauschalen Abgeltung für Aufwendungen der Krankenkassen für versicherungsfremde Leistungen durch den Bund
 kurztitel: Pauschal-Abgeltungsverordnung
+stand: Geändert durch Art. 57 Abs. 25 G v. 12.12.2019 I 2652
 ausfertigung: '2004-04-26'
 quelle: https://www.gesetze-im-internet.de/pauschav/
 doknr: BJNR064410004
-builddate: '20260506175203'
+builddate: '20261201215503'
 ---
 
 # Verordnung über die Verteilung der pauschalen Abgeltung für Aufwendungen der Krankenkassen für versicherungsfremde Leistungen durch den Bund (PauschAV)
+
+Stand: Geändert durch Art. 57 Abs. 25 G v. 12.12.2019 I 2652
 
 Quelle: <https://www.gesetze-im-internet.de/pauschav/>
 
 > **Fußnote**
 >
 > ```text
-> (+++ Textnachweis ab: 1. 1.2004 +++)
+> (+++ Textnachweis ab: 1.1.2004 +++)
 > ```
 >
 > Die V wurde als Artikel 1 der V v. 26.4.2004 vom Bundesministerium für Gesundheit und Soziale Sicherung mit Zustimmung des Bundesrates erlassen. Sie ist gem. Art. 3 dieser V mWv 1.1.2004 in Kraft gesetzt.

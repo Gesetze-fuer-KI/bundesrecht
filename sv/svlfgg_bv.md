@@ -3,13 +3,16 @@ abkuerzung: SVLFGGÜbV
 jurabk: SVLFGGÜbV
 titel: Verordnung zur Übertragung der Ermächtigung zum Erlass einer Rechtsverordnung nach dem Gesetz zur Errichtung der Sozialversicherung für Landwirtschaft, Forsten und Gartenbau
 kurztitel: SVLFGG-Übertragungsverordnung
+stand: Geändert durch Art. 57 Abs. 34 G v. 12.12.2019 I 2652
 ausfertigung: '2016-10-06'
 quelle: https://www.gesetze-im-internet.de/svlfgg_bv/
 doknr: BJNR221600016
-builddate: '20260506175746'
+builddate: '20261201215509'
 ---
 
 # Verordnung zur Übertragung der Ermächtigung zum Erlass einer Rechtsverordnung nach dem Gesetz zur Errichtung der Sozialversicherung für Landwirtschaft, Forsten und Gartenbau (SVLFGGÜbV)
+
+Stand: Geändert durch Art. 57 Abs. 34 G v. 12.12.2019 I 2652
 
 Quelle: <https://www.gesetze-im-internet.de/svlfgg_bv/>
 

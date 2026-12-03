@@ -3,13 +3,16 @@ abkuerzung: EWKFondsV
 jurabk: EWKFondsV
 titel: Verordnung über die Abgabesätze und das Punktesystem des Einwegkunststofffonds
 kurztitel: Einwegkunststofffondsverordnung
+stand: Geändert durch Art. 1 V v. 24.11.2026 I Nr. 363
 ausfertigung: '2023-10-11'
 quelle: https://www.gesetze-im-internet.de/ewkfondsv/
 doknr: BJNR1120A0023
-builddate: '20231231214431'
+builddate: '20261202215525'
 ---
 
 # Verordnung über die Abgabesätze und das Punktesystem des Einwegkunststofffonds (EWKFondsV)
+
+Stand: Geändert durch Art. 1 V v. 24.11.2026 I Nr. 363
 
 Quelle: <https://www.gesetze-im-internet.de/ewkfondsv/>
 
@@ -17,8 +20,6 @@ Quelle: <https://www.gesetze-im-internet.de/ewkfondsv/>
 >
 > ```text
 > (+++ Textnachweis ab: 1.1.2024 +++)
->
->
 >
 > (+++ Amtlicher Hinweis des Normgebers auf EG-Recht:
 > Umsetzung der

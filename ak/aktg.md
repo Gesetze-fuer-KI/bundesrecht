@@ -2,16 +2,16 @@
 abkuerzung: AktG
 jurabk: AktG
 titel: Aktiengesetz
-stand: Zuletzt geändert durch Art. 23 G v. 4.2.2026 I Nr. 33
+stand: Zuletzt geändert durch Art. 4 G v. 30.11.2026 I Nr. 361
 ausfertigung: '1965-09-06'
 quelle: https://www.gesetze-im-internet.de/aktg/
 doknr: BJNR010890965
-builddate: '20260506174535'
+builddate: '20261202215523'
 ---
 
 # Aktiengesetz (AktG)
 
-Stand: Zuletzt geändert durch Art. 23 G v. 4.2.2026 I Nr. 33
+Stand: Zuletzt geändert durch Art. 4 G v. 30.11.2026 I Nr. 361
 
 Quelle: <https://www.gesetze-im-internet.de/aktg/>
 

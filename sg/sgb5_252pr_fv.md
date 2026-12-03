@@ -2,13 +2,16 @@
 abkuerzung: SGB5§252PrüfV
 jurabk: SGB5§252PrüfV
 titel: Verordnung gemäß § 252 Absatz 5 des Fünften Buches Sozialgesetzbuch zur Prüfung der Beiträge nach § 252 Absatz 2 Satz 2 des Fünften Buches Sozialgesetzbuch (Prüfverordnung sonstige Beiträge)
+stand: Geändert durch Art. 57 Abs. 30 G v. 12.12.2019 I 2652
 ausfertigung: '2013-05-21'
 quelle: https://www.gesetze-im-internet.de/sgb5_252pr_fv/
 doknr: BJNR137700013
-builddate: '20200527212518'
+builddate: '20261201215506'
 ---
 
 # Verordnung gemäß § 252 Absatz 5 des Fünften Buches Sozialgesetzbuch zur Prüfung der Beiträge nach § 252 Absatz 2 Satz 2 des Fünften Buches Sozialgesetzbuch (Prüfverordnung sonstige Beiträge) (SGB5§252PrüfV)
+
+Stand: Geändert durch Art. 57 Abs. 30 G v. 12.12.2019 I 2652
 
 Quelle: <https://www.gesetze-im-internet.de/sgb5_252pr_fv/>
 

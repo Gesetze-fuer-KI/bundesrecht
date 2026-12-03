@@ -2,13 +2,16 @@
 abkuerzung: BGVPLTErG
 jurabk: BGVPLTErG
 titel: Gesetz zur Errichtung der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation
+stand: Zuletzt geändert durch Art. 16 G v. 12.6.2020 I 1248
 ausfertigung: '2013-10-19'
 quelle: https://www.gesetze-im-internet.de/bgvplterg/
 doknr: BJNR383800013
-builddate: '20260506175947'
+builddate: '20261201215511'
 ---
 
 # Gesetz zur Errichtung der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation (BGVPLTErG)
+
+Stand: Zuletzt geändert durch Art. 16 G v. 12.6.2020 I 1248
 
 Quelle: <https://www.gesetze-im-internet.de/bgvplterg/>
 

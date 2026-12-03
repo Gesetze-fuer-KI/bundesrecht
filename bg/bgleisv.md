@@ -3,13 +3,16 @@ abkuerzung: BGleiSV
 jurabk: BGleiSV
 titel: Verordnung über die Schlichtungsstelle nach § 16 des Behindertengleichstellungsgesetzes und ihr Verfahren
 kurztitel: Behindertengleichstellungsschlichtungsverordnung
+stand: Zuletzt geändert durch Art. 10 G v. 2.6.2021 I 1387
 ausfertigung: '2016-11-25'
 quelle: https://www.gesetze-im-internet.de/bgleisv/
 doknr: BJNR265910016
-builddate: '20260506175841'
+builddate: '20261201215510'
 ---
 
 # Verordnung über die Schlichtungsstelle nach § 16 des Behindertengleichstellungsgesetzes und ihr Verfahren (BGleiSV)
+
+Stand: Zuletzt geändert durch Art. 10 G v. 2.6.2021 I 1387
 
 Quelle: <https://www.gesetze-im-internet.de/bgleisv/>
 

@@ -6,7 +6,7 @@ kurztitel: Geprüfter-Berufsspezialist-Insolvenzrecht-Fortbildungsprüfungsveror
 ausfertigung: '2026-08-24'
 quelle: https://www.gesetze-im-internet.de/bsinsofprv/
 doknr: BJNR0F50A0026
-builddate: '20260902215508'
+builddate: '20261202215525'
 ---
 
 # Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss mit der Bezeichnung Geprüfter Berufsspezialist im Insolvenzrecht oder Geprüfte Berufsspezialistin im Insolvenzrecht (BSInsoFPrV)
@@ -16,7 +16,7 @@ Quelle: <https://www.gesetze-im-internet.de/bsinsofprv/>
 > **Fußnote**
 >
 > ```text
-> (+++ Nachgewiesener Text noch nicht dokumentarisch bearbeitet +++)
+> (+++ Textnachweis ab: 3.9.2026 +++)
 > ```
 
 <!-- norm id="BJNE000100000" -->

@@ -6,7 +6,7 @@ kurztitel: Verordnung über die Umsetzung von Vorgaben an ein Umweltmanagementsy
 ausfertigung: '2026-11-19'
 quelle: https://www.gesetze-im-internet.de/ums-vo/
 doknr: BJNR1600C0026
-builddate: '20261125215510'
+builddate: '20261201215507'
 ---
 
 # Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes, des Wasserhaushaltsgesetzes, des Kreislaufwirtschaftsgesetzes und des Bundesberggesetzes (UMS-VO)
@@ -16,7 +16,7 @@ Quelle: <https://www.gesetze-im-internet.de/ums-vo/>
 > **Fußnote**
 >
 > ```text
-> (+++ Nachgewiesener Text dokumentarisch noch nicht bearbeitet +++)
+> (+++ Textnachweis ab: 25.11.2026 +++)
 >
 > (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 19.11.2026 I Nr. 352 +++)
 > ```

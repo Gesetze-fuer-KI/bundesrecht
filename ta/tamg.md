@@ -6,7 +6,7 @@ kurztitel: Tierarzneimittelgesetz
 ausfertigung: '2021-09-27'
 quelle: https://www.gesetze-im-internet.de/tamg/
 doknr: BJNR453010021
-builddate: '20260826215505'
+builddate: '20261202215535'
 ---
 
 # Gesetz über den Verkehr mit Tierarzneimitteln und zur Durchführung unionsrechtlicher Vorschriften betreffend Tierarzneimittel (TAMG)

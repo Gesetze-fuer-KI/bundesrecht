@@ -2,13 +2,16 @@
 abkuerzung: KOVZusVtrAUTG
 jurabk: KOVZusVtrAUTG
 titel: Gesetz zu dem Zusatzvertrag vom 7. Februar 1969 zur Durchführung und Ergänzung des Vertrags vom 7. Mai 1963 zwischen der Bundesrepublik Deutschland und der Republik Österreich über Kriegsopferversorgung und Beschäftigung Schwerbeschädigter
+stand: Zuletzt geändert durch Art. 22 G v. 20.8.2021 I 3932
 ausfertigung: '1970-04-27'
 quelle: https://www.gesetze-im-internet.de/kovzusvtrautg/
 doknr: BJNR201970970
-builddate: '20260924220005'
+builddate: '20261201215508'
 ---
 
 # Gesetz zu dem Zusatzvertrag vom 7. Februar 1969 zur Durchführung und Ergänzung des Vertrags vom 7. Mai 1963 zwischen der Bundesrepublik Deutschland und der Republik Österreich über Kriegsopferversorgung und Beschäftigung Schwerbeschädigter (KOVZusVtrAUTG)
+
+Stand: Zuletzt geändert durch Art. 22 G v. 20.8.2021 I 3932
 
 Quelle: <https://www.gesetze-im-internet.de/kovzusvtrautg/>
 

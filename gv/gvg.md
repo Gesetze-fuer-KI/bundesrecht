@@ -2,16 +2,16 @@
 abkuerzung: GVG
 jurabk: GVG
 titel: Gerichtsverfassungsgesetz
-stand: zuletzt geändert durch Art. 3 G v. 22.10.2026 I Nr. 320
+stand: zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 360
 ausfertigung: '1950-09-12'
 quelle: https://www.gesetze-im-internet.de/gvg/
 doknr: BJNR005130950
-builddate: '20261130215501'
+builddate: '20261202215518'
 ---
 
 # Gerichtsverfassungsgesetz (GVG)
 
-Stand: zuletzt geändert durch Art. 3 G v. 22.10.2026 I Nr. 320
+Stand: zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 360
 
 Quelle: <https://www.gesetze-im-internet.de/gvg/>
 

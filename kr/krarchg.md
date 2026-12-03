@@ -2,13 +2,16 @@
 abkuerzung: KrArchG
 jurabk: KrArchG
 titel: Gesetz über die zentrale Archivierung von Unterlagen aus dem Bereich des Kriegsfolgenrechts
+stand: Geändert durch Art. 155 V v. 19.6.2020 I 1328
 ausfertigung: '1988-01-06'
 quelle: https://www.gesetze-im-internet.de/krarchg/
 doknr: BJNR000650988
-builddate: '20260506174707'
+builddate: '20261202215501'
 ---
 
 # Gesetz über die zentrale Archivierung von Unterlagen aus dem Bereich des Kriegsfolgenrechts (KrArchG)
+
+Stand: Geändert durch Art. 155 V v. 19.6.2020 I 1328
 
 Quelle: <https://www.gesetze-im-internet.de/krarchg/>
 
