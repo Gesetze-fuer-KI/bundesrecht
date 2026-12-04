@@ -2,13 +2,16 @@
 abkuerzung: OZG§3Abs2S2V
 jurabk: OZG§3Abs2S2V
 titel: Verordnung nach § 3 Absatz 2 des Onlinezugangsgesetzes
+stand: Geändert durch Art. 7 G v. 19.7.2024 I Nr. 245
 ausfertigung: '2021-09-22'
 quelle: https://www.gesetze-im-internet.de/ozg_3abs2s2v/
 doknr: BJNR437000021
-builddate: '20260506175959'
+builddate: '20261203215514'
 ---
 
 # Verordnung nach § 3 Absatz 2 des Onlinezugangsgesetzes (OZG§3Abs2S2V)
+
+Stand: Geändert durch Art. 7 G v. 19.7.2024 I Nr. 245
 
 Quelle: <https://www.gesetze-im-internet.de/ozg_3abs2s2v/>
 

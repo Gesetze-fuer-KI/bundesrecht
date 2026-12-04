@@ -3,13 +3,16 @@ abkuerzung: EGMRKHG
 jurabk: EGMRKHG
 titel: Gesetz zur Einführung von Kostenhilfe für Drittbetroffene in Verfahren vor dem Europäischen Gerichtshof für Menschenrechte
 kurztitel: EGMR-Kostenhilfegesetz
+stand: Geändert durch Art. 148 V v. 31.8.2015 I 1474
 ausfertigung: '2013-04-20'
 quelle: https://www.gesetze-im-internet.de/egmrkhg/
 doknr: BJNR082910013
-builddate: '20260506175235'
+builddate: '20261203215507'
 ---
 
 # Gesetz zur Einführung von Kostenhilfe für Drittbetroffene in Verfahren vor dem Europäischen Gerichtshof für Menschenrechte (EGMRKHG)
+
+Stand: Geändert durch Art. 148 V v. 31.8.2015 I 1474
 
 Quelle: <https://www.gesetze-im-internet.de/egmrkhg/>
 

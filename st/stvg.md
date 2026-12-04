@@ -2,16 +2,16 @@
 abkuerzung: StVG
 jurabk: StVG
 titel: Straßenverkehrsgesetz
-stand: zuletzt geändert durch Art. 7 G v. 22.10.2026 I Nr. 320
+stand: zuletzt geändert durch Art. 1 G v. 20.11.2026 I Nr. 356
 ausfertigung: '1909-05-03'
 quelle: https://www.gesetze-im-internet.de/stvg/
 doknr: BJNR004370909
-builddate: '20261125215502'
+builddate: '20261203215502'
 ---
 
 # Straßenverkehrsgesetz (StVG)
 
-Stand: zuletzt geändert durch Art. 7 G v. 22.10.2026 I Nr. 320
+Stand: zuletzt geändert durch Art. 1 G v. 20.11.2026 I Nr. 356
 
 Quelle: <https://www.gesetze-im-internet.de/stvg/>
 

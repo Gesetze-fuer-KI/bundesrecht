@@ -2,13 +2,16 @@
 abkuerzung: VollstrZustÜbk1988G
 jurabk: VollstrZustÜbk1988G
 titel: Gesetz zu dem Übereinkommen vom 16. September 1988 über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen
+stand: Geändert durch Art. 164 V v. 31.8.2015 I 1474
 ausfertigung: '1994-09-30'
 quelle: https://www.gesetze-im-internet.de/vollstrzust_bk1988g/
 doknr: BJNR265820994
-builddate: '20260827215510'
+builddate: '20261203215513'
 ---
 
 # Gesetz zu dem Übereinkommen vom 16. September 1988 über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen (VollstrZustÜbk1988G)
+
+Stand: Geändert durch Art. 164 V v. 31.8.2015 I 1474
 
 Quelle: <https://www.gesetze-im-internet.de/vollstrzust_bk1988g/>
 

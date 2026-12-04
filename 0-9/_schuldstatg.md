@@ -3,13 +3,16 @@ abkuerzung: ÜSchuldStatG
 jurabk: ÜSchuldStatG
 titel: Gesetz über die Statistik der Überschuldung privater Personen
 kurztitel: Überschuldungsstatistikgesetz
+stand: Geändert durch Art. 3 Abs. 3 G v. 22.11.2020 I 2466
 ausfertigung: '2011-12-22'
 quelle: https://www.gesetze-im-internet.de/_schuldstatg/
 doknr: BJNR308300011
-builddate: '20260506175912'
+builddate: '20261203215514'
 ---
 
 # Gesetz über die Statistik der Überschuldung privater Personen (ÜSchuldStatG)
+
+Stand: Geändert durch Art. 3 Abs. 3 G v. 22.11.2020 I 2466
 
 Quelle: <https://www.gesetze-im-internet.de/_schuldstatg/>
 

@@ -3,20 +3,23 @@ abkuerzung: WODrittelbG
 jurabk: WODrittelbG
 titel: Verordnung zur Wahl der Aufsichtsratsmitglieder der Arbeitnehmer nach dem Drittelbeteiligungsgesetz
 kurztitel: Wahlordnung zum Drittelbeteiligungsgesetz
+stand: Zuletzt geändert durch Art. 22 G v. 7.8.2021 I 3311
 ausfertigung: '2004-06-23'
 quelle: https://www.gesetze-im-internet.de/wodrittelbg/
 doknr: BJNR139310004
-builddate: '20220311212508'
+builddate: '20261203215509'
 ---
 
 # Verordnung zur Wahl der Aufsichtsratsmitglieder der Arbeitnehmer nach dem Drittelbeteiligungsgesetz (WODrittelbG)
+
+Stand: Zuletzt geändert durch Art. 22 G v. 7.8.2021 I 3311
 
 Quelle: <https://www.gesetze-im-internet.de/wodrittelbg/>
 
 > **Fußnote**
 >
 > ```text
-> (+++ Textnachweis ab: 1. 7.2004 +++)
+> (+++ Textnachweis ab: 1.7.2004 +++)
 > ```
 >
 > Die Verordnung wurde als Artikel 1 d. V v. 23.6.2004 I 1393 von der Bundesregierung erlassen. Sie ist gem. Art. 3 Satz 1 dieser V am 1.7.2004 in Kraft getreten.

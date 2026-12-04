@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 8 Abs. 4 G v. 12.5.2026 I Nr. 137
 ausfertigung: '2009-04-20'
 quelle: https://www.gesetze-im-internet.de/aentg_2009/
 doknr: BJNR079900009
-builddate: '20260630215538'
+builddate: '20261203215507'
 ---
 
 # Gesetz über zwingende Arbeitsbedingungen für grenzüberschreitend entsandte und für regelmäßig im Inland beschäftigte Arbeitnehmer und Arbeitnehmerinnen (AEntG)
@@ -416,10 +416,6 @@ Die §§ 2, 3 bis 7, 13, 14, 15 bis 20, 22 und 23 des Schwarzarbeitsbekämpfungs
 - 3\. die Behörden der Zollverwaltung zur Prüfung von Arbeitsbedingungen nach § 5 Satz 1 Nummer 4 befugt sind, bei einer dringenden Gefahr für die öffentliche Sicherheit und Ordnung die vom Arbeitgeber zur Verfügung gestellten Unterkünfte für Arbeitnehmer und Arbeitnehmerinnen zu jeder Tages- und Nachtzeit zu betreten.
 
 Entsandte Arbeitnehmer und Arbeitnehmerinnen können im Rahmen der Prüfungen nach dem Schwarzarbeitsbekämpfungsgesetz auch nach dem Abschluss der Entsendung kontaktiert werden. Für die Datenverarbeitung, die dem in § 16 genannten Zweck oder der Zusammenarbeit mit den Behörden des Europäischen Wirtschaftsraums nach § 20 Abs. 2 dient, findet § 67 Absatz 3 Nummer 4 des Zehnten Buches Sozialgesetzbuch keine Anwendung. Das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) wird durch Satz 1 Nummer 3 eingeschränkt.
-
-> **Fußnote**
->
-> (+++ Abschn. 6 (§§ 16 bis 23): Zur Anwendung vgl. §§ 13 u. 13a +++)
 
 <!-- norm id="BJNE001905126" -->
 ### § 18 Meldepflicht

@@ -3,16 +3,16 @@ abkuerzung: StVUnfStatG
 jurabk: StVUnfStatG 1990
 titel: Gesetz über die Statistik der Straßenverkehrsunfälle
 kurztitel: Straßenverkehrsunfallstatistikgesetz
-stand: Zuletzt geändert durch Art. 1 G v. 11.11.2026 I Nr. 338
+stand: Zuletzt geändert durch Art. 4 G v. 20.11.2026 I Nr. 356
 ausfertigung: '1990-06-15'
 quelle: https://www.gesetze-im-internet.de/stvunfstatg_1990/
 doknr: BJNR010780990
-builddate: '20261125215503'
+builddate: '20261203215503'
 ---
 
 # Gesetz über die Statistik der Straßenverkehrsunfälle (StVUnfStatG)
 
-Stand: Zuletzt geändert durch Art. 1 G v. 11.11.2026 I Nr. 338
+Stand: Zuletzt geändert durch Art. 4 G v. 20.11.2026 I Nr. 356
 
 Quelle: <https://www.gesetze-im-internet.de/stvunfstatg_1990/>
 

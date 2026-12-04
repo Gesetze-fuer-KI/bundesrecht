@@ -2,13 +2,16 @@
 abkuerzung: MediationsG
 jurabk: MediationsG
 titel: Mediationsgesetz
+stand: Geändert durch Art. 135 V v. 31.8.2015 I 1474
 ausfertigung: '2012-07-21'
 quelle: https://www.gesetze-im-internet.de/mediationsg/
 doknr: BJNR157710012
-builddate: '20260506175507'
+builddate: '20261203215509'
 ---
 
 # Mediationsgesetz (MediationsG)
+
+Stand: Geändert durch Art. 135 V v. 31.8.2015 I 1474
 
 Quelle: <https://www.gesetze-im-internet.de/mediationsg/>
 

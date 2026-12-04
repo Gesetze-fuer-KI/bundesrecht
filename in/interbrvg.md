@@ -2,13 +2,16 @@
 abkuerzung: IntErbRVG
 jurabk: IntErbRVG
 titel: Internationales Erbrechtsverfahrensgesetz
+stand: Geändert durch Art. 9 G v. 10.12.2025 I Nr. 320
 ausfertigung: '2015-06-29'
 quelle: https://www.gesetze-im-internet.de/interbrvg/
 doknr: BJNR104210015
-builddate: '20260507215510'
+builddate: '20261203215507'
 ---
 
 # Internationales Erbrechtsverfahrensgesetz (IntErbRVG)
+
+Stand: Geändert durch Art. 9 G v. 10.12.2025 I Nr. 320
 
 Quelle: <https://www.gesetze-im-internet.de/interbrvg/>
 

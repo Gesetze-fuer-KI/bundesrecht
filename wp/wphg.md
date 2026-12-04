@@ -7,7 +7,7 @@ stand: zuletzt geändert durch Art. 11 G v. 26.5.2026 I Nr. 156
 ausfertigung: '1994-07-26'
 quelle: https://www.gesetze-im-internet.de/wphg/
 doknr: BJNR174910994
-builddate: '20260709215544'
+builddate: '20261203215510'
 ---
 
 # Gesetz über den Wertpapierhandel (WpHG)
@@ -1897,7 +1897,7 @@ Im Falle einer Maßnahme nach Satz 1 setzt der Betreiber auch den Handel mit Der
 
 (3) Die Bundesanstalt veröffentlicht Maßnahmen nach den Absätzen 1 und 2 unverzüglich und übermittelt diese der Europäischen Wertpapier- und Marktaufsichtsbehörde sowie den zuständigen Behörden der anderen Mitgliedstaaten der Europäischen Union und der Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum. Erhält die Bundesanstalt ihrerseits eine solche Mitteilung von einer zuständigen Behörde eines anderen Mitgliedstaats der Europäischen Union oder eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum, teilt sie dies den Geschäftsführungen der Börsen, an denen die betreffenden Finanzinstrumente gehandelt werden, und der jeweiligen Börsenaufsichtsbehörde mit. Sie ordnet gegenüber den Betreibern inländischer multilateraler und organisierter Handelssysteme sowie gegenüber systematischen Internalisierern, die die betreffenden Finanzinstrumente handeln, ebenfalls Maßnahmen nach Absatz 1 Satz 1 oder Satz 2 an. Absatz 1 Satz 3 gilt entsprechend. Die Bundesanstalt informiert die Europäische Wertpapier- und Marktaufsichtsbehörde und die zuständigen Behörden der anderen Mitgliedstaaten der Europäischen Union und der Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum über Maßnahmen, die sie nach Satz 3 angeordnet hat, einschließlich einer Erläuterung, falls keine Handelsaussetzung oder Handelseinstellung erfolgt ist. Die Sätze 1 bis 5 gelten entsprechend für die Aufhebung einer Handelsaussetzung.
 
-<!-- norm id="BJNE012301123" -->
+<!-- norm id="BJNE012302129" -->
 ### § 74 Besondere Anforderungen an multilaterale Handelssysteme
 
 (1) Die Regeln für den Zugang zu einem multilateralen Handelssystem müssen mindestens den Anforderungen nach § 19 Absatz 2 und 4 Satz 1 und 2 des Börsengesetzes entsprechen.
@@ -1912,6 +1912,8 @@ Im Falle einer Maßnahme nach Satz 1 setzt der Betreiber auch den Handel mit Der
 (4) Der Betreiber eines multilateralen Handelssystems muss fortlaufend über ausreichende Finanzmittel verfügen, um ein ordnungsgemäßes Funktionieren des Systems sicherzustellen, wobei der Art und dem Umfang der an dem Handelssystem abgeschlossenen Geschäfte sowie der Art und der Höhe der Risiken, denen es ausgesetzt ist, Rechnung zu tragen ist.
 
 (5) Dem Betreiber eines multilateralen Handelssystems ist es nicht gestattet, an einem multilateralen Handelssystem Kundenaufträge unter Einsatz seines eigenen Kapitals auszuführen oder auf die Zusammenführung sich deckender Kundenaufträge im Sinne von § 2 Absatz 29 zurückzugreifen.
+
+(6) Der Betreiber eines multilateralen Handelssystems darf die Zulassung der Aktien eines Emittenten zum Handel nicht mit der Begründung verhindern, dass die Gesellschaft eine Struktur mit Mehrstimmrechtsaktien eingeführt oder geändert hat.
 
 <!-- norm id="BJNE019600123" -->
 ### § 75 Besondere Anforderungen an organisierte Handelssysteme
@@ -1973,6 +1975,24 @@ Die Möglichkeit des Betreibers, zusätzliche Anforderungen festzulegen, bleibt 
 - 3\. zu Inhalt, Art, Umfang und Form der Berichterstattung nach Absatz 1 Nummer 4.
 
 Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
+
+<!-- norm id="BJNE019803129" -->
+### § 76a Transparenzanforderungen an multilaterale Handelssysteme beim Handel von Aktien, deren Emittenten über Mehrstimmrechtsaktienstrukturen verfügen
+
+(1) Betreiber von multilateralen Handelssystemen, die als KMU-Wachstumsmarkt registriert sind, machen die Zulassung von Aktien von Emittenten, die über eine Mehrstimmrechtsaktienstruktur verfügen, davon abhängig, dass die in Absatz 3 genannten Angaben in das nach § 76 Absatz 1 Nummer 3 geforderte Dokument aufgenommen werden, sofern sie nicht in einem Prospekt nach Artikel 6 der Verordnung (EU) 2017/1129 oder einem EU-Wachstumsemissionsprospekt nach Artikel 15a der Verordnung (EU) 2017/1129 veröffentlicht werden. Sämtliche Änderungen der nach Absatz 3 geforderten Angaben sind im Jahresfinanzbericht nach Artikel 78 Absatz 2 Buchstabe g der Delegierten Verordnung (EU) 2017/565 der Kommission zu veröffentlichen.
+
+(2) Betreiber von multilateralen Handelssystemen, die nicht als KMU-Wachstumsmarkt registriert sind, machen die Zulassung von Aktien von Emittenten, die über eine Mehrstimmrechtsaktienstruktur verfügen, davon abhängig, dass die in Absatz 3 genannten Angaben in das nach den Regeln des nicht als KMU-Wachstumsmarkt registrierten multilateralen Handelssystems geforderte Zulassungsdokument aufgenommen werden, sofern sie nicht in einem Prospekt nach Artikel 6 der Verordnung (EU) 2017/1129 oder einem EU-Wachstumsemissionsprospekt nach Artikel 15a der Verordnung (EU) 2017/1129 veröffentlicht werden. Diese Verpflichtung gilt nur, sofern der Emittent ein nach den Regeln des nicht als KMU-Wachstumsmarkt registrierten multilateralen Handelssystems gefordertes Zulassungsdokument veröffentlicht. Sofern der Emittent nach inländischem Recht zur regelmäßigen Finanzberichterstattung verpflichtet ist, stellt der Betreiber des nicht als KMU-Wachstumsmarkt registrierten multilateralen Handelssystems sicher, dass sämtliche nach Absatz 3 geforderten Angaben in der Finanzberichterstattung veröffentlicht werden, sofern sie nicht bereits in den nach Satz 1 geforderten Dokumenten veröffentlicht wurden. Zudem hat ein Emittent, der nach inländischem Recht der Pflicht zur regelmäßigen Finanzberichterstattung unterliegt, sämtliche Änderungen an den nach Absatz 3 geforderten Angaben in der Finanzberichterstattung zu veröffentlichen.
+
+(3) Die in den Absätzen 1 und 2 genannten Angaben umfassen detaillierte Angaben
+
+- 1\. zur Aktienstruktur der Gesellschaft unter Angabe der verschiedenen Aktiengattungen, einschließlich der nicht zum Handel zugelassenen Aktien, und für jede Aktiengattung Angaben zu den mit den Aktien jener Gattung verbundenen Rechten und Pflichten, dem prozentualen Anteil am Gesamtkapital oder an der Gesamtzahl der Aktien, den die Aktien jener Gattung repräsentieren, sowie der Gesamtzahl der von den Aktien in jener Gattung repräsentierten Stimmrechte;
+- 2\. zu jeder etwaigen Beschränkung für die Übertragung der Aktien, einschließlich der Vereinbarungen zwischen Aktionären, die der Gesellschaft bekannt sind und die solche Beschränkungen nach sich ziehen könnten;
+- 3\. zu jeder etwaigen Beschränkung der Stimmrechte der Aktien, einschließlich der Vereinbarungen zwischen Aktionären, die der Gesellschaft bekannt sind und die solche Beschränkungen nach sich ziehen könnten;
+- 4\. zur Identität der Inhaber von Mehrstimmrechtsaktien, die mehr als 5 Prozent der Stimmrechte aller Aktien der Gesellschaft ausmachen, sowie gegebenenfalls der natürlichen oder juristischen Personen, die zur Ausübung von Stimmrechten in deren Namen berechtigt sind, sofern sie jeweils der Gesellschaft bekannt sind; für den Fall, dass es sich bei den Aktionären oder den zur Ausübung des Stimmrechts in ihrem Namen berechtigten Personen um natürliche Personen handelt, erfordert die Offenlegung ihrer Identität nur die Angabe ihrer Namen.
+
+(4) Betreiber von multilateralen Handelssystemen stellen sicher, dass sie von den Emittenten mit Strukturen mit Mehrstimmrechtsaktien, die an dem multilateralen Handelssystem gehandelt werden, über das Vorliegen solcher Strukturen mit Mehrstimmrechtsaktien unterrichtet werden. Die Unterrichtung hat den Vorgaben einer nach Artikel 5 Absatz 5 der Richtlinie (EU) 2024/2810 erlassenen Delegierten Verordnung zu entsprechen.
+
+(5) Betreiber von multilateralen Handelssystemen stellen sicher, dass die Aktien von Gesellschaften mit Strukturen mit Mehrstimmrechtsaktien, die an dem multilateralen Handelssystem gehandelt werden, eindeutig als solche gekennzeichnet werden. Die Kennzeichnung hat den Vorgaben einer nach Artikel 5 Absatz 5 der Richtlinie (EU) 2024/2810 erlassenen Delegierten Verordnung zu entsprechen.
 
 <!-- norm id="BJNE019900123" -->
 ### § 77 Direkter elektronischer Zugang
