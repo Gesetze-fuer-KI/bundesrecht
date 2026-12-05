@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 3 G v. 3011.2026 I Nr. 361
 ausfertigung: '1897-05-10'
 quelle: https://www.gesetze-im-internet.de/hgb/
 doknr: BJNR002190897
-builddate: '20261202215514'
+builddate: '20261204215503'
 ---
 
 # Handelsgesetzbuch (HGB)
@@ -1931,6 +1931,10 @@ Auf das Informationsrecht des stillen Gesellschafters ist § 166 entsprechend an
 <!-- gliederung id="BJNG000100306" ebene="1" -->
 ## Drittes Buch Handelsbücher
 
+> **Fußnote**
+>
+> (+++ Drittes Buch: Zur Geltung vgl. § 53ch Abs. 1 Satz 2 KredWG +++)
+
 <!-- gliederung id="BJNG000200306" ebene="2" -->
 ### Erster Abschnitt Vorschriften für alle Kaufleute
 
@@ -2181,7 +2185,8 @@ die in Absatz 1 Nummer 4 aufgeführten Unterlagen zehn Jahre aufzubewahren.
 
 > **Fußnote**
 >
-> (+++ § 257: Zur Anwendung vgl. Art. 95 HGBEG +++)
+> (+++ § 257: Zur Anwendung vgl. Art. 95 HGBEG +++)  
+> (+++ § 257 Abs. 3 u. 5: Zur Geltung vgl. § 25a Abs. 1 Satz 6 Nr. 2 KredWG +++)
 
 <!-- norm id="BJNE005300306" -->
 ##### § 258 Vorlegung im Rechtsstreit
@@ -4434,6 +4439,10 @@ Bezieht ein Kreditinstitut ein Tochterunternehmen, das Kreditinstitut ist, nach 
 (4) Ist das Kreditinstitut eine Sparkasse, finden Artikel 4 Absatz 3 Unterabsatz 2 sowie die Artikel 16, 17 und 19 der Verordnung (EU) Nr. 537/2014 keine Anwendung. Artikel 4 Absatz 3 Unterabsatz 1 sowie Artikel 10 Absatz 2 Buchstabe g der Verordnung (EU) Nr. 537/2014 finden auf alle vom Sparkassen- und Giroverband beschäftigten Personen, die das Ergebnis der Prüfung beeinflussen können, entsprechende Anwendung. Auf die Prüfungsstellen finden Artikel 4 Absatz 2 und 3 Unterabsatz 1 sowie Artikel 10 Absatz 2 Buchstabe g der Verordnung (EU) Nr. 537/2014 keine Anwendung.
 
 (5) Kreditinstitute, die Unternehmen von öffentlichem Interesse nach § 316a Satz 2 Nummer 1 oder 2 sind und keinen Aufsichts- oder Verwaltungsrat haben, der die Voraussetzungen des § 100 Absatz 5 des Aktiengesetzes erfüllen muss, haben § 324 anzuwenden, auch wenn sie nicht in der Rechtsform einer Kapitalgesellschaft oder einer Personenhandelsgesellschaft im Sinne des § 264a Absatz 1 betrieben werden. Dies gilt für Sparkassen im Sinn des Absatzes 3 sowie sonstige landesrechtliche öffentlich-rechtliche Kreditinstitute nur, soweit das Landesrecht nichts anderes vorsieht. § 36 Absatz 4 und § 53 Absatz 3 des Genossenschaftsgesetzes bleiben unberührt. § 324 Absatz 3 Satz 1 ist nicht anwendbar auf Kreditinstitute in der Rechtsform der Genossenschaft, auf Sparkassen und auf sonstige landesrechtliche öffentlich-rechtliche Kreditinstitute.
+
+> **Fußnote**
+>
+> (+++ § 340k: Zur Geltung vgl. § 53ch Abs. 2 Satz 2 KredWG +++)
 
 <!-- gliederung id="BJNG038400309" ebene="4" -->
 ##### Siebenter Titel Offenlegung

@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 2 G v. 15.7.2024 I Nr. 236
 ausfertigung: '1976-05-25'
 quelle: https://www.gesetze-im-internet.de/vwvfg/
 doknr: BJNR012530976
-builddate: '20260728215523'
+builddate: '20261204215512'
 ---
 
 # Verwaltungsverfahrensgesetz (VwVfG)
@@ -29,6 +29,8 @@ Quelle: <https://www.gesetze-im-internet.de/vwvfg/>
 > (+++ Zur Anwendung d. §§ 42a Abs. 2 Satz 2 bis 4 vgl. § 22 Abs. 2 Satz 2 EuPAG
 > +++)
 > (+++ Zur Anwendung d. § 42a Abs. 3 vgl. § 16b Abs. 8 u. 9 BImSchG +++)
+> (+++ Zur Nichtanwendung d. § 73 Abs. 2 Satz 4 iVm § 73c Abs. 1 Satz 2 vgl. § 18
+> Abs. 1 Satz 3 UVPG +++)
 > ```
 
 <!-- gliederung id="BJNG000104310" ebene="1" -->

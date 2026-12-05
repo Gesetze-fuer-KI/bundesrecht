@@ -1,21 +1,17 @@
-Stand 2026-12-04: 19 geändert, 0 neu, 0 entfernt
+Stand 2026-12-05: 15 geändert, 0 neu, 0 entfernt
 
-- AEntG: Zuletzt geändert durch Art. 8 Abs. 4 G v. 12.5.2026 I Nr. 137
-- AktGEG: Zuletzt geändert durch Art. 24 G v. 4.2.2026 I Nr. 33
-- ArbGG: zuletzt geändert durch Art. 11 G v. 22.10.2026 I Nr. 321
-- AZRG-DV: Zuletzt geändert durch Art. 12 Abs. 8 G v. 22.10.2026 I Nr. 318
+- AAppO: Zuletzt geändert durch Art. 1 V v. 7.6.2023 I Nr. 148
+- ÄApprO 2002: Zuletzt geändert durch Art. 2 V v. 7.6.2023 I Nr. 148
+- ATA-OTA-APrV: Geändert durch Art. 8z6 G v. 12.12.2023 I Nr. 359
 - BArtSchV: Zuletzt geändert durch Art. 10 G v. 21.1.2013 I 95
-- BörsG: Zuletzt geändert durch Art. 21 G v. 4.2.2026 I Nr. 33
-- EGMRKHG: Geändert durch Art. 148 V v. 31.8.2015 I 1474
-- EnWG: Zuletzt geändert durch Art. 5 G v. 30.11.2026 I Nr. 364
-- IntErbRVG: Geändert durch Art. 9 G v. 10.12.2025 I Nr. 320
+- HebStPrV: Zuletzt geändert durch Art. 5 V v. 21.11.2024 I Nr. 360
+- HGB: Zuletzt geändert durch Art. 3 G v. 3011.2026 I Nr. 361
+- InsO: Zuletzt geändert durch Art. 6 G v. 15.7.2024 I Nr. 236
+- KWG: Zuletzt geändert durch Art. 9 G v. 12.5.2026 I Nr. 139
 - LuftVZO: Neufassung durch Bek. v. 10.7.2008 I 1229;
-- MediationsG: Geändert durch Art. 135 V v. 31.8.2015 I 1474
-- OZG§3Abs2S2V: Geändert durch Art. 7 G v. 19.7.2024 I Nr. 245
-- StVG: zuletzt geändert durch Art. 1 G v. 20.11.2026 I Nr. 356
-- StVUnfStatG: Zuletzt geändert durch Art. 4 G v. 20.11.2026 I Nr. 356
-- TierSchVersV: Zuletzt geändert durch Art. 1 V v. 10.10.2025 I Nr. 238
-- ÜSchuldStatG: Geändert durch Art. 3 Abs. 3 G v. 22.11.2020 I 2466
-- VollstrZustÜbk1988G: Geändert durch Art. 164 V v. 31.8.2015 I 1474
-- WODrittelbG: Zuletzt geändert durch Art. 22 G v. 7.8.2021 I 3311
-- WpHG: zuletzt geändert durch Art. 11 G v. 26.5.2026 I Nr. 156
+- MüG: Geändert durch Art. 4 G v. 22.6.2026 I nr. 191
+- StPO: zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 360
+- TierGesG: geändert
+- TierGesIVDV: geändert
+- VwVfG: zuletzt geändert durch Art. 2 G v. 15.7.2024 I Nr. 236
+- ZApprO: Zuletzt geändert durch Art. 1 V v. 21.11.2024 I Nr. 360

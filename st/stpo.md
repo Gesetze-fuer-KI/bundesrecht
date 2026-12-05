@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 360
 ausfertigung: '1950-09-12'
 quelle: https://www.gesetze-im-internet.de/stpo/
 doknr: BJNR006290950
-builddate: '20261202215520'
+builddate: '20261204215508'
 ---
 
 # Strafprozeßordnung (StPO)
@@ -36,6 +36,8 @@ Quelle: <https://www.gesetze-im-internet.de/stpo/>
 > 360 +++)
 >
 > (+++ Zur Anwendung d. § 100c vgl. OrgKVerbG Art. 5 +++)
+>
+> (+++ § 306 bis 310 u. 311a: Zur Geltung vgl. § 44 Abs. 5 Satz 6 KredWG +++)
 > ```
 >
 > Neufassung der Strafprozeßordnung vom 1.2.1877 RGBl. S. 253 durch Art. 9 d. G v. 12.9.1950 I 455

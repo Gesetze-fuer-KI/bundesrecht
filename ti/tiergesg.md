@@ -6,7 +6,7 @@ kurztitel: Tiergesundheitsgesetz
 ausfertigung: '2013-05-22'
 quelle: https://www.gesetze-im-internet.de/tiergesg/
 doknr: BJNR132400013
-builddate: '20260911215504'
+builddate: '20261204215514'
 ---
 
 # Gesetz zur Vorbeugung vor und Bekämpfung von Tierseuchen (TierGesG)
@@ -27,6 +27,9 @@ Quelle: <https://www.gesetze-im-internet.de/tiergesg/>
 > EUV 2019/6 (CELEX Nr: 32019R0006) vgl. G v. 4.3.2026 I Nr. 60 +++)
 >
 > (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 4.3.2026 I Nr. 60 +++)
+>
+> (+++ EU-Vollzitate Stand Geltungsbeginn Neufassung v. 10.3.2026:
+> vgl. Liste EU-Rechtsakte Bek. v. 27.3.2026 I Nr. 93 +++)
 > ```
 
 <!-- gliederung id="BJNG000102129" ebene="1" -->

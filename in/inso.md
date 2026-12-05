@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 6 G v. 15.7.2024 I Nr. 236
 ausfertigung: '1994-10-05'
 quelle: https://www.gesetze-im-internet.de/inso/
 doknr: BJNR286600994
-builddate: '20260910215519'
+builddate: '20261204215518'
 ---
 
 # Insolvenzordnung (InsO)
@@ -24,6 +24,9 @@ Quelle: <https://www.gesetze-im-internet.de/inso/>
 > EURL 2019/1023 (CELEX Nr: 32019L1023)
 > vgl. Art. 2 G v. 22.12.2020 I 3328
 > vgl. Art. 36 G v. 12.7.2024 I Nr. 234 +++)
+>
+>
+> (+++ § 4, 5 Abs. 1 u. 3, 6 Abs. 1 Satz 2 u. Abs. 2 u. 3: Zur Geltung vgl. § 22o Abs. 1 Satz 5 KredWG +++)
 > ```
 >
 > Das G ist nach seinem § 335 iVm Art. 110 Abs. 1 nach Maßgabe d. Abs. 2 EGInsO 311-14-1 am 1.1.1999 in Kraft getreten.

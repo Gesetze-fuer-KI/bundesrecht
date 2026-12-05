@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 9 G v. 12.5.2026 I Nr. 139
 ausfertigung: '1961-07-10'
 quelle: https://www.gesetze-im-internet.de/kredwg/
 doknr: BJNR008810961
-builddate: '20261119215518'
+builddate: '20261204215510'
 ---
 
 # Gesetz über das Kreditwesen (KWG)
@@ -49,6 +49,8 @@ Quelle: <https://www.gesetze-im-internet.de/kredwg/>
 > (+++ § 2c Abs. 2 iVm Abs. 1b Satz 1 Nr. 1, 3, 4 bis 6: Zur Geltung vgl. § 53e
 > Halbsatz 1 +++)
 > (+++ § 2c Abs. 2 Satz 2 bis 9: Zur Geltung vgl. § 53q Abs. 2 Satz 2 +++)
+> (+++ § 2c Abs. 4 Satz 2: Zur Geltung vgl. § 2h Abs. 5 Satz 2 +++)
+> (+++ § 2g Abs. 5: Zur Anwendung vgl. § 53cq +++)
 > (+++ § 3 Abs. 1: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 1 +++)
 > (+++ § 3 Abs. 1: Zur Geltung vgl. § 53b Abs. 3 Satz 2 +++)
 > (+++ § 6 Abs. 1c: Zur Geltung vgl. § 53o Abs. 3 +++)
@@ -60,6 +62,8 @@ Quelle: <https://www.gesetze-im-internet.de/kredwg/>
 > (+++ § 6d: Zur Nichtanwendung vgl. § 51c Abs. 4 +++)
 > (+++ § 7 Abs. 3 u. 4: Zur Geltung vgl. § 6 Abs. 1g Satz 4 +++)
 > (+++ § 7a: Zur Nichtanwendung vgl. § 51c Abs. 4 +++)
+> (+++ § 7b Abs. 2 Nr. 1a: Zur Anwendung vgl. § 53cq +++)
+> (+++ § 7b Abs. 2 Nr. 12: Zur Anwendung vgl. § 53cn Abs. 4 Satz 1 +++)
 > (+++ § 9: Zur Geltung vgl. § 53o Abs. 3 +++)
 > (+++ § 9 Abs. 1 Satz 5, 6 u. Abs. 2: Zur Geltung vgl. § 24c Abs. 3 Satz 8 +++)
 > (+++ §§ 10 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 u.
@@ -102,6 +106,7 @@ Quelle: <https://www.gesetze-im-internet.de/kredwg/>
 > (+++ §§ 22d bis 22o: Zur Geltung vgl. § 22c +++)
 > (+++ § 22i Abs. 2 u. 3 Satz 1: Zur Geltung vgl. § 22n Abs. 5 Satz 4 +++)
 > (+++ § 22i Abs. 3 Satz 2: Zur Anwendung vgl. § 22n Abs. 5 Satz 5 +++)
+> (+++ § 22k Abs. 1a Satz 3: Zur Geltung vgl. § 22b Abs. 2 Satz 3 +++)
 > (+++ §§ 22l bis 22n: Zur Geltung vgl. § 22o Abs. 2 Satz 1 +++)
 > (+++ § 23a: Zur Nichtanwendung vgl. § 53b Abs. 3 Satz 3 +++)
 > (+++ § 23a: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 4 +++)
@@ -118,20 +123,20 @@ Quelle: <https://www.gesetze-im-internet.de/kredwg/>
 > 1b: Zur Nichtanwendung vgl. § 2 Abs. 9e +++)
 > (+++ § 24 Abs. 1 Nr. 4, 6, 9, 11, 14 bis 14b, 16 u. 17, Abs. 1a Nr. 5: Zur
 > Nichtanwendung vgl. § 2 Abs. 7a +++)
+> (+++ § 24 Abs. 1 Nr. 4, 9, 14 bis 14b: Zur Nichtanwendung vgl. § 2 Abs. 7 +++)
+> (+++ § 24 Abs. 1 Nr. 4, 14 bis 14b: Zur Nichtanwendung vgl. § 2 Abs. 7b +++)
 > (+++ § 24 Abs. 1 Nr. 5 u. 7: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 5 +++)
-> (+++ § 24 Abs. 1 Nr. 6, 10, 14 bis 14b, 16, Abs. 1a Nr. 4 bis 8: Zur
+> (+++ § 24 Abs. 1 Nr. 6, 10, 14 bis 14b, 16, Abs. 1a Nr. 4 bis 6: Zur
 > Nichtanwendung vgl. § 2 Abs. 9a Satz 1 +++)
 > (+++ § 24 Abs. 1 Nr. 9: Zur Anwendung ab 1.1.2003 vgl. § 64e Abs. 3 Satz 1 +++)
 > (+++ § 24 Abs. 1 Nr. 9: Zur Geltung vgl. § 2 Abs. 9a Satz 2 +++)
-> (+++ § 24 Abs. 1 Nr. 9, 14 bis 14b: Zur Nichtanwendung vgl. § 2 Abs. 7 +++)
-> (+++ § 24 Abs. 1 Nr. 14 bis 14b: Zur Nichtanwendung vgl. § 2 Abs. 7b +++)
 > (+++ § 24 Abs. 1 Nr. 14 bis 14b: Zur Nichtgeltung vgl. § 2 Abs. 8a +++)
 > (+++ § 24 Abs. 1 Nr. 16, 17 u. Abs. 1a Nr. 5: Zur Nichtanwendung vgl. § 51c
 > Abs. 4 +++)
 > (+++ § 24a: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1, Abs. 7,
 > Abs. 7b, Abs. 9a Satz 1, Abs. 9e +++)
 > (+++ § 24b: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 6 +++)
-> (+++ § 24b Abs. 5: Zur Anwendung vgl. § 46b Abs. 2 +++)
+> (+++ § 24b Abs. 5: Zur Anwendung vgl. § 46b Abs. 2 Satz 2 +++)
 > (+++ § 24c: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 2, Abs. 9a
 > Satz 1, Abs. 9e u. § 51c Abs. 4 +++)
 > (+++ § 24c: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 6 +++)
@@ -154,9 +159,11 @@ Quelle: <https://www.gesetze-im-internet.de/kredwg/>
 > (+++ § 25a Abs. 5a FG 29.3.2019: Zur Anwendung vgl. § 64m Abs. 1 +++)
 > (+++ § 25b: Zur Geltung vgl. § 2 Abs. 12 Satz 1 u. 2 +++)
 > (+++ § 25b Abs. 3 Satz 1 u. 2, Abs. 4: Zur Geltung vgl. § 53k +++)
+> (+++ § 25c: Zur Geltung vgl. § 2d Abs. 1 Satz 2 +++)
 > (+++ § 25c Abs. 1: Zur Nichtanwendung vgl. § 2 Abs. 9f +++)
 > (+++ § 25c Abs. 2 FG 1.1.2014: Zur Nichtanwendung vgl. § 64r Abs. 13 Satz 1 +++)
 > (+++ § 25c Abs. 2 ab 1.7.2014: Zur Geltung vgl. § 64r Abs. 13 Satz 2 +++)
+> (+++ § 25d Abs. 2 Satz 2 u. 3: Zur Geltung vgl. § 24 Abs. 1 Nr. 15 u. Abs. 3a Nr. 4 +++)
 > (+++ § 25d Abs. 3 in der am 1.1.2014 geltenden Fassung: Zur Nichtanwendung vgl.
 > § 64r Abs. 14 Satz 1 +++)
 > (+++ § 25d Abs. 3 ab 1.7.2014: Zur Geltung vgl. § 64r Abs. 14 Satz 2 +++)
@@ -166,6 +173,7 @@ Quelle: <https://www.gesetze-im-internet.de/kredwg/>
 > (+++ § 25h Abs. 4 u. 5: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 7 +++)
 > (+++ §§ 25i bis 25k: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)
 > (+++ § 25m: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)
+> (+++ §§ 26, 28 u. 29: Zur Geltung vgl. § 53cg Abs. 8 Satz 3 +++)
 > (+++ §§ 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1
 > +++)
 > (+++ § 26 Abs. 1 Satz 3: Zur Geltung vgl. § 29 Abs. 2 Satz 6 +++)
@@ -173,6 +181,8 @@ Quelle: <https://www.gesetze-im-internet.de/kredwg/>
 > 1, Abs. 9i Satz 1 u. § 51c Abs. 4 +++)
 > (+++ § 26a: Zur Nichtgeltung vgl. § 2 Abs. 8a +++)
 > (+++ §§ 26c u. 26d: Zur Geltung vgl. § 51c Abs. 6 +++)
+> (+++ § 26c: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 u. Abs. 9e +++)
+> (+++ § 26d: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 u. Abs. 9e +++)
 > (+++ § 29 Abs. 1 Satz 2 in der ab 16.2.2013 geltenden Fassung: Zur Anwendung
 > vgl. § 64o Abs. 2 +++)
 > (+++ § 29 Abs. 1 Satz 2 Nr. 2 Buchst. m: Zur erstmaligen Anwendung vgl. § 65a
@@ -181,13 +191,13 @@ Quelle: <https://www.gesetze-im-internet.de/kredwg/>
 > 64o Abs. 3 +++)
 > (+++ § 29 Abs. 1b: Zur Nichtanwendung vgl. § 64v Abs. 1 Satz 2 u. Abs. 2 Satz 2
 > +++)
-> (+++ § 32: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 +++)
+> (++ §§ 32, 33, 34: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 +++)
 > (+++ § 32 Abs. 1 Satz 5 u. 6: Zur Anwendung vgl. § 53cc Abs. 3 Satz 1 +++)
 > (+++ § 32 Abs. 1a: Zur Nichtanwendung vgl. § 51c Abs. 4 +++)
 > (+++ § 32 Abs. 2 u. 3 bis 5: Zur Anwendung vgl. § 53cc Abs. 7 +++)
 > (+++ §§ 33 bis 33b: Zur Nichtanwendung vgl. § 2 Abs. 9e +++)
 > (+++ §§ 33 bis 38: Zur Anwendung vgl. § 32 Abs. 1a Satz 6 +++)
-> (+++ § 33: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 +++)
+> (+++ § 33: Zur Anwendung vgl. § 53cd Abs. 4 +++)
 > (+++ § 33 Abs. 1 Satz 1: Zur Geltung vgl. § 51c Abs. 5 +++)
 > (+++ § 33 Abs. 1 Satz 1 Nr. 1: Zur Nichtanwendung vgl. § 2 Abs. 7, Abs. 7a +++)
 > (+++ § 33 Abs. 1 Satz 1 Nr. 1 Buchst. a bis c: Zur Anwendung ab 1.1.2003 vgl. §
@@ -196,7 +206,6 @@ Quelle: <https://www.gesetze-im-internet.de/kredwg/>
 > Satz 1 +++)
 > (+++ § 33 Abs. 1 Nr. 1 bis 4: Zur Geltung vgl. § 2 Abs. 12 Satz 1 u. 2 +++)
 > (+++ § 33 Abs. 1 Nr. 2 u. 4a: Zur Nichtanwendung vgl. § 2 Abs. 9f +++)
-> (+++ § 34: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 +++)
 > (+++ § 35: Zur Nichtanwendung vgl. § 2 Abs. 9f +++)
 > (+++ § 35: Zur Anwendung vgl. § 53cd Abs. 4 +++)
 > (+++ § 35 Abs. 1 Satz 2: Zur Anwendung vgl. § 53cd Abs. 2 Satz 2 +++)
@@ -210,10 +219,12 @@ Quelle: <https://www.gesetze-im-internet.de/kredwg/>
 > (+++ §§ 39 bis 42: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)
 > (+++ § 43 Abs. 2 u. 3: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)
 > (+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++)
+> (+++ § 44 Abs. 1, 5, 6, 8 u. 9: Zur Geltung vgl. § 53b Abs. 3 Satz 2 +++)
 > (+++ § 44 Abs. 1 u. 6: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)
-> (+++ § 44 Abs. 1: Zur Geltung vgl. § 53b Abs. 3 Satz 2 +++)
+> (+++ § 44 Abs. 5: Zur Geltung vgl. § 44b Abs. 4 Satz 2 +++)
 > (+++ § 44 Abs. 6: Zur Anwendung vgl. § 44c Abs. 5 Satz 2 +++)
-> (+++ § 44 Abs. 6: Zur Geltung vgl. § 47a As. 2 Satz 3 +++)
+> (+++ § 44 Abs. 6: Zur Geltung vgl. § 47a Abs. 2 Satz 3 +++)
+> (+++ § 44 Abs. 9: Zur Anwendung vgl. § 44c Abs. 5 Satz 2 u. § 47a Abs. 2 Satz 3 +++)
 > (+++ § 44a Abs. 1 u. 2: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)
 > (+++ § 44b: Zur Geltung vgl. § 53e Halbsatz 2 u. § 53q Abs. 2 Satz 2 +++)
 > (+++ § 44c: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)
@@ -225,8 +236,8 @@ Quelle: <https://www.gesetze-im-internet.de/kredwg/>
 > (+++ §§ 46 bis 46c: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1
 > +++)
 > (+++ § 46 Abs. 1 Satz 2 Nr. 4 bis 6: Zur Nichtanwendung vgl. § 2 Abs. 7 +++)
-> (+++ § 46b: Zur Nichtanwendung vgl. § 2 Abs. 7, Abs. 7a +++)
-> (+++ § 46c: Zur Nichtanwendung vgl. § 2 Abs. 7, Abs. 7a +++)
+> (+++ §§ 46b u. 46c: Zur Nichtanwendung vgl. § 2 Abs. 7, Abs. 7a +++)
+> (+++ § 46d Abs. 1 Satz 2 u. 3: Zur Geltung vgl. § 53co Abs. 4 +++)
 > (+++ § 46g Abs. 1 Nr. 2: Zur Geltung vgl. § 2 Abs. 2 +++)
 > (+++ § 46h: Zur Geltung vgl. § 2 Abs. 2 +++)
 > (+++ § 48u: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)
@@ -238,7 +249,7 @@ Quelle: <https://www.gesetze-im-internet.de/kredwg/>
 > (+++ § 53 Abs. 1: Zur Anwendung vgl. § 53c Abs. 1 Satz 1 +++)
 > (+++ § 53 Abs. 2a bis 6: Zur Anwendung vgl. § 53c Abs. 3 +++)
 > (+++ § 53a: Zur Nichtanwendung vgl. § 2 Abs. 9e +++)
-> (+++ § 53b Abs. 1 u. 3: Zur Anwendung vgl. § 53c Abs. 2 Satz 2 +++)
+> (+++ § 53b Abs. 1 u. 3: Zur Anwendung vgl. § 53c Abs. 8 Satz 2 +++)
 > (+++ § 53b Abs. 4, 5 u. 8 FG 1.1.2014: Zur Anwendung ab 1.1.2015 vgl. § 64r
 > Abs. 16 Satz 1 +++)
 > (+++ § 53b Abs. 4, 5 u. 8 FG 31.12.2013: Zur Weiteranwendung vgl. § 64r Abs. 16
@@ -250,7 +261,7 @@ Quelle: <https://www.gesetze-im-internet.de/kredwg/>
 > (+++ § 54 Abs. 1a: Zur Nichtanwendung vgl. § 64o Abs. 1 Satz 2 +++)
 > (+++ § 60c Abs. 3 u. 5: Zur Geltung vgl. § 47 Satz 2 Nr. 4 Halbsatz 2 +++)
 > (+++ § 64e Abs. 2 Satz 2 bis 5: Zur Geltung vgl. § 64f Abs. 2 Satz 2 +++)
-> (+++ § 64x Abs. 8 Satz 1: Zur Anwendung vgl. § 64m Abs. 2 +++)
+> (+++ § 64x Abs. 7 Satz 1: Zur Anwendung vgl. § 64m Abs. 2 +++)
 >
 > (+++ § 18a Abs. 3: Zur Geltung ab 3.2.2021 vgl. § 6 Abs. 2 Satz 2, § 10 Abs. 3
 > Satz 5 u. § 11 Abs. 1 Satz 3 WoImmoDarlRV +++)

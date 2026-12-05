@@ -6,7 +6,7 @@ kurztitel: Tiergesundheitliche-In-vitro-Diagnostika-Verordnung
 ausfertigung: '2006-10-24'
 quelle: https://www.gesetze-im-internet.de/tierimpfstv_2006/
 doknr: BJNR235500006
-builddate: '20261120220002'
+builddate: '20261204215516'
 ---
 
 # Verordnung über In-vitro-Diagnostika nach dem Tiergesundheitsgesetz (TierGesIVDV)
@@ -21,6 +21,9 @@ Quelle: <https://www.gesetze-im-internet.de/tierimpfstv_2006/>
 > (+++ Amtlicher Hinweis des Normgebers auf EG-Recht:
 > Umsetzung der
 > EGRL 82/2001 (CELEX Nr: 301L0082) +++)
+>
+> (+++ EU-Vollzitate Stand Geltungsbeginn Neufassung v. 10.3.2026:
+> vgl. Liste EU-Rechtsakte Bek. v. 12.11.2026 I Nr. 344 +++)
 > ```
 >
 > Überschrift: IdF d. Art. 3 Abs. 2 Nr. 1 G v. 4.3.2026 I Nr. 60 mWv 10.3.2026
