@@ -3,16 +3,16 @@ abkuerzung: EUGewSchVG
 jurabk: EUGewSchVG
 titel: Gesetz zum Europäischen Gewaltschutzverfahren
 kurztitel: EU-Gewaltschutzverfahrensgesetz
-stand: Geändert durch Art. 5 G v. 10.8.2021 I 3424
+stand: Zuletzt geändert durch Art. 6 G v. 2.7.2026 I Nr. 198
 ausfertigung: '2014-12-05'
 quelle: https://www.gesetze-im-internet.de/eugewschvg/
 doknr: BJNR196410014
-builddate: '20260717215511'
+builddate: '20261207215504'
 ---
 
 # Gesetz zum Europäischen Gewaltschutzverfahren (EUGewSchVG)
 
-Stand: Geändert durch Art. 5 G v. 10.8.2021 I 3424
+Stand: Zuletzt geändert durch Art. 6 G v. 2.7.2026 I Nr. 198
 
 Quelle: <https://www.gesetze-im-internet.de/eugewschvg/>
 
@@ -24,6 +24,8 @@ Quelle: <https://www.gesetze-im-internet.de/eugewschvg/>
 > (+++ Amtliche Hinweise des Normgebers auf EG-Recht:
 > Umsetzung der
 > EURL 99/2011 (CELEX Nr: 32011L0099) vgl. G v. 2.7.2026 I Nr. 198 +++)
+>
+> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 2.7.2026 I Nr. 198 +++)
 > ```
 >
 > Das G wurde als Artikel 1 des G v. 5.12.2014 I 1964 vom Bundestag beschlossen. Es ist gem. Art. 5 Abs. 1 dieses G am 11.1.2015 in Kraft getreten.

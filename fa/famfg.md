@@ -2,16 +2,16 @@
 abkuerzung: FamFG
 jurabk: FamFG
 titel: Gesetz über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit
-stand: Zuletzt geändert durch Art. 4 G v. 22.6.2026 I Nr. 192
+stand: Zuletzt geändert durch Art. 10 G v. 22.10.2026 I Nr. 321
 ausfertigung: '2008-12-17'
 quelle: https://www.gesetze-im-internet.de/famfg/
 doknr: BJNR258700008
-builddate: '20261109215519'
+builddate: '20261207215506'
 ---
 
 # Gesetz über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit (FamFG)
 
-Stand: Zuletzt geändert durch Art. 4 G v. 22.6.2026 I Nr. 192
+Stand: Zuletzt geändert durch Art. 10 G v. 22.10.2026 I Nr. 321
 
 Quelle: <https://www.gesetze-im-internet.de/famfg/>
 

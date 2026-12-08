@@ -2,16 +2,16 @@
 abkuerzung: FamGKG
 jurabk: FamGKG
 titel: Gesetz über Gerichtskosten in Familiensachen
-stand: Zuletzt geändert durch Art. 12 G v. 8.12.2025 I Nr. 318
+stand: Zuletzt geändert durch Art. 7 G v. 2.7.2026 I Nr. 198
 ausfertigung: '2008-12-17'
 quelle: https://www.gesetze-im-internet.de/famgkg/
 doknr: BJNR266600008
-builddate: '20260709215551'
+builddate: '20261207215509'
 ---
 
 # Gesetz über Gerichtskosten in Familiensachen (FamGKG)
 
-Stand: Zuletzt geändert durch Art. 12 G v. 8.12.2025 I Nr. 318
+Stand: Zuletzt geändert durch Art. 7 G v. 2.7.2026 I Nr. 198
 
 Quelle: <https://www.gesetze-im-internet.de/famgkg/>
 

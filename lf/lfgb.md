@@ -7,7 +7,7 @@ stand: zuletzt geändert durch Art. 3 G v. 3.2.2026 I Nr. 29
 ausfertigung: '2005-09-01'
 quelle: https://www.gesetze-im-internet.de/lfgb/
 doknr: BJNR261810005
-builddate: '20260528215510'
+builddate: '20261207215508'
 ---
 
 # Lebensmittel-, Bedarfsgegenstände- und Futtermittelgesetzbuch (LFGB)
@@ -613,7 +613,7 @@ Das Bundesministerium wird ermächtigt, durch Rechtsverordnung mit Zustimmung de
   - b) zu beschränken,
   - c) von einer Zulassung abhängig zu machen sowie die Voraussetzungen und das Verfahren für die Zulassung einschließlich des Ruhens der Zulassung zu regeln,
   - d) von Anforderungen an bestimmte Futtermittel hinsichtlich ihrer Auswirkungen auf andere Futtermittel und die tierische Erzeugung abhängig zu machen, insbesondere hinsichtlich ihrer Wirksamkeit, Reinheit, Haltbarkeit, Zusammensetzung und technologischen Beschaffenheit, ihres Gehaltes an bestimmten Inhaltsstoffen, ihres Energiewertes, ihrer Beschaffenheit oder ihrer Zusammensetzung,
-  - 8a\. die Abgabe von Arzneifuttermitteln und Zwischenerzeugnissen an Tierhalter oder deren Verwendung von einer tierärztlichen Verschreibung abhängig zu machen sowie die Voraussetzungen und das Verfahren für die Verschreibung zu regeln,
+- 8a\. die Abgabe von Arzneifuttermitteln und Zwischenerzeugnissen an Tierhalter oder deren Verwendung von einer tierärztlichen Verschreibung abhängig zu machen sowie die Voraussetzungen und das Verfahren für die Verschreibung zu regeln,
 - 9\. für bestimmte Einzelfuttermittel oder Mischfuttermittel eine Wartezeit festzusetzen und vorzuschreiben, dass innerhalb dieser Wartezeit tierische Produkte als Lebensmittel nicht gewonnen werden dürfen,
 - 10\. Anforderungen an festzusetzen,
   - a) Futtermittelzusatzstoffe oder Vormischungen hinsichtlich ihrer Auswirkungen auf die Einzelfuttermittel oder Mischfuttermittel und die tierische Erzeugung, insbesondere hinsichtlich ihrer Wirksamkeit, Reinheit, Haltbarkeit, Zusammensetzung und technologischen Beschaffenheit,

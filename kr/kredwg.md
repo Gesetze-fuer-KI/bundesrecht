@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 9 G v. 12.5.2026 I Nr. 139
 ausfertigung: '1961-07-10'
 quelle: https://www.gesetze-im-internet.de/kredwg/
 doknr: BJNR008810961
-builddate: '20261204215510'
+builddate: '20261207215502'
 ---
 
 # Gesetz über das Kreditwesen (KWG)
@@ -931,7 +931,8 @@ Im Falle einer Untersagung nach Satz 1 bestellt das Gericht am Sitz des Institut
 > (+++ § 2c Abs. 1 Satz 4: Zur Geltung vgl. § 10 Abs. 2 Nr. 13 ZAG 2018 +++)  
 > (+++ § 2c Abs. 1 bis 3: Zur Anwendung vgl. § 14 Abs. 1 Satz 2 ZAG 2018 +++)  
 > (+++ § 2c Abs. 2 iVm Abs. 1b Satz 1 Nr. 1, 3, 4 bis 6: Zur Geltung vgl. § 53e Halbsatz 1 +++)  
-> (+++ § 2c Abs. 2 Satz 2 bis 9: Zur Geltung vgl. § 53q Abs. 2 Satz 2 +++)
+> (+++ § 2c Abs. 2 Satz 2 bis 9: Zur Geltung vgl. § 53q Abs. 2 Satz 2 +++)  
+> (+++ § 2c Abs. 4 Satz 2: Zur Geltung vgl. § 2h Abs. 5 Satz 2 +++)
 
 <!-- norm id="BJNE014006128" -->
 #### § 2d Leitungsorgane von Finanzholding-Gesellschaften und gemischten Finanzholding-Gesellschaften
@@ -1075,6 +1076,10 @@ Vor Einrichtung eines zwischengeschalteten EU-Mutterunternehmens übermitteln di
 - 2\. in dem Fall, dass keines der Institute der Drittstaatengruppe ein CRR-Kreditinstitut ist, die zuständige Stelle, die als für die Gruppenaufsicht zuständige Behörde gemäß Artikel 46 der Richtlinie (EU) 2019/2034 in der Fassung vom 27. November 2024 zu bestimmen ist.
 
 (10) Das Bundesministerium der Finanzen kann im Benehmen mit der Deutschen Bundesbank durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen treffen über Einreichungsweg, Art, Form und Umfang der nach Absatz 8 zu übermittelnden Daten. Das Bundesministerium der Finanzen kann die Ermächtigung zum Erlass einer Rechtsverordnung durch Rechtsverordnung auf die Bundesanstalt mit der Maßgabe übertragen, dass die Rechtsverordnung im Einvernehmen mit der Deutschen Bundesbank ergeht.
+
+> **Fußnote**
+>
+> (+++ § 2g Abs. 5: Zur Anwendung vgl. § 53cq +++)
 
 <!-- norm id="BJNE035600128" -->
 #### § 2h Erwerb einer wesentlichen Beteiligung
@@ -1575,6 +1580,8 @@ Die Bundesanstalt meldet der Europäischen Aufsichtsbehörde in den vorstehenden
 > **Fußnote**
 >
 > (+++ Hinweis: Gem. Art. 1 Nr. 13 Buchst. a DBuchst. bb G v. 28.8.2013 I 3395 sollen mWv 1.1.2014 in § 7b Abs. 1 Satz 4 nach dem Wort "Bankenaufsichtsbehörde" die Wörter "im Einklang mit Artikel 16 der Verordnung (EU) Nr. 1093/2010" eingefügt werden. Die Änderungsanweisung kann nicht ausgeführt werden. Sie bezieht sich offensichtlich auf Satz 3. +++)  
+> (+++ § 7b Abs. 2 Nr. 1a: Zur Anwendung vgl. § 53cq +++)  
+> (+++ § 7b Abs. 2 Nr. 12: Zur Anwendung vgl. § 53cn Abs. 4 Satz 1 +++)  
 > (+++ §§ 7a bis 8: Zur Geltung vgl. § 7 Abs. 2 KMAG +++)
 
 <!-- norm id="BJNE022401119" -->
@@ -2357,7 +2364,8 @@ Daneben kann die Aufsichtsbehörde von dem global systemrelevanten Institut verl
 > **Fußnote**
 >
 > (+++ §§ 10 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 u. § 51c Abs. 4 +++)  
-> (+++ §§ 10c bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7b, Abs. 9e +++)  
+> (+++ § 10c bis 10i: Zur Nichtanwendung vgl. § 2 Abs. 7 u. 9a Satz 1+++)  
+> (+++ §§ 10c bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7b u. 9e +++)  
 > (+++ §§ 10b bis 10j: Zur Anwendung vgl. § 3 Nr. 4 KfWV +++)
 
 <!-- norm id="BJNE003615128" -->
@@ -2504,9 +2512,8 @@ Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung
 > (+++ §§ 10c bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7b, Abs. 9e +++)  
 > (+++ §§ 11 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7 +++)  
 > (+++ §§ 12a bis 18: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 +++)  
-> (+++ § 14: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 3 +++)  
+> (+++ § 14: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 3 +++)  
 > (+++ § 14: Zur Geltung vgl. § 2 Abs. 2 +++)  
-> (+++ § 14 Abs. 1: Zur Anwendung vgl. § 32 Abs. 6 Satz 2 +++)  
 > (+++ § 14 Abs. 2 bis 4: Zur Anwendung vgl. § 32 Abs. 6 Satz 2 +++)  
 > (+++ § 14 Abs. 2 bis 4: Zur Geltung vgl. § 66 Abs. 1 Satz 2 WpIG +++)
 
@@ -2672,8 +2679,7 @@ Bei einem Immobiliar-Verbraucherdarlehensvertrag umfassen die Umstände, die bei
 
 > **Fußnote**
 >
-> (+++ § 18a: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 3 +++)  
-> (+++ § 18a: Zur Geltung vgl. § 53b Abs. 3 Satz 2 +++)  
+> (+++ § 18a: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 3 u. Abs. 3 Satz 2 +++)  
 > (+++ §§ 17 bis 22: Zur Anwendung vgl. § 3 Nr. 6 KfWV +++)
 
 <!-- norm id="BJNE004713128" -->
@@ -3017,7 +3023,8 @@ Im Übrigen hat der Verwalter des Refinanzierungsregisters die inhaltliche Richt
 > **Fußnote**
 >
 > (+++ §§ 22a bis 22o: Zur Geltung vgl. § 2 Abs. 2 +++)  
-> (+++ §§ 22d bis 22o: Zur Geltung vgl. § 22c +++)
+> (+++ §§ 22d bis 22o: Zur Geltung vgl. § 22c +++)  
+> (+++ § 22k Abs. 1a Satz 3: Zur Geltung vgl. § 22b Abs. 2 Satz 3 +++)
 
 <!-- norm id="BJNE016201128" -->
 #### § 22l Bestellung des Sachwalters bei Eröffnung des Insolvenzverfahrens
@@ -3118,8 +3125,7 @@ Im Übrigen hat der Verwalter des Refinanzierungsregisters die inhaltliche Richt
 > **Fußnote**
 >
 > (+++ § 23a: Zur Nichtanwendung vgl. § 53b Abs. 3 Satz 3 +++)  
-> (+++ § 23a: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 4 +++)  
-> (+++ § 23a: Zur Geltung vgl. § 53b Abs. 3 Satz 2 +++)  
+> (+++ § 23a: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 4 u. Abs. 3 Satz 2 +++)  
 > (+++ § 23a Abs. 1 Satz 2 u. 12, Abs. 2: Zur Anwendung vgl. § 32 KAGB +++)
 
 <!-- gliederung id="BJNG000909128" ebene="2" -->
@@ -3227,18 +3233,18 @@ erlassen und die bestehenden Anzeigepflichten durch die Verpflichtung zur Erstat
 >
 > (+++ § 24: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++)  
 > (+++ § 24 Abs. 1 Nr. 1 u. 2: Zur Nichtanwendung vgl. § 2 Abs. 9f +++)  
-> (+++ § 24 Abs. 1 Nr. 1, 2 u. 11, Abs. 1a Nr. 2: Zur Geltung vgl. § 2 Abs. 12 Satz 1 u. 2 +++)  
+> (+++ § 24 Abs. 1 Nr. 1, 2 u. Abs. 1a Nr. 2: Zur Geltung vgl. § 2 Abs. 12 Satz 1 +++)  
 > (+++ § 24 Abs. 1 Nr. 1 Halbsatz 2, Abs. 3a Nr. 1 Halbsatz 2: Zur erstmaligen Anwendung vgl. § 64c Abs. 2 +++)  
-> (+++ § 24 Abs. 1 Nr. 15 Halbsatz 2, Abs. 3a Nr. 4 Halbsatz 2: Zur erstmaligen Anwendung vgl. § 64c Abs. 2 +++)  
 > (+++ § 24 Abs. 1 Nr. 4, 6, 9, 11, 14, 14a, 16 u. 17, Abs. 1a Nr. 4 bis 8, Abs. 1b: Zur Nichtanwendung vgl. § 2 Abs. 9e +++)  
 > (+++ § 24 Abs. 1 Nr. 4, 6, 9, 11, 14 bis 14b, 16 u. 17, Abs. 1a Nr. 5: Zur Nichtanwendung vgl. § 2 Abs. 7a +++)  
-> (+++ § 24 Abs. 1 Nr. 5 u. 7: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 5 +++)  
-> (+++ § 24 Abs. 1 Nr. 6, 10, 14 bis 14b, 16, Abs. 1a Nr. 4 bis 8: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 +++)  
+> (+++ § 24 Abs. 1 Nr. 4, 9, 14 bis 14b: Zur Nichtanwendung vgl. § 2 Abs. 7 +++)  
+> (+++ § 24 Abs. 1 Nr. 4, 14 bis 14b: Zur Nichtanwendung vgl. § 2 Abs. 7b +++)  
+> (+++ § 24 Abs. 1 Nr. 5 u. 7: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 5 +++)  
+> (+++ § 24 Abs. 1 Nr. 6, 10, 14 bis 14b, 16, Abs. 1a Nr. 4 bis 6: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 +++)  
 > (+++ § 24 Abs. 1 Nr. 9: Zur Anwendung ab 1.1.2003 vgl. § 64e Abs. 3 Satz 1 +++)  
 > (+++ § 24 Abs. 1 Nr. 9: Zur Geltung vgl. § 2 Abs. 9a Satz 2 +++)  
-> (+++ § 24 Abs. 1 Nr. 9, 14 bis 14b: Zur Nichtanwendung vgl. § 2 Abs. 7 +++)  
-> (+++ § 24 Abs. 1 Nr. 14 bis 14b: Zur Nichtanwendung vgl. § 2 Abs. 7b +++)  
 > (+++ § 24 Abs. 1 Nr. 14 bis 14b: Zur Nichtgeltung vgl. § 2 Abs. 8a +++)  
+> (+++ § 24 Abs. 1 Nr. 15 Halbsatz 2, Abs. 3a Nr. 4 Halbsatz 2: Zur erstmaligen Anwendung vgl. § 64c Abs. 2 +++)  
 > (+++ § 24 Abs. 1 Nr. 16, 17 u. Abs. 1a Nr. 5: Zur Nichtanwendung vgl. § 51c Abs. 4 +++)  
 > (+++ §§ 24 bis 24b u. 25: Zur Anwendung vgl. § 3 Nr. 8 KfWV +++)
 
@@ -3304,8 +3310,8 @@ Besteht kein Grund, die Angemessenheit der Organisationsstruktur und der Finanzl
 
 > **Fußnote**
 >
-> (+++ § 24b: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 6 +++)  
-> (+++ § 24b Abs. 5: Zur Anwendung vgl. § 46b Abs. 2 +++)  
+> (+++ § 24b: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 6 +++)  
+> (+++ § 24b Abs. 5: Zur Anwendung vgl. § 46b Abs. 2 Satz 2 +++)  
 > (+++ §§ 24 bis 24b u. 25: Zur Anwendung vgl. § 3 Nr. 8 KfWV +++)
 
 <!-- norm id="BJNE013310128" -->
@@ -3358,7 +3364,7 @@ Bei jedem Abruf zum Zweck der Auskunftserteilung auf Ersuchen nach Absatz 3 prot
 
 > **Fußnote**
 >
-> (+++ § 24c: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 6 +++)  
+> (+++ § 24c: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 6 +++)  
 > (+++ § 24c: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 2, Abs. 9a Satz 1, Abs. 9e u. § 51c Abs. 4 +++)  
 > (+++ § 24c: Zur Geltung vgl. § 27 Abs. 2 ZAG 2018 +++)  
 > (+++ § 24c Abs. 4: Zur Anwendung vgl. § 16 Abs. 6 Satz 2 KAGB +++)  
@@ -3457,7 +3463,7 @@ Die Regelungen haben sich insbesondere an Größe und Vergütungsstruktur des In
 > **Fußnote**
 >
 > (+++ §§ 25a bis 25e: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1, Abs. 9a Satz 1, Abs. 9e +++)  
-> (+++ § 25a: Zur Geltung vgl. § 2 Abs. 12 Satz 1 u. 2 +++)  
+> (+++ § 25a: Zur Geltung vgl. § 2 Abs. 12 Satz 1 +++)  
 > (+++ § 25a Abs. 1 Satz 2: Zur Geltung vgl. § 13c Abs. 4 Satz 2 +++)  
 > (+++ § 25a Abs. 1 Satz 6 Nr. 2: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 6 +++)  
 > (+++ § 25a Abs. 2 Satz 1: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++)  
@@ -3465,7 +3471,7 @@ Die Regelungen haben sich insbesondere an Größe und Vergütungsstruktur des In
 > (+++ § 25a Abs. 5: Zur Nichtanwendung vgl. § 2 Abs. 7, Abs. 7b +++)  
 > (+++ § 25a Abs. 5: Zur Nichtgeltung vgl. § 2 Abs. 8a +++)  
 > (+++ § 25a Abs. 5 u. 5b: Zur Nichtanwendung vgl. § 2 Abs. 7a +++)  
-> (+++ § 25a Abs. 5a in der am 29.3.2019 geltenden Fassung: Zur Anwendung vgl. § 64m Abs. 1 +++)  
+> (+++ § 25a Abs. 5a in der am 29.3.2019 geltenden Fassung: Zur erstmaligen Anwendung vgl. § 64m Abs. 1 +++)  
 > (+++ §§ 25a u. 25b: Zur Anwendung vgl. § 3 Nr. 9 KfWV +++)  
 > (+++ §§ 25a u. 25b: Zur Nichtanwendung vgl. § 8 Satz 1 KfWV +++)
 
@@ -3498,7 +3504,7 @@ Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung
 > **Fußnote**
 >
 > (+++ §§ 25a bis 25e: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1, Abs. 9a Satz 1, Abs. 9e +++)  
-> (+++ § 25b: Zur Geltung vgl. § 2 Abs. 12 Satz 1 u. 2 +++)  
+> (+++ § 25b: Zur Geltung vgl. § 2 Abs. 12 Satz 1 +++)  
 > (+++ § 25b Abs. 3 Satz 1 u. 2, Abs. 4: Zur Geltung vgl. § 53k +++)  
 > (+++ §§ 25a u. 25b: Zur Anwendung vgl. § 3 Nr. 9 KfWV +++)  
 > (+++ §§ 25a u. 25b: Zur Nichtanwendung vgl. § 8 Satz 1 KfWV +++)
@@ -3600,7 +3606,6 @@ Mehrere Mandate gelten auch dann im Sinne von Satz 3 als ein Mandat, wenn sich d
 > (+++ §§ 25a bis 25e: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1, Abs. 9a Satz 1, Abs. 9e +++)  
 > (+++ § 25c Abs. 1: Zur Nichtanwendung vgl. § 2 Abs. 9f +++)  
 > (+++ § 25c Abs. 1: Zur Geltung vgl. § 51c Abs. 2 +++)  
-> (+++ § 25c Abs. 2: Zur Nichtanwendung in der ab 1.1.2014 geltenden Fassung vgl. § 64r Abs. 13 Satz 1 +++)  
 > (+++ § 25c Abs. 2: Zur Geltung ab 1.7.2014 vgl. § 64r Abs. 13 Satz 2 +++)  
 > (+++ § 25c Abs. 4a Nr. 3 Buchst. d, e u. g: Zur Geltung vgl. § 51c Abs. 3 +++)  
 > (+++ §§ 25c bis 25f: Zur Anwendung vgl. § 3 Nr. 10 KfWV +++)
@@ -3686,6 +3691,7 @@ Das Verwaltungs- oder Aufsichtsorgan hat mindestens ein Mitglied in den Vergütu
 > **Fußnote**
 >
 > (+++ §§ 25a bis 25e: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1, Abs. 9a Satz 1, Abs. 9e +++)  
+> (+++ § 25d Abs. 2 Satz 2 u. 3: Zur Geltung vgl. § 24 Abs. 1 Nr. 15 u. Abs. 3a Nr. 4 +++)  
 > (+++ § 25d Abs. 3: Zur Nichtanwendung in der am 1.1.2014 geltenden Fassung vgl. § 64r Abs. 14 Satz 1 +++)  
 > (+++ § 25d Abs. 3: Zur Geltung ab 1.7.2014 vgl. § 64r Abs. 14 Satz 2 +++)  
 > (+++ § 25d Abs. 7 bis 12: Zur Nichtanwendung vgl. § 51c Abs. 4 +++)  
@@ -3874,8 +3880,9 @@ Verboten sind:
 
 > **Fußnote**
 >
-> (+++ § 26 Abs. 1 Satz 3: Zur Geltung vgl. § 29 Abs. 2 Satz 6 +++)  
+> (+++ §§ 26, 28 u. 29: Zur Geltung vgl. § 53cg Abs. 8 Satz 3 +++)  
 > (+++ §§ 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++)  
+> (+++ § 26 Abs. 1 Satz 3: Zur Geltung vgl. § 29 Abs. 2 Satz 6 +++)  
 > (+++ § 26: Zur Anwendung vgl. § 3 Nr. 12 KfWV +++)
 
 <!-- gliederung id="BJNG002601377" ebene="2" -->
@@ -3900,7 +3907,7 @@ Ist das CRR-Kreditinstitut in den Konzernabschluss eines anderen Mutterunternehm
 > **Fußnote**
 >
 > (+++ §§ 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++)  
-> (+++ § 26a: Zur Nichtanwendung vgl. § 2 Abs. 7, Abs. 7a, Abs. 7b, Abs. 9a Satz 1, Abs. 9i Satz 1 u. § 51c Abs. 4 +++)  
+> (+++ § 26a: Zur Nichtanwendung vgl. § 2 Abs. 7, Abs. 7a, Abs. 7b, Abs. 9a Satz 1, Abs. 9i Satz 1 +++)  
 > (+++ § 26a: Zur Nichtgeltung vgl. § 2 Abs. 8a +++)
 
 <!-- gliederung id="BJNG002603128" ebene="2" -->
@@ -3915,6 +3922,7 @@ Ist das CRR-Kreditinstitut in den Konzernabschluss eines anderen Mutterunternehm
 
 > **Fußnote**
 >
+> (+++ § 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1 u. Abs. 5 Satz 1 +++)  
 > (+++ § 26b: Auf Grund offensichtlicher Unrichtigkeit wurde die Paragraphenbezeichnung von § 26 in § 26b geändert +++)
 
 <!-- gliederung id="BJNG002604128" ebene="2" -->
@@ -3951,7 +3959,9 @@ Ist das CRR-Kreditinstitut in den Konzernabschluss eines anderen Mutterunternehm
 
 > **Fußnote**
 >
-> (+++ §§ 26c u. 26d: Zur Geltung vgl. § 51c Abs. 6 +++)
+> (+++ § 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1 u. Abs. 5 Satz 1 +++)  
+> (+++ §§ 26c u. 26d: Zur Geltung vgl. § 51c Abs. 6 +++)  
+> (+++ § 26c: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 u. Abs. 9e +++)
 
 <!-- norm id="BJNE035900128" -->
 #### § 26d ESG-Risikoplan
@@ -3970,7 +3980,9 @@ Dabei können kleine und nicht komplexe Institute im Sinne von Artikel 4 Absatz 
 
 > **Fußnote**
 >
-> (+++ §§ 26c u. 26d: Zur Geltung vgl. § 51c Abs. 6 +++)
+> (+++ § 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1 u. Abs. 5 Satz 1 +++)  
+> (+++ §§ 26c u. 26d: Zur Geltung vgl. § 51c Abs. 6 +++)  
+> (+++ § 26d: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 u. Abs. 9e +++)
 
 <!-- gliederung id="BJNG001105377" ebene="2" -->
 ### 6. Prüfung und Prüferbestellung
@@ -3982,7 +3994,7 @@ Dabei können kleine und nicht komplexe Institute im Sinne von Artikel 4 Absatz 
 
 > **Fußnote**
 >
-> (+++ § 27: Zur Nichtanwendung vgl. § 2 Abs. 5 +++)
+> (+++ § 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1 u. Abs. 5 Satz 1 +++)
 
 <!-- norm id="BJNE006114128" -->
 #### § 28 Bestellung des Prüfers in besonderen Fällen
@@ -4047,9 +4059,9 @@ zu erlassen, soweit dies zur Erfüllung der Aufgaben der Bundesanstalt erforderl
 > **Fußnote**
 >
 > (+++ §§ 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++)  
-> (+++ § 29 Abs. 1 Satz 2 in der ab 16.2.2013 geltenden Fassung: Zur Anwendung vgl. § 64o Abs. 2 +++)  
-> (+++ § 29 Abs. 1 Satz 2 Nr. 2 Buchst. m: Zur erstmaligen Anwendung vgl. § 65a As. 2 +++)  
-> (+++ § 29 Abs. 1a in der ab 16.2.2013 geltenden Fassung: Zur Anwendung vgl. § 64o Abs. 3 +++)  
+> (+++ § 29 Abs. 1 Satz 2 in der ab 16.2.2013 geltenden Fassung: Zur erstmaligen Anwendung vgl. § 64o Abs. 2 +++)  
+> (+++ § 29 Abs. 1 Satz 2 Nr. 2 Buchst. m: Zur erstmaligen Anwendung vgl. § 65a Abs. 2 +++)  
+> (+++ § 29 Abs. 1a in der ab 16.2.2013 geltenden Fassung: Zur erstmaligen Anwendung vgl. § 64o Abs. 3 +++)  
 > (+++ § 29 Abs. 1b: Zur Nichtanwendung vgl. § 64v Abs. 1 Satz 2 u. Abs. 2 Satz 2 +++)  
 > (+++ §§ 28 bis 30: Zur Anwendung vgl. § 3 Nr. 13 KfWV +++)
 
@@ -4240,14 +4252,15 @@ Die Bundesanstalt kann die Erlaubnis auch versagen, wenn entgegen § 32 Absatz 1
 > **Fußnote**
 >
 > (+++ §§ 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++)  
-> (+++ §§ 33 bis 33b: Zur Nichtanwendung vgl. § 2 Abs. 9e +++)  
-> (+++ §§ 33 bis 38: Zur Anwendung vgl. § 32 Abs. 1a Satz 6 +++)  
+> (+++ § 33 bis 33b: Zur Nichtanwendung vgl. § 2 Abs. 9e +++)  
 > (+++ § 33: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 +++)  
+> (+++ § 33: Zur Anwendung vgl. § 53cd Abs. 4 +++)  
+> (+++ § 33 Abs. 1 Satz 1 Nr. 1: Zur Nichtanwendung vgl. § 2 Abs. 7 u. 7a +++)  
+> (+++ §§ 33 bis 38: Zur Anwendung vgl. § 32 Abs. 1a Satz 6 +++)  
 > (+++ § 33 Abs. 1 Satz 1: Zur Geltung vgl. § 51c Abs. 5 +++)  
-> (+++ § 33 Abs. 1 Satz 1 Nr. 1: Zur Nichtanwendung vgl. § 2 Abs. 7, Abs. 7a, Abs. 9g, Abs. 9h +++)  
 > (+++ § 33 Abs. 1 Satz 1 Nr. 1 Buchst. a bis c: Zur Anwendung ab 1.1.2003 vgl. § 64e Abs. 3 Satz 1 +++)  
 > (+++ § 33 Abs. 1 Satz 1 Nr. 1 Buchst. d: Zur Geltung vgl. § 53 Abs. 2 Nr. 4 Satz 1 +++)  
-> (+++ § 33 Abs. 1 Nr. 1 bis 4: Zur Geltung vgl. § 2 Abs. 12 Satz 1 u. 2 +++)  
+> (+++ § 33 Abs. 1 Nr. 1 bis 4: Zur Geltung vgl. § 2 Abs. 12 Satz 1 +++)  
 > (+++ § 33 Abs. 1 Nr. 2 u. 4a: Zur Nichtanwendung vgl. § 2 Abs. 9f +++)  
 > (+++ § 33 Abs. 1 Nr. 2 u. 4 bis 4b: Zur Anwendung vgl. § 4 Nr. 1 KfWV +++)
 
@@ -4414,8 +4427,8 @@ Sie kann für die Abwicklung Weisungen erlassen und eine geeignete Person als Ab
 >
 > (+++ §§ 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++)  
 > (+++ §§ 33 bis 38: Zur Anwendung vgl. § 32 Abs. 1a Satz 6 +++)  
-> (+++ § 37: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)  
 > (+++ § 37: Zur Geltung vgl. § 53b Abs. 3 Satz 2 +++)  
+> (+++ § 37: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)  
 > (+++ § 37 Abs. 1 Satz 1: Zur Nichtanwendung vgl. § 64o Abs. 1 Satz 2 +++)
 
 <!-- norm id="BJNE007113118" -->
@@ -4552,10 +4565,10 @@ Die Durchsuchungen sind, außer bei Gefahr im Verzug, durch den Richter anzuordn
 > **Fußnote**
 >
 > (+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++)  
-> (+++ § 44 Abs. 1 u. 6: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)  
-> (+++ § 44 Abs. 1: Zur Geltung vgl. § 53b Abs. 3 Satz 2 +++)  
-> (+++ § 44 Abs. 6: Zur Anwendung vgl. § 44c Abs. 5 Satz 2 +++)  
-> (+++ § 44 Abs. 6: Zur Geltung vgl. § 47a Abs. 2 Satz 3 +++)  
+> (+++ § 44 Abs. 1, 5, 6, 8 u. 9: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 8 u. Abs. 3 Satz 2 +++)  
+> (+++ § 44 Abs. 5: Zur Geltung vgl. § 44b Abs. 4 Satz 2 +++)  
+> (+++ § 44 Abs. 9: Zur Anwendung vgl. § 44c Abs. 5 Satz 2 u. § 47a Abs. 2 Satz 3 +++)  
+> (+++ § 44 Abs. 9: Zur Geltung vgl. § 47a Abs. 2 Satz 3 +++)  
 > (+++ §§ 44 u. 44a: Zur Anwendung vgl. § 4 Nr. 3 KfWV +++)
 
 <!-- norm id="BJNE007819128" -->
@@ -4628,8 +4641,7 @@ Ein Mitglied eines Organs sowie ein Beschäftigter haben auf Verlangen auch nach
 > **Fußnote**
 >
 > (+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++)  
-> (+++ § 44c: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)  
-> (+++ § 44c: Zur Geltung vgl. § 53b Abs. 3 Satz 2 +++)
+> (+++ § 44c: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 8 u. Abs. 3 Satz 2+++)
 
 <!-- gliederung id="BJNG001704377" ebene="2" -->
 ### 4. Maßnahmen in besonderen Fällen
@@ -4702,8 +4714,8 @@ Ist anzunehmen, dass das Institut einen Teil der variablen Vergütungsbestandtei
 > **Fußnote**
 >
 > (+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++)  
-> (+++ §§ 45 bis 45b: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1, Abs. 9e +++)  
-> (+++ § 45: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1, Abs. 7, Abs. 7a, Abs. 7b +++)  
+> (+++ § 45: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1, Abs. 7, 7a u. 7b +++)  
+> (+++ §§ 45 bis 45b: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 u. Abs. 9e +++)  
 > (+++ § 45 Abs. 5 Satz 1: Zur Anwendung vgl. § 41 Satz 4 KAGB +++)  
 > (+++ §§ 45 bis 46a: Zur Anwendung vgl. § 4 Nr. 4 KfWV +++)
 
@@ -4817,9 +4829,9 @@ Die Löschung von zur Deckung verwendeten Werten im Deckungsregister steht deren
 > **Fußnote**
 >
 > (+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++)  
-> (+++ §§ 46 bis 46h: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)  
+> (+++ §§ 46 bis 46h: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)  
 > (+++ §§ 46 bis 46c: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++)  
-> (+++ § 46 Abs. 1 Satz 2 Nr. 4 bis 6: Zur Nichtanwendung vgl. § 2 Abs. 7, Abs. 7a +++)  
+> (+++ § 46 Abs. 1 Satz 2 Nr. 4 bis 6: Zur Nichtanwendung vgl. § 2 Abs. 7 +++)  
 > (+++ § 46 Abs. 1 Satz 3 bis 6: Zur Geltung vgl. § 43 Abs. 3 KMAG +++)  
 > (+++ § 46 Abs. 1 Satz 3 bis 6: Zur Geltung vgl. § 21 Abs. 3 Satz 2 ZAG 2018 +++)  
 > (+++ §§ 45 bis 46a: Zur Anwendung vgl. § 4 Nr. 4 KfWV +++)  
@@ -4855,7 +4867,7 @@ Die Löschung von zur Deckung verwendeten Werten im Deckungsregister steht deren
 > (+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++)  
 > (+++ §§ 46 bis 46h: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)  
 > (+++ §§ 46 bis 46c: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++)  
-> (+++ § 46b: Zur Nichtanwendung vgl. § 2 Abs. 7, Abs. 7a +++)  
+> (+++ § 46b: Zur Nichtanwendung vgl. § 2 Abs. 7 +++)  
 > (+++ § 46b Abs. 1, 1a u. 3: Zur Anwendung vgl. § 43 Abs. 1 KAGB +++)
 
 <!-- norm id="BJNE008308360" -->
@@ -4870,7 +4882,7 @@ Die Löschung von zur Deckung verwendeten Werten im Deckungsregister steht deren
 > (+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++)  
 > (+++ §§ 46 bis 46h: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)  
 > (+++ §§ 46 bis 46c: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++)  
-> (+++ § 46c: Zur Nichtanwendung vgl. § 2 Abs. 7, Abs. 7a +++)  
+> (+++ § 46c: Zur Nichtanwendung vgl. § 2 Abs. 7 +++)  
 > (+++ § 46c: Zur Geltung vgl. § 43 Abs. 3 u. § 44 Abs. 4 KMAG +++)  
 > (+++ § 46c: Zur Geltung vgl. § 21 Abs. 3 Satz 2 ZAG 2018 +++)  
 > (+++ § 46c: Zur Geltung vgl. § 36 Abs. 2 Satz 2 KrZwMG +++)
@@ -4891,7 +4903,8 @@ Die Löschung von zur Deckung verwendeten Werten im Deckungsregister steht deren
 > **Fußnote**
 >
 > (+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++)  
-> (+++ §§ 46 bis 46h: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)
+> (+++ §§ 46 bis 46h: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)  
+> (+++ § 46d Abs. 1 Satz 2 u. 3: Zur Geltung vgl. § 53co Abs. 4 +++)
 
 <!-- norm id="BJNE013806128" -->
 #### § 46e Insolvenzverfahren in den Staaten des Europäischen Wirtschaftsraums
@@ -5121,7 +5134,7 @@ Die Bagatellgrenze nach Satz 1 Nummer 2 beträgt mindestens 50 000 Euro, der unt
 
 > **Fußnote**
 >
-> (+++ § 48u: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)  
+> (+++ § 48u: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)  
 > (+++ § 48u Abs. 1: Zur Geltung vgl. § 53b Abs. 3 Satz 2 +++)
 
 <!-- gliederung id="BJNG001805377" ebene="2" -->
@@ -5159,8 +5172,7 @@ Die Bagatellgrenze nach Satz 1 Nummer 2 beträgt mindestens 50 000 Euro, der unt
 
 > **Fußnote**
 >
-> (+++ § 49: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)  
-> (+++ § 49: Zur Geltung vgl. § 53b Abs. 3 Satz 2 +++)  
+> (+++ § 49: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 8 u. Abs. 3 Satz 2 +++)  
 > (+++ § 49: Zur Anwendung vgl. § 4 Nr. 5 KfWV +++)
 
 <!-- norm id="BJNE008709128" -->
@@ -5425,7 +5437,7 @@ Die Bundesanstalt kann von den Instituten nach Satz 1 alle Angaben verlangen, di
 
 > **Fußnote**
 >
-> (+++ § 53b Abs. 1 u. 3: Zur Anwendung vgl. § 53c Abs. 2 Satz 2 +++)  
+> (+++ § 53b Abs. 1 u. 3: Zur Anwendung vgl. § 53 Abs. 8 Satz 2 +++)  
 > (+++ § 53b Abs. 4, 5 u. 8 in der ab 1.1.2014 geltenden Fassung: Zur Anwendung ab 1.1.2015 vgl. § 64r Abs. 16 Satz 1 +++)  
 > (+++ § 53b Abs. 4, 5 u. 8 in der bis zum 31.12.2013 geltenden Fassung: Zur Weiteranwendung vgl. § 64r Abs. 16 Satz 2 +++)  
 > (+++ § 53b Abs. 7: Zur Geltung vgl. § 2 Abs. 2 +++)  
@@ -6922,7 +6934,7 @@ Für ein Unternehmen, das auf Grund der Ausdehnung des Begriffs des Eigenhandels
 
 > **Fußnote**
 >
-> (+++ § 64x Abs. 8 Satz 1: Zur Anwendung vgl. § 64m Abs. 2 +++)
+> (+++ § 64x Abs. 7 Satz 1: Zur Anwendung vgl. § 64m Abs. 2 +++)
 
 <!-- norm id="BJNE031801128" -->
 ### § 64y (weggefallen)

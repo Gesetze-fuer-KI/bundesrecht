@@ -3,16 +3,16 @@ abkuerzung: ElektroGBattDGGebV
 jurabk: ElektroGGebV
 titel: Gebührenverordnung zum Elektro- und Elektronikgerätegesetz und zum Batterierecht-Durchführungsgesetz
 kurztitel: Elektro- und Elektronikgerätegesetz-Batterierecht-Durchführungsgesetz-Gebührenverordnung
-stand: Zuletzt geändert durch Art. 9 Abs. 5 G v. 30.9.2025 I Nr. 233
+stand: Zuletzt geändert durch Art. 1 V v. 2.12.2026 I Nr. 366
 ausfertigung: '2015-10-20'
 quelle: https://www.gesetze-im-internet.de/elektroggebv/
 doknr: BJNR177600015
-builddate: '20260528215509'
+builddate: '20261207215504'
 ---
 
 # Gebührenverordnung zum Elektro- und Elektronikgerätegesetz und zum Batterierecht-Durchführungsgesetz (ElektroGBattDGGebV)
 
-Stand: Zuletzt geändert durch Art. 9 Abs. 5 G v. 30.9.2025 I Nr. 233
+Stand: Zuletzt geändert durch Art. 1 V v. 2.12.2026 I Nr. 366
 
 Quelle: <https://www.gesetze-im-internet.de/elektroggebv/>
 
@@ -20,6 +20,7 @@ Quelle: <https://www.gesetze-im-internet.de/elektroggebv/>
 >
 > ```text
 > (+++ Textnachweis ab: 24.10.2015 +++)
+>
 > (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 4.8.2025 I Nr. 187 +++)
 > ```
 >
