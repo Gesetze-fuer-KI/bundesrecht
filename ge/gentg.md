@@ -7,7 +7,7 @@ stand: zuletzt geändert durch Art. 4 G v. 22.10.2026 I Nr. 321
 ausfertigung: '1990-06-20'
 quelle: https://www.gesetze-im-internet.de/gentg/
 doknr: BJNR110800990
-builddate: '20261110215506'
+builddate: '20261208215508'
 ---
 
 # Gesetz zur Regelung der Gentechnik (GenTG)
@@ -837,12 +837,12 @@ In der Rechtsverordnung nach Absatz 1 können auch andere Arten der Deckungsvors
 
 (4) Kommen nach den tatsächlichen Umständen des Einzelfalls mehrere Nachbarn als Verursacher in Betracht und lässt es sich nicht ermitteln, wer von ihnen die Beeinträchtigung durch seine Handlung verursacht hat, so ist jeder für die Beeinträchtigung verantwortlich. Dies gilt nicht, wenn jeder nur einen Teil der Beeinträchtigung verursacht hat und eine Aufteilung des Ausgleichs auf die Verursacher gemäß § 287 der Zivilprozessordnung möglich ist.
 
-<!-- norm id="BJNE005404116" -->
+<!-- norm id="BJNE005405130" -->
 ### § 37 Haftung nach anderen Rechtsvorschriften
 
 (1) Wird infolge der Anwendung eines Arzneimittels, das im Geltungsbereich des Arzneimittelgesetzes an den Verbraucher abgegeben wurde und der Pflicht zur Zulassung unterliegt oder durch Rechtsverordnung von der Zulassung befreit worden ist, jemand getötet oder an Körper oder Gesundheit verletzt, so sind die §§ 32 bis 36 nicht anzuwenden.
 
-(2) Das gleich gilt, wenn Produkte, die gentechnisch veränderte Organismen enthalten oder aus solchen bestehen, auf Grund einer Genehmigung nach § 16 Abs. 2 oder einer Zulassung oder Genehmigung nach sonstigen Rechtsvorschriften im Sinne des § 14 Abs. 2 in den Verkehr gebracht werden. In diesem Fall findet für die Haftung desjenigen Herstellers, dem die Zulassung oder Genehmigung für das Inverkehrbringen erteilt worden ist, § 1 Abs. 2 Nr. 5 des Produkthaftungsgesetzes keine Anwendung, wenn der Produktfehler auf gentechnischen Arbeiten beruht.
+(2) Das Gleiche gilt, wenn Produkte, die gentechnisch veränderte Organismen enthalten oder aus solchen bestehen, auf Grund einer Genehmigung nach § 16 Absatz 2 oder einer Zulassung oder Genehmigung nach sonstigen Rechtsvorschriften im Sinne des § 14 Absatz 2 in den Verkehr gebracht werden. In diesem Fall findet für die Haftung desjenigen Herstellers, dem die Zulassung oder Genehmigung für das Inverkehrbringen erteilt worden ist, § 9 Absatz 1 Nummer 3 des Produkthaftungsgesetzes keine Anwendung, wenn der Produktfehler auf gentechnischen Arbeiten beruht.
 
 (3) Eine Haftung auf Grund anderer Vorschriften bleibt unberührt.
 

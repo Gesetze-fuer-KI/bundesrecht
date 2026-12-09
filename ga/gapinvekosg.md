@@ -2,11 +2,11 @@
 abkuerzung: GAPInVeKoSG
 jurabk: GAPInVeKoSG
 titel: Gesetz zur Durchführung des im Rahmen der Gemeinsamen Agrarpolitik einzuführenden Integrierten Verwaltungs- und Kontrollsystems
-kurztitel: GAP-Integriertes Verwaltungs- und Kontrollsystem-Gesetz
+kurztitel: GAP--InVeKoS-Gesetz
 ausfertigung: '2021-08-10'
 quelle: https://www.gesetze-im-internet.de/gapinvekosg/
 doknr: BJNR352300021
-builddate: '20260506175930'
+builddate: '20261208215512'
 ---
 
 # Gesetz zur Durchführung des im Rahmen der Gemeinsamen Agrarpolitik einzuführenden Integrierten Verwaltungs- und Kontrollsystems (GAPInVeKoSG)
@@ -25,7 +25,11 @@ Quelle: <https://www.gesetze-im-internet.de/gapinvekosg/>
 > für die Entwicklung des ländlichen Raums zu finanzierenden Strategieplanes für
 > Deutschland gefasst hat. Die §§ 1 u. 17 treten gem. § 18 Abs. 1 am 18.8.2021
 > in Kraft.
+>
+> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 3.12.2026 I Nr. 369 +++)
 > ```
+>
+> Überschrift Kurzbezeichnung: IdF d. Art. 1 Nr. 1 G v. 3.12.2026 I Nr. 369 mWv 9.12.2026
 
 <!-- gliederung id="BJNG000100000" ebene="1" -->
 ## Kapitel 1 Anwendungsbereich, Kommunikation
@@ -83,7 +87,7 @@ Das Integrierte Verwaltungs- und Kontrollsystem gemäß der in § 1 Absatz 1 Num
 <!-- gliederung id="BJNG000401000" ebene="1" -->
 ## Kapitel 2 Antrag
 
-<!-- norm id="BJNE000601000" -->
+<!-- norm id="BJNE000602129" -->
 ### § 5 Sammelantrag
 
 (1) Die Beantragung der Direktzahlungen erfolgt in einem einzigen Antrag je Betriebsinhaber (Sammelantrag).
@@ -92,7 +96,7 @@ Das Integrierte Verwaltungs- und Kontrollsystem gemäß der in § 1 Absatz 1 Num
 
 (3) Der Sammelantrag muss alle zur Feststellung der Förderfähigkeit und zur Kontrolle der Konditionalität erforderlichen Angaben enthalten.
 
-(4) Der Betriebsinhaber kann den Sammelantrag jederzeit zurücknehmen. Hat die zuständige Behörde den Betriebsinhaber bereits auf einen Verstoß hingewiesen, ihn von ihrer Absicht unterrichtet, eine Kontrolle vor Ort durchzuführen, oder wird bei einer Kontrolle vor Ort ein Verstoß festgestellt, so können die von dem Verstoß betroffenen Teile des Sammelantrags nicht zurückgenommen werden.
+(4) Der Sammelantrag kann jederzeit insgesamt zurückgenommen werden. Der Sammelantrag kann nach Maßgabe des Artikels 7 der Durchführungsverordnung (EU) 2022/1173 bis zum Ablauf des 30. September des Antragsjahres geändert oder teilweise zurückgenommen werden.
 
 <!-- norm id="BJNE000701000" -->
 ### § 6 Fristen

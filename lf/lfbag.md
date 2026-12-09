@@ -2,16 +2,16 @@
 abkuerzung: LFBAG
 jurabk: LFBAG
 titel: Gesetz über das Luftfahrt-Bundesamt
-stand: Zuletzt geändert durch Art. 5 G v. 14.6.2021 I 1766
+stand: Zuletzt geändert durch Art. 2 G v. 3.12.2026 I Nr. 368
 ausfertigung: '1954-11-30'
 quelle: https://www.gesetze-im-internet.de/lfbag/
 doknr: BJNR003540954
-builddate: '20230426213002'
+builddate: '20261208215503'
 ---
 
 # Gesetz über das Luftfahrt-Bundesamt (LFBAG)
 
-Stand: Zuletzt geändert durch Art. 5 G v. 14.6.2021 I 1766
+Stand: Zuletzt geändert durch Art. 2 G v. 3.12.2026 I Nr. 368
 
 Quelle: <https://www.gesetze-im-internet.de/lfbag/>
 
@@ -19,6 +19,8 @@ Quelle: <https://www.gesetze-im-internet.de/lfbag/>
 >
 > ```text
 > (+++ Textnachweis Geltung ab: 1.10.1980 +++)
+>
+> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 3.12.2026 I Nr. 368 +++)
 > ```
 
 <!-- norm id="BJNE000100328" -->
@@ -33,7 +35,7 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 (2) Das Bundesministerium für Verkehr und digitale Infrastruktur bestimmt den Sitz des Luftfahrt-Bundesamts.
 
-<!-- norm id="BJNE000310360" -->
+<!-- norm id="BJNE000311119" -->
 ## § 2
 
 (1) Das Luftfahrt-Bundesamt hat insbesondere folgende Aufgaben:
@@ -58,7 +60,8 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 - 17\. auf Antrag die Erstattung von Gutachten über die Prüfung des technischen und betrieblichen Zustandes und der finanziellen Leistungsfähigkeit der Luftfahrtunternehmen und Luftfahrerschulen, für deren Genehmigung die Länder zuständig sind,
 - 18\. die stichprobenweise Kontrolle des technischen und betrieblichen Zustandes von Luftfahrzeugen sowie der Dienstfähigkeit von Luftfahrzeugführern nach Maßgabe von § 4a Absatz 1 des Luftverkehrsgesetzes als Maßnahme der Luftaufsicht nach § 29 des Luftverkehrsgesetzes. Soweit das Luftfahrt-Bundesamt diese Kontrollen im Einzelfall ausführt, tritt die luftaufsichtliche Kontrolle durch die Länder zurück. Das Luftfahrt-Bundesamt kann die vorstehenden Aufgaben durch Verwaltungsakt oder öffentlich-rechtlichen Vertrag (Beleihung) auch auf andere Stellen übertragen oder sich anderer geeigneter Personen als Hilfsorgane bei der Wahrnehmung dieser Aufgaben bedienen. Kontrollen der Dienstfähigkeit von Luftfahrzeugführern dürfen jedoch nur unter ärztlicher Aufsicht durchgeführt werden,
 - 19\. die Abwehr von Angriffen auf die Sicherheit des Luftverkehrs nach § 2 Satz 1 des Luftsicherheitsgesetzes, soweit es nach § 16 des Luftsicherheitsgesetzes hierfür zuständig ist,
-- 20\. Notifizierende Behörde im Sinne des Artikels 19 der Delegierten Verordnung (EU) 2019/945 der Kommission vom 12. März 2019 über unbemannte Luftfahrzeugsysteme und Drittlandbetreiber unbemannter Luftfahrzeugsysteme (ABl. L 152 vom 11.6.2019, S. 1), die durch die Delegierte Verordnung (EU) 2020/1058 (ABl. L 232 vom 20.7.2020, S. 1) geändert worden ist.
+- 20\. Notifizierende Behörde im Sinne des Artikels 19 der Delegierten Verordnung (EU) 2019/945 der Kommission vom 12. März 2019 über unbemannte Luftfahrzeugsysteme und Drittlandbetreiber unbemannter Luftfahrzeugsysteme (ABl. L 152 vom 11.6.2019, S. 1), die durch die Delegierte Verordnung (EU) 2020/1058 (ABl. L 232 vom 20.7.2020, S. 1) geändert worden ist,
+- 21\. zuständige Behörde gemäß Artikel 11 Absatz 1 der Verordnung (EU) 2023/2405 in Bezug auf Luftfahrzeugbetreiber und Leitungsorgane von Flughäfen der Union.
 
 (2) Das Bundesministerium für Verkehr und digitale Infrastruktur kann dem Luftfahrt-Bundesamt weitere Aufgaben des Bundes auf dem Gebiet der Luftfahrt zuweisen.
 

@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 19 G v. 25.3.2026 I Nr. 81
 ausfertigung: '2023-12-07'
 quelle: https://www.gesetze-im-internet.de/wpi-anzv/
 doknr: BJNR15D0A0023
-builddate: '20260702215524'
+builddate: '20261208215510'
 ---
 
 # Verordnung über die Anzeigen und die Vorlage von Unterlagen nach dem Wertpapierinstitutsgesetz (WpI-AnzV)
@@ -24,6 +24,8 @@ Quelle: <https://www.gesetze-im-internet.de/wpi-anzv/>
 > Umsetzung der
 > EURL 2019/2034 (CELEX Nr: 32019L2034) +++)
 > ```
+>
+> (+++ Zur Anwendung vgl. § 24 Abs. 1a Nr. 7 KredWG +++)
 
 <!-- norm id="BJNE000100000" -->
 ## Eingangsformel

@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 9 G v. 12.5.2026 I Nr. 139
 ausfertigung: '1961-07-10'
 quelle: https://www.gesetze-im-internet.de/kredwg/
 doknr: BJNR008810961
-builddate: '20261207215502'
+builddate: '20261208215505'
 ---
 
 # Gesetz über das Kreditwesen (KWG)
@@ -5355,7 +5355,8 @@ Soweit Institute einer anderen staatlichen Aufsicht unterliegen, bleibt diese ne
 > (+++ § 53: Zur Nichtanwendung vgl. § 2 Abs. 9e u. § 53b Abs. 1 Satz 3 +++)  
 > (+++ § 53 Abs. 1: Zur Anwendung vgl. § 53c Abs. 1 Satz 1 +++)  
 > (+++ § 53 Abs. 2a bis 6: Zur Anwendung vgl. § 53c Abs. 3 +++)  
-> (+++ § 53: Zur Nichtanwendung vgl. § 51 Abs. 1 Satz 3 KAGB +++)
+> (+++ § 53: Zur Nichtanwendung vgl. § 51 Abs. 1 Satz 3 KAGB +++)  
+> (+++ § 53: Zur Nichtanwendung vgl. § 73 Abs. 1 Satz 2 WpIG +++)
 
 <!-- norm id="BJNE009206377" -->
 ### § 53a Repräsentanzen von Instituten mit Sitz im Ausland

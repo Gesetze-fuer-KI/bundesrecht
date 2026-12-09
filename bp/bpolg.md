@@ -3,13 +3,16 @@ abkuerzung: BPolG
 jurabk: BPolG
 titel: Gesetz über die Bundespolizei
 kurztitel: Bundespolizeigesetz
+stand: Geändert durch Art. 1 G v. 30.11.2026 I Nr. 364
 ausfertigung: '2026-10-22'
 quelle: https://www.gesetze-im-internet.de/bpolg/
 doknr: BJNR13E0B0026
-builddate: '20261202215528'
+builddate: '20261208215510'
 ---
 
 # Gesetz über die Bundespolizei (BPolG)
+
+Stand: Geändert durch Art. 1 G v. 30.11.2026 I Nr. 364
 
 Quelle: <https://www.gesetze-im-internet.de/bpolg/>
 

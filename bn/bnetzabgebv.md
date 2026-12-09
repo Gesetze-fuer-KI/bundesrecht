@@ -3,16 +3,16 @@ abkuerzung: BNetzABGebV
 jurabk: BNetzABGebV
 titel: Besondere Gebührenverordnung des Bundesministeriums für Wirtschaft und Energie für individuell zurechenbare öffentliche Leistungen der Bundesnetzagentur
 kurztitel: Besondere Gebührenverordnung BNetzA
-stand: Zuletzt geändert durch Art. 2 V v. 17.2.2025 I Nr. 42
+stand: Zuletzt geändert durch Art. 2 G v. 21.7.2026 I Nr. 210a
 ausfertigung: '2021-08-19'
 quelle: https://www.gesetze-im-internet.de/bnetzabgebv/
 doknr: BJNR371500021
-builddate: '20261028220014'
+builddate: '20261208215513'
 ---
 
 # Besondere Gebührenverordnung des Bundesministeriums für Wirtschaft und Energie für individuell zurechenbare öffentliche Leistungen der Bundesnetzagentur (BNetzABGebV)
 
-Stand: Zuletzt geändert durch Art. 2 V v. 17.2.2025 I Nr. 42
+Stand: Zuletzt geändert durch Art. 2 G v. 21.7.2026 I Nr. 210a
 
 Quelle: <https://www.gesetze-im-internet.de/bnetzabgebv/>
 
