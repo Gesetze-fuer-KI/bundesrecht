@@ -2,16 +2,16 @@
 abkuerzung: HGB
 jurabk: HGB
 titel: Handelsgesetzbuch
-stand: Zuletzt geändert durch Art. 3 G v. 3011.2026 I Nr. 361
+stand: Zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 361
 ausfertigung: '1897-05-10'
 quelle: https://www.gesetze-im-internet.de/hgb/
 doknr: BJNR002190897
-builddate: '20261204215503'
+builddate: '20261209215502'
 ---
 
 # Handelsgesetzbuch (HGB)
 
-Stand: Zuletzt geändert durch Art. 3 G v. 3011.2026 I Nr. 361
+Stand: Zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 361
 
 Quelle: <https://www.gesetze-im-internet.de/hgb/>
 

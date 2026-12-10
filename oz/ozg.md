@@ -3,16 +3,16 @@ abkuerzung: OZG
 jurabk: OZG
 titel: Gesetz zur Verbesserung des Onlinezugangs zu Verwaltungsleistungen
 kurztitel: Onlinezugangsgesetz
-stand: Zuletzt geändert durch Art. 1 G v. 19.7.2024 I Nr. 245
+stand: Zuletzt geändert durch Art. 3 G v. 6.10.2026 I Nr. 289
 ausfertigung: '2017-08-14'
 quelle: https://www.gesetze-im-internet.de/ozg/
 doknr: BJNR313800017
-builddate: '20261009215511'
+builddate: '20261209215509'
 ---
 
 # Gesetz zur Verbesserung des Onlinezugangs zu Verwaltungsleistungen (OZG)
 
-Stand: Zuletzt geändert durch Art. 1 G v. 19.7.2024 I Nr. 245
+Stand: Zuletzt geändert durch Art. 3 G v. 6.10.2026 I Nr. 289
 
 Quelle: <https://www.gesetze-im-internet.de/ozg/>
 

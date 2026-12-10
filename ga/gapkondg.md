@@ -3,16 +3,16 @@ abkuerzung: GAPKondG
 jurabk: GAPKondG
 titel: Gesetz zur Durchführung der im Rahmen der Gemeinsamen Agrarpolitik geltenden Konditionalität
 kurztitel: GAP-Konditionalitäten-Gesetz
-stand: Zuletzt eändert durch Art. 2 G v. 3.12.2026 I Nr. 369
+stand: Zuletzt geändert durch Art. 2 G v. 3.12.2026 I Nr. 369
 ausfertigung: '2021-07-16'
 quelle: https://www.gesetze-im-internet.de/gapkondg/
 doknr: BJNR299600021
-builddate: '20261208215512'
+builddate: '20261209215509'
 ---
 
 # Gesetz zur Durchführung der im Rahmen der Gemeinsamen Agrarpolitik geltenden Konditionalität (GAPKondG)
 
-Stand: Zuletzt eändert durch Art. 2 G v. 3.12.2026 I Nr. 369
+Stand: Zuletzt geändert durch Art. 2 G v. 3.12.2026 I Nr. 369
 
 Quelle: <https://www.gesetze-im-internet.de/gapkondg/>
 

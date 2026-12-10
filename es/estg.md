@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 1 G v. 15.10.2026 I Nr. 307
 ausfertigung: '1934-10-16'
 quelle: https://www.gesetze-im-internet.de/estg/
 doknr: BJNR010050934
-builddate: '20261123220007'
+builddate: '20261209215506'
 ---
 
 # Einkommensteuergesetz (EStG)
@@ -2175,7 +2175,8 @@ jeweils zuzüglich voraussichtlicher Sonderzahlungen im Kalenderjahr, auf die zu
 > (+++ § 20 Abs. 1: Zur Anwendung vgl. § 19 Abs. 2 InvStG +++)  
 > (+++ § 20 Abs. 4: Zur Anwendung vgl. § 19 Abs. 2 InvStG, § 19 Abs 1 u. § 49 Abs. 3 InvStG 2018 +++)  
 > (+++ § 20 Abs. 4a: Zur Anwendung vgl. § 38 Abs 7 InvStG 2018 +++)  
-> (+++ § 20 Abs. 6 u. 9: Zur Anwendung vgl. § 34 Abs. 2 InvStG 2018 +++)
+> (+++ § 20 Abs. 6 u. 9: Zur Anwendung vgl. § 34 Abs. 2 InvStG 2018 +++)  
+> § 20 Abs. 6 Satz 4: Nach Maßgabe der Entscheidungsformel mit Art. 3 Abs. 1 GG unvereinbar gem. Nr. 1 BVerfGE v. 17.11.2026 - 2 BvL 3/21 –. Gem. Nr. 3 dieser BVerfGE bleiben die für mit dem Grundgesetz unvereinbar erklärten Vorschriften bis zu einer Neuregelung, längstens jedoch bis zum 31.12.2027, weiter anwendbar.
 
 <!-- gliederung id="BJNG001708140" ebene="3" -->
 #### f) Vermietung und Verpachtung (§ 2 Absatz 1 Satz 1 Nummer 6)
@@ -4028,7 +4029,8 @@ wenn die Wirtschaftsgüter von der die Kapitalerträge auszahlenden Stelle erwor
 
 > **Fußnote**
 >
-> (+++ § 43a: Zur Anwendung vgl. § 52 +++)
+> (+++ § 43a: Zur Anwendung vgl. § 52 +++)  
+> § 43a Abs. 3 Satz 2: Soweit negative Kapitalerträge nur unter Berücksichtigung des § 20 Abs. 6 Satz 4 ausgeglichen werden dürfen, nach Maßgabe der Entscheidungsformel mit Art. 3 Abs. 1 GG unvereinbar gem. Nr. 2 BVerfGE v. 17.11.2026 - 2 BvL 3/21 -. Gem. Nr. 3 dieser BVerfGE bleiben die für mit dem Grundgesetz unvereinbar erklärten Vorschriften bis zu einer Neuregelung, längstens jedoch bis zum 31.12.2027, weiter anwendbar.
 
 <!-- norm id="BJNE026811123" -->
 #### § 43b Bemessung der Kapitalertragsteuer bei bestimmten Gesellschaften

@@ -3,13 +3,16 @@ abkuerzung: GAPInVeKoSG
 jurabk: GAPInVeKoSG
 titel: Gesetz zur Durchführung des im Rahmen der Gemeinsamen Agrarpolitik einzuführenden Integrierten Verwaltungs- und Kontrollsystems
 kurztitel: GAP--InVeKoS-Gesetz
+stand: Geändert durch Art. 1 G v. 3.12.2026 I Nr. 369
 ausfertigung: '2021-08-10'
 quelle: https://www.gesetze-im-internet.de/gapinvekosg/
 doknr: BJNR352300021
-builddate: '20261208215512'
+builddate: '20261209215510'
 ---
 
 # Gesetz zur Durchführung des im Rahmen der Gemeinsamen Agrarpolitik einzuführenden Integrierten Verwaltungs- und Kontrollsystems (GAPInVeKoSG)
+
+Stand: Geändert durch Art. 1 G v. 3.12.2026 I Nr. 369
 
 Quelle: <https://www.gesetze-im-internet.de/gapinvekosg/>
 
