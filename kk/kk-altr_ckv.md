@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 8a G v. 22.3.2020 I 604
 ausfertigung: '2011-07-18'
 quelle: https://www.gesetze-im-internet.de/kk-altr_ckv/
 doknr: BJNR139600011
-builddate: '20260506175440'
+builddate: '20261210215502'
 ---
 
 # Verordnung zur Bildung von Altersrückstellungen durch die gesetzlichen Krankenkassen und ihre Verbände (KK-AltRückV)
@@ -25,7 +25,11 @@ Quelle: <https://www.gesetze-im-internet.de/kk-altr_ckv/>
 <!-- norm id="BJNE000101126" -->
 ## Eingangsformel
 
-Auf Grund des § 171e Absatz 3 Satz 1 und 2 in Verbindung mit § 171f des Fünften Buches Sozialgesetzbuch – Gesetzliche Krankenversicherung – sowie in Verbindung mit § 1 der Verordnung zur Übertragung der Befugnis zum Erlass von Rechtsverordnungen nach dem Fünften Buch Sozialgesetzbuch auf das Bundesamt für Soziale Sicherung vom 12. Februar 2010 (BGBl. I S. 88), von denen § 171e Absatz 3 Satz 1 und 2 und § 171f des Fünften Buches Sozialgesetzbuch durch Artikel 1 Nummer 8 des Gesetzes vom 15. Dezember 2008 (BGBl. I S. 2426) eingefügt worden sind, verordnet das Bundesamt für Soziale Sicherung:
+Auf Grund des § 171e Absatz 3 Satz 1 und 2 in Verbindung mit § 171f des Fünften Buches Sozialgesetzbuch – Gesetzliche Krankenversicherung – sowie in Verbindung mit § 1 der Verordnung zur Übertragung der Befugnis zum Erlass von Rechtsverordnungen nach dem Fünften Buch Sozialgesetzbuch auf das Bundesversicherungsamt vom 12. Februar 2010 (BGBl. I S. 88), von denen § 171e Absatz 3 Satz 1 und 2 und § 171f des Fünften Buches Sozialgesetzbuch durch Artikel 1 Nummer 8 des Gesetzes vom 15. Dezember 2008 (BGBl. I S. 2426) eingefügt worden sind, verordnet das Bundesversicherungsamt:
+
+> **Fußnote**
+>
+> (+++ Änderung durch Art. 57 Abs. 28 G v. 12.12.2019 I 2652 nicht ausführbar, da Eingangsformeln von Verordnungen nachträglich nicht geändert werden können +++)
 
 <!-- norm id="BJNE000201308" -->
 ## § 1 Anwendungsbereich

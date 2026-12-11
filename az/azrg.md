@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 12 Abs. 7 G v. 22.10.2026 I Nr. 318
 ausfertigung: '1994-09-02'
 quelle: https://www.gesetze-im-internet.de/azrg/
 doknr: BJNR226500994
-builddate: '20261207215505'
+builddate: '20261210215504'
 ---
 
 # Gesetz über das Ausländerzentralregister (AZRG)
@@ -714,6 +714,10 @@ An die Staatsangehörigkeitsbehörden werden darüber hinaus zur Erfüllung ihre
 (7) Die infolge der Übermittlung nach den Absätzen 4 bis 6 erforderlichen weiteren Übermittlungen zwischen den dort genannten Behörden und der nach Absatz 1 Satz 1 anfragenden Behörde dürfen über die beteiligte Organisationseinheit des Bundesverwaltungsamtes erfolgen.
 
 (8) Die Registerbehörde übermittelt bei Speicheranlässen nach § 2 Absatz 2b zur Fortführung eines beschleunigten Fachkräfteverfahrens nach § 81a des Aufenthaltsgesetzes die Daten nach § 3 Absatz 1 Nummer 1 bis 4 und 7 in einem automatisierten Verfahren an die zuständige Auslandsvertretung. Die der Speicherung zugrundeliegenden Dokumente werden auf Ersuchen zusammen mit den Daten nach Satz 1 durch die Registerbehörde an das Auswärtige Amt, die deutschen Auslandsvertretungen und das Bundesamt für Auswärtige Angelegenheiten übermittelt, soweit sie jeweils zu deren Aufgabenerfüllung erforderlich sind. Zu diesem Zweck können das Auswärtige Amt, die deutschen Auslandsvertretungen und das Bundesamt für Auswärtige Angelegenheiten zum Abruf von Daten und Dokumenten der betroffenen Person im automatisierten Verfahren zugelassen werden. Für die Zulassung gilt § 22 Absatz 1 Satz 3 und Absatz 2 bis 4 entsprechend.
+
+> **Fußnote**
+>
+> (+++ § 21 Abs. 5: IdF d. Art. 4 Nr. 11 Buchst. b G v. 19.8.2007 I 1970 mWv 28.8.2007 (aufgrund offensichtlicher Unrichtigkeit wurde die Angabe "Daten nach § 5 Abs. 3" durch die Angabe "nach Absatz 1 Satz 1 weitergegebenen Daten" ersetzt +++) u. d. Art. 5 Abs. 2 Nr. 3 Buchst. f G v. 12.6.2020 I 1241 mWv 24.6.2020
 
 <!-- norm id="BJNE005903311" -->
 ##### § 21a Datenübermittlung an das Bundesverwaltungsamt im Rahmen des Registrier- und Asylverfahrens
