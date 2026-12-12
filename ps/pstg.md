@@ -2,16 +2,16 @@
 abkuerzung: PStG
 jurabk: PStG
 titel: Personenstandsgesetz
-stand: Zuletzt geändert durch Art. 4 G v. 21.7.2026 I Nr. 221
+stand: Zuletzt geändert durch Art. 8 G v. 8.12.2026 I Nr. 372
 ausfertigung: '2007-02-19'
 quelle: https://www.gesetze-im-internet.de/pstg/
 doknr: BJNR012210007
-builddate: '20260806215503'
+builddate: '20261211215505'
 ---
 
 # Personenstandsgesetz (PStG)
 
-Stand: Zuletzt geändert durch Art. 4 G v. 21.7.2026 I Nr. 221
+Stand: Zuletzt geändert durch Art. 8 G v. 8.12.2026 I Nr. 372
 
 Quelle: <https://www.gesetze-im-internet.de/pstg/>
 
@@ -129,14 +129,14 @@ Dokumente, die einzelne Beurkundungen in den Personenstandsregistern betreffen, 
 
 (2) Ist den zur Beibringung von Nachweisen Verpflichteten die Beschaffung öffentlicher Urkunden nicht oder nur mit erheblichen Schwierigkeiten oder unverhältnismäßig hohen Kosten möglich, so können auch andere Urkunden als Beurkundungsgrundlage dienen. Sind auch diese nicht einfacher zu beschaffen als die erforderlichen öffentlichen Urkunden oder können die für die Beurkundung erheblichen tatsächlichen Behauptungen der Betroffenen weder durch öffentliche noch durch andere Urkunden nachgewiesen werden, so kann der Standesbeamte zum Nachweis dieser Tatsachen Versicherungen an Eides statt der Betroffenen oder anderer Personen verlangen und abnehmen.
 
-<!-- norm id="BJNE001102116" -->
+<!-- norm id="BJNE001103129" -->
 ### § 10 Auskunfts- und Nachweispflicht
 
 (1) Die nach diesem Gesetz zur Anzeige Verpflichteten haben die für die Beurkundung des Personenstandsfalls erforderlichen Angaben zu machen und die erforderlichen Nachweise zu erbringen. Das Standesamt soll auf die Vorlage von Nachweisen verzichten, soweit diese aus Personenstandsregistern oder aus Registern anderer Behörden elektronisch abgerufen werden können.
 
 (2) Auskunftspflichtig unter den Voraussetzungen des Absatzes 1 sind weitere Personen, die Angaben zu Tatsachen machen können, die für Beurkundungen in den Personenstandsregistern benötigt werden.
 
-(3) Werden dem Standesamt mit einer qualifizierten elektronischen Signatur oder einem qualifizierten elektronischen Siegel versehene elektronische Dokumente übermittelt, so ist die Gültigkeit der Signatur oder des Siegels unter Berücksichtigung des aktuellen Standes der Technik zu prüfen und zu dokumentieren sowie der Beweiswert im Bedarfsfall gemäß § 15 des Vertrauensdienstegesetzes vom 18. Juli 2017 (BGBl. I S. 2745) sicherzustellen.
+(3) Werden dem Standesamt mit einer qualifizierten elektronischen Signatur oder einem qualifizierten elektronischen Siegel versehene elektronische Dokumente übermittelt, so ist die Gültigkeit der Signatur oder des Siegels unter Berücksichtigung des aktuellen Standes der Technik zu prüfen und zu dokumentieren sowie der Beweiswert im Bedarfsfall gemäß § 13 des Vertrauensdienstegesetzes sicherzustellen.
 
 (4) Eine Auskunfts- und Nachweispflicht besteht nicht bei einer vertraulichen Geburt nach § 25 Absatz 1 des Schwangerschaftskonfliktgesetzes.
 

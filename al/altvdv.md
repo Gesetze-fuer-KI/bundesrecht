@@ -3,16 +3,16 @@ abkuerzung: AltvDV
 jurabk: AltvDV
 titel: Verordnung zur Durchführung der steuerlichen Vorschriften des Einkommensteuergesetzes zur Altersvorsorge und zum Rentenbezugsmitteilungsverfahren sowie zum weiteren Datenaustausch mit der zentralen Stelle
 kurztitel: Altersvorsorge-Durchführungsverordnung
-stand: zuletzt geändert durch Art. 10 G v. 26.5.2026 I Nr. 156
+stand: zuletzt geändert durch Art. 7 G v. 8.12.2026 I Nr. 371
 ausfertigung: '2002-12-17'
 quelle: https://www.gesetze-im-internet.de/altvdv/
 doknr: BJNR454400002
-builddate: '20260922215505'
+builddate: '20261211215514'
 ---
 
 # Verordnung zur Durchführung der steuerlichen Vorschriften des Einkommensteuergesetzes zur Altersvorsorge und zum Rentenbezugsmitteilungsverfahren sowie zum weiteren Datenaustausch mit der zentralen Stelle (AltvDV)
 
-Stand: zuletzt geändert durch Art. 10 G v. 26.5.2026 I Nr. 156
+Stand: zuletzt geändert durch Art. 7 G v. 8.12.2026 I Nr. 371
 
 Quelle: <https://www.gesetze-im-internet.de/altvdv/>
 

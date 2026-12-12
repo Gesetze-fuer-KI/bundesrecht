@@ -2,16 +2,16 @@
 abkuerzung: EStG
 jurabk: EStG
 titel: Einkommensteuergesetz
-stand: zuletzt geändert durch Art. 1 G v. 15.10.2026 I Nr. 307
+stand: zuletzt geändert durch Art. 3 G v. 8.12.2026 I Nr. 371
 ausfertigung: '1934-10-16'
 quelle: https://www.gesetze-im-internet.de/estg/
 doknr: BJNR010050934
-builddate: '20261209215506'
+builddate: '20261211215503'
 ---
 
 # Einkommensteuergesetz (EStG)
 
-Stand: zuletzt geändert durch Art. 1 G v. 15.10.2026 I Nr. 307
+Stand: zuletzt geändert durch Art. 3 G v. 8.12.2026 I Nr. 371
 
 Quelle: <https://www.gesetze-im-internet.de/estg/>
 

@@ -3,16 +3,16 @@ abkuerzung: AltZertG
 jurabk: AltZertG
 titel: Gesetz über die Zertifizierung von Altersvorsorge- und Basisrentenverträgen
 kurztitel: Altersvorsorgeverträge-Zertifizierungsgesetz
-stand: Zuletzt geändert durch Art. 7 G v. 26.5.2026 I Nr. 156
+stand: Zuletzt geändert durch Art. 6 G v. 8.12.2026 I Nr. 371
 ausfertigung: '2001-06-26'
 quelle: https://www.gesetze-im-internet.de/altzertg/
 doknr: BJNR132200001
-builddate: '20261126215506'
+builddate: '20261211215508'
 ---
 
 # Gesetz über die Zertifizierung von Altersvorsorge- und Basisrentenverträgen (AltZertG)
 
-Stand: Zuletzt geändert durch Art. 7 G v. 26.5.2026 I Nr. 156
+Stand: Zuletzt geändert durch Art. 6 G v. 8.12.2026 I Nr. 371
 
 Quelle: <https://www.gesetze-im-internet.de/altzertg/>
 

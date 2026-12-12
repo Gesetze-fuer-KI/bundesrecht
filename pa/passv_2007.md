@@ -3,16 +3,16 @@ abkuerzung: PassV
 jurabk: PassV 2007
 titel: Verordnung zur Durchführung des Passgesetzes
 kurztitel: Passverordnung
-stand: Zuletzt geändert Art. 3 G v. 11.11.2026 I Nr. 339
+stand: Zuletzt geändert Art. 10 G v. 8.12.2026 I Nr. 372
 ausfertigung: '2007-10-19'
 quelle: https://www.gesetze-im-internet.de/passv_2007/
 doknr: BJNR238610007
-builddate: '20261116220006'
+builddate: '20261211215512'
 ---
 
 # Verordnung zur Durchführung des Passgesetzes (PassV)
 
-Stand: Zuletzt geändert Art. 3 G v. 11.11.2026 I Nr. 339
+Stand: Zuletzt geändert Art. 10 G v. 8.12.2026 I Nr. 372
 
 Quelle: <https://www.gesetze-im-internet.de/passv_2007/>
 
@@ -187,16 +187,14 @@ Der Passhersteller erstellt eine Qualitätsstatistik. Sie enthält anonymisierte
 <!-- gliederung id="BJNG000102130" ebene="1" -->
 ## Abschnitt 4 Passmuster; Ausgabe und Versand des Passes
 
-<!-- norm id="BJNE000203130" -->
+<!-- norm id="BJNE000204129" -->
 ### § 13 Muster des Reisepasses; Änderung von Daten
 
 (1) Der Reisepass der Bundesrepublik Deutschland ist nach dem in der Anlage 2 oder Anlage 2a abgedruckten Muster auszustellen. Für die einzutragenden Daten gelten die formalen Anforderungen der Anlage 11.
 
 (2) Zur Änderung des Wohnortes kann ein Änderungsaufkleber nach dem in der Anlage 2b abgedruckten Muster verwendet werden.
 
-(3) Hat der Passinhaber eine elektronische Anmeldung nach § 23a des Bundesmeldegesetzes durchgeführt, wird ein Aufkleber nach Anlage 2c mit dem neuen Wohnort durch die Passbehörde auf dem Postweg an die Zuzugsanschrift der antragstellenden Person versendet. Der Passinhaber hat den Aufkleber unverzüglich nach Erhalt auf dem Pass auf dem für den Wohnort vorgesehenen Feld anzubringen.
-
-(4) Zur Eintragung amtlicher Vermerke kann ein Änderungsaufkleber nach dem in der Anlage 2d abgedruckten Muster verwendet werden.
+(3) Zur Eintragung amtlicher Vermerke kann ein Änderungsaufkleber nach dem in der Anlage 2c abgedruckten Muster verwendet werden.
 
 <!-- norm id="BJNE000404130" -->
 ### § 14 Muster des vorläufigen Reisepasses; Änderung von Daten
@@ -696,15 +694,8 @@ werden am unteren Rand mit der Seriennummer perforiert.
 
 *(Abbildung, siehe Originalfassung)*
 
-<!-- norm id="BJNE003801130" -->
-### Anlage 2c Muster des Aufklebers zur Änderung des Wohnortes nach elektronischer Anmeldung nach § 23a des Bundesmeldegesetzes
-
-|  |
-|---|
-| *(Abbildung, siehe Originalfassung)* |
-
-<!-- norm id="BJNE003901130" -->
-### Anlage 2d Muster des Aufklebers zur Eintragung amtlicher Vermerke
+<!-- norm id="BJNE003902129" -->
+### Anlage 2c Muster des Aufklebers zur Eintragung amtlicher Vermerke
 
 |  |
 |---|

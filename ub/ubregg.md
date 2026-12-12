@@ -3,16 +3,16 @@ abkuerzung: UBRegG
 jurabk: UBRegG
 titel: Gesetz zur Errichtung und Führung eines Registers über Unternehmensbasisdaten und zur Einführung einer bundeseinheitlichen Wirtschaftsnummer für Unternehmen
 kurztitel: Unternehmensbasisdatenregistergesetz
-stand: Zuletzt geändert durch Art. 5 G v. 6.10.2026 I Nr. 289
+stand: Zuletzt geändert durch Art. 13 G v. 8.12.2026 I Nr. 372
 ausfertigung: '2021-07-09'
 quelle: https://www.gesetze-im-internet.de/ubregg/
 doknr: BJNR250610021
-builddate: '20261009215510'
+builddate: '20261211215513'
 ---
 
 # Gesetz zur Errichtung und Führung eines Registers über Unternehmensbasisdaten und zur Einführung einer bundeseinheitlichen Wirtschaftsnummer für Unternehmen (UBRegG)
 
-Stand: Zuletzt geändert durch Art. 5 G v. 6.10.2026 I Nr. 289
+Stand: Zuletzt geändert durch Art. 13 G v. 8.12.2026 I Nr. 372
 
 Quelle: <https://www.gesetze-im-internet.de/ubregg/>
 
@@ -29,15 +29,16 @@ Quelle: <https://www.gesetze-im-internet.de/ubregg/>
 >
 > Das G wurde als Artikel 1 des G v. 9.7.2021 I 2506 vom Bundestag beschlossen. Es tritt gem. Art. 6 Abs. 1 dieses G am 15.7.2021 in Kraft.
 
-<!-- norm id="BJNE000100000" -->
+<!-- norm id="BJNE000101360" -->
 ## § 1 Errichtung, Betrieb und Zweck des Registers über Unternehmensbasisdaten
 
 (1) Beim Statistischen Bundesamt (Registerbehörde) wird ein Register über Unternehmensbasisdaten (Basisregister) errichtet und betrieben. Das Basisregister ist räumlich, organisatorisch und personell von den Bereichen, die Aufgaben der Bundesstatistik wahrnehmen, getrennt.
 
 (2) Das Basisregister stellt konsistente, vollständige und aktuelle Unternehmensbasisdaten aus bereits in den Registern oder sonstigen Datenbeständen vorhandenen Daten der öffentlichen Stellen nach § 4 Absatz 1 und der Global Legal Entity Identifier Foundation her und dient damit
 
-- 1\. der Unterstützung öffentlicher Stellen nach § 5 Absatz 1, indem zur Erfüllung ihrer gesetzlichen Aufgaben die Qualität ihrer gespeicherten Daten verbessert wird und fehlende Daten oder Einheiten ergänzt werden und
-- 2\. der Verringerung der erneuten oder mehrfachen Beibringung von bei öffentlichen Stellen nach § 5 Absatz 1 bereits vorhandenen Daten durch die betroffenen Unternehmen nach § 3 Absatz 1.
+- 1\. der Unterstützung öffentlicher Stellen nach § 5 Absatz 1, indem zur Erfüllung ihrer gesetzlichen Aufgaben die Qualität ihrer gespeicherten Daten verbessert wird und fehlende Daten oder Einheiten ergänzt werden,
+- 2\. der Verringerung der erneuten oder mehrfachen Beibringung von bei öffentlichen Stellen nach § 5 Absatz 1 bereits vorhandenen Daten durch die betroffenen Unternehmen nach § 3 Absatz 1 und
+- 3\. als authentische Quelle nach Artikel 3 Nummer 47 der Verordnung (EU) Nr. 910/2014 für Unternehmensdaten nach § 9 Absatz 3 des Gesetzes über die Europäische Brieftasche für die Digitale Identität.
 
 (3) Unternehmensbasisdaten im Sinne dieses Gesetzes sind Stammdaten, Identifikationsnummern und Metadaten.
 

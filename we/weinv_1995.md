@@ -2,16 +2,16 @@
 abkuerzung: WeinV 1995
 jurabk: WeinV 1995
 titel: Weinverordnung
-stand: zuletzt geändert durch Art. 6 V v. 24.6.2024 I Nr. 215
+stand: zuletzt geändert durch Art. 2 V v. 24.8.2026 I Nr. 243
 ausfertigung: '1995-05-09'
 quelle: https://www.gesetze-im-internet.de/weinv_1995/
 doknr: BJNR063010995
-builddate: '20260901215501'
+builddate: '20261211215507'
 ---
 
 # Weinverordnung (WeinV 1995)
 
-Stand: zuletzt geändert durch Art. 6 V v. 24.6.2024 I Nr. 215
+Stand: zuletzt geändert durch Art. 2 V v. 24.8.2026 I Nr. 243
 
 Quelle: <https://www.gesetze-im-internet.de/weinv_1995/>
 
@@ -19,10 +19,13 @@ Quelle: <https://www.gesetze-im-internet.de/weinv_1995/>
 >
 > ```text
 > (+++ Textnachweis ab: 1.9.1995 +++)
+>
 > (+++ Amtlicher Hinweis des Normgebers auf EG-Recht:
 > Umsetzung der
 > EGRL 113/2003 (CELEX Nr: 303L0113)
 > EGRL 2/2004 (CELEX Nr: 304L0002) vgl. V v. 6.10.2004 I 2579 +++)
+>
+> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 27.8.2026 I Nr. 243 +++)
 > ```
 >
 > Die V wurde als Art. 1 d. V v. 9.5.1995 I 630 (WeinG1994DV) von den Bundesministerien für Ernährung, Landwirtschaft und Forsten sowie Gesundheit im Einvernehmen mit den Bundesministerien für Wirtschaft, Ernährung, Landwirtschaft und Forsten, Gesundheit, Umwelt, Naturschutz und Reaktorsicherheit mit Zustimmung des Bundesrates erlassen. Sie ist gem. ihrem Art. 7 Abs. 1, 2 am 1.9.1995 in Kraft getreten. Vorschriften, die die Befugnis zum Erlaß von Rechtsverordnungen nach dem Weingesetz auf die Landesregierungen übertragen, sind am Tage nach der Verkündung in Kraft getreten. Die V wurde am 17. Mai 1995 verkündet.

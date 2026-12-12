@@ -7,7 +7,7 @@ stand: Geändert durch Art. 8 Abs. 6 G v. 12.5.2026 I Nr. 137
 ausfertigung: '2026-03-29'
 quelle: https://www.gesetze-im-internet.de/wasserstoffbg/
 doknr: BJNR0540B0026
-builddate: '20261124215506'
+builddate: '20261211215506'
 ---
 
 # Gesetz zur planungs- und genehmigungsrechtlichen Beschleunigung von Erzeugung, Speicherung, Import und Transport von Wasserstoff (WasserstoffBG)

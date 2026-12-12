@@ -7,7 +7,7 @@ stand: Geändert durch Art. 5 G v. 1.6.2026 I Nr. 163
 ausfertigung: '2021-12-02'
 quelle: https://www.gesetze-im-internet.de/biokraft-nachv_2021/
 doknr: BJNR514300021
-builddate: '20261210215505'
+builddate: '20261211215515'
 ---
 
 # Verordnung über Anforderungen an eine nachhaltige Herstellung von Biokraftstoffen (Biokraft-NachV)
@@ -351,7 +351,7 @@ Anerkannte Nachweise über die Erfüllung der Anforderungen nach den §§ 4 bis 
 - 4\. vorsieht, dass die Summe sämtlicher Lieferungen, die dem Gemisch entnommen werden, dieselben Nachhaltigkeitseigenschaften in denselben Mengen hat wie die Summe sämtlicher Lieferungen, die dem Gemisch zugefügt werden, und dass diese Bilanz innerhalb eines angemessenen Zeitraums erreicht wird,
 - 5\. vorsieht, dass bei der Verarbeitung einer Lieferung die Angaben hinsichtlich der Eigenschaften der Lieferung in Bezug auf die Nachhaltigkeit und die Treibhausgaseinsparung angepasst und im Einklang mit folgenden Vorschriften dem Output zugeordnet werden:
   - a) sollte die Verarbeitung der Rohstofflieferung nur einen Output hervorbringen, der zur Produktion von Biokraftstoffen, flüssigen Biobrennstoffen, Biomasse-Brennstoffen, flüssigen und gasförmigen erneuerbaren Kraftstoffen für den Verkehr nicht biogenen Ursprungs oder wiederverwerteten kohlenstoffhaltigen Kraftstoffen dienen soll, werden der Umfang der Lieferung und die entsprechenden Werte der Eigenschaften in Bezug auf die Nachhaltigkeit und Treibhausgaseinsparungen durch Anwendung eines Umrechnungsfaktors angepasst, der das Verhältnis zwischen der Masse des Outputs, die dieser Produktion dienen soll, und der Rohstoffmasse zu Beginn des Verfahrens ausdrückt,
-  - b) sollte die Verarbeitung der Rohstofflieferung mehrere Outputs hervorbringen, die zur Produktion von Biokraftstoffen, flüssigen Biobrennstoffen, Biomasse-Brennstoffen, flüssigen und gasförmigen erneuerbaren Kraftstoffen für den Verkehr nicht biogenen Ursprungs oder wiederverwerteten kohlenstoffhaltigen Kraftstoffen dienen sollen, ist für jeden Output ein gesonderter Umrechnungsfaktor anzuwenden und eine gesonderte Massenbilanz zugrunde zu legen und
+  - b) sollte die Verarbeitung der Rohstofflieferung mehrere Outputs hervorbringen, die zur Produktion von Biokraftstoffen, flüssigen Biobrennstoffen, Biomasse-Brennstoffen, flüssigen und gasförmigen erneuerbaren Kraftstoffen für den Verkehr nicht biogenen Ursprungs oder wiederverwerteten kohlenstoffhaltigen Kraftstoffen dienen sollen, ist für jeden Output ein gesonderter Umrechnungsfaktor anzuwenden und eine gesonderte Massenbilanz zugrunde zu legen, und
 - 6\. gemäß den Grundsätzen ordnungsmäßiger Buchführung
   - a) für jeden Geschäftsvorfall einen richtigen und vollständigen Beleg führt,
   - b) vorsieht, dass dessen Eintragungen oder Aufzeichnungen vollständig, richtig, unverzüglich, kontinuierlich und geordnet vorgenommen werden,

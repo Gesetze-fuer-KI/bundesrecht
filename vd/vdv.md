@@ -6,7 +6,7 @@ kurztitel: Vertrauensdiensteverordnung
 ausfertigung: '2019-02-15'
 quelle: https://www.gesetze-im-internet.de/vdv/
 doknr: BJNR011400019
-builddate: '20210615213047'
+builddate: '20261211215505'
 ---
 
 # Verordnung zu Vertrauensdiensten (VDV)
@@ -24,20 +24,19 @@ Quelle: <https://www.gesetze-im-internet.de/vdv/>
 > EURL 2015/1535 (CELEX Nr: 32015L1535) +++)
 > ```
 
-<!-- norm id="BJNE000100000" -->
+<!-- norm id="BJNE000101119" -->
 ## Eingangsformel
 
 Auf Grund des § 20 Absatz 1 und 2 Nummer 1 und 3 bis 6 des Vertrauensdienstegesetzes vom 18. Juli 2017 (BGBl. I S. 2745) verordnet die Bundesregierung:
 
-<!-- norm id="BJNE000200000" -->
-## § 1 Anforderungen an die Barrierefreiheit
+> **Fußnote**
+>
+> (+++ Änderung durch Art. 4 Nr. 1 G v. 8.12.2026 I Nr. 372 nicht ausgeführt; die Eingangsformel einer Rechtsverordnung gehört nicht zum Regelungstext und kann nicht Gegenstand von Änderungsbefehlen sein (vgl. RdNr. 634 Handbuch der Rechtsförmlichkeit, 4. Aufl.) +++)
 
-Barrierefreie Vertrauensdienste gemäß § 7 Absatz 1 des Vertrauensdienstegesetzes sind, soweit technisch möglich, für Menschen mit Behinderungen wahrnehmbar, bedienbar, verständlich und robust zu gestalten. Hinweise und Informationen zur Barrierefreiheit nach § 7 Absatz 2 des Vertrauensdienstegesetzes müssen barrierefrei, wahrnehmbar und verständlich sein. Dabei haben sie sich am Stand der Technik zu orientieren.
+<!-- norm id="BJNE000301119" -->
+## § 1 Ausgestaltung der Deckungsvorsorge für qualifizierte Vertrauensdiensteanbieter
 
-<!-- norm id="BJNE000300000" -->
-## § 2 Ausgestaltung der Deckungsvorsorge für qualifizierte Vertrauensdiensteanbieter
-
-(1) Die Deckungsvorsorge nach Artikel 24 Absatz 2 Buchstabe c zweite Alternative der Verordnung (EU) Nr. 910/2014 in Verbindung mit § 10 des Vertrauensdienstegesetzes kann erbracht werden
+(1) Die Deckungsvorsorge nach Artikel 24 Absatz 2 Buchstabe c zweite Alternative der Verordnung (EU) Nr. 910/2014 in Verbindung mit § 9 des Vertrauensdienstegesetzes kann erbracht werden
 
 - 1\. durch die Haftpflichtversicherung bei einem im Geltungsbereich dieser Verordnung, in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat einer Vereinbarung im Sinne des Artikels 14 Absatz 1 der Verordnung (EU) Nr. 910/2014 zum Geschäftsbetrieb befugten Versicherungsunternehmen oder
 - 2\. durch eine Freistellungs- oder Gewährleistungsverpflichtung eines im Geltungsbereich dieser Verordnung oder in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat einer Vereinbarung im Sinne des Artikels 14 Absatz 1 der Verordnung (EU) Nr. 910/2014 zum Geschäftsbetrieb befugten Kreditinstituts, wenn gewährleistet ist, dass es einer Haftpflichtversicherung vergleichbare Sicherheit bietet.
@@ -50,30 +49,12 @@ Barrierefreie Vertrauensdienste gemäß § 7 Absatz 1 des Vertrauensdienstegeset
 - 4\. Von der Versicherung kann die Leistung nur ausgeschlossen werden für Ersatzansprüche aus vorsätzlich begangener Pflichtverletzung des Vertrauensdiensteanbieters oder der Personen, für die er einzustehen hat.
 - 5\. Die Vereinbarung eines Selbstbehaltes in Höhe von bis zu 1 Prozent der Mindestversicherungssumme ist zulässig.
 
-<!-- norm id="BJNE000400000" -->
-## § 3 Dokumentation der Ausgabe qualifizierter Zertifikate für Vertrauensdienste
-
-(1) Soweit der Vertrauensdiensteanbieter bei der Ausgabe qualifizierter Zertifikate die Identität oder Attribute an Hand öffentlicher und auf Dauer zugänglicher Register oder Dokumente überprüft, genügt es, dass er vermerkt, in welches Register oder Dokument er Einsicht genommen hat und ob die verarbeiteten Daten mit denen im Register übereinstimmen. Ein Auszug des Registers oder Dokuments muss nicht zur Dokumentation genommen werden.
-
-(2) Nach § 12 des Vertrauensdienstegesetzes erforderliche Vollmachten, Einwilligungen oder Bestätigungen müssen qualifiziert elektronisch signiert, qualifiziert elektronisch gesiegelt oder handschriftlich unterschrieben sein.
-
-<!-- norm id="BJNE000500000" -->
-## § 4 Vorsorge für die dauerhafte Prüfbarkeit qualifizierter Zertifikate
-
-(1) Qualifizierte Vertrauensdiensteanbieter haben Vorsorge zu treffen, dass die Zertifikate im Fall einer Betriebseinstellung im Sinne des § 16 Absatz 1 Satz 1 des Vertrauensdienstegesetzes einschließlich der Widerrufsinformationen von einem anderen qualifizierten Vertrauensdiensteanbieter oder der Bundesnetzagentur übernommen werden können. Der qualifizierte Vertrauensdiensteanbieter ist verpflichtet hierfür den Stand der Technik einzuhalten.
-
-(2) Liegt die Dokumentation, die nach § 16 Absatz 1 Satz 3 des Vertrauensdienstegesetzes zu übergeben ist, noch in Papierform vor, soll sie, soweit möglich und zweckmäßig, vor der Übergabe in elektronische Dokumente überführt werden. Dabei ist der Stand der Technik einzuhalten.
-
-(3) Ein qualifizierter Vertrauensdiensteanbieter hat die Bundesnetzagentur über eine beabsichtigte Betriebseinstellung im Sinne des § 16 Absatz 1 Satz 1 des Vertrauensdienstegesetzes unverzüglich zu unterrichten.
-
-(4) Im Fall von § 14 Absatz 1 Nummer 3 des Vertrauensdienstegesetzes ist der Widerrufsgrund öffentlich zu dokumentieren und in die Widerrufslisten und Statusinformationen aufzunehmen.
-
-<!-- norm id="BJNE000600000" -->
-## § 5 Anzeigen zu Signaturerstellungseinheiten nach Anhang II der Verordnung (EU) Nr. 910/2014
+<!-- norm id="BJNE000601119" -->
+## § 2 Anzeigen zu Signaturerstellungseinheiten nach Anhang II der Verordnung (EU) Nr. 910/2014
 
 Benannte Stellen nach Artikel 30 Absatz 1 der Verordnung (EU) Nr. 910/2014 sind verpflichtet, der Bundesnetzagentur neue Zertifizierungen von Signaturerstellungseinheiten, Annullierungen der Zertifizierungen oder Informationen über nicht mehr zertifizierte Signaturerstellungseinheiten nach Anhang II der Verordnung (EU) Nr. 910/2014 unverzüglich anzuzeigen.
 
-<!-- norm id="BJNE000700000" -->
-## § 6 Inkrafttreten
+<!-- norm id="BJNE000701119" -->
+## § 3 Inkrafttreten
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft.

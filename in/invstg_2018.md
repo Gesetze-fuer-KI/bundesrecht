@@ -2,16 +2,16 @@
 abkuerzung: InvStG
 jurabk: InvStG 2018
 titel: Investmentsteuergesetz
-stand: Zuletzt geändert durch Art. 28 G v. 4.2.2026 I Nr. 33
+stand: Zuletzt geändert durch Art. 4 G v. 8.12.2026 I Nr. 371
 ausfertigung: '2016-07-19'
 quelle: https://www.gesetze-im-internet.de/invstg_2018/
 doknr: BJNR173010016
-builddate: '20260506174613'
+builddate: '20261211215510'
 ---
 
 # Investmentsteuergesetz (InvStG)
 
-Stand: Zuletzt geändert durch Art. 28 G v. 4.2.2026 I Nr. 33
+Stand: Zuletzt geändert durch Art. 4 G v. 8.12.2026 I Nr. 371
 
 Quelle: <https://www.gesetze-im-internet.de/invstg_2018/>
 

@@ -1,15 +1,16 @@
 ---
 abkuerzung: 36. BImSchV
 jurabk: BImSchV 36
-titel: Sechsunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes (Verordnung zur Durchführung der Regelungen der Biokraftstoffquote)
+titel: Sechsunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes
+kurztitel: Verordnung zur Durchführung der Regelungen der Biokraftstoffquote
 stand: Zuletzt geändert durch Art. 4 G v. 1.6.2026 I Nr. 163
 ausfertigung: '2007-01-29'
 quelle: https://www.gesetze-im-internet.de/bimschv_36/
 doknr: BJNR006010007
-builddate: '20261123220003'
+builddate: '20261211215502'
 ---
 
-# Sechsunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes (Verordnung zur Durchführung der Regelungen der Biokraftstoffquote) (36. BImSchV)
+# Sechsunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes (36. BImSchV)
 
 Stand: Zuletzt geändert durch Art. 4 G v. 1.6.2026 I Nr. 163
 
