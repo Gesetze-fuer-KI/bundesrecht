@@ -3,16 +3,16 @@ abkuerzung: KfSachvG
 jurabk: KfSachvG
 titel: Gesetz über amtlich anerkannte Sachverständige und amtlich anerkannte Prüfer für den Kraftfahrzeugverkehr
 kurztitel: Kraftfahrsachverständigengesetz
-stand: Zuletzt geändert durch Art. 6 G v. 12.7.2021 I 3091
+stand: Zuletzt geändert durch Art. 2 G v. 20.11.2026 I Nr. 356
 ausfertigung: '1971-12-22'
 quelle: https://www.gesetze-im-internet.de/kfsachvg/
 doknr: BJNR020860971
-builddate: '20261125215503'
+builddate: '20261214215502'
 ---
 
 # Gesetz über amtlich anerkannte Sachverständige und amtlich anerkannte Prüfer für den Kraftfahrzeugverkehr (KfSachvG)
 
-Stand: Zuletzt geändert durch Art. 6 G v. 12.7.2021 I 3091
+Stand: Zuletzt geändert durch Art. 2 G v. 20.11.2026 I Nr. 356
 
 Quelle: <https://www.gesetze-im-internet.de/kfsachvg/>
 

@@ -3,16 +3,16 @@ abkuerzung: MinUhV
 jurabk: MinUhV
 titel: Verordnung zur Festlegung des Mindestunterhalts minderjähriger Kinder nach § 1612a Absatz 1 des Bürgerlichen Gesetzbuchs
 kurztitel: Mindestunterhaltsverordnung
-stand: Zuletzt geändert durch Art. 1 V v. 15.11.2024 I Nr. 359
+stand: Zuletzt geändert durch Art. 1 V v. 14.12.2026 I Nr. 376
 ausfertigung: '2015-12-03'
 quelle: https://www.gesetze-im-internet.de/minuhv/
 doknr: BJNR218800015
-builddate: '20241231222343'
+builddate: '20261214215507'
 ---
 
 # Verordnung zur Festlegung des Mindestunterhalts minderjähriger Kinder nach § 1612a Absatz 1 des Bürgerlichen Gesetzbuchs (MinUhV)
 
-Stand: Zuletzt geändert durch Art. 1 V v. 15.11.2024 I Nr. 359
+Stand: Zuletzt geändert durch Art. 1 V v. 14.12.2026 I Nr. 376
 
 Quelle: <https://www.gesetze-im-internet.de/minuhv/>
 

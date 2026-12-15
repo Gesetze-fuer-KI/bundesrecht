@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 12 Abs. 7 G v. 22.10.2026 I Nr. 318
 ausfertigung: '1994-09-02'
 quelle: https://www.gesetze-im-internet.de/azrg/
 doknr: BJNR226500994
-builddate: '20261210215504'
+builddate: '20261214215508'
 ---
 
 # Gesetz über das Ausländerzentralregister (AZRG)
@@ -717,7 +717,7 @@ An die Staatsangehörigkeitsbehörden werden darüber hinaus zur Erfüllung ihre
 
 > **Fußnote**
 >
-> (+++ § 21 Abs. 5: IdF d. Art. 4 Nr. 11 Buchst. b G v. 19.8.2007 I 1970 mWv 28.8.2007 (aufgrund offensichtlicher Unrichtigkeit wurde die Angabe "Daten nach § 5 Abs. 3" durch die Angabe "nach Absatz 1 Satz 1 weitergegebenen Daten" ersetzt +++) u. d. Art. 5 Abs. 2 Nr. 3 Buchst. f G v. 12.6.2020 I 1241 mWv 24.6.2020
+> (+++ § 21 Abs. 5: IdF d. Art. 4 Nr. 11 Buchst. b G v. 19.8.2007 I 1970 mWv 28.8.2007 (aufgrund offensichtlicher Unrichtigkeit wurde die Angabe "die Daten nach § 5 Abs. 3" durch die Angabe "die nach Absatz 1 Satz 1 weitergegebenen Daten" ersetzt +++) u. d. Art. 5 Abs. 2 Nr. 3 Buchst. f G v. 12.6.2020 I 1241 mWv 24.6.2020
 
 <!-- norm id="BJNE005903311" -->
 ##### § 21a Datenübermittlung an das Bundesverwaltungsamt im Rahmen des Registrier- und Asylverfahrens
