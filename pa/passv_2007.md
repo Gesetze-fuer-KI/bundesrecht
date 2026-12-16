@@ -7,7 +7,7 @@ stand: Zuletzt geändert Art. 10 G v. 8.12.2026 I Nr. 372
 ausfertigung: '2007-10-19'
 quelle: https://www.gesetze-im-internet.de/passv_2007/
 doknr: BJNR238610007
-builddate: '20261211215512'
+builddate: '20261215215504'
 ---
 
 # Verordnung zur Durchführung des Passgesetzes (PassV)
@@ -239,13 +239,13 @@ Der Passhersteller erstellt eine Qualitätsstatistik. Sie enthält anonymisierte
 <!-- gliederung id="BJNG000201130" ebene="1" -->
 ## Abschnitt 5 Befreiung von der Passpflicht und Passersatzpapiere
 
-<!-- norm id="BJNE000701130" -->
+<!-- norm id="BJNE000702130" -->
 ### § 18 Befreiung von der Passpflicht
 
 Von der Passpflicht sind befreit:
 
 - 1\. Deutsche als Besatzungsmitglieder und Reisende auf Schiffen der See- und Küstenschifffahrt, auf Fischerei-, Sport- und anderen Wasserfahrzeugen, wenn weder ein ausländischer Hafen angelaufen noch auf andere Weise Landverbindung mit dem Ausland aufgenommen wird;
-- 2\. deutsche Seelotsen im Sinne des § 1 des Seelotsengesetzes in Ausübung ihres Berufes, die sich durch amtliche Papiere über ihre Person und ihre Eigenschaft als Seelotse ausweisen;
+- 2\. deutsche Seelotsen im Sinne des § 2 Nummer 1 des Seelotsengesetzes in Ausübung ihres Berufes, die sich durch amtliche Papiere über ihre Person und ihre Eigenschaft als Seelotse ausweisen;
 - 3\. Deutsche, die auf Grund zwischenstaatlicher Vereinbarungen von der Passpflicht befreit sind;
 - 4\. Deutsche, die bei Unglücks- oder Katastrophenfällen Hilfe leisten oder in Anspruch nehmen wollen;
 - 5\. Deutsche, die zum Flug- oder Begleitpersonal von Rettungsflügen gehören.

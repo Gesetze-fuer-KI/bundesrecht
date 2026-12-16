@@ -1,10 +1,13 @@
-Stand 2026-12-15: 7 geändert, 1 neu, 0 entfernt
+Stand 2026-12-16: 6 geändert, 4 neu, 1 entfernt
 
-- AZRG: Zuletzt geändert durch Art. 12 Abs. 7 G v. 22.10.2026 I Nr. 318
 - BArtSchV: Zuletzt geändert durch Art. 10 G v. 21.1.2013 I 95
-- KfSachvG: Zuletzt geändert durch Art. 2 G v. 20.11.2026 I Nr. 356
+- LMZDV: Zuletzt geändert durch Art. 4 V v. 24.8.2026 I Nr. 243
 - LuftVZO: Neufassung durch Bek. v. 10.7.2008 I 1229;
-- MinUhV: Zuletzt geändert durch Art. 1 V v. 14.12.2026 I Nr. 376
-- SGB 5: Zuletzt geändert durch Art. 2 G v. 6.10.2026 I Nr. 289
-- TAMG: geändert
-- neu: RVBeitrSBek 2027 (Bekanntmachung der Beitragssätze in der allgemeinen Rentenversicherung und der knappschaftlichen Rentenversicherung für das Jahr 2027)
+- PassV: Zuletzt geändert Art. 10 G v. 8.12.2026 I Nr. 372
+- SeeLG: zuletzt geändert durch Art. 72 Abs. 6 G v. 23.10.2024 I Nr. 323
+- WeinFöGewV: Zuletzt geändert durch Art. 3 V v. 24.8.2026 I Nr. 243
+- neu: BRHausO 2026 (Hausordnung des Bundesrates)
+- neu: Münz100EuroBek 2026-12-08 (Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 100 Euro (Goldmünze „Die Judenbuche (Annette von Droste-Hülshoff)“))
+- neu: Münz35EuroBek 2026-12-08/1 (Bekanntmachung über die Ausprägung von deutschen Euro-Sammlermünzen im Nennwert von 35 Euro (Sammlermünze „125 Jahre Wuppertaler Schwebebahn“))
+- neu: Münz35EuroBek 2026-12-08/2 (Bekanntmachung über die Ausprägung von deutschen Euro-Sammlermünzen im Nennwert von 35 Euro (Sammlermünze „100 Jahre Friedensnobelpreis Gustav Stresemann und Aristide Briand“))
+- entfernt: brsekrhauso
