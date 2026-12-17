@@ -2,16 +2,16 @@
 abkuerzung: VwVfG
 jurabk: VwVfG
 titel: Verwaltungsverfahrensgesetz
-stand: zuletzt geändert durch Art. 2 G v. 15.7.2024 I Nr. 236
+stand: zuletzt geändert durch Art. 15 Abs. 2 G v. 3.7.2026 I Nr. 199
 ausfertigung: '1976-05-25'
 quelle: https://www.gesetze-im-internet.de/vwvfg/
 doknr: BJNR012530976
-builddate: '20261204215512'
+builddate: '20261216215504'
 ---
 
 # Verwaltungsverfahrensgesetz (VwVfG)
 
-Stand: zuletzt geändert durch Art. 2 G v. 15.7.2024 I Nr. 236
+Stand: zuletzt geändert durch Art. 15 Abs. 2 G v. 3.7.2026 I Nr. 199
 
 Quelle: <https://www.gesetze-im-internet.de/vwvfg/>
 
@@ -107,7 +107,6 @@ soweit nicht Rechtsvorschriften des Bundes inhaltsgleiche oder entgegenstehende 
   - a) aus einem besonderen elektronischen Anwaltspostfach nach den §§ 31a und 31b der Bundesrechtsanwaltsordnung oder aus einem entsprechenden, auf gesetzlicher Grundlage errichteten elektronischen Postfach;
   - b) aus einem elektronischen Postfach einer Behörde oder einer juristischen Person des öffentlichen Rechts, das nach Durchführung eines Identifizierungsverfahrens nach den Regelungen der auf Grund des § 130a Absatz 2 Satz 2 der Zivilprozessordnung erlassenen Rechtsverordnung eingerichtet wurde;
   - c) aus einem elektronischen Postfach einer natürlichen oder juristischen Person oder einer sonstigen Vereinigung, das nach Durchführung eines Identifizierungsverfahrens nach den Regelungen der auf Grund des § 130a Absatz 2 Satz 2 der Zivilprozessordnung erlassenen Rechtsverordnung eingerichtet wurde;
-  - d) (weggefallen)
 - 3\. bei elektronischen Verwaltungsakten oder sonstigen elektronischen Dokumenten der Behörde, indem diese mit dem qualifizierten elektronischen Siegel der Behörde versehen werden.
 
 (4) Ist ein der Behörde übermitteltes elektronisches Dokument für sie zur Bearbeitung nicht geeignet, teilt sie dies dem Absender unter Angabe der für sie geltenden technischen Rahmenbedingungen unverzüglich mit. Macht ein Empfänger geltend, er könne das von der Behörde übermittelte elektronische Dokument nicht bearbeiten, hat sie es ihm erneut in einem geeigneten elektronischen Format oder als Schriftstück zu übermitteln.

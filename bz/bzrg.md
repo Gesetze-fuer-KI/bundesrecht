@@ -3,16 +3,16 @@ abkuerzung: BZRG
 jurabk: BZRG
 titel: Gesetz über das Zentralregister und das Erziehungsregister
 kurztitel: Bundeszentralregistergesetz
-stand: zuletzt geändert durch Art. 4 G v. 18.6.2026 I Nr. 183
+stand: zuletzt geändert durch Art. 15 Abs. 15 G v. 3.7.2026 I Nr. 199
 ausfertigung: '1971-03-18'
 quelle: https://www.gesetze-im-internet.de/bzrg/
 doknr: BJNR002430971
-builddate: '20260930215506'
+builddate: '20261216215502'
 ---
 
 # Gesetz über das Zentralregister und das Erziehungsregister (BZRG)
 
-Stand: zuletzt geändert durch Art. 4 G v. 18.6.2026 I Nr. 183
+Stand: zuletzt geändert durch Art. 15 Abs. 15 G v. 3.7.2026 I Nr. 199
 
 Quelle: <https://www.gesetze-im-internet.de/bzrg/>
 

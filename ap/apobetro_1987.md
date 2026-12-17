@@ -3,16 +3,16 @@ abkuerzung: ApBetrO
 jurabk: ApoBetrO 1987
 titel: Verordnung über den Betrieb von Apotheken
 kurztitel: Apothekenbetriebsordnung
-stand: zuletzt geändert durch Art. 3 G v. 26.6.2026 I Nr. 195
+stand: zuletzt geändert durch Art. 1 V v. 16.9.2026 I Nr. 266
 ausfertigung: '1987-02-09'
 quelle: https://www.gesetze-im-internet.de/apobetro_1987/
 doknr: BJNR005470987
-builddate: '20261110215504'
+builddate: '20261216215503'
 ---
 
 # Verordnung über den Betrieb von Apotheken (ApBetrO)
 
-Stand: zuletzt geändert durch Art. 3 G v. 26.6.2026 I Nr. 195
+Stand: zuletzt geändert durch Art. 1 V v. 16.9.2026 I Nr. 266
 
 Quelle: <https://www.gesetze-im-internet.de/apobetro_1987/>
 
@@ -377,11 +377,6 @@ Das Herstellungsprotokoll ist von einem Apotheker mit seiner Bestätigung zu erg
 - 3\. das Namenszeichen des Prüfenden und, falls ein pharmazeutisch-technischer Assistent die Prüfung unter Beaufsichtigung durchgeführt hat, das Namenszeichen des Apothekers, der die Prüfung beaufsichtigt hat, sowie
 - 4\. die Freigabe durch die Unterschrift eines Apothekers der Apotheke.
 
-<!-- norm id="BJNE001602130" -->
-### § 10 (weggefallen)
-
--
-
 <!-- norm id="BJNE001503130" -->
 ### § 9 Herstellung medizinischer Gase mithilfe industrieller Verfahren in Krankenhäusern
 
@@ -406,6 +401,11 @@ Das Herstellungsprotokoll ist von einem Apotheker mit seiner Bestätigung zu erg
 - 2\. die Prüfergebnisse,
 - 3\. das Namenszeichen des Prüfenden sowie
 - 4\. die Freigabe durch die Unterschrift eines Apothekers der Apotheke.
+
+<!-- norm id="BJNE001602130" -->
+### § 10 (weggefallen)
+
+-
 
 <!-- norm id="BJNE001705130" -->
 ### § 11 Ausgangsstoffe

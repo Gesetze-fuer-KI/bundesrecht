@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 2 G v. 6.10.2026 I Nr. 289
 ausfertigung: '1988-12-20'
 quelle: https://www.gesetze-im-internet.de/sgb_5/
 doknr: BJNR024820988
-builddate: '20261214215505'
+builddate: '20261216215507'
 ---
 
 # Sozialgesetzbuch (SGB) Fünftes Buch (V) - Gesetzliche Krankenversicherung - (Artikel 1 des Gesetzes v. 20. Dezember 1988, BGBl. I S. 2477) (SGB 5)
@@ -10291,7 +10291,10 @@ Für Informationen nach Satz 1, die die elektronische Patientenakte betreffen, h
 > V v. 10.12.2024 I Nr. 410 (TeleFinV 2025)
 >
 > vom 1.1.2026 bis 31.12.2026 vgl.
-> V v. 5.12.2025 I Nr. 309 (TeleFinV 2026) +++)
+> V v. 5.12.2025 I Nr. 309 (TeleFinV 2026)
+>
+> vom 1.1.2027 bis 31.12.2027 vgl.
+> V v. 14.12.2026 I Nr. 382 (TeleFinV 2027) +++)
 > ```
 
 <!-- gliederung id="BJNG009400126" ebene="3" -->

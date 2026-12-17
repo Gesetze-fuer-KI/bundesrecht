@@ -2,16 +2,16 @@
 abkuerzung: TVGDV
 jurabk: TVGDV
 titel: Verordnung zur Durchführung des Tarifvertragsgesetzes
-stand: Zuletzt geändert durch Art. 1 V v. 25.6.2021 I 2146
+stand: Zuletzt geändert durch Art. 15 Abs. 11 G v. 3.7.2026 I Nr. 199
 ausfertigung: '1970-02-20'
 quelle: https://www.gesetze-im-internet.de/tvgdv/
 doknr: BJNR001930970
-builddate: '20260713215503'
+builddate: '20261216215501'
 ---
 
 # Verordnung zur Durchführung des Tarifvertragsgesetzes (TVGDV)
 
-Stand: Zuletzt geändert durch Art. 1 V v. 25.6.2021 I 2146
+Stand: Zuletzt geändert durch Art. 15 Abs. 11 G v. 3.7.2026 I Nr. 199
 
 Quelle: <https://www.gesetze-im-internet.de/tvgdv/>
 

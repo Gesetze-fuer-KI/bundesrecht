@@ -3,16 +3,16 @@ abkuerzung: BMIBGebV
 jurabk: BMIBGebV
 titel: Besondere Gebührenverordnung des Bundesministeriums des Innern, für Bau und Heimat für individuell zurechenbare öffentliche Leistungen in dessen Zuständigkeitsbereich
 kurztitel: Besondere Gebührenverordnung BMI
-stand: Zuletzt geändert durch Art. 1 V v. 10.9.2021 I 4229
+stand: Zuletzt geändert durch Art. 15 Abs. 4 G v. 3.7.2026 I Nr. 199
 ausfertigung: '2019-09-02'
 quelle: https://www.gesetze-im-internet.de/bmibgebv/
 doknr: BJNR135900019
-builddate: '20260713215511'
+builddate: '20261216215509'
 ---
 
 # Besondere Gebührenverordnung des Bundesministeriums des Innern, für Bau und Heimat für individuell zurechenbare öffentliche Leistungen in dessen Zuständigkeitsbereich (BMIBGebV)
 
-Stand: Zuletzt geändert durch Art. 1 V v. 10.9.2021 I 4229
+Stand: Zuletzt geändert durch Art. 15 Abs. 4 G v. 3.7.2026 I Nr. 199
 
 Quelle: <https://www.gesetze-im-internet.de/bmibgebv/>
 
