@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 3 G v. 24.7.2026 I Nr. 228
 ausfertigung: '2002-04-23'
 quelle: https://www.gesetze-im-internet.de/khentgg/
 doknr: BJNR142200002
-builddate: '20261210215503'
+builddate: '20261217215527'
 ---
 
 # Gesetz über die Entgelte für voll- und teilstationäre Krankenhausleistungen (KHEntgG)

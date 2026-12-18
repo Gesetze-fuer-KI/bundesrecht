@@ -2,16 +2,16 @@
 abkuerzung: BAFinBefugV
 jurabk: BAFinBefugV
 titel: Verordnung zur Übertragung von Befugnissen zum Erlass von Rechtsverordnungen auf die Bundesanstalt für Finanzdienstleistungsaufsicht
-stand: Zuletzt geändert durch Art. 27 Abs. 3 G v. 25.3.2026 I Nr. 81
+stand: Zuletzt geändert durch Art. 1 V v. 10.12.2026 I Nr. 384
 ausfertigung: '2002-12-13'
 quelle: https://www.gesetze-im-internet.de/bafinbefugv/
 doknr: BJNR000300003
-builddate: '20260702215501'
+builddate: '20261217215501'
 ---
 
 # Verordnung zur Übertragung von Befugnissen zum Erlass von Rechtsverordnungen auf die Bundesanstalt für Finanzdienstleistungsaufsicht (BAFinBefugV)
 
-Stand: Zuletzt geändert durch Art. 27 Abs. 3 G v. 25.3.2026 I Nr. 81
+Stand: Zuletzt geändert durch Art. 1 V v. 10.12.2026 I Nr. 384
 
 Quelle: <https://www.gesetze-im-internet.de/bafinbefugv/>
 

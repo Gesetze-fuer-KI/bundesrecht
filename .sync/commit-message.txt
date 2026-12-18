@@ -1,17 +1,33 @@
-Stand 2026-12-17: 12 geändert, 2 neu, 1 entfernt
+Stand 2026-12-18: 31 geändert, 0 neu, 0 entfernt
 
-- ApBetrO: zuletzt geändert durch Art. 1 V v. 16.9.2026 I Nr. 266
+- AAG: Zuletzt geändert durch Art. 10h G v. 14.12.2026 I Nr. 383
+- Ärzte-ZV: Zuletzt geändert durch Art. 1 V v. 14.2.2025 I Nr. 40
+- ALG: Zuletzt geändert durch Art. 7b G v. 24.7.2026 I Nr. 228
+- AMG: zuletzt geändert durch Art. 5 G v. 14.12.2026 I Nr. 383
+- AMRabG: Zuletzt geändert durch Art. 10o G v. 14.12.2026 I Nr. 383
+- BAFinBefugV: Zuletzt geändert durch Art. 1 V v. 10.12.2026 I Nr. 384
 - BArtSchV: Zuletzt geändert durch Art. 10 G v. 21.1.2013 I 95
-- BDSG: Zuletzt geändert durch Art. 3 G v. 3.7.2026 I Nr. 199
-- BinSchAufgG: Zuletzt geändert durch Art. 8 G v. 22.10.2026 I Nr. 320
-- BMIBGebV: Zuletzt geändert durch Art. 15 Abs. 4 G v. 3.7.2026 I Nr. 199
-- BZRG: zuletzt geändert durch Art. 15 Abs. 15 G v. 3.7.2026 I Nr. 199
+- BMFWidVertrAnO: geändert
+- BPflV: Zuletzt geändert durch Art. 3c G v. 14.12.2026 I Nr. 383
+- BtMAHV: Zuletzt geändert durch Art. 9 G v. 14.12.2026 I Nr. 383
+- BtMG: zuletzt geändert durch Art. 8 G v. 14.12.2026 I Nr. 383
+- DiGAV: Zuletzt geändert durch Art. 1 V v. 27.1.2026 I Nr. 22
+- KfWV: Zuletzt geändert durch Art. 2 V v. 10.12.2026 I Nr. 384
+- KHEntgG: Zuletzt geändert durch Art. 3 G v. 24.7.2026 I Nr. 228
+- KHG: zuletzt geändert durch Art. 3a G v. 14.12.2026 I Nr. 383
+- KHTFV: Zuletzt geändert durch Art. 4 G v. 14.12.2026 I Nr. 383
+- KSVG: Zuletzt geändert durch Art. 7c G v. 24.7.2026 I Nr. 228
+- KVLG 1989: Zuletzt geändert durch Art. 7 G v. 24.7.2026 I Nr. 228
 - LuftVZO: Neufassung durch Bek. v. 10.7.2008 I 1229;
+- MPAV: Zuletzt geändert durch Art. 6 G v. 14.12.2026 I Nr. 383
+- MPBetreibV: Zuletzt geändert durch Art. 7 G v. 14.12.2026 I Nr. 383
+- NpSG: Zuletzt geändert durch Art. 9a G v. 14.12.2026 I Nr. 383
+- RSAV: Zuletzt geändert durch Art. 6 G v. 24.7.2026 I Nr. 228
+- SGB 11: Zuletzt geändert durch Art. 3 G v. 14.12.2026 I Nr. 383
+- SGB 12: Zuletzt geändert durch Art. 10f G v. 14.12.2026 I Nr. 383
+- SGB 3: Zuletzt geändert durch Art. 10b G v. 14.12.2026 I Nr. 383
+- SGB 4: zuletzt geändert durch Art. 2 G v. 24.7.2026 I Nr. 228
 - SGB 5: Zuletzt geändert durch Art. 2 G v. 6.10.2026 I Nr. 289
-- TVGDV: Zuletzt geändert durch Art. 15 Abs. 11 G v. 3.7.2026 I Nr. 199
-- VwVfG: zuletzt geändert durch Art. 15 Abs. 2 G v. 3.7.2026 I Nr. 199
-- VwZG: Zuletzt geändert durch Art. 15 Abs. 3 G v. 3.7.2026 I Nr. 199
-- WaffGHZAOWiV: Zuletzt geändert durch Art. 8 G v. 11.10.2002 I 3970; 2003 I S. 1957
-- neu: BMFWidVertrAnO (Anordnung zur Übertragung von Zuständigkeiten im Widerspruchsverfahren und die Vertretung der Bundesrepublik Deutschland bei Klagen aus dem Beamtenverhältnis von Beamten im Geschäftsbereich des Bundesministeriums der Finanzen)
-- neu: TeleFinV 2027 (Verordnung zur Anpassung des Betrags zur Finanzierung der Gesellschaft für Telematik für das Jahr 2027)
-- entfernt: bmfwidvertrano_2019
+- SGB 6: zuletzt geändert durch Art. 3 G v. 15.10.2026 I Nr. 307
+- WaffGHZAOWiV: Zuletzt geändert durch Art. 8 G v. 11.10.2002 I 3970; 2003 I 1957
+- ZahlPrüfbV: Zuletzt geändert durch Art. 3 V v. 10.12.2026 I Nr. 384

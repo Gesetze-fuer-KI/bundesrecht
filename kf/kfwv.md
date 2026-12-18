@@ -3,16 +3,16 @@ abkuerzung: KfWV
 jurabk: KfWV
 titel: Verordnung zur Anwendung von bankaufsichtsrechtlichen Vorschriften auf die Kreditanstalt für Wiederaufbau sowie zur Zuweisung der Aufsicht über die Einhaltung dieser Vorschriften an die Bundesanstalt für Finanzdienstleistungsaufsicht
 kurztitel: KfW-Verordnung
-stand: Zuletzt geändert durch Art. 21 G v. 27.12.2024 I Nr. 438
+stand: Zuletzt geändert durch Art. 2 V v. 10.12.2026 I Nr. 384
 ausfertigung: '2013-09-20'
 quelle: https://www.gesetze-im-internet.de/kfwv/
 doknr: BJNR373500013
-builddate: '20250512223513'
+builddate: '20261217215533'
 ---
 
 # Verordnung zur Anwendung von bankaufsichtsrechtlichen Vorschriften auf die Kreditanstalt für Wiederaufbau sowie zur Zuweisung der Aufsicht über die Einhaltung dieser Vorschriften an die Bundesanstalt für Finanzdienstleistungsaufsicht (KfWV)
 
-Stand: Zuletzt geändert durch Art. 21 G v. 27.12.2024 I Nr. 438
+Stand: Zuletzt geändert durch Art. 2 V v. 10.12.2026 I Nr. 384
 
 Quelle: <https://www.gesetze-im-internet.de/kfwv/>
 

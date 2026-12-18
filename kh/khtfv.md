@@ -3,16 +3,16 @@ abkuerzung: KHTFV
 jurabk: KHTFV
 titel: Verordnung zur Verwaltung des Transformationsfonds im Krankenhausbereich
 kurztitel: Krankenhaustransformationsfonds-Verordnung
-stand: Geändert durch Art. 4 G v. 9.4.2026 I Nr. 98
+stand: Zuletzt geändert durch Art. 4 G v. 14.12.2026 I Nr. 383
 ausfertigung: '2025-04-15'
 quelle: https://www.gesetze-im-internet.de/khtfv/
 doknr: BJNR0710A0025
-builddate: '20260513215502'
+builddate: '20261217215515'
 ---
 
 # Verordnung zur Verwaltung des Transformationsfonds im Krankenhausbereich (KHTFV)
 
-Stand: Geändert durch Art. 4 G v. 9.4.2026 I Nr. 98
+Stand: Zuletzt geändert durch Art. 4 G v. 14.12.2026 I Nr. 383
 
 Quelle: <https://www.gesetze-im-internet.de/khtfv/>
 
@@ -47,7 +47,7 @@ Das Bundesministerium für Gesundheit verordnet aufgrund des § 12b Absatz 5 des
 - 2\. Kosten für die Aufrechterhaltung des Gebäude- und Anlagenbetriebs nach Stilllegung akutstationärer Versorgungskapazitäten, soweit es sich nicht um unvermeidbare Kosten für die Abwicklung von Verträgen handelt, und
 - 3\. Kosten, die durch die Rückforderung des Landes von in der Vergangenheit gewährten Investitionsfördermitteln entstehen.
 
-<!-- norm id="BJNE000401130" -->
+<!-- norm id="BJNE000402130" -->
 ## § 3 Regelungen zu den einzelnen Fördertatbeständen nach § 12b Absatz 1 Satz 3 des Krankenhausfinanzierungsgesetzes
 
 (1) Förderfähig sind Vorhaben zur standortübergreifenden Konzentration akutstationärer Versorgungskapazitäten, auch soweit Hochschulkliniken an diesen Vorhaben beteiligt sind, insbesondere
@@ -76,7 +76,7 @@ Kosten für Baumaßnahmen sind nur förderfähig, soweit sie nach den Angaben de
 
 (5) Förderfähig sind wettbewerbsrechtlich zulässige Vorhaben zur Bildung und Fortentwicklung von regional begrenzten Krankenhausverbünden mit mindestens zwei Krankenhäusern zum Abbau von Doppelstrukturen bei der Erbringung von Leistungen einer oder mehrerer der nach § 135e Absatz 2 Satz 2 des Fünften Buches Sozialgesetzbuch maßgeblichen Leistungsgruppen, auch soweit Hochschulkliniken an diesen Vorhaben beteiligt sind. Förderfähige Kosten eines in Satz 1 genannten Vorhabens sind die Kosten für die erforderlichen Baumaßnahmen sowie Kosten für weitere Maßnahmen, soweit sie für die Umsetzung des Vorhabens zwingend erforderlich sind.
 
-(6) Förderfähig sind Vorhaben zur Bildung integrierter Notfallstrukturen, auch soweit Hochschulkliniken an diesen Vorhaben beteiligt sind. Förderfähige Kosten eines in Satz 1 genannten Vorhabens sind die Kosten für die erforderlichen Baumaßnahmen sowie Kosten für weitere Maßnahmen, soweit sie für die Umsetzung des Vorhabens zwingend erforderlich sind.
+(6) Förderfähig sind Vorhaben zur Bildung integrierter Notfallstrukturen, auch soweit Hochschulkliniken an diesen Vorhaben beteiligt sind. Integrierte Notfallstrukturen sind insbesondere Integrierte Notfallzentren nach § 123 des Fünften Buches Sozialgesetzbuch oder Integrierte Notfallzentren für Kinder und Jugendliche nach § 123b des Fünften Buches Sozialgesetzbuch. Förderfähige Kosten eines in Satz 1 genannten Vorhabens sind die Kosten für die erforderlichen Baumaßnahmen sowie Kosten für weitere Maßnahmen, soweit sie für die Umsetzung des Vorhabens zwingend erforderlich sind.
 
 (7) Förderfähig sind Vorhaben zur dauerhaften Schließung eines Krankenhauses oder von Teilen eines Krankenhauses, insbesondere in Gebieten mit einer hohen Dichte an Krankenhäusern und Krankenhausbetten. Förderfähige Kosten eines in Satz 1 genannten Vorhabens sind
 

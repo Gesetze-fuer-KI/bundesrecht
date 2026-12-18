@@ -2,16 +2,16 @@
 abkuerzung: SGB 11
 jurabk: SGB 11
 titel: Sozialgesetzbuch (SGB) - Elftes Buch (XI) - Soziale Pflegeversicherung (Artikel 1 des Gesetzes vom 26. Mai 1994, BGBl. I S. 1014)
-stand: Zuletzt geändert durch Art. 2c G v. 24.7.2026 I Nr. 228
+stand: Zuletzt geändert durch Art. 3 G v. 14.12.2026 I Nr. 383
 ausfertigung: '1994-05-26'
 quelle: https://www.gesetze-im-internet.de/sgb_11/
 doknr: BJNR101500994
-builddate: '20261001215510'
+builddate: '20261217215517'
 ---
 
 # Sozialgesetzbuch (SGB) - Elftes Buch (XI) - Soziale Pflegeversicherung (Artikel 1 des Gesetzes vom 26. Mai 1994, BGBl. I S. 1014) (SGB 11)
 
-Stand: Zuletzt geändert durch Art. 2c G v. 24.7.2026 I Nr. 228
+Stand: Zuletzt geändert durch Art. 3 G v. 14.12.2026 I Nr. 383
 
 Quelle: <https://www.gesetze-im-internet.de/sgb_11/>
 
@@ -565,12 +565,12 @@ Beantragt der Pflegebedürftige Pflegegeld, hat sich die gutachterliche Stellung
 
 (4) Das vollständige Gutachten muss vom Medizinischen Dienst oder von der von der Pflegekasse beauftragten Gutachterin oder von dem von der Pflegekasse beauftragten Gutachter unverzüglich der Pflegekasse in gesicherter elektronischer Form übermittelt werden; eine davon abweichende Form der Übermittlung ist noch bis einschließlich 30. November 2023 zulässig.
 
-<!-- norm id="BJNE023003130" -->
+<!-- norm id="BJNE023004130" -->
 ### § 18c Entscheidung über den Antrag, Fristen
 
 (1) Ihre Entscheidung über einen Antrag nach § 33 Absatz 1 Satz 1 hat die zuständige Pflegekasse dem Antragsteller spätestens 25 Arbeitstage nach Eingang des Antrags schriftlich mitzuteilen. In den Fällen einer verkürzten Begutachtungsfrist nach § 18a Absatz 5 und 6 hat die schriftliche Entscheidung der Pflegekasse dem Antragsteller gegenüber unverzüglich nach Eingang der Empfehlung des Medizinischen Dienstes oder der beauftragten Gutachterinnen oder Gutachter bei der Pflegekasse zu erfolgen. Ist im Fall des § 18a Absatz 5 eine Mitteilung unmittelbar an das Krankenhaus, die stationäre Rehabilitationseinrichtung oder das Hospiz zulässig, hat diese unverzüglich in gesicherter elektronischer Form zu erfolgen.
 
-(2) Zusammen mit dem Bescheid wird dem Antragsteller das Gutachten übersandt, sofern er der Übersendung des Gutachtens nicht widerspricht. Mit dem Bescheid ist zugleich das Ergebnis des Gutachtens transparent darzustellen und dem Antragsteller verständlich zu erläutern. Der Medizinische Dienst Bund konkretisiert im Benehmen mit dem Spitzenverband Bund der Pflegekassen in den Richtlinien nach § 17 Absatz 1 die Anforderungen an eine transparente Darstellungsweise und verständliche Erläuterung des Gutachtens. Die Pflegekasse hat den Antragsteller ebenfalls auf die maßgebliche Bedeutung des Gutachtens im Sinne des § 18a Absatz 8 Satz 1 hinzuweisen. Der Antragsteller kann die Übermittlung des Gutachtens auch zu einem späteren Zeitpunkt verlangen. Die Pflegekasse hat den Antragsteller auf die Möglichkeit hinzuweisen, sich bei Beschwerden über die Tätigkeit des Medizinischen Dienstes vertraulich an die Ombudsperson nach § 278 Absatz 3 des Fünften Buches zu wenden.
+(2) Zusammen mit dem Bescheid wird dem Antragsteller das Gutachten übersandt, sofern er der Übersendung des Gutachtens nicht widerspricht. Mit dem Bescheid ist zugleich das Ergebnis des Gutachtens transparent darzustellen und dem Antragsteller verständlich zu erläutern. Der Medizinische Dienst Bund konkretisiert im Benehmen mit dem Spitzenverband Bund der Pflegekassen in den Richtlinien nach § 17 Absatz 1 die Anforderungen an eine transparente Darstellungsweise und verständliche Erläuterung des Gutachtens. Die Pflegekasse hat den Antragsteller ebenfalls auf die maßgebliche Bedeutung des Gutachtens im Sinne des § 18a Absatz 8 Satz 1 hinzuweisen. Der Antragsteller kann die Übermittlung des Gutachtens auch zu einem späteren Zeitpunkt verlangen. Die Pflegekasse hat den Antragsteller auf die Möglichkeit hinzuweisen, sich bei Beschwerden über die Tätigkeit des Medizinischen Dienstes vertraulich an die Ombudsperson nach § 278 Absatz 3 des Fünften Buches zu wenden und ihn über geeignete Anwendungsfälle dieser Möglichkeit zu informieren.
 
 (3) Die Pflegekasse übermittelt dem Antragsteller unverzüglich die Entscheidung über die in dem Gutachten empfohlenen Hilfsmittel und Pflegehilfsmittel und weist ihn zugleich auf die zur Auswahl stehenden Leistungserbringer hin. Spätestens mit der Mitteilung der Entscheidung nach Absatz 1 Satz 1 informiert die Pflegekasse den Antragsteller über die Bedeutung der empfohlenen Heilmittel und klärt ihn über die Regelung nach § 32 Absatz 1a des Fünften Buches auf. Die Pflegekasse leitet eine Mitteilung über die empfohlenen Heilmittel der behandelnden Ärztin oder dem behandelnden Arzt schriftlich oder elektronisch zu, wenn der Antragsteller in die Weiterleitung einwilligt.
 
@@ -1628,10 +1628,10 @@ Der Spitzenverband Bund der Pflegekassen hat für die zusätzlich einzusetzenden
 
 (3) Die Medizinischen Dienste und der Medizinische Dienst Bund erfüllen die ihnen jeweils obliegenden Aufgaben ab dem gemäß § 412 Absatz 1 Satz 4 des Fünften Buches öffentlich bekannt zu machenden Datum des Ablaufs des Monats, in dem die Genehmigung der Satzung erteilt wurde. Bis zu diesem jeweiligen Zeitpunkt gilt für die Medizinischen Dienste der Krankenversicherung und den Medizinischen Dienst des Spitzenverbandes Bund der Krankenkassen das Elfte Buch in der bis zum 31. Dezember 2019 geltenden Fassung fort und sie erfüllen die ihnen danach zugewiesenen Aufgaben. Für den Spitzenverband Bund der Pflegekassen gilt bis zu dem in Satz 1 genannten Zeitpunkt der Umstellung das Elfte Buch in der bis zum 31. Dezember 2019 geltenden Fassung fort; er nimmt insbesondere auch die ihm nach § 17 Absatz 1, 1b, den §§ 18b, 53a, 53b, 53c, 112a, 114a Absatz 7 und § 114c Absatz 1 zugewiesenen Aufgaben bis zu diesem Zeitpunkt wahr. Die danach durch den Spitzenverband Bund der Pflegekassen erlassenen Richtlinien gelten bis zu ihrer Änderung oder Aufhebung durch den Medizinischen Dienst Bund gemäß § 53d Absatz 2 und 3 fort.
 
-<!-- norm id="BJNE025503130" -->
+<!-- norm id="BJNE025504130" -->
 #### § 53d Aufgaben des Medizinischen Dienstes Bund
 
-(1) Der Medizinische Dienst Bund koordiniert und fördert die Durchführung der Aufgaben und die Zusammenarbeit der Medizinischen Dienste in pflegefachlichen und organisatorischen Fragen. Er berät den Spitzenverband Bund der Pflegekassen in allen pflegerischen Fragen.
+(1) Der Medizinische Dienst Bund koordiniert und fördert die Durchführung der Aufgaben und die Zusammenarbeit der Medizinischen Dienste in pflegefachlichen, organisatorischen und digitalen Fragen, gewährleistet eine einheitliche Aufgabenwahrnehmung und nimmt die hierfür erforderliche einrichtungsübergreifende Steuerung wahr. Er berät den Spitzenverband Bund der Pflegekassen in allen pflegerischen Fragen.
 
 (2) Der Medizinische Dienst Bund erlässt unter Beachtung des geltenden Leistungs- und Leistungserbringungsrechts und unter fachlicher Beteiligung der Medizinischen Dienste Richtlinien
 
@@ -1640,9 +1640,10 @@ Der Spitzenverband Bund der Pflegekassen hat für die zusätzlich einzusetzenden
 - 3\. zur Beauftragung externer Gutachterinnen und Gutachter für die Aufgaben, die ihnen nach diesem Buch übertragen sind,
 - 4\. zur einheitlichen statistischen Erfassung der Leistungen und Ergebnisse der Tätigkeit der Medizinischen Dienste sowie des hierfür eingesetzten Personals für den Bereich der sozialen Pflegeversicherung,
 - 5\. über die regelmäßige Berichterstattung der Medizinischen Dienste und des Medizinischen Dienstes Bund über ihre Tätigkeit und Personalausstattung für den Bereich der sozialen Pflegeversicherung,
-- 6\. über Grundsätze zur Fort- und Weiterbildung für den Bereich der sozialen Pflegeversicherung.
+- 6\. zur Fort- und Weiterbildung für den Bereich der sozialen Pflegeversicherung sowie
+- 7\. zur in Absatz 1 Satz 1 genannten Zusammenarbeit und einheitlichen Aufgabenwahrnehmung sowie zur Steuerung der dafür erforderlichen einrichtungsübergreifenden Strukturen, Standards und Prozesse.
 
-Die Richtlinien nach Satz 1 Nummer 2 sind bis spätestens 30. Juni 2022 zu erlassen. In den Richtlinien ist eine bundeseinheitliche Methodik und Vorgehensweise nach angemessenen und anerkannten Methoden der Personalbedarfsermittlung vorzugeben und eine Unterteilung entsprechend der Aufgabenbereiche Begutachtungen, Qualitätsprüfungen und Qualitätssicherung vorzunehmen. Die für den Erlass der Richtlinien nach Satz 1 Nummer 2 erforderlichen Daten sind in allen Medizinischen Diensten unter Koordinierung des Medizinischen Dienstes Bund nach einer bundeseinheitlichen Methodik und Vorgehensweise spätestens ab dem 1. Januar 2022 zu erheben und in nicht personenbezogener Form an den Medizinischen Dienst Bund zu übermitteln. Der Medizinische Dienst Bund wertet die übermittelten Daten unter fachlicher Beteiligung der Medizinischen Dienste aus. Die Richtlinien nach Satz 1 sind für die Medizinischen Dienste verbindlich und bedürfen der Genehmigung des Bundesministeriums für Gesundheit. Beanstandungen des Bundesministeriums für Gesundheit sind innerhalb der von ihm gesetzten Frist zu beheben.
+Die Richtlinien nach Satz 1 Nummer 2 sind bis spätestens 30. Juni 2022 zu erlassen. In den Richtlinien ist eine bundeseinheitliche Methodik und Vorgehensweise nach angemessenen und anerkannten Methoden der Personalbedarfsermittlung vorzugeben und eine Unterteilung entsprechend der Aufgabenbereiche Begutachtungen, Qualitätsprüfungen und Qualitätssicherung vorzunehmen. Die für den Erlass der Richtlinien nach Satz 1 Nummer 2 erforderlichen Daten sind in allen Medizinischen Diensten unter Koordinierung des Medizinischen Dienstes Bund nach einer bundeseinheitlichen Methodik und Vorgehensweise spätestens ab dem 1. Januar 2022 zu erheben und in nicht personenbezogener Form an den Medizinischen Dienst Bund zu übermitteln. Der Medizinische Dienst Bund wertet die übermittelten Daten unter fachlicher Beteiligung der Medizinischen Dienste aus. In den Richtlinien nach Satz 1 Nummer 7 regelt der Medizinische Dienst Bund insbesondere auch die einrichtungsübergreifende Steuerung und Evaluation digitaler Vorhaben und Anwendungen sowie einheitliche Daten-, Schnittstellen-, Interoperabilitäts- und Informationssicherheitsstandards, soweit die Vorhaben oder Anwendungen Aufgaben betreffen, die von den Medizinischen Diensten einheitlich wahrzunehmen sind. Bei der Regelung der einheitlichen Daten-, Schnittstellen-, Interoperabilitäts- und Informationssicherheitsstandards sind die verbindlichen Festlegungen nach § 385 Absatz 2 Satz 1 Nummer 1 des Fünften Buches zu berücksichtigen und ist dem Kompetenzzentrum für Interoperabilität im Gesundheitswesen nach § 385 Absatz 1 Satz 1 des Fünften Buches Gelegenheit zur Stellungnahme zu geben. Der Medizinische Dienst Bund kann festlegen, für welche Aufgaben einrichtungsübergreifende digitale Lösungen entwickelt oder genutzt werden sollen. Die Medizinischen Dienste übermitteln dem Medizinischen Dienst Bund die zur Wahrnehmung seiner Aufgaben nach den Sätzen 6 und 8 erforderlichen Informationen und stellen sicher, dass die Vorgaben der Richtlinie auch von ihren gemeinsamen Einrichtungen beachtet werden. Die Richtlinien nach Satz 1 sind für die Medizinischen Dienste verbindlich und bedürfen der Genehmigung des Bundesministeriums für Gesundheit. Beanstandungen des Bundesministeriums für Gesundheit sind innerhalb der von ihm gesetzten Frist zu beheben.
 
 (3) Der Medizinische Dienst Bund erlässt unter Beachtung des geltenden Leistungs- und Leistungserbringungsrechts im Benehmen mit dem Spitzenverband Bund der Pflegekassen und unter fachlicher Beteiligung der Medizinischen Dienste Richtlinien
 
@@ -1651,12 +1652,15 @@ Die Richtlinien nach Satz 1 Nummer 2 sind bis spätestens 30. Juni 2022 zu erlas
 - 3\. zu den Anforderungen an das Qualitätsmanagement und die Qualitätssicherung für ambulante Betreuungsdienste nach § 112a,
 - 4\. zur Durchführung der Prüfung der in Pflegeeinrichtungen erbrachten Leistungen und deren Qualität nach § 114a Absatz 7 sowie zur Qualitätssicherung der Qualitätsprüfung,
 - 5\. zur Verlängerung des Prüfrhythmus in vollstationären Einrichtungen im Fall guter Qualität und zur Veranlassung unangemeldeter Prüfungen nach § 114c Absatz 1,
-- 6\. zur Zusammenarbeit der Pflegekassen mit den Medizinischen Diensten und
-- 7\. zu den von den Medizinischen Diensten zu übermittelnden Berichten und Statistiken.
+- 6\. zur Zusammenarbeit der Pflegekassen mit den Medizinischen Diensten,
+- 7\. zu den von den Medizinischen Diensten zu übermittelnden Berichten und Statistiken sowie
+- 8\. zum digitalen Datenaustausch der Medizinischen Dienste.
 
-Die Richtlinien werden erst wirksam, wenn das Bundesministerium für Gesundheit sie genehmigt. Beanstandungen des Bundesministeriums für Gesundheit sind innerhalb der von ihm gesetzten Frist zu beheben. Die Richtlinien nach Satz 1 Nummer 1 bis 6 sind für die Medizinischen Dienste und die Pflegekassen verbindlich. Die Richtlinie nach Satz 1 Nummer 7 ist für die Medizinischen Dienste verbindlich.
+Die Richtlinien werden erst wirksam, wenn das Bundesministerium für Gesundheit sie genehmigt. Beanstandungen des Bundesministeriums für Gesundheit sind innerhalb der von ihm gesetzten Frist zu beheben. Die Richtlinien nach Satz 1 Nummer 1 bis 6 und 8 sind für die Medizinischen Dienste und die Pflegekassen verbindlich. Die Richtlinie nach Satz 1 Nummer 7 ist für die Medizinischen Dienste verbindlich.
 
-(4) Der Medizinische Dienst Bund kann in den in den Absätzen 2 und 3 genannten Richtlinien auch Regelungen zu einheitlichen und digitalen Prozessen zur Umsetzung der Richtlinien treffen.
+(4) Der Medizinische Dienst Bund soll in den in den Absätzen 2 und 3 genannten Richtlinien auch Regelungen zu einheitlichen und digitalen Prozessen zur Umsetzung der Richtlinien treffen.
+
+(5) Der Medizinische Dienst Bund kann Empfehlungen abgeben. Das Nähere zum Verfahren regelt die Satzung nach § 282 Absatz 3 Satz 1 Nummer 1 des Fünften Buches.
 
 <!-- gliederung id="BJNG001700307" ebene="1" -->
 ## Sechstes Kapitel Finanzierung
@@ -2931,10 +2935,10 @@ erhalten nach § 72 zugelassene ambulante und stationäre Pflegeeinrichtungen in
 
 (5) Die Vereinbarungspartner nach Absatz 2 verhandeln die Höhe der TI-Pauschale im Abstand von jeweils zwei Jahren, orientieren sich dabei an den Anpassungen der Bundesmantelverträge nach § 378 Absatz 2 des Fünften Buches und schließen erforderlichenfalls eine neue Vereinbarung nach Absatz 2. Bis zum Abschluss einer neuen Vereinbarung gilt die jeweils bestehende Vereinbarung nach Absatz 2 fort.
 
-<!-- norm id="BJNE027100311" -->
+<!-- norm id="BJNE027101130" -->
 #### § 106c Einbindung der Medizinischen Dienste in die Telematikinfrastruktur
 
-Bei der Erfüllung der ihnen nach diesem Buch zugewiesenen Aufgaben haben die Medizinischen Dienste gemäß § 278 des Fünften Buches und die Pflegekassen oder die Landesverbände der Pflegekassen für die gegenseitige Übermittlung von Daten die von der Gesellschaft für Telematik nach § 311 Absatz 6 des Fünften Buches festgelegten Verfahren zu verwenden, sofern der jeweilige Medizinische Dienst und die Pflegekasse oder der jeweilige Landesverband der Pflegekasse an die Telematikinfrastruktur angebunden sind.
+Bei der Erfüllung der ihnen nach diesem Buch zugewiesenen Aufgaben haben die Medizinischen Dienste gemäß § 278 des Fünften Buches und die Pflegekassen oder die Landesverbände der Pflegekassen für die gegenseitige Übermittlung von Daten nach Maßgabe der Richtlinien gemäß § 53d Absatz 3 Satz 1 Nummer 8 das sichere Übermittlungsverfahren der Telematikinfrastruktur in Form des sicheren E-Mail-Dienstes zu nutzen, sofern der jeweilige Medizinische Dienst und die Pflegekasse oder der jeweilige Landesverband der Pflegekasse an die Telematikinfrastruktur angebunden sind. § 114 Absatz 1a bleibt unberührt.
 
 <!-- gliederung id="BJNG003700307" ebene="2" -->
 ### Dritter Abschnitt Datenlöschung, Auskunftspflicht

@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 1 V v. 27.1.2026 I Nr. 22
 ausfertigung: '2020-04-08'
 quelle: https://www.gesetze-im-internet.de/digav/
 doknr: BJNR076800020
-builddate: '20260506174551'
+builddate: '20261217215516'
 ---
 
 # Verordnung über das Verfahren und die Anforderungen zur Prüfung der Erstattungsfähigkeit digitaler Gesundheitsanwendungen in der gesetzlichen Krankenversicherung (DiGAV)

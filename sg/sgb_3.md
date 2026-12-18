@@ -2,16 +2,16 @@
 abkuerzung: SGB 3
 jurabk: SGB 3
 titel: Sozialgesetzbuch (SGB) Drittes Buch (III) - Arbeitsförderung - (Artikel 1 des Gesetzes vom 24. März 1997, BGBl. I S. 594)
-stand: Zuletzt geändert durch Art. 1a G v. 24.7.2026 I Nr. 228
+stand: Zuletzt geändert durch Art. 10b G v. 14.12.2026 I Nr. 383
 ausfertigung: '1997-03-24'
 quelle: https://www.gesetze-im-internet.de/sgb_3/
 doknr: BJNR059500997
-builddate: '20261001215508'
+builddate: '20261217215514'
 ---
 
 # Sozialgesetzbuch (SGB) Drittes Buch (III) - Arbeitsförderung - (Artikel 1 des Gesetzes vom 24. März 1997, BGBl. I S. 594) (SGB 3)
 
-Stand: Zuletzt geändert durch Art. 1a G v. 24.7.2026 I Nr. 228
+Stand: Zuletzt geändert durch Art. 10b G v. 14.12.2026 I Nr. 383
 
 Quelle: <https://www.gesetze-im-internet.de/sgb_3/>
 
@@ -3901,7 +3901,7 @@ Abweichend von Satz 1 Nummer 2 gilt in Fällen des § 28a Absatz 1 Nummer 2 bis 
 
 (3) Für Beschäftigte, die wegen Vollendung des für die Regelaltersrente im Sinne des Sechsten Buches erforderlichen Lebensjahres versicherungsfrei sind, tragen die Arbeitgeber die Hälfte des Beitrages, der zu zahlen wäre, wenn die Beschäftigten versicherungspflichtig wären. Für den Beitragsanteil gelten die Vorschriften des Dritten Abschnitts des Vierten Buches und die Bußgeldvorschriften des § 111 Abs. 1 Nr. 2 bis 4, 8 und Abs. 4 des Vierten Buches entsprechend. Die Sätze 1 und 2 sind bis zum 31. Dezember 2021 nicht anzuwenden.
 
-<!-- norm id="BJNE049224119" -->
+<!-- norm id="BJNE049225119" -->
 ##### § 347 Beitragstragung bei sonstigen Versicherten
 
 Die Beiträge werden getragen
@@ -3910,7 +3910,7 @@ Die Beiträge werden getragen
 - 2\. für Wehrdienstleistende oder für Zivildienstleistende nach der Hälfte des Beitragssatzes vom Bund,
 - 3\. für Gefangene von dem für die Vollzugsanstalt zuständigen Land,
 - 4\. für nicht satzungsmäßige Mitglieder geistlicher Genossenschaften oder ähnlicher religiöser Gemeinschaften während der Zeit der außerschulischen Ausbildung für den Dienst in einer solchen Genossenschaft oder ähnlichen religiösen Gemeinschaft von der geistlichen Genossenschaft oder ähnlichen religiösen Gemeinschaft,
-- 5\. für Personen, die Krankengeld oder Verletztengeld beziehen, von diesen und den Leistungsträgern je zur Hälfte, soweit sie auf die Leistung entfallen, im Übrigen von den Leistungsträgern; die Leistungsträger zahlen die Beiträge auch allein, soweit sie folgende Leistungen zahlen:
+- 5\. für Personen, die Krankengeld oder Verletztengeld beziehen, von diesen und den Leistungsträgern je zur Hälfte, soweit sie auf die Leistung entfallen, im Übrigen von den Leistungsträgern; die Leistungsträger tragen die Beiträge auch allein, soweit sie folgende Leistungen zahlen:
   - a) Krankengeld der Sozialen Entschädigung, Krankengeld der Soldatenentschädigung oder Übergangsgeld,
   - b) Krankengeld oder Verletztengeld in Höhe der Entgeltersatzleistung nach diesem Buch,
   - c) Krankengeld, dessen Höhe sich nach § 47 Absatz 2a des Fünften Buches bestimmt, oder

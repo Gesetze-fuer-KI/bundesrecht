@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 6 G v. 24.7.2026 I Nr. 228
 ausfertigung: '1994-01-03'
 quelle: https://www.gesetze-im-internet.de/rsav/
 doknr: BJNR005500994
-builddate: '20260813215501'
+builddate: '20261217215502'
 ---
 
 # Verordnung über das Verfahren zum Risikostrukturausgleich in der gesetzlichen Krankenversicherung (RSAV)
@@ -73,7 +73,7 @@ Auf Grund des § 266 Abs. 7 des Fünften Buches Sozialgesetzbuch, der durch Arti
 
 (2) Bei Versicherten nach § 10 des Fünften Buches Sozialgesetzbuch beginnt die Versicherungszeit mit dem Tag, an dem die Familienversicherung beginnt; der Zeitpunkt ist durch eine zeitnahe Meldung nach § 10 Absatz 6 des Fünften Buches Sozialgesetzbuch oder nach § 289 Satz 2 und 3 des Fünften Buches Sozialgesetzbuch zu belegen. Satz 1 gilt unbeschadet eines Leistungsanspruchs nach § 19 Absatz 2 des Fünften Buches Sozialgesetzbuch. Die Versicherungszeit nach Satz 1 endet mit dem Wegfall der Voraussetzungen oder mit dem Ausscheiden des Mitglieds aus der Mitgliedschaft.
 
-<!-- norm id="BJNE001119126" -->
+<!-- norm id="BJNE001121126" -->
 ### § 4 Berücksichtigungsfähige Leistungsausgaben
 
 (1) Bei der Ermittlung der standardisierten Leistungsausgaben nach § 266 Absatz 3 des Fünften Buches Sozialgesetzbuch sind insbesondere Aufwendungen zu berücksichtigen für

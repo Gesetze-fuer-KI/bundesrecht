@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 1 V v. 14.2.2025 I Nr. 40
 ausfertigung: '1957-05-28'
 quelle: https://www.gesetze-im-internet.de/zo-_rzte/
 doknr: BJNR005720957
-builddate: '20250224223002'
+builddate: '20261217215503'
 ---
 
 # Zulassungsverordnung für Vertragsärzte (Ärzte-ZV)

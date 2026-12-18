@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 2 G v. 6.10.2026 I Nr. 289
 ausfertigung: '1988-12-20'
 quelle: https://www.gesetze-im-internet.de/sgb_5/
 doknr: BJNR024820988
-builddate: '20261216215507'
+builddate: '20261217215510'
 ---
 
 # Sozialgesetzbuch (SGB) Fünftes Buch (V) - Gesetzliche Krankenversicherung - (Artikel 1 des Gesetzes v. 20. Dezember 1988, BGBl. I S. 2477) (SGB 5)
@@ -183,7 +183,7 @@ Als zu ihrer Berufsausbildung Beschäftigte im Sinne des Absatzes 1 Nr. 1 gelten
 
 (11) Ausländer, die nicht Angehörige eines Mitgliedstaates der Europäischen Union, Angehörige eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder Staatsangehörige der Schweiz sind, werden von der Versicherungspflicht nach Absatz 1 Nr. 13 erfasst, wenn sie eine Niederlassungserlaubnis oder eine Aufenthaltserlaubnis mit einer Befristung auf mehr als zwölf Monate nach dem Aufenthaltsgesetz besitzen und für die Erteilung dieser Aufenthaltstitel keine Verpflichtung zur Sicherung des Lebensunterhalts nach § 5 Abs. 1 Nr. 1 des Aufenthaltsgesetzes besteht. Angehörige eines anderen Mitgliedstaates der Europäischen Union, Angehörige eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder Staatsangehörige der Schweiz werden von der Versicherungspflicht nach Absatz 1 Nr. 13 nicht erfasst, wenn die Voraussetzung für die Wohnortnahme in Deutschland die Existenz eines Krankenversicherungsschutzes nach § 4 des Freizügigkeitsgesetzes/EU ist. Bei Leistungsberechtigten nach dem Asylbewerberleistungsgesetz liegt eine Absicherung im Krankheitsfall bereits dann vor, wenn ein Anspruch auf Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4 des Asylbewerberleistungsgesetzes dem Grunde nach besteht.
 
-<!-- norm id="BJNE055204126" -->
+<!-- norm id="BJNE055206126" -->
 #### § 6 Versicherungsfreiheit
 
 (1) Versicherungsfrei sind
@@ -214,13 +214,12 @@ Als zu ihrer Berufsausbildung Beschäftigte im Sinne des Absatzes 1 Nr. 1 gelten
 
 (7) Abweichend von Absatz 6 Satz 1 beträgt die Jahresarbeitsentgeltgrenze für Arbeiter und Angestellte, die am 31. Dezember 2002 wegen Überschreitens der an diesem Tag geltenden Jahresarbeitsentgeltgrenze versicherungsfrei und bei einem privaten Krankenversicherungsunternehmen in einer substitutiven Krankenversicherung versichert waren, im Jahr 2003 41 400 Euro. Absatz 6 Satz 2 bis 4 gilt entsprechend.
 
-(8) (weggefallen)
-
-(9) (weggefallen)
-
 > **Fußnote**
 >
-> (+++ Hinweis: Jahresarbeitsentgeltgrenzen nach § 6 Abs. 6 Satz 4 u. § 6 Abs. 7 Satz 1 vgl. jeweilige Sozialversicherungs-Rechengrößenverordnung +++)
+> ```text
+> (+++ Hinweis: Jahresarbeitsentgeltgrenzen nach § 6 Abs. 6 Satz 4 u. § 6
+> Abs. 7 Satz 1 vgl. jeweilige Sozialversicherungs-Rechengrößenverordnung +++)
+> ```
 
 <!-- norm id="BJNE008908311" -->
 #### § 7 Versicherungsfreiheit bei geringfügiger Beschäftigung
@@ -291,7 +290,7 @@ Für die Berechnung der Vorversicherungszeiten nach Satz 1 Nr. 1 gelten 360 Tage
 <!-- gliederung id="BJNG000500328" ebene="2" -->
 ### Dritter Abschnitt Versicherung der Familienangehörigen
 
-<!-- norm id="BJNE009234126" -->
+<!-- norm id="BJNE009236126" -->
 #### § 10 Familienversicherung
 
 (1) Versichert sind der Ehegatte, der Lebenspartner und die Kinder von Mitgliedern sowie die Kinder von familienversicherten Kindern, wenn diese Familienangehörigen
@@ -1765,7 +1764,7 @@ Der Anspruch auf Krankengeld bleibt jeweils bis zu dem Tag bestehen, an dem die 
 >
 > § 48 Abs. 2: Mit dem GG vereinbar gem. BVerfGE v. 24.3.1998 I 1526 - 1 BvL 6/92 -
 
-<!-- norm id="BJNE013225126" -->
+<!-- norm id="BJNE013227126" -->
 ##### § 49 Ruhen des Krankengeldes
 
 (1) Der Anspruch auf Krankengeld ruht,
@@ -5239,7 +5238,7 @@ Die Krankenkassen oder ihre Verbände vereinbaren mit dem Träger des zugelassen
 
 (3) Die Gewährung des Abschlags setzt voraus, daß die Rechnung des Apothekers innerhalb von zehn Tagen nach Eingang bei der Krankenkasse beglichen wird. Das Nähere regelt der Rahmenvertrag nach § 129.
 
-<!-- norm id="BJNE048135126" -->
+<!-- norm id="BJNE048137126" -->
 #### § 130a Rabatte der pharmazeutischen Unternehmer
 
 (1) Die Krankenkassen erhalten von Apotheken für zu ihren Lasten abgegebene Arzneimittel einen Abschlag in Höhe von 7 vom Hundert des Abgabepreises des pharmazeutischen Unternehmers ohne Mehrwertsteuer. Für Arzneimittel nach Absatz 3b Satz 1 beträgt der Abschlag nach Satz 1 6 vom Hundert. Pharmazeutische Unternehmer sind verpflichtet, den Apotheken den Abschlag zu erstatten. Soweit pharmazeutische Großhändler nach Absatz 5 bestimmt sind, sind pharmazeutische Unternehmer verpflichtet, den Abschlag den pharmazeutischen Großhändlern zu erstatten. Der Abschlag ist den Apotheken und pharmazeutischen Großhändlern innerhalb von zehn Tagen nach Geltendmachung des Anspruches zu erstatten. Satz 1 gilt für Fertigarzneimittel, deren Apothekenabgabepreise aufgrund der Preisvorschriften nach dem Arzneimittelgesetz oder aufgrund des § 129 Absatz 3 Satz 3 oder Absatz 5a bestimmt sind, sowie für Arzneimittel, die nach § 129a abgegeben werden. Die Krankenkassen erhalten den Abschlag nach Satz 1 für Fertigarzneimittel in parenteralen Zubereitungen, für Fertigarzneimittel, aus denen Teilmengen entnommen und abgegeben werden, sowie für Arzneimittel, die nach § 129a abgegeben werden, auf den Abgabepreis des pharmazeutischen Unternehmers ohne Mehrwertsteuer, der bei Abgabe an Verbraucher auf Grund von Preisvorschriften nach dem Arzneimittelgesetz oder nach § 129 Absatz 3 Satz 3 gilt. Wird nur eine Teilmenge des Fertigarzneimittels abgerechnet, wird der Abschlag nur für diese Mengeneinheiten erhoben.
@@ -7990,7 +7989,7 @@ Erreicht das Arbeitsentgelt nicht die Beitragsbemessungsgrenze, werden nacheinan
 
 (3) Unständig ist die Beschäftigung, die auf weniger als eine Woche entweder nach der Natur der Sache befristet zu sein pflegt oder im Voraus durch den Arbeitsvertrag befristet ist.
 
-<!-- norm id="BJNE043122126" -->
+<!-- norm id="BJNE043124126" -->
 ##### § 232a Beitragspflichtige Einnahmen der Bezieher von Arbeitslosengeld, Unterhaltsgeld, Kurzarbeitergeld oder Qualifizierungsgeld
 
 (1) Als beitragspflichtige Einnahmen gelten
@@ -7999,8 +7998,6 @@ Erreicht das Arbeitsentgelt nicht die Beitragsbemessungsgrenze, werden nacheinan
 - 2\. bei Personen, die Grundsicherungsgeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches beziehen, das 0,2155fache der monatlichen Bezugsgröße; abweichend von § 223 Absatz 1 sind die Beiträge für jeden Kalendermonat, in dem mindestens für einen Tag eine Mitgliedschaft besteht, zu zahlen.
 
 Bei Personen, die Teilarbeitslosengeld oder Teilunterhaltsgeld nach dem Dritten Buch beziehen, ist Satz 1 Nr. 1 zweiter Teilsatz nicht anzuwenden. Ab Beginn des zweiten Monats bis zur zwölften Woche einer Sperrzeit oder ab Beginn des zweiten Monats eines Ruhenszeitraumes wegen einer Urlaubsabgeltung gelten die Leistungen als bezogen.
-
-(1a) (weggefallen)
 
 (2) Soweit Kurzarbeitergeld oder Qualifizierungsgeld nach dem Dritten Buch gewährt wird, gelten als beitragspflichtige Einnahmen nach § 226 Abs. 1 Satz 1 Nr. 1 80 vom Hundert des Unterschiedsbetrages zwischen dem Sollentgelt und dem Istentgelt nach § 106 des Dritten Buches beim Kurzarbeitergeld oder nach § 82b des Dritten Buches beim Qualifizierungsgeld.
 

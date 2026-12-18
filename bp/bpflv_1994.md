@@ -3,16 +3,16 @@ abkuerzung: BPflV
 jurabk: BPflV 1994
 titel: Verordnung zur Regelung der Krankenhauspflegesätze
 kurztitel: Bundespflegesatzverordnung
-stand: Zuletzt geändert durch Art. 5 G v. 24.7.2026 I Nr. 228
+stand: Zuletzt geändert durch Art. 3c G v. 14.12.2026 I Nr. 383
 ausfertigung: '1994-09-26'
 quelle: https://www.gesetze-im-internet.de/bpflv_1994/
 doknr: BJNR275010994
-builddate: '20260804215532'
+builddate: '20261217215530'
 ---
 
 # Verordnung zur Regelung der Krankenhauspflegesätze (BPflV)
 
-Stand: Zuletzt geändert durch Art. 5 G v. 24.7.2026 I Nr. 228
+Stand: Zuletzt geändert durch Art. 3c G v. 14.12.2026 I Nr. 383
 
 Quelle: <https://www.gesetze-im-internet.de/bpflv_1994/>
 
@@ -198,7 +198,7 @@ Mit diesen Entgelten werden alle für die Versorgung der Patientinnen und Patien
 - 2\. der Systemzuschlag für den Gemeinsamen Bundesausschuss und das Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen nach § 91 Absatz 3 Satz 1 in Verbindung mit § 139c des Fünften Buches Sozialgesetzbuch und
 - 3\. der Telematikzuschlag nach § 377 Absatz 1 und 2 des Fünften Buches Sozialgesetzbuch.
 
-<!-- norm id="BJNE001112130" -->
+<!-- norm id="BJNE001113130" -->
 ### § 8 Berechnung der Entgelte
 
 (1) Die Entgelte für allgemeine Krankenhausleistungen sind für alle Patientinnen und Patienten des Krankenhauses einheitlich zu berechnen; § 17 Absatz 5 des Krankenhausfinanzierungsgesetzes bleibt unberührt. Bei Patientinnen und Patienten, die im Rahmen einer klinischen Studie behandelt werden, sind die Entgelte für allgemeine Krankenhausleistungen nach § 7 zu berechnen; dies gilt auch bei klinischen Studien mit Arzneimitteln. Die Entgelte dürfen nur im Rahmen des Versorgungsauftrags berechnet werden; dies gilt nicht für die Behandlung von Notfallpatientinnen und -patienten. Der Versorgungsauftrag des Krankenhauses ergibt sich
@@ -218,6 +218,10 @@ Mit diesen Entgelten werden alle für die Versorgung der Patientinnen und Patien
 (6) Hat nach dem Ergebnis einer Prüfung nach § 275c Absatz 1 des Fünften Buches Sozialgesetzbuch eine vollstationäre Behandlungsbedürftigkeit nicht vorgelegen, sind die vom Krankenhaus erbrachten Leistungen nach den für vorstationäre Behandlungen nach § 115a des Fünften Buches Sozialgesetzbuch getroffenen Vereinbarungen zu vergüten, soweit keine andere Möglichkeit zur Abrechnung der erbrachten Leistung besteht.
 
 (7) Das Krankenhaus berechnet abweichend von Absatz 1 Satz 1 erster Halbsatz bei Patientinnen und Patienten, die in der gesetzlichen Krankenversicherung versichert sind und im Zeitraum vom 1. November 2025 bis zum 31. Oktober 2026 zur voll- oder teilstationären Behandlung in das Krankenhaus aufgenommen werden, einen Zuschlag in Höhe von 3,25 Prozent des Rechnungsbetrags und weist diesen gesondert in der Rechnung aus. Der Zuschlag wird bei der Ermittlung der Erlösausgleiche nicht berücksichtigt.
+
+(8) Das Krankenhaus berechnet bei Patientinnen und Patienten, die ab dem 1. Januar 2027 zur voll- oder teilstationären Behandlung in das Krankenhaus aufgenommen werden, einen Zuschlag in Höhe von 27,30 Euro und weist diesen gesondert in der Rechnung aus. Der Zuschlag wird bei der Ermittlung der Erlösausgleiche nicht berücksichtigt. Die Sätze 1 und 2 gelten nicht für die in § 108 Nummer 1 des Fünften Buches Sozialgesetzbuch genannten zugelassenen Krankenhäuser.
+
+(9) Ein in § 108 Nummer 1 des Fünften Buches Sozialgesetzbuch genanntes zugelassenes Krankenhaus berechnet bei Patientinnen und Patienten, die zwischen dem 1. Januar und dem 31. Dezember 2027 zur voll- oder teilstationären Behandlung in das Krankenhaus aufgenommen werden, einen Zuschlag in Höhe von 50,00 Euro und weist diesen gesondert in der Rechnung aus. Der Zuschlag wird bei der Ermittlung der Erlösausgleiche nicht berücksichtigt.
 
 <!-- gliederung id="BJNG003300360" ebene="1" -->
 ## Vierter Abschnitt Vereinbarungsverfahren

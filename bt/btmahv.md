@@ -2,16 +2,16 @@
 abkuerzung: BtMAHV
 jurabk: BtMAHV
 titel: Betäubungsmittel-Außenhandelsverordnung
-stand: Zuletzt geändert durch Art. 5 G v. 27.3.2024 I Nr. 109
+stand: Zuletzt geändert durch Art. 9 G v. 14.12.2026 I Nr. 383
 ausfertigung: '1981-12-16'
 quelle: https://www.gesetze-im-internet.de/btmahv/
 doknr: BJNR014200981
-builddate: '20240523214002'
+builddate: '20261217215505'
 ---
 
 # Betäubungsmittel-Außenhandelsverordnung (BtMAHV)
 
-Stand: Zuletzt geändert durch Art. 5 G v. 27.3.2024 I Nr. 109
+Stand: Zuletzt geändert durch Art. 9 G v. 14.12.2026 I Nr. 383
 
 Quelle: <https://www.gesetze-im-internet.de/btmahv/>
 
@@ -175,7 +175,7 @@ und die Handelsrechnung oder Packliste der Ausfuhrgenehmigung in Kopie beizufüg
 <!-- gliederung id="BJNG000300312" ebene="1" -->
 ## III. Durchfuhr
 
-<!-- norm id="BJNE002002320" -->
+<!-- norm id="BJNE002003130" -->
 ### § 13
 
 (1) Betäubungsmittel dürfen durch den Geltungsbereich des Betäubungsmittelgesetzes nur unter zollamtlicher Überwachung ohne weiteren als den durch die Beförderung oder den Umschlag bedingten Aufenthalt und ohne daß das Betäubungsmittel zu irgendeinem Zeitpunkt des Verbringens dem Durchführenden oder einer dritten Person tatsächlich zur Verfügung steht, durchgeführt werden. Sie dürfen während der Durchfuhr keiner Behandlung unterzogen werden, die geeignet ist, die Beschaffenheit, die Kennzeichnung, die Verpackung oder die Markierungen zu verändern. Beim Betäubungsmittelverkehr mit einem Mitgliedstaat der Europäischen Union entfällt die zollamtliche Überwachung.
@@ -190,6 +190,8 @@ und die Handelsrechnung oder Packliste der Ausfuhrgenehmigung in Kopie beizufüg
 - 2\. nach den Vorschriften der §§ 7 bis 12 in ein anderes als das in der Ausfuhrgenehmigung oder Ausfuhrerklärung genannte Bestimmungsland umgeleitet oder in das Ausfuhrland zurückgeleitet werden.
 
 (5) Die Absätze 2 bis 4 finden keine Anwendung auf die Durchfuhr von Betäubungsmitteln bei Zwischenlandung im Luftverkehr oder bei Anlandung im Seeschiffsverkehr, wenn die Betäubungsmittel nicht aus dem Flugzeug oder dem Seeschiff entladen werden.
+
+(6) Die Absätze 1 bis 4 finden keine Anwendung auf die Durchfuhr einer angemessenen Menge an Betäubungsmitteln, wenn diese als Rettungsdienstbedarf auf einem Fahrzeug des Rettungsdienstes mitgeführt werden.
 
 <!-- gliederung id="BJNG000400312" ebene="1" -->
 ## IV. Ausnahmeregelungen
@@ -212,13 +214,14 @@ und die Handelsrechnung oder Packliste der Ausfuhrgenehmigung in Kopie beizufüg
 
 (4) Von den in Absatz 3 genannten Ausfertigungen begleitet die erste Ausfertigung die Betäubungsmittel in das Einfuhrland. Die zweite und dritte Ausfertigung sind mit dem Absendedatum zu versehen und unverzüglich dem Bundesinstitut für Arzneimittel und Medizinprodukte zu übersenden, das eine Ausfertigung der in Absatz 3 Nr. 6 bezeichneten Behörde zuleitet. Die vierte Ausfertigung übersendet der Ausführer dem gebietsfremden Einführer. Die fünfte Ausfertigung hat der Ausführer mit dem Absendedatum zu versehen und drei Jahre, vom Ausstellungsdatum an gerechnet, aufzubewahren.
 
-<!-- norm id="BJNE002204130" -->
+<!-- norm id="BJNE002205130" -->
 ### § 15 Vereinfachter grenzüberschreitender Verkehr
 
 (1) Die Vorschriften der §§ 1 bis 12 finden keine Anwendung auf Zubereitungen der in den Anlagen II und III des Betäubungsmittelgesetzes aufgeführten Stoffe, die entweder
 
-- 1\. durch Ärzte, Zahnärzte oder Tierärzte zur zulässigen ärztlichen, zahnärztlichen oder tierärztlichen Berufsausübung oder zur ersten Hilfeleistung in angemessenen Mengen oder
-- 2\. durch andere Personen in der Dauer der Reise angemessenen Mengen auf Grund ärztlicher Verschreibung oder Bescheinigung für den eigenen Bedarf
+- 1\. durch Ärzte, Zahnärzte oder Tierärzte zur zulässigen ärztlichen, zahnärztlichen oder tierärztlichen Berufsausübung oder zur ersten Hilfeleistung in angemessenen Mengen,
+- 2\. als Rettungsdienstbedarf in angemessener Menge auf einem Fahrzeug des Rettungsdienstes oder
+- 3\. durch andere Personen in der Dauer der Reise angemessenen Mengen auf Grund ärztlicher Verschreibung oder Bescheinigung für den eigenen Bedarf
 
 im grenzüberschreitenden Verkehr mitgeführt werden.
 

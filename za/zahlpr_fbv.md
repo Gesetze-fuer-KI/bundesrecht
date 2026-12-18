@@ -3,16 +3,16 @@ abkuerzung: ZahlPrüfbV
 jurabk: ZahlPrüfbV
 titel: Verordnung über die Prüfung der Jahresabschlüsse der Zahlungsinstitute und E-Geld-Institute sowie die darüber zu erstellenden Berichte
 kurztitel: Zahlungsinstituts-Prüfungsberichtsverordnung
-stand: Zuletzt geändert durch Art. 10 G v. 28.2.2025 I Nr. 69
+stand: Zuletzt geändert durch Art. 3 V v. 10.12.2026 I Nr. 384
 ausfertigung: '2009-10-15'
 quelle: https://www.gesetze-im-internet.de/zahlpr_fbv/
 doknr: BJNR364800009
-builddate: '20250408223514'
+builddate: '20261217215532'
 ---
 
 # Verordnung über die Prüfung der Jahresabschlüsse der Zahlungsinstitute und E-Geld-Institute sowie die darüber zu erstellenden Berichte (ZahlPrüfbV)
 
-Stand: Zuletzt geändert durch Art. 10 G v. 28.2.2025 I Nr. 69
+Stand: Zuletzt geändert durch Art. 3 V v. 10.12.2026 I Nr. 384
 
 Quelle: <https://www.gesetze-im-internet.de/zahlpr_fbv/>
 

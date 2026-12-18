@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 7b G v. 24.7.2026 I Nr. 228
 ausfertigung: '1994-07-29'
 quelle: https://www.gesetze-im-internet.de/alg/
 doknr: BJNR189100994
-builddate: '20260813215514'
+builddate: '20261217215528'
 ---
 
 # Gesetz über die Alterssicherung der Landwirte (ALG)

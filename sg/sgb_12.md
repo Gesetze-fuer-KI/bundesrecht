@@ -2,16 +2,16 @@
 abkuerzung: SGB 12
 jurabk: SGB 12
 titel: Sozialgesetzbuch (SGB) Zwölftes Buch (XII) - Sozialhilfe - (Artikel 1 des Gesetzes vom 27. Dezember 2003, BGBl. I S. 3022)
-stand: Zuletzt geändert durch Art. 2d G v. 24.7.2026 I Nr. 228
+stand: Zuletzt geändert durch Art. 10f G v. 14.12.2026 I Nr. 383
 ausfertigung: '2003-12-27'
 quelle: https://www.gesetze-im-internet.de/sgb_12/
 doknr: BJNR302300003
-builddate: '20260731215517'
+builddate: '20261217215531'
 ---
 
 # Sozialgesetzbuch (SGB) Zwölftes Buch (XII) - Sozialhilfe - (Artikel 1 des Gesetzes vom 27. Dezember 2003, BGBl. I S. 3022) (SGB 12)
 
-Stand: Zuletzt geändert durch Art. 2d G v. 24.7.2026 I Nr. 228
+Stand: Zuletzt geändert durch Art. 10f G v. 14.12.2026 I Nr. 383
 
 Quelle: <https://www.gesetze-im-internet.de/sgb_12/>
 
@@ -787,7 +787,7 @@ werden gesondert erbracht.
 >
 > (+++ § 31 Abs. 2 Satz 2: Zur Nichtanwendung vgl. § 27b Abs. 2 +++)
 
-<!-- norm id="BJNE003311311" -->
+<!-- norm id="BJNE003312311" -->
 #### § 32 Bedarfe für eine Kranken- und Pflegeversicherung
 
 (1) Angemessene Beiträge für eine Kranken- und Pflegeversicherung sind als Bedarf anzuerkennen, soweit Leistungsberechtigte diese nicht aus eigenem Einkommen tragen können. Leistungsberechtigte können die Beiträge so weit aus eigenem Einkommen tragen, wie diese im Wege der Einkommensbereinigung nach § 82 Absatz 2 Satz 1 Nummer 2 und 3 abzusetzen sind. Der Bedarf nach Satz 1 erhöht sich entsprechend, wenn bei der Einkommensbereinigung für das Einkommen geltende Absetzbeträge nach § 82 Absatz 2 Satz 2 und Absatz 3 bis 6 zu berücksichtigen sind.
@@ -803,8 +803,6 @@ werden gesondert erbracht.
 gilt der monatliche Beitrag als angemessen.
 
 (3) Bei Personen, denen Beiträge nach Absatz 2 als Bedarf anerkannt werden, gilt auch der Zusatzbeitragssatz nach § 242 Absatz 1 des Fünften Buches als angemessen.
-
-(3a) Bei Personen, denen Beiträge nach Absatz 2 als Bedarf anerkannt werden, gilt auch der Beitragszuschlag nach § 242b des Fünften Buches als angemessen.
 
 (4) Bei Personen, die gegen das Risiko Krankheit bei einem privaten Krankenversicherungsunternehmen versichert sind, sind angemessene Beiträge nach den Sätzen 2 und 3 anzuerkennen. Angemessen sind Beiträge
 
@@ -2579,7 +2577,7 @@ Erhebungsmerkmale nach § 128a Absatz 2 Nummer 1 sind
 - 7\. gleichzeitiger Bezug von Leistungen nach dem Dritten und Fünften bis Neunten Kapitel,
 - 8\. Bezug eines Zuschlages an Entgeltpunkten für langjährige Versicherung (Grundrentenzuschlag) nach § 76g des Sechsten Buches.
 
-<!-- norm id="BJNE015505311" -->
+<!-- norm id="BJNE015506311" -->
 #### § 128c Art und Höhe der Bedarfe
 
 Erhebungsmerkmale nach § 128a Absatz 2 Nummer 2 sind
@@ -2591,10 +2589,9 @@ Erhebungsmerkmale nach § 128a Absatz 2 Nummer 2 sind
   - a) Beiträgen für eine Pflichtversicherung in der gesetzlichen Krankenversicherung,
   - b) Beiträgen für eine freiwillige Versicherung in der gesetzlichen Krankenversicherung,
   - c) Beiträgen, die auf Grund des Zusatzbeitragssatzes nach dem Fünften Buch gezahlt werden,
-  - d) Beiträge, die auf Grund des Beitragszuschlags nach dem Fünften Buch gezahlt werden,
-  - e) Beiträgen für eine private Krankenversicherung,
-  - f) Beiträgen für eine soziale Pflegeversicherung,
-  - g) Beiträgen für eine private Pflegeversicherung,
+  - d) Beiträgen für eine private Krankenversicherung,
+  - e) Beiträgen für eine soziale Pflegeversicherung,
+  - f) Beiträgen für eine private Pflegeversicherung,
 - 5\. Beiträge für die Vorsorge, getrennt nach
   - a) Beiträgen für die Altersvorsorge,
   - b) Aufwendungen für Sterbegeldversicherungen,

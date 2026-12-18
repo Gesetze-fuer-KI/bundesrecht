@@ -3,16 +3,16 @@ abkuerzung: AAG
 jurabk: AufAG
 titel: Gesetz über den Ausgleich der Arbeitgeberaufwendungen für Entgeltfortzahlung
 kurztitel: Aufwendungsausgleichsgesetz
-stand: Zuletzt geändert durch Art. 7a G v. 24.7.2026 I Nr. 228
+stand: Zuletzt geändert durch Art. 10h G v. 14.12.2026 I Nr. 383
 ausfertigung: '2005-12-22'
 quelle: https://www.gesetze-im-internet.de/aufag/
 doknr: BJNR368610005
-builddate: '20260729215529'
+builddate: '20261217215532'
 ---
 
 # Gesetz über den Ausgleich der Arbeitgeberaufwendungen für Entgeltfortzahlung (AAG)
 
-Stand: Zuletzt geändert durch Art. 7a G v. 24.7.2026 I Nr. 228
+Stand: Zuletzt geändert durch Art. 10h G v. 14.12.2026 I Nr. 383
 
 Quelle: <https://www.gesetze-im-internet.de/aufag/>
 
@@ -24,13 +24,13 @@ Quelle: <https://www.gesetze-im-internet.de/aufag/>
 >
 > Das G wurde als Artikel 1 des G v. 22.12.2005 I 3686 vom Bundestag mit Zustimmung des Bundesrates beschlossen. Es ist gem. Art. 4 Satz 2 dieses G am 1.1.2006 in Kraft getreten. § 2 Abs. 2 Satz 3, § 3 Abs. 3, § 7, § 8 Abs. 2 und § 9 sind am 1.10.2005 in Kraft getreten.
 
-<!-- norm id="BJNE000104131" -->
+<!-- norm id="BJNE000105131" -->
 ## § 1 Erstattungsanspruch
 
 (1) Die Krankenkassen mit Ausnahme der landwirtschaftlichen Krankenkasse erstatten den Arbeitgebern, die in der Regel ausschließlich der zu ihrer Berufsausbildung Beschäftigten nicht mehr als 30 Arbeitnehmer und Arbeitnehmerinnen beschäftigen, 80 Prozent
 
-- 1\. des für den in § 3 Abs. 1 und 2 und den in § 9 Abs. 1 des Entgeltfortzahlungsgesetzes bezeichneten Zeitraum an Arbeitnehmer und Arbeitnehmerinnen fortgezahlten Arbeitsentgelts,
-- 2\. der auf die Arbeitsentgelte nach der Nummer 1 entfallenden von den Arbeitgebern zu tragenden Beiträge zur Bundesagentur für Arbeit und der Arbeitgeberanteile an Beiträgen zur gesetzlichen Kranken- und Rentenversicherung, zur sozialen Pflegeversicherung und die Arbeitgeberzuschüsse nach § 172a des Sechsten Buches Sozialgesetzbuch sowie der Beitragszuschüsse nach § 257 des Fünften und nach § 61 des Elften Buches Sozialgesetzbuch.
+- 1\. des für den in § 3 Absatz 1 und 2 und den in § 9 Absatz 1 des Entgeltfortzahlungsgesetzes bezeichneten Zeitraum an Arbeitnehmer und Arbeitnehmerinnen fortgezahlten Arbeitsentgelts,
+- 2\. der auf die Arbeitsentgelte nach Nummer 1 entfallenden von den Arbeitgebern zu tragenden Beiträge zur Bundesagentur für Arbeit und der Arbeitgeberanteile an Beiträgen zur gesetzlichen Kranken- und Rentenversicherung, zur sozialen Pflegeversicherung und die Arbeitgeberzuschüsse nach § 172a des Sechsten Buches Sozialgesetzbuch sowie der Beitragszuschüsse nach § 257 des Fünften Buches Sozialgesetzbuch und nach § 61 des Elften Buches Sozialgesetzbuch.
 
 Satz 1 gilt entsprechend für den Zeitraum, in dem ein Arbeitgeber anteiliges Arbeitsentgelt nach § 44c Absatz 4 des Fünften Buches Sozialgesetzbuch gewährt.
 

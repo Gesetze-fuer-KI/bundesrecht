@@ -3,16 +3,16 @@ abkuerzung: MPBetreibV
 jurabk: MPBetreibV 2025
 titel: Verordnung über das Betreiben und Benutzen von Medizinprodukten
 kurztitel: Medizinprodukte-Betreiberverordnung
-stand: Zuletzt geändert durch Art. 1 V v. 31.10.2025 I Nr. 263
+stand: Zuletzt geändert durch Art. 7 G v. 14.12.2026 I Nr. 383
 ausfertigung: '2025-02-14'
 quelle: https://www.gesetze-im-internet.de/mpbetreibv_2025/
 doknr: BJNR0260B0025
-builddate: '20260506175046'
+builddate: '20261217215512'
 ---
 
 # Verordnung über das Betreiben und Benutzen von Medizinprodukten (MPBetreibV)
 
-Stand: Zuletzt geändert durch Art. 1 V v. 31.10.2025 I Nr. 263
+Stand: Zuletzt geändert durch Art. 7 G v. 14.12.2026 I Nr. 383
 
 Quelle: <https://www.gesetze-im-internet.de/mpbetreibv_2025/>
 
