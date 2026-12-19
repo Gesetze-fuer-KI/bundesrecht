@@ -5,7 +5,7 @@ titel: Zweihundertvierunddreißigste Durchführungsverordnung zur Luftverkehrs-O
 ausfertigung: '2008-02-20'
 quelle: https://www.gesetze-im-internet.de/luftvodv_234/
 doknr: BJNR503700008
-builddate: '20240424214512'
+builddate: '20261218215512'
 ---
 
 # Zweihundertvierunddreißigste Durchführungsverordnung zur Luftverkehrs-Ordnung (Festlegung von Flugverfahren für An- und Abflüge nach Instrumentenflugregeln zum und vom Verkehrslandeplatz Mengen-Hohentengen) (LuftVODV 234)

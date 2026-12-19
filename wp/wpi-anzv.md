@@ -3,16 +3,16 @@ abkuerzung: WpI-AnzV
 jurabk: WpI-AnzV
 titel: Verordnung über die Anzeigen und die Vorlage von Unterlagen nach dem Wertpapierinstitutsgesetz
 kurztitel: Wertpapierinstituts-Anzeigenverordnung
-stand: Zuletzt geändert durch Art. 19 G v. 25.3.2026 I Nr. 81
+stand: Zuletzt geändert durch Art. 5 V v. 16.12.2026 I Nr. 388
 ausfertigung: '2023-12-07'
 quelle: https://www.gesetze-im-internet.de/wpi-anzv/
 doknr: BJNR15D0A0023
-builddate: '20261208215510'
+builddate: '20261218215510'
 ---
 
 # Verordnung über die Anzeigen und die Vorlage von Unterlagen nach dem Wertpapierinstitutsgesetz (WpI-AnzV)
 
-Stand: Zuletzt geändert durch Art. 19 G v. 25.3.2026 I Nr. 81
+Stand: Zuletzt geändert durch Art. 5 V v. 16.12.2026 I Nr. 388
 
 Quelle: <https://www.gesetze-im-internet.de/wpi-anzv/>
 

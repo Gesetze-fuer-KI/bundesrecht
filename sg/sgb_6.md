@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 3 G v. 15.10.2026 I Nr. 307
 ausfertigung: '1989-12-18'
 quelle: https://www.gesetze-im-internet.de/sgb_6/
 doknr: BJNR122610989
-builddate: '20261217215521'
+builddate: '20261218215506'
 ---
 
 # Sozialgesetzbuch (SGB) Sechstes Buch (VI) - Gesetzliche Rentenversicherung - (Artikel 1 des Gesetzes v. 18. Dezember 1989, BGBl. I S. 2261, 1990 I S. 1337) (SGB 6)

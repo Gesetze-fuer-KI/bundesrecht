@@ -3,16 +3,16 @@ abkuerzung: GroMiKV
 jurabk: GroMiKV 2014
 titel: Verordnung zur Ergänzung der Großkreditvorschriften nach der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Ergänzung der Millionenkreditvorschriften nach dem Kreditwesengesetz
 kurztitel: Großkredit- und Millionenkreditverordnung
-stand: Zuletzt geändert durch Art. 10 G v. 25.3.2026 I Nr. 81
+stand: Zuletzt geändert durch Art. 2 V v. 16.12.2026 I Nr. 388
 ausfertigung: '2013-12-06'
 quelle: https://www.gesetze-im-internet.de/gromikv_2014/
 doknr: BJNR418300013
-builddate: '20260513215509'
+builddate: '20261218215510'
 ---
 
 # Verordnung zur Ergänzung der Großkreditvorschriften nach der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Ergänzung der Millionenkreditvorschriften nach dem Kreditwesengesetz (GroMiKV)
 
-Stand: Zuletzt geändert durch Art. 10 G v. 25.3.2026 I Nr. 81
+Stand: Zuletzt geändert durch Art. 2 V v. 16.12.2026 I Nr. 388
 
 Quelle: <https://www.gesetze-im-internet.de/gromikv_2014/>
 
@@ -371,13 +371,10 @@ Haben mindestens vier am Millionenkreditmeldeverfahren beteiligte Unternehmen ei
 <!-- gliederung id="BJNG001000000" ebene="1" -->
 ## Teil 4 Übergangs- und Schlussvorschriften
 
-<!-- norm id="BJNE002204119" -->
-### § 20 (weggefallen)
+<!-- norm id="BJNE002205128" -->
+### § 20 Außerkrafttreten
 
-<!-- norm id="BJNE002300000" -->
-### § 21 Inkrafttreten, Außerkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2014 in Kraft. Gleichzeitig tritt die Großkredit- und Millionenkreditverordnung vom 14. Dezember 2006 (BGBl. I S. 3065), die zuletzt durch Artikel 2 der Verordnung vom 26. Oktober 2011 (BGBl. I S. 2103) geändert worden ist, außer Kraft.
+Diese Verordnung tritt mit Ablauf des 29. Dezember 2026 außer Kraft.
 
 <!-- norm id="BJNE002401119" -->
 ### Anlage 1 (weggefallen)

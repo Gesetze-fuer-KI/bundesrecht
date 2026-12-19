@@ -3,16 +3,16 @@ abkuerzung: PrüfbV
 jurabk: PrüfbV 2015
 titel: Verordnung über die Prüfung der Jahresabschlüsse der Kreditinstitute und Finanzdienstleistungsinstitute sowie über die darüber zu erstellenden Berichte
 kurztitel: Prüfungsberichtsverordnung
-stand: Zuletzt geändert durch Art. 13 G v. 25.3.2026 I Nr. 81
+stand: Zuletzt geändert durch Art. 4 V v. 16.12.2026 I Nr. 388
 ausfertigung: '2015-06-11'
 quelle: https://www.gesetze-im-internet.de/pr_fbv_2015/
 doknr: BJNR093000015
-builddate: '20260513215503'
+builddate: '20261218215503'
 ---
 
 # Verordnung über die Prüfung der Jahresabschlüsse der Kreditinstitute und Finanzdienstleistungsinstitute sowie über die darüber zu erstellenden Berichte (PrüfbV)
 
-Stand: Zuletzt geändert durch Art. 13 G v. 25.3.2026 I Nr. 81
+Stand: Zuletzt geändert durch Art. 4 V v. 16.12.2026 I Nr. 388
 
 Quelle: <https://www.gesetze-im-internet.de/pr_fbv_2015/>
 
@@ -20,6 +20,9 @@ Quelle: <https://www.gesetze-im-internet.de/pr_fbv_2015/>
 >
 > ```text
 > (+++ Textnachweis ab: 20.6.2015 +++)
+>
+> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 16.12.2026 I Nr. 388 +++)
+>
 > (+++ Zur erstmaligen Anwendung vgl. § 71 +++)
 > (+++ Zur Anwendung vgl. §§ 30, 43, 46, 62, 63, 71 +++)
 > ```

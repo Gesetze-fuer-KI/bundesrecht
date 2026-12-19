@@ -3,13 +3,16 @@ abkuerzung: WuSolvV
 jurabk: WuSolvV
 titel: Verordnung über die angemessene Eigenkapitalausstattung von Wohnungsunternehmen mit Spareinrichtung
 kurztitel: Wohnungsunternehmen-Solvabilitätsverordnung
+stand: Geändert durch Art. 3 V v. 16.12.2026 I Nr. 388
 ausfertigung: '2013-12-06'
 quelle: https://www.gesetze-im-internet.de/wusolvv/
 doknr: BJNR423800013
-builddate: '20250801215503'
+builddate: '20261218215511'
 ---
 
 # Verordnung über die angemessene Eigenkapitalausstattung von Wohnungsunternehmen mit Spareinrichtung (WuSolvV)
+
+Stand: Geändert durch Art. 3 V v. 16.12.2026 I Nr. 388
 
 Quelle: <https://www.gesetze-im-internet.de/wusolvv/>
 
@@ -17,11 +20,14 @@ Quelle: <https://www.gesetze-im-internet.de/wusolvv/>
 >
 > ```text
 > (+++ Textnachweis ab: 1.1.2014 +++)
+>
 > (+++ Amtlicher Hinweis des Normgebers auf EG-Recht:
 > Umsetzung der
 > EURL 36/2013 (CELEX Nr: 32013L0036)
 > Anpassung der
 > EUV 575/2013 (CELEX Nr: 32013R0575)
+>
+> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 16.12.2026 I Nr. 388 +++)
 > ```
 
 <!-- norm id="BJNE000100000" -->
