@@ -1,11 +1,4 @@
-Stand 2026-12-19: 9 geändert, 0 neu, 0 entfernt
+Stand 2026-12-20: 2 geändert, 0 neu, 0 entfernt
 
 - BArtSchV: Zuletzt geändert durch Art. 10 G v. 21.1.2013 I 95
-- GroMiKV: Zuletzt geändert durch Art. 2 V v. 16.12.2026 I Nr. 388
-- KRITISDachG: Geändert durch Art. 8 G v. 21.7.2026 I Nr. 221
-- LuftVODV 234: geändert
 - LuftVZO: Neufassung durch Bek. v. 10.7.2008 I 1229;
-- PrüfbV: Zuletzt geändert durch Art. 4 V v. 16.12.2026 I Nr. 388
-- SGB 6: zuletzt geändert durch Art. 3 G v. 15.10.2026 I Nr. 307
-- WpI-AnzV: Zuletzt geändert durch Art. 5 V v. 16.12.2026 I Nr. 388
-- WuSolvV: Geändert durch Art. 3 V v. 16.12.2026 I Nr. 388
