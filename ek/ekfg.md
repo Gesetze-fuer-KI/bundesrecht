@@ -3,16 +3,16 @@ abkuerzung: KTFG
 jurabk: EKFG
 titel: Gesetz zur Errichtung eines Sondervermögens „Klima- und Transformationsfonds“
 kurztitel: Klima- und Transformationsfondsgesetz
-stand: Zuletzt geändert durch Art. 3 G v. 30.9.2025 I Nr. 231
+stand: Zuletzt geändert durch Art. 7 G v. 21.12.2026 I Nr. 393
 ausfertigung: '2010-12-08'
 quelle: https://www.gesetze-im-internet.de/ekfg/
 doknr: BJNR180700010
-builddate: '20260506175543'
+builddate: '20261221215534'
 ---
 
 # Gesetz zur Errichtung eines Sondervermögens „Klima- und Transformationsfonds“ (KTFG)
 
-Stand: Zuletzt geändert durch Art. 3 G v. 30.9.2025 I Nr. 231
+Stand: Zuletzt geändert durch Art. 7 G v. 21.12.2026 I Nr. 393
 
 Quelle: <https://www.gesetze-im-internet.de/ekfg/>
 
@@ -20,6 +20,8 @@ Quelle: <https://www.gesetze-im-internet.de/ekfg/>
 >
 > ```text
 > (+++ Textnachweis ab: 14.12.2010 +++)
+>
+> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 21.12.2026 I Nr. 393 +++)
 > ```
 >
 > Überschrift: IdF d. Art. 1 Nr. 1 G v. 12.7.2022 I 1144 mWv 22.7.2022  

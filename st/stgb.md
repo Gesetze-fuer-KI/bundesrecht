@@ -2,16 +2,16 @@
 abkuerzung: StGB
 jurabk: StGB
 titel: Strafgesetzbuch
-stand: zuletzt geändert durch Art. 1 G v. 20.3.2026 I Nr. 95
+stand: zuletzt geändert durch Art. 1 G v. 21.12.2026 I Nr. 396
 ausfertigung: '1871-05-15'
 quelle: https://www.gesetze-im-internet.de/stgb/
 doknr: BJNR001270871
-builddate: '20260928220002'
+builddate: '20261221215502'
 ---
 
 # Strafgesetzbuch (StGB)
 
-Stand: zuletzt geändert durch Art. 1 G v. 20.3.2026 I Nr. 95
+Stand: zuletzt geändert durch Art. 1 G v. 21.12.2026 I Nr. 396
 
 Quelle: <https://www.gesetze-im-internet.de/stgb/>
 

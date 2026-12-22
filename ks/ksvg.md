@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 7c G v. 24.7.2026 I Nr. 228
 ausfertigung: '1981-07-27'
 quelle: https://www.gesetze-im-internet.de/ksvg/
 doknr: BJNR007050981
-builddate: '20261217215504'
+builddate: '20261221215509'
 ---
 
 # Gesetz über die Sozialversicherung der selbständigen Künstler und Publizisten (KSVG)

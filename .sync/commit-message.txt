@@ -1,4 +1,47 @@
-Stand 2026-12-21: 2 geändert, 0 neu, 0 entfernt
+Stand 2026-12-22: 41 geändert, 3 neu, 1 entfernt
 
+- Ärzte-ZV: Zuletzt geändert durch Art. 1 V v. 14.2.2025 I Nr. 40
+- ALG: Zuletzt geändert durch Art. 7b G v. 24.7.2026 I Nr. 228
+- AlkopopStG: Zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 393
+- AlkopopStV: V aufgeh. durch § 3 idF d. Art. 12 G v. 21.12.2026 I Nr. 393 mWv 1.1.2027
+- AlkStG: Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 393
+- APAstErG: Zuletzt geändert durch Art. 22 G v. 3.6.2021 I 1534
+- ASchulG: Geändert durch Art. 13 G v. 21.12.2026 I Nr. 393
+- AsylbLG: zuletzt geändert durch Art. 11 G v. 21.12.2026 I Nr. 393
 - BArtSchV: Zuletzt geändert durch Art. 10 G v. 21.1.2013 I 95
+- BBPlG: Zuletzt geändert durch Art. 1 G v. 21.12.2026 I Nr. 399
+- BHO: Zuletzt geändert durch Art. 5 G v. 21.12.2026 I Nr. 393
+- BwFinSVermG: Zuletzt geändert durch Art. 6 G v. 21.12.2026 I Nr. 393
+- DiGAV: Zuletzt geändert durch Art. 1 V v. 27.1.2026 I Nr. 22
+- EnLAG: Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 399
+- EnWG: Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 399
+- FSAAKV: Zuletzt geändert durch Art. 1 V v. 18.12.2026 I Nr. 392a
+- HGB: Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 398
+- KHEntgG: Zuletzt geändert durch Art. 3 G v. 24.7.2026 I Nr. 228
+- KSVG: Zuletzt geändert durch Art. 7c G v. 24.7.2026 I Nr. 228
+- KTFG: Zuletzt geändert durch Art. 7 G v. 21.12.2026 I Nr. 393
+- KVLG 1989: Zuletzt geändert durch Art. 7 G v. 24.7.2026 I Nr. 228
 - LuftVZO: Neufassung durch Bek. v. 10.7.2008 I 1229;
+- MuKStiftG: zuletzt geändert durch Art. 3 Abs. 1 G v. 22.11.2020 I 2466
+- NABEG: Zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 399
+- Pkw-EnVKV: Zuletzt geändert durch Art. 1 V v. 15.12.2026 I Nr. 390a
+- SchaumwZwStG: Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 393
+- SchSG: Zuletzt geändert durch Art. 2 V v. 10.9.2025 I Nr. 208
+- SchSV: Zuletzt geändert durch Art. 1 V v. 25.6.2024 I Nr. 217
+- SGB 12: Zuletzt geändert durch Art. 10 G v. 21.12.2026 I Nr. 393
+- SGB 2: zuletzt geändert durch Art. 8 G v. 21.12.2026 I Nr. 393
+- SGB 3: Zuletzt geändert durch Art. 10b G v. 14.12.2026 I Nr. 383
+- SGB 4: zuletzt geändert durch Art. 2 G v. 24.7.2026 I Nr. 228
+- SGB 5: Zuletzt geändert durch Art. 2 G v. 6.10.2026 I Nr. 289
+- SGB 6: zuletzt geändert durch Art. 3 G v. 15.10.2026 I Nr. 307
+- StGB: zuletzt geändert durch Art. 1 G v. 21.12.2026 I Nr. 396
+- StromStG: Zuletzt geändert durch Art. 15 G v. 21.12.2026 I Nr. 393
+- StromStV: Zuletzt geändert durch Art. 16 G v. 21.12.2026 I Nr. 393
+- WaffGHZAOWiV: Zuletzt geändert durch Art. 8 G v. 11.10.2002 I 3970, 2003 I 1957
+- WPO: zuletzt geändert durch Art. 33 G v. 4.2.2026 I Nr. 33
+- WSBGebV: Zuletzt geändert durch Art. 3 V v. 18.11.2026 I Nr. 343b
+- ZVALG: Zuletzt geändert durch Art. 14 G v. 21.12.2026 I Nr. 393
+- neu: ALBeitrBek 2027 (Bekanntmachung des Beitrags in der Alterssicherung der Landwirte für das Jahr 2027)
+- neu: SeeUmwV (Verordnung zur Verhütung der Umweltverschmutzung durch die Seeschifffahrt)
+- neu: ZGStG (Zuckergetränkesteuergesetz)
+- entfernt: seeumwverhv

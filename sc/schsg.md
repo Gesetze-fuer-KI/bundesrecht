@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 2 V v. 10.9.2025 I Nr. 208
 ausfertigung: '1998-09-09'
 quelle: https://www.gesetze-im-internet.de/schsg/
 doknr: BJNR286010998
-builddate: '20250916220001'
+builddate: '20261221215540'
 ---
 
 # Schiffssicherheitsgesetz (SchSG)
@@ -204,7 +204,7 @@ Wird in den internationalen Regelungen die Ausfüllung eines vorgeschriebenen St
 
 Das Bundesministerium für Digitales und Verkehr wird ermächtigt, zur Abwehr von Gefahren im Sinne des Seeaufgabengesetzes durch Rechtsverordnung die Anlage in Anpassung an den Gesamtbestand der völkerrechtlich als verbindlich angenommenen und aufgrund innerstaatlichen Rechts anzuwendenden oder gemeinschaftsrechtlich oder unionsrechtlich in Kraft getretenen schiffsbezogenen Regelungen zu ändern.
 
-<!-- norm id="BJNE001666119" -->
+<!-- norm id="BJNE001667119" -->
 ## Anlage zum SchiffssicherheitsgesetzInternationaler schiffsbezogener Sicherheitsstandard
 
 - **A.** **Allgemein anerkannte völkerrechtliche Regeln und Normen:**
@@ -942,7 +942,6 @@ Das Bundesministerium für Digitales und Verkehr wird ermächtigt, zur Abwehr vo
   - 16\. Artikel 4 Absatz 3 sowie Artikel 13 Absatz 1 und 2 in Verbindung mit Anhang 2 und 3 sowie mit den Artikeln 1, 2 und 3 Absatz 1 der Richtlinie (EU) 2019/883 des Europäischen Parlaments und des Rates vom 17. April 2019 über Hafenauffangeinrichtungen für die Entladung von Abfällen von Schiffen, zur Änderung der Richtlinie 2010/65/EU und zur Aufhebung der Richtlinie 2000/59/EG (ABl. L 151 vom 7.6.2019, S. 116)
   - 17\. Artikel 7 Nummer 1, Artikel 8 Nummer 1 bis 3, Artikel 9, 10 Absatz 2 bis 4 der Richtlinie 2001/96/EG des Europäischen Parlaments und des Rates vom 4. Dezember 2001 zur Festlegung von harmonisierten Vorschriften und Verfahrensregeln für das sichere Be- und Entladen von Massengutschiffen (ABl. L 13 vom 16.1.2002, S. 9), zuletzt geändert durch Artikel 1 und 2 in Verbindung mit Nummer 9.6 des Anhangs der Verordnung (EG) Nr. 1137/2008 (ABl. L 311 vom 21.11.2008, S. 1)
   - 18\. (weggefallen)
-  - 19\. Artikel 5, 6 Absatz 1 bis 6 sowie 8 und 9 Buchstabe b, Artikel 7 Absatz 1 und 2, Artikel 8 Absatz 2 und 4 der Richtlinie (EU) 2016/802 des Europäischen Parlaments und des Rates vom 11. Mai 2016 über eine Verringerung des Schwefelgehalts bestimmter flüssiger Kraft- oder Brennstoffe (ABl. L 132 vom 21.5.2016, S. 58)
 
 - **E.** **Internationale Schiffssicherheitsnormen, die in Deutschland als anwendbare anerkannte Regeln der Technik oder der seemännischen Praxis bekanntgemacht worden sind (§ 6 Abs. 4):**
   - 1\. Code für den Bau und die Ausrüstung von Schiffen zur Beförderung verflüssigter Gase als Massengut (GC-Code) einschließlich der Nachträge 1 bis 3 (Entschl.A.328(IX)) Angenommen am 12. November 1975 (BAnz. Nr. 146a vom 9. August 1983)

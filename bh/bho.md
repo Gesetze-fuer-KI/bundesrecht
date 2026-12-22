@@ -2,16 +2,16 @@
 abkuerzung: BHO
 jurabk: BHO
 titel: Bundeshaushaltsordnung
-stand: Zuletzt geändert durch Art. 3 G v. 12.5.2026 I Nr. 137
+stand: Zuletzt geändert durch Art. 5 G v. 21.12.2026 I Nr. 393
 ausfertigung: '1969-08-19'
 quelle: https://www.gesetze-im-internet.de/bho/
 doknr: BJNR012840969
-builddate: '20260630215522'
+builddate: '20261221215511'
 ---
 
 # Bundeshaushaltsordnung (BHO)
 
-Stand: Zuletzt geändert durch Art. 3 G v. 12.5.2026 I Nr. 137
+Stand: Zuletzt geändert durch Art. 5 G v. 21.12.2026 I Nr. 393
 
 Quelle: <https://www.gesetze-im-internet.de/bho/>
 

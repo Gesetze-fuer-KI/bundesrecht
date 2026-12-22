@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 1 V v. 25.6.2024 I Nr. 217
 ausfertigung: '1998-09-18'
 quelle: https://www.gesetze-im-internet.de/schsv_1998/
 doknr: BJNR302300998
-builddate: '20260630215610'
+builddate: '20261221215543'
 ---
 
 # Schiffssicherheitsverordnung (SchSV)
@@ -122,22 +122,6 @@ Im Fall des Satzes 1 ist § 11 nicht anzuwenden.
 ## § 6a Dampfkessel
 
 Dampfkesselanlagen an Bord von Seeschiffen unter deutscher Flagge sind nach Maßgabe der Anlage 1a Teil 8 so auszulegen, zu bauen, auszurüsten und zu betreiben, dass sie unter allen Betriebsbedingungen zuverlässig arbeiten und zu keiner Zeit die Sicherheit des Schiffes und der an Bord befindlichen Personen gefährden. Schiffszeugnisse und -bescheinigungen nach § 9 Abs. 1 bis 4, hinsichtlich der Anlage 2 in Verbindung mit deren Abschnitt A Nr. 1, 2, 13a, 21a, 21b, 21c, 22a und 22c, dürfen für Seeschiffe, die mit Dampfkesselanlagen ausgerüstet sind, nur erteilt werden, wenn die Voraussetzungen des Satzes 1 erfüllt sind.
-
-<!-- norm id="BJNE002300305" -->
-## § 6b Abwasserrückhalteanlagen
-
-(1) In Anlage IV Regel 2 Abs. 1 des MARPOL-Übereinkommens nicht genannte deutsche Schiffe, einschließlich Sportboote, oder solche Schiffe unter der Flagge eines anderen Ostseeanrainers bei der Fahrt in der Ostsee im Hoheitsgebiet oder in der ausschließlichen Wirtschaftszone der Bundesrepublik Deutschland müssen, sofern sie über eine Toilette verfügen, mit einer Abwasserrückhalteanlage ausgerüstet sein. Anlage IV Regel 12 Abs. 1 des MARPOL-Übereinkommens gilt für diese Schiffe entsprechend.
-
-(2) Abwasserrückhalteanlagen sowie bord- und landseitige Anschlüsse müssen die Anforderungen der von der Helsinki-Kommission am 21. März 2001 angenommenen Richtlinie, Anlage zu der Empfehlung 22/1 (VkBl. 2008 S. 122) berücksichtigen. Der Tank der Abwasserrückhalteanlage muss von angemessener Größe sein. Bei einem Schiff mit mehreren Toiletten genügt eine Abwasserrückhalteanlage für eine Toilette, wenn sichergestellt ist, dass die übrigen Toiletten in einer Entfernung bis zu 12 Seemeilen vom nächstgelegenen Land nicht benutzt werden.
-
-(3) Absatz 1 gilt nicht für Schiffe,
-
-- 1\. die vor dem 1. Januar 1980 gebaut worden sind,
-- 2\. die vor dem 1. Januar 2003 gebaut worden sind und
-  - a) eine Rumpflänge von weniger als 11,50 m oder eine Breite von weniger als 3,80 m aufweisen oder
-  - b) denen das Bundesamt für Seeschifffahrt und Hydrographie eine Bescheinigung über die Befreiung von der Ausrüstungspflicht erteilt hat.
-
-Die Bescheinigung nach Satz 1 Nr. 2 Buchstabe b wird für Schiffe erteilt, bei denen die Ausrüstung mit einer Abwasserrückhalteanlage aus anderen Gründen als in den Fällen des Satzes 1 Nr. 1 oder 2 Buchstabe a technisch unmöglich oder bezogen auf den Wert wirtschaftlich unzumutbar ist und dieser Umstand durch ein Einzel-, Gruppen- oder Modellgutachten eines öffentlich bestellten und vereidigten Sachverständigen oder eines gemäß Norm EN 45013 von einer akkreditierten Stelle zertifizierten Boots- und Yachtsachverständigen nachgewiesen ist.
 
 <!-- norm id="BJNE000712119" -->
 ## § 7 Ausnahmen und Befreiungen
@@ -486,7 +470,7 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
   - **E.** Verweisung auf technische Regelwerke Soweit in oder auf Grund dieser Verordnung auf DIN-Normen Bezug genommen wird, sind diese im Beuth-Verlag GmbH, 10722 Berlin, erschienen. Sie sind beim Deutschen Patentamt archivmäßig gesichert niedergelegt.
   - **D.III.** (weggefallen)
 
-<!-- norm id="BJNE002506119" -->
+<!-- norm id="BJNE002507119" -->
 ## Anlage 1a (zu den §§ 6 und 6a) Schiffsbezogener Sicherheitsstandard in den übrigen Fällen
 
 - **1** **Anwendungsbereich**
@@ -846,7 +830,7 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 - 2\.2.13 **Maritime-Medizin-Verordnung:** Verordnung über maritime medizinische Anforderungen auf Kauffahrteischiffen vom 14. August 2014 (BGBl. I S. 1383) in der jeweils geltenden Fassung;
 - 2\.2.14 **Betriebssicherheitsverordnung:** Betriebssicherheitsverordnung vom 3. Februar 2015 (BGBl. I S. 49) in der jeweils geltenden Fassung;
 - 2\.2.15 **Schiffsausrüstungsverordnung:** Schiffsausrüstungsverordnung vom 1. Oktober 2008 (BGBl. I S. 1913), die zuletzt durch Artikel 3 und 4 der Verordnung vom 23. Januar 2015 (BGBl. I S. 78) geändert worden ist, in der jeweils geltenden Fassung;
-- 2\.2.16 **See-Umweltverhaltensverordnung:** Verordnung über das umweltgerechte Verhalten in der Seeschifffahrt vom 13. August 2014 (BGBl. I S. 1371) in der jeweils geltenden Fassung;
+- 2\.2.16 See-Umwelt-Verordnung: Verordnung zur Verhütung der Umweltverschmutzung durch die Seeschifffahrt vom 9. Dezember 2026 (BGBl. 2026 I Nr. 390, S. 2) in der jeweils geltenden Fassung;
 - 2\.2.17 **Sicherheitsrichtlinie für Traditionsschiffe:** Richtlinie nach § 6 Absatz 1 der Schiffssicherheitsverordnung über Sicherheitsanforderungen an Bau und Ausrüstung von Traditionsschiffen, die nicht internationalen Schiffssicherheitsregelungen einschließlich der Richtlinie 98/18/EG des Rates vom 17. März 1998 über Sicherheitsvorschriften und -normen für Fahrgastschiffe unterliegen (Sicherheitsrichtlinie für Traditionsschiffe) vom 3. Februar 2000 (VkBl. 2000 Dokument Nr. B 8135), zuletzt geändert am 12. März 2003 (VkBl. 2003 S. 205) in der bis zum 14. März 2018 geltenden Fassung.
 - 2\.3 DIN-, DIN EN- und DIN EN ISO-Normen, auf die in diesem Teil verwiesen wird, sind bei der Beuth-Verlag GmbH, Berlin, erschienen und beim Deutschen Patent- und Markenamt in München archivmäßig gesichert und hinterlegt.
 - **3.** **Bau und Ausrüstung**
@@ -856,7 +840,7 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 - 3\.4 Soweit die Kapitel 1 bis 6 keine besonderen Anforderungen an Bauausführungen, Anordnungen, Einrichtungen, Anlagen, Ausrüstung, Werkstoffe, deren Einbau und den Betrieb enthalten, sind die allgemein anerkannten Regeln der Technik einzuhalten.
 - 3\.5 Die nach Kapitel 1 bis 6 vorgeschriebene Ausrüstung muss nach der Schiffsausrüstungsverordnung zugelassen sein, wenn nicht in den nachfolgenden Regeln etwas anderes bestimmt ist. Ausrüstung, die nicht der Schiffsausrüstungsverordnung unterliegt, muss durch die Berufsgenossenschaft, das Bundesamt für Seeschifffahrt und Hydrographie (BSH) zugelassen sein oder den Anforderungen einer anerkannten Organisation genügen.
 - 3\.6 Vorgeschriebene Ausrüstung, die in einem anderen Mitgliedstaat der Europäischen Union oder der Türkei oder einem EFTA-Staat, der Vertragspartei des EWR-Abkommens ist, rechtmäßig hergestellt oder in Verkehr gebracht wurde, ist als gleichwertig anerkannt.
-- **4.** **Meeresumweltschutz** Die Bestimmungen des MARPOL-Übereinkommens und der See-Umweltverhaltensverordnung sind für Traditionsschiffe unmittelbar anzuwenden und im Zweifel vorrangig gegenüber den ergänzenden Bestimmungen des Kapitels 8.
+- **4.** **Meeresumweltschutz** Die Bestimmungen des MARPOL-Übereinkommens und der See-Umwelt-Verordnung sind für Traditionsschiffe unmittelbar anzuwenden und im Zweifel vorrangig gegenüber den ergänzenden Bestimmungen des Kapitels 8.
 - **5.** **Betriebsvorschriften**
 - 5\.1 Der Betrieb eines Traditionsschiffes muss ideellen Zwecken, insbesondere der Vermittlung historischer Schiffsbetriebstechnik und traditioneller Seemannschaft dienen.
 - 5\.2 Eine erwerbswirtschaftliche Nutzung ist nicht zulässig. Entgelte dürfen nur erhoben werden, wenn sie ausschließlich für den Erhalt und Betrieb des Traditionsschiffes verwendet werden. Als Entgelt gelten auch mittelbare wirtschaftliche Vorteile, die durch den Betrieb des Traditionsschiffes erzielt werden. Anschaffungskosten für das Traditionsschiff dürfen nicht aus Einnahmen durch den Schiffsbetrieb erwirtschaftet werden. Ausgenommen sind als gemeinnützig anerkannte Körperschaften unter den Voraussetzungen, dass die Körperschaft nach ihrer Satzung durch den Schiffsbetrieb den wesentlichen Zweck, die maritimen Traditionen zu erhalten, selbst verfolgt, und dass das Traditionsschiff in uneingeschränktem Eigentum der Körperschaft steht.
@@ -2690,7 +2674,7 @@ Die Muster folgender Zeugnisse und Bescheinigungen werden nach dieser Verordnung
 - 7\.1.4 bei Überschreiten eines anlagenbezogenen maximalen Feuerraumdruckes. Eine Abschaltverzögerung von maximal 5 s ist zulässig. Eine Wiederinbetriebnahme der Ölschlammverbrennung darf nur nach Eingreifen von Hand möglich sein. Bei Ursachen nach den Abschnitten 7.1.3 und 7.1.4 muss die gesamte Ölzufuhr zum Feuerraum unterbrochen und gegen selbsttätiges Wiederanlaufen verriegelt werden.
 - **7.2** Die Zuverlässigkeit der Einrichtungen gemäß der Abschnitte 7.1.1 bis 7.1.4 ist dem Sachverständigen nachzuweisen.
 
-<!-- norm id="BJNE001918119" -->
+<!-- norm id="BJNE001919119" -->
 ## Anlage 2 (zu § 9)Schiffszeugnisse und -bescheinigungen, Schiffsbesichtigungen
 
 -
@@ -2723,13 +2707,14 @@ Die Muster folgender Zeugnisse und Bescheinigungen werden nach dieser Verordnung
 | (14.) | Internationales Zeugnis über die Verhütung der Ölverschmutzung nach MARPOL Anlage I Regel 6 | BG Verkehr |
 | (14a.) | Internationales Ausnahmezeugnis für unbemannte Bargen ohne eigenen Antrieb (UNSP Bargen) in Bezug auf die Verhütung der Ölverschmutzung nach MARPOL Anlage I Regel 3 Absatz 7 BG Verkehr |  |
 | (15.) | Internationales Zeugnis über die Verhütung der Verschmutzung bei der Beförderung schädlicher flüssiger Stoffe als Massengut nach MARPOL Anlage II Regel 9 | BG Verkehr |
-| (15a.) | Bescheinigung über eine dreiseitige Vereinbarung nach MARPOL Anlage II Regel 6 Absatz 4 | BG Verkehr |
-| (16.) | Zeugnis über die Eignung zur Beförderung gefährlicher Chemikalien als Massengut nach MARPOL Anlage II Regel 11 in Verbindung mit Nummer 1.6.4 des in Nummer II.2 der Anlage zum Schiffssicherheitsgesetz genannten BCH-Codes | BG Verkehr |
+| (15a.) | Bescheinigung über eine dreiseitige Vereinbarung nach MARPOL Anlage II Regel 6 Absatz 3 | BG Verkehr |
+| (16.) | Übereinstimmungsbestätigung nach MARPOL Anlage VI Regel 5 Absatz 4.5 Satz 3 oder Absatz 4.6 Satz 3 | BG Verkehr |
 | (16a.) | Internationales Zeugnis über die Verhütung der Verschmutzung durch Abwasser nach MARPOL Anlage IV Regel 5 und 6 BG-Verkehr |  |
 | (16b.) | Internationales Ausnahmezeugnis für unbemannte Bargen ohne eigenen Antrieb (UNSP Bargen) in Bezug auf die Verhütung der Verschmutzung durch Abwasser nach MARPOL Anlage IV Regel 3 Absatz 2 BG-Verkehr |  |
 | (17.) | Internationales Zeugnis über die Verhütung der Luftverunreinigung durch Schiffe (IAPP-Zeugnis) nach MARPOL Anlage VI Regeln 6 und 8 | BG Verkehr |
 | (17a.) | Internationales Zeugnis über die Energieeffizienz (IEE-Zeugnis) nach MARPOL Anlage VI Regel 6 und 8 | BG Verkehr |
 | (17b.) | Internationales Ausnahmezeugnis für unbemannte Bargen ohne eigenen Antrieb (UNSP Bargen) in Bezug auf die Verhütung der Luftverunreinigung durch Schiffe nach MARPOL Anlage VI Regel 3 Absatz 4 BG Verkehr |  |
+| (17c.) | Übereinstimmungsbescheinigung betreffend die Meldung des Verbrauchs an ölhaltigem Brennstoff und die betriebliche Kohlenstoffintensitätsklasse nach MARPOL Anlage VI Regel 6 Absatz 6 oder 7 | BG Verkehr |
 | (18.) | Internationales Motorenzeugnis über die Verhütung der Luftverunreinigung (EIAPP-Zeugnis) nach Kapitel 2 der Technischen Vorschrift über die Kontrolle der Stickstoffoxid-Emissionen aus Schiffsdieselmotoren in Verbindung mit MARPOL Anlage VI Regel 13 | BG Verkehr |
 | (III). Zeugnisse nach dem Internationalen Freibord-Übereinkommen von 1966 |  |  |
 | (19.) | Internationales Freibordzeugnis nach den Artikeln 3 und 16 Abs. 1 des Übereinkommens | BG Verkehr |
@@ -2753,6 +2738,8 @@ Die Muster folgender Zeugnisse und Bescheinigungen werden nach dieser Verordnung
 | (27.) | Zeugnis über die Eignung zur Beförderung verflüssigter Gase als Massengut in Verbindung mit Nummer 1.6.4 des GC-Codes | BG Verkehr |
 | (27.) a) | Internationales Zeugnis über ein Bewuchsschutzsystem (IAFS-Zeugnis) nach<br>aa)Artikel 6 der Verordnung (EG) Nr. 782/2003 des Europäischen Parlamentsund des Rates vom 14. April 2003 über das Verbot zinnorganischer Verbindungen auf Schiffen (ABl. L 115 vom 9.5.2003, S. 1),bb)Anlage 4 Regel 2 des AFS-Übereinkommens (BGBl. 2008 II S. 520) einschließlich Spezifikation des Bewuchsschutzsystems | BG Verkehr |
 | (27.) b) | Internationales Zeugnis über die Ballastwasser-Behandlung nach der Anlage Regel E-2 des Ballastwasser-Übereinkommens | BG Verkehr |
+| (27.) c) | Inventarbescheinigung nach aa)Artikel 9 Absatz 1 bis 8 der Verordnung (EU) Nr. 1257/2013,bb)Anlage Regel 11 Absatz 1 bis 10 des Übereinkommens von Hongkong | BG Verkehr |
+| (27.) d) | Recyclingfähigkeitsbescheinigung nach aa)Artikel 9 Absatz 9 der Verordnung (EU) Nr. 1257/2013,bb)Anlage Regel 11 Absatz 11 des Übereinkommens von Hongkong | BG Verkehr |
 | (28.) | Vorbehaltlich Nummer (22.) sonstige Zeugnisse und Bescheinigungen nach der Schiffssicherheitsverordnung in einer Fassung vor dem 1. Oktober 1998 sowie Verlängerungen von Zeugnissen und Bescheinigungen, die auf Grund von inzwischen außer Kraft getretenen Vorschriften erteilt wurden | BSH, BG Verkehr. |
 
 -
@@ -2778,7 +2765,7 @@ Die Muster folgender Zeugnisse und Bescheinigungen werden nach dieser Verordnung
   - 1\.4 (weggefallen)
   - **2.** **Harmonisiertes System** Soweit Zeugnisse nach dem Harmonisierten System auszustellen sind, sind die Vorschriften für dieses System auch auf die hierfür erforderlichen Besichtigungen anzuwenden.
   - **3.** **Anerkannte Klassifikationsgesellschaften**
-  - 3\.1 Der Antragsteller kann eine anerkannte Klassifikationsgesellschaft, mit der ein Auftragsverhältnis im Sinne des Artikels 5 Absatz 2 der Richtlinie 2009/15/EG begründet worden ist, mit der Durchführung der Besichtigungen beauftragen, die für die Erteilung der in Abschnitt A. Nr. 1. (1) bis (5), (9) und (10), (13), (14) bis (20), (22), (26) und (27)a) dieser Anlage genannten Zeugnisse erforderlich sind. Anerkannte Klassifikationsgesellschaften sind die anerkannten Organisationen im Sinne des Artikels 2 Buchstabe g der Richtlinie 2009/15/EG. Soweit für die Erteilung der in Satz 1 genannten Zeugnisse erforderlich, können sich die Besichtigungen auch auf Ausrüstungsgegenstände erstrecken, die keiner besonderen Zulassung unterliegen. Die anerkannte Klassifikationsgesellschaft führt die genannten Besichtigungen eigenständig und in eigener Verantwortung durch.
+  - 3\.1 Der Antragsteller kann eine anerkannte Klassifikationsgesellschaft, mit der ein Auftragsverhältnis im Sinne des Artikels 5 Absatz 2 der Richtlinie 2009/15/EG begründet worden ist, mit der Durchführung der Besichtigungen beauftragen, die für die Erteilung der in Abschnitt A. Nr. 1. (1) bis (5), (9) und (10), (13), (14) bis (20), (22), (26), (27.)a), (27.)c) und (27.)d) dieser Anlage genannten Zeugnisse erforderlich sind. Anerkannte Klassifikationsgesellschaften sind die anerkannten Organisationen im Sinne des Artikels 2 Buchstabe g der Richtlinie 2009/15/EG. Soweit für die Erteilung der in Satz 1 genannten Zeugnisse erforderlich, können sich die Besichtigungen auch auf Ausrüstungsgegenstände erstrecken, die keiner besonderen Zulassung unterliegen. Die anerkannte Klassifikationsgesellschaft führt die genannten Besichtigungen eigenständig und in eigener Verantwortung durch.
   - 3\.2 Für das Auftragsverhältnis mit einer anerkannten Klassifikationsgesellschaft gilt Folgendes:
     - a) Die Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation und das Bundesamt für Seeschifffahrt und Hydrographie schließen jeweils für ihren Zuständigkeitsbereich nach Maßgabe der §§ 1, 5 und 6 des Seeaufgabengesetzes in Verbindung mit Abschnitt A dieser Anlage mit der anerkannten Klassifikationsgesellschaft eine schriftliche Vereinbarung, die die Aufgabenwahrnehmung im Rahmen des Auftragsverhältnisses regelt. Diese Vereinbarung unterliegt deutschem Recht. Die Vereinbarung kann zusätzlich in englischer Sprache geschlossen werden; die Fassung in deutscher Sprache ist maßgebend.
     - b) Die Wahrnehmung der von der anerkannten Klassifikationsgesellschaft im Rahmen des Auftragsverhältnisses übernommenen Aufgaben wird regelmäßig, mindestens alle zwei Jahre, von der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation oder dem Bundesamt für Seeschifffahrt und Hydrographie überwacht. Für die der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation dadurch entstehenden Kosten gilt § 6 Abs. 5 Satz 1 des Seeaufgabengesetzes.

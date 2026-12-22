@@ -2,16 +2,16 @@
 abkuerzung: SchaumwZwStG
 jurabk: SchaumwZwStG 2009
 titel: Schaumwein- und Zwischenerzeugnissteuergesetz
-stand: Zuletzt geändert durch Art. 3 G v. 24.10.2022 I 1838
+stand: Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 393
 ausfertigung: '2009-07-15'
 quelle: https://www.gesetze-im-internet.de/schaumwzwstg_2009/
 doknr: BJNR189600009
-builddate: '20230223213508'
+builddate: '20261221215536'
 ---
 
 # Schaumwein- und Zwischenerzeugnissteuergesetz (SchaumwZwStG)
 
-Stand: Zuletzt geändert durch Art. 3 G v. 24.10.2022 I 1838
+Stand: Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 393
 
 Quelle: <https://www.gesetze-im-internet.de/schaumwzwstg_2009/>
 

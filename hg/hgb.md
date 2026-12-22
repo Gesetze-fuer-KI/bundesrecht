@@ -2,16 +2,16 @@
 abkuerzung: HGB
 jurabk: HGB
 titel: Handelsgesetzbuch
-stand: Zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 361
+stand: Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 398
 ausfertigung: '1897-05-10'
 quelle: https://www.gesetze-im-internet.de/hgb/
 doknr: BJNR002190897
-builddate: '20261209215502'
+builddate: '20261221215507'
 ---
 
 # Handelsgesetzbuch (HGB)
 
-Stand: Zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 361
+Stand: Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 398
 
 Quelle: <https://www.gesetze-im-internet.de/hgb/>
 
@@ -3025,7 +3025,7 @@ Satz 1 gilt für Kreditinstitute und Versicherungsunternehmen entsprechend; unbe
 >
 > (+++ § 291: Zur Anwendung vgl. Art. 75 Abs. 1 HGBEG +++)
 
-<!-- norm id="BJNE008712360" -->
+<!-- norm id="BJNE008713129" -->
 ###### § 292 Befreiende Wirkung von Konzernabschlüssen aus Drittstaaten
 
 (1) Ein Mutterunternehmen, das zugleich Tochterunternehmen eines Mutterunternehmens mit Sitz in einem Staat ist, der nicht Mitglied der Europäischen Union und auch nicht Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ist, braucht einen Konzernabschluss und einen Konzernlagebericht nicht aufzustellen, wenn dieses andere Mutterunternehmen einen dem § 291 Absatz 2 Nummer 1 entsprechenden Konzernabschluss (befreiender Konzernabschluss) und Konzernlagebericht (befreiender Konzernlagebericht) aufstellt sowie außerdem alle folgenden Voraussetzungen erfüllt sind:
@@ -3041,7 +3041,7 @@ Satz 1 gilt für Kreditinstitute und Versicherungsunternehmen entsprechend; unbe
 
 (2) Die befreiende Wirkung tritt nur ein, wenn im Anhang des Jahresabschlusses des zu befreienden Unternehmens die in § 291 Absatz 2 Satz 1 Nummer 4 genannten Angaben gemacht werden und zusätzlich angegeben wird, nach welchen der in Absatz 1 Nummer 1 genannten Vorgaben sowie gegebenenfalls nach dem Recht welchen Staates der befreiende Konzernabschluss und der befreiende Konzernlagebericht aufgestellt worden sind. Im Übrigen ist § 291 Absatz 2 Satz 2 und Absatz 3 entsprechend anzuwenden.
 
-(3) Ist ein nach Absatz 1 zugelassener Konzernabschluß nicht von einem in Übereinstimmung mit den Vorschriften der Richtlinie 2006/43/EG zugelassenen Abschlußprüfer geprüft worden, so kommt ihm befreiende Wirkung nur zu, wenn der Abschlußprüfer eine den Anforderungen dieser Richtlinie gleichwertige Befähigung hat und der Konzernabschluß in einer den Anforderungen des Dritten Unterabschnitts entsprechenden Weise geprüft worden ist. Nicht in Übereinstimmung mit den Vorschriften der Richtlinie 2006/43/EG zugelassene Abschlussprüfer von Unternehmen mit Sitz in einem Drittstaat im Sinn des § 3 Abs. 1 Satz 1 der Wirtschaftsprüferordnung, deren Wertpapiere im Sinn des § 2 Absatz 1 des Wertpapierhandelsgesetzes an einer inländischen Börse zum Handel am regulierten Markt zugelassen sind, haben nur dann eine den Anforderungen der Richtlinie gleichwertige Befähigung, wenn sie bei der Wirtschaftsprüferkammer gemäß § 134 Abs. 1 der Wirtschaftsprüferordnung eingetragen sind oder die Gleichwertigkeit gemäß § 134 Abs. 4 der Wirtschaftsprüferordnung anerkannt ist. Satz 2 ist nicht anzuwenden, soweit ausschließlich Schuldtitel im Sinne des § 2 Absatz 1 Nummer 3 des Wertpapierhandelsgesetzes
+(3) Ist ein nach Absatz 1 zugelassener Konzernabschluß nicht von einem in Übereinstimmung mit den Vorschriften der Richtlinie 2006/43/EG zugelassenen Abschlußprüfer geprüft worden, so kommt ihm befreiende Wirkung nur zu, wenn der Abschlußprüfer eine den Anforderungen dieser Richtlinie gleichwertige Befähigung hat und der Konzernabschluß in einer den Anforderungen des Dritten Unterabschnitts entsprechenden Weise geprüft worden ist. Nicht in Übereinstimmung mit den Vorschriften der Richtlinie 2006/43/EG zugelassene Abschlussprüfer von Unternehmen mit Sitz in einem Drittstaat im Sinn des § 3 Absatz 3 Satz 1 der Wirtschaftsprüferordnung, deren Wertpapiere im Sinn des § 2 Absatz 1 des Wertpapierhandelsgesetzes an einer inländischen Börse zum Handel am regulierten Markt zugelassen sind, haben nur dann eine den Anforderungen der Richtlinie gleichwertige Befähigung, wenn sie bei der Wirtschaftsprüferkammer gemäß § 134 Abs. 1 der Wirtschaftsprüferordnung eingetragen sind oder die Gleichwertigkeit gemäß § 134 Abs. 4 der Wirtschaftsprüferordnung anerkannt ist. Satz 2 ist nicht anzuwenden, soweit ausschließlich Schuldtitel im Sinne des § 2 Absatz 1 Nummer 3 des Wertpapierhandelsgesetzes
 
 - 1\. mit einer Mindeststückelung zu je 100 000 Euro oder einem entsprechenden Betrag anderer Währung an einer inländischen Börse zum Handel am regulierten Markt zugelassen sind oder
 - 2\. mit einer Mindeststückelung zu je 50 000 Euro oder einem entsprechenden Betrag anderer Währung an einer inländischen Börse zum Handel am regulierten Markt zugelassen sind und diese Schuldtitel vor dem 31. Dezember 2010 begeben worden sind.
@@ -4447,12 +4447,12 @@ Bezieht ein Kreditinstitut ein Tochterunternehmen, das Kreditinstitut ist, nach 
 <!-- gliederung id="BJNG038400309" ebene="4" -->
 ##### Siebenter Titel Offenlegung
 
-<!-- norm id="BJNE084011360" -->
+<!-- norm id="BJNE084013129" -->
 ###### § 340l
 
 (1) Kreditinstitute haben den Jahresabschluß und den Lagebericht sowie den Konzernabschluß und den Konzernlagebericht und die anderen in § 325 bezeichneten Unterlagen, sofern sie zu erstellen sind, in deutscher Sprache nach § 325 Absatz 1 Satz 2 und Absatz 1a bis 5 sowie den §§ 327a und 328 offenzulegen; § 329 Absatz 1, 2 und 4 ist entsprechend anzuwenden. Kreditinstitute, die nicht Zweigniederlassungen sind, haben die in Satz 1 bezeichneten Unterlagen außerdem in jedem anderen Mitgliedstaat der Europäischen Gemeinschaft und in jedem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum offenzulegen, in dem sie eine Zweigniederlassung errichtet haben. Die Offenlegung nach Satz 2 richtet sich nach dem Recht des jeweiligen Mitgliedstaats oder Vertragsstaats.
 
-(2) Zweigniederlassungen im Geltungsbereich dieses Gesetzes von Unternehmen mit Sitz in einem anderen Staat haben die in Absatz 1 Satz 1 bezeichneten Unterlagen ihrer Hauptniederlassung, die nach deren Recht aufgestellt und geprüft worden sind, nach § 325 Absatz 1 Satz 2 und Absatz 1a bis 5 sowie den §§ 327a und 328 offenzulegen; § 329 ist entsprechend anzuwenden. Unternehmen mit Sitz in einem Drittstaat im Sinn des § 3 Abs. 1 Satz 1 der Wirtschaftsprüferordnung, deren Wertpapiere im Sinn des § 2 Absatz 1 des Wertpapierhandelsgesetzes an einer inländischen Börse zum Handel am regulierten Markt zugelassen sind, haben zudem eine Bescheinigung der Wirtschaftsprüferkammer gemäß § 134 Abs. 2a der Wirtschaftsprüferordnung über die Eintragung des Abschlussprüfers oder eine Bestätigung der Wirtschaftsprüferkammer gemäß § 134 Abs. 4 Satz 8 der Wirtschaftsprüferordnung über die Befreiung von der Eintragungsverpflichtung offenzulegen. Satz 2 ist nicht anzuwenden, soweit ausschließlich Schuldtitel im Sinne des § 2 Absatz 1 Nummer 3 des Wertpapierhandelsgesetzes
+(2) Zweigniederlassungen im Geltungsbereich dieses Gesetzes von Unternehmen mit Sitz in einem anderen Staat haben die in Absatz 1 Satz 1 bezeichneten Unterlagen ihrer Hauptniederlassung, die nach deren Recht aufgestellt und geprüft worden sind, nach § 325 Absatz 1 Satz 2 und Absatz 1a bis 5 sowie den §§ 327a und 328 offenzulegen; § 329 ist entsprechend anzuwenden. Unternehmen mit Sitz in einem Drittstaat im Sinn des § 3 Absatz 3 Satz 1 der Wirtschaftsprüferordnung, deren Wertpapiere im Sinn des § 2 Absatz 1 des Wertpapierhandelsgesetzes an einer inländischen Börse zum Handel am regulierten Markt zugelassen sind, haben zudem eine Bescheinigung der Wirtschaftsprüferkammer gemäß § 134 Abs. 2a der Wirtschaftsprüferordnung über die Eintragung des Abschlussprüfers oder eine Bestätigung der Wirtschaftsprüferkammer gemäß § 134 Abs. 4 Satz 8 der Wirtschaftsprüferordnung über die Befreiung von der Eintragungsverpflichtung offenzulegen. Satz 2 ist nicht anzuwenden, soweit ausschließlich Schuldtitel im Sinne des § 2 Absatz 1 Nummer 3 des Wertpapierhandelsgesetzes
 
 - 1\. mit einer Mindeststückelung zu je 100 000 Euro oder einem entsprechenden Betrag anderer Währung an einer inländischen Börse zum Handel am regulierten Markt zugelassen sind oder
 - 2\. mit einer Mindeststückelung zu je 50 000 Euro oder einem entsprechenden Betrag anderer Währung an einer inländischen Börse zum Handel am regulierten Markt zugelassen sind und diese Schuldtitel vor dem 31. Dezember 2010 begeben worden sind.

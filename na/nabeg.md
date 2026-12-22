@@ -2,16 +2,16 @@
 abkuerzung: NABEG
 jurabk: NABEG
 titel: Netzausbaubeschleunigungsgesetz Übertragungsnetz
-stand: Zuletzt geändert durch Art. 3 G v. 22.12.2025 I Nr. 351
+stand: Zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 399
 ausfertigung: '2011-07-28'
 quelle: https://www.gesetze-im-internet.de/nabeg/
 doknr: BJNR169010011
-builddate: '20260506174613'
+builddate: '20261221215533'
 ---
 
 # Netzausbaubeschleunigungsgesetz Übertragungsnetz (NABEG)
 
-Stand: Zuletzt geändert durch Art. 3 G v. 22.12.2025 I Nr. 351
+Stand: Zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 399
 
 Quelle: <https://www.gesetze-im-internet.de/nabeg/>
 
@@ -33,10 +33,10 @@ Quelle: <https://www.gesetze-im-internet.de/nabeg/>
 
 (2) Die Errichtung und der Betrieb sowie die Änderung von Stromleitungen, die in den Anwendungsbereich dieses Gesetzes fallen, einschließlich der für den Betrieb notwendigen Anlagen, liegen im überragenden öffentlichen Interesse und dienen der öffentlichen Sicherheit. Bis die Stromversorgung im Bundesgebiet nahezu treibhausgasneutral ist, soll der beschleunigte Ausbau dieser Stromleitungen und Anlagen als vorrangiger Belang in die jeweils durchzuführende Schutzgüterabwägung eingebracht werden. Satz 2 ist nicht gegenüber Belangen der Landes- und Bündnisverteidigung anzuwenden.
 
-<!-- norm id="BJNE000307311" -->
+<!-- norm id="BJNE000308129" -->
 ### § 2 Anwendungsbereich, Verordnungsermächtigung
 
-(1) Dieses Gesetz gilt nur für die Errichtung oder Änderung von länderübergreifenden oder grenzüberschreitenden Höchstspannungsleitungen und Offshore-Anbindungsleitungen, die in einem Gesetz über den Bundesbedarfsplan nach § 12e Absatz 4 Satz 1 des Energiewirtschaftsgesetzes als solche gekennzeichnet sind. § 18 Absatz 2 bleibt unberührt.
+(1) Dieses Gesetz gilt nur für die Errichtung oder Änderung von länderübergreifenden oder grenzüberschreitenden Höchstspannungsleitungen, die in einem Gesetz über den Bundesbedarfsplan nach § 12e Absatz 4 Satz 1 des Energiewirtschaftsgesetzes als solche gekennzeichnet sind. § 18 Absatz 2 bleibt unberührt.
 
 (2) Die Bundesregierung wird ermächtigt, in einer Rechtsverordnung mit Zustimmung des Bundesrates für Leitungen nach Absatz 1 festzulegen, dass die Planfeststellungsverfahren nach Abschnitt 3 von der Bundesnetzagentur durchgeführt werden.
 
@@ -192,14 +192,14 @@ Der Vorhabenträger legt der Bundesnetzagentur auf Grundlage der Ergebnisse der 
 
 (6) Werden bereits ausgelegte Unterlagen geändert und wird dadurch eine erneute Beteiligung der Öffentlichkeit nach § 42 Absatz 1 in Verbindung mit § 22 des Gesetzes über die Umweltverträglichkeitsprüfung notwendig, sind die Absätze 1 bis 5 nach Maßgabe der Sätze 2 bis 4 anzuwenden. Die Behördenbeteiligung ist abweichend von den Absätzen 1 und 2 auf diejenigen Träger öffentlicher Belange zu beschränken, die durch die Änderung in ihrem Aufgabenbereich berührt sind. Die Bekanntmachung der Auslegung erfolgt abweichend von Absatz 3 Satz 4 in örtlichen Tageszeitungen, die in dem Gebiet verbreitet sind, auf das sich die Änderung bezieht, sowie auf der Internetseite der Bundesnetzagentur. Die Äußerungsfrist soll abweichend von Absatz 4 Satz 1 und von § 42 Absatz 3 Satz 2 des Gesetzes über die Umweltverträglichkeitsprüfung zwei Wochen betragen.
 
-<!-- norm id="BJNE001103311" -->
+<!-- norm id="BJNE001104129" -->
 ### § 10 Erörterungstermin
 
 (1) Die Bundesnetzagentur erörtert die rechtzeitig erhobenen Einwendungen und Stellungnahmen mit dem Vorhabenträger, den Trägern öffentlicher Belange und denjenigen, die Einwendungen erhoben oder Stellungnahmen abgegeben haben.
 
 (2) Der Vorhabenträger, die Träger öffentlicher Belange und diejenigen, die Einwendungen erhoben oder Stellungnahmen abgegeben haben, sind von dem Erörterungstermin zu benachrichtigen. Sind außer der Benachrichtigung der Träger öffentlicher Belange und des Vorhabenträgers mehr als 50 Benachrichtigungen vorzunehmen, können diese Benachrichtigungen durch öffentliche Bekanntmachung ersetzt werden. Die öffentliche Bekanntmachung wird dadurch bewirkt, dass der Erörterungstermin auf der Internetseite der Bundesnetzagentur und in örtlichen Tageszeitungen bekannt gemacht wird, die in dem Bereich verbreitet sind, in dem sich das Vorhaben voraussichtlich auswirken wird. Im Übrigen sind für die Erörterung die Vorschriften über die mündliche Verhandlung im förmlichen Verwaltungsverfahren nach § 67 Absatz 1 Satz 3, Absatz 2 Nummer 1 und 4 und Absatz 3 und § 68 des Verwaltungsverfahrensgesetzes und die Vorschriften für Massenverfahren nach den §§ 17 bis 19 des Verwaltungsverfahrensgesetzes entsprechend anzuwenden.
 
-(3) Die Bundesnetzagentur kann auf eine Erörterung im Sinne des § 73 Absatz 6 des Verwaltungsverfahrensgesetzes und des § 18 Absatz 1 Satz 4 in Verbindung mit § 42 Absatz 1 des Gesetzes über die Umweltverträglichkeitsprüfung verzichten. Ein Erörterungstermin findet nicht statt, wenn
+(3) Die Bundesnetzagentur kann auf eine Erörterung im Sinne des § 73b des Verwaltungsverfahrensgesetzes und des § 18 Absatz 1 Satz 4 in Verbindung mit § 42 Absatz 1 des Gesetzes über die Umweltverträglichkeitsprüfung verzichten. Ein Erörterungstermin findet nicht statt, wenn
 
 - 1\. Einwendungen und Stellungnahmen gegen das Vorhaben nicht oder nicht rechtzeitig erhoben worden sind,
 - 2\. die rechtzeitig erhobenen Einwendungen und Stellungnahmen zurückgenommen worden sind,
@@ -252,14 +252,14 @@ Der Entscheidung ist eine Begründung beizufügen, in der die Raumverträglichke
 
 Jedes Land, das von der Entscheidung nach § 12 Absatz 2 und 3 betroffen ist, ist berechtigt, innerhalb einer Frist von einem Monat nach Übermittlung der Entscheidung Einwendungen zu erheben. Die Einwendungen sind zu begründen. Die Bundesnetzagentur hat innerhalb einer Frist von einem Monat nach Eingang der Einwendungen dazu Stellung zu nehmen.
 
-<!-- norm id="BJNE001604311" -->
+<!-- norm id="BJNE001605129" -->
 ### § 15 Bindungswirkung der Bundesfachplanung
 
 (1) Die Entscheidung nach § 12 ist für die Planfeststellungsverfahren nach §§ 18 ff. verbindlich. Bundesfachplanungen haben grundsätzlich Vorrang vor nachfolgenden Planungen, insbesondere Landesplanungen und Bauleitplanungen.
 
 (2) Die Geltungsdauer der Entscheidung nach § 12 Absatz 2 ist auf zehn Jahre befristet. Die Frist kann durch die Bundesnetzagentur um weitere fünf Jahre verlängert werden. Die Fristverlängerung soll erfolgen, wenn sich die für die Beurteilung maßgeblichen rechtlichen und tatsächlichen Verhältnisse nicht verändert haben.
 
-(3) Die Entscheidung nach § 12 hat keine unmittelbare Außenwirkung und ersetzt nicht die Entscheidung über die Zulässigkeit der Ausbaumaßnahme. Sie kann nur im Rahmen des Rechtsbehelfsverfahrens gegen die Zulassungsentscheidung für die jeweilige Ausbaumaßnahme überprüft werden. § 75 Absatz 1a des Verwaltungsverfahrensgesetzes ist entsprechend anzuwenden.
+(3) Die Entscheidung nach § 12 hat keine unmittelbare Außenwirkung und ersetzt nicht die Entscheidung über die Zulässigkeit der Ausbaumaßnahme. Sie kann nur im Rahmen des Rechtsbehelfsverfahrens gegen die Zulassungsentscheidung für die jeweilige Ausbaumaßnahme überprüft werden. § 75 Absatz 2 des Verwaltungsverfahrensgesetzes ist entsprechend anzuwenden.
 
 <!-- norm id="BJNE001706123" -->
 ### § 16 Veränderungssperren
@@ -352,7 +352,7 @@ Ziele der Raumordnung, die den Abstand von Höchstspannungsleitungen zu Gebäude
 
 (5) Die Planfeststellungsbehörde hat die eingereichten Unterlagen innerhalb eines Monats nach Eingang auf ihre Vollständigkeit hin zu überprüfen. Die Vollständigkeitsprüfung beinhaltet die Prüfung der formellen Vollständigkeit sowie eine Plausibilitätskontrolle der Unterlagen. Sind die Unterlagen nicht vollständig, hat die Planfeststellungsbehörde den Vorhabenträger unverzüglich aufzufordern, die Unterlagen innerhalb einer angemessenen Frist zu ergänzen. Nach Abschluss der Vollständigkeitsprüfung hat die Planfeststellungsbehörde dem Vorhabenträger die Vollständigkeit der Unterlagen schriftlich zu bestätigen.
 
-<!-- norm id="BJNE002307123" -->
+<!-- norm id="BJNE002308129" -->
 ### § 22 Anhörungsverfahren
 
 (1) Innerhalb von zwei Wochen nach Vorlage der vollständigen Unterlagen nach § 21 beteiligt die Planfeststellungsbehörde die anderen Behörden und die Öffentlichkeit nach dem Gesetz über die Umweltverträglichkeitsprüfung nach Maßgabe dieses Paragrafen und übermittelt sie die Unterlagen schriftlich oder elektronisch an
@@ -386,7 +386,7 @@ Die Übermittlung der Unterlagen soll dadurch erfolgen, dass diese für die Empf
 
 Die Prüfung der Umweltverträglichkeit nach den Bestimmungen des Gesetzes über die Umweltverträglichkeitsprüfung kann auf Grund der in der Bundesfachplanung bereits durchgeführten Strategischen Umweltprüfung auf zusätzliche oder andere erhebliche Umweltauswirkungen der beantragten Stromleitung beschränkt werden.
 
-<!-- norm id="BJNE002504377" -->
+<!-- norm id="BJNE002505129" -->
 ### § 24 Planfeststellungsbeschluss
 
 (1) Die Planfeststellungsbehörde stellt den Plan fest (Planfeststellungsbeschluss).
@@ -506,14 +506,14 @@ Wird ein Antrag auf eine der in Satz 1 genannten Amtshandlungen nach Beginn der 
 <!-- gliederung id="BJNG000500000" ebene="1" -->
 ## Abschnitt 5 Behörden und Gremien
 
-<!-- norm id="BJNE003206123" -->
+<!-- norm id="BJNE003207129" -->
 ### § 31 Zuständige Behörde
 
 (1) Die Aufgaben nach diesem Gesetz nehmen die Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen (Bundesnetzagentur) und nach Maßgabe des Absatzes 2 die zuständigen Landesbehörden wahr.
 
 (2) Den nach Landesrecht zuständigen Behörden obliegt die Durchführung des Planfeststellungsverfahrens oder des Plangenehmigungsverfahrens nach den Regelungen des Abschnitts 3 für alle Vorhaben im Anwendungsbereich dieses Gesetzes, die nicht durch die Rechtsverordnung nach § 2 Absatz 2 auf die Bundesnetzagentur übertragen worden sind, und die Aufgaben nach § 27.
 
-(3) Die Bundesnetzagentur ist verpflichtet, dem Bundesministerium für Wirtschaft und Energie sowie dem Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit regelmäßig in nicht personenbezogener Form über den Verfahrensstand zur Bundesfachplanung und zur Planfeststellung zu berichten.
+(3) (weggefallen)
 
 (4) Soweit für die Bundesfachplanung und die Planfeststellung Geodaten, die bei einer Behörde oder einem Dritten zur Erfüllung öffentlicher Aufgaben vorhanden sind, benötigt werden, sind diese Daten auf Verlangen dem Vorhabenträger, den von ihm Beauftragten, der Bundesnetzagentur und den zuständigen Planfeststellungsbehörden der Länder für die Zwecke der Bundesfachplanung und der Planfeststellung zur Verfügung zu stellen. Der Betreiber von Einheiten Kritischer Infrastrukturen im Sinne von § 2 Absatz 6 der Verordnung zur Bestimmung Kritischer Infrastrukturen nach dem BSI-Gesetz kann die Herausgabe von Geodaten verweigern, wenn diese Daten besonders schutzbedürftig sind. Der Betreiber kann in diesem Fall die Geodaten über ein geeignetes Verfahren zur Verfügung stellen, wenn ihm die Datenhoheit über seine Geodaten garantiert wird. Die §§ 8 und 9 des Umweltinformationsgesetzes und entsprechende Regelungen des Landesrechts bleiben unberührt.
 

@@ -2,16 +2,16 @@
 abkuerzung: SGB 2
 jurabk: SGB 2
 titel: Sozialgesetzbuch (SGB) Zweites Buch (II) - Grundsicherung für Arbeitsuchende
-stand: zuletzt geändert durch Art. 1a G v. 16.4.2026 I Nr. 107
+stand: zuletzt geändert durch Art. 8 G v. 21.12.2026 I Nr. 393
 ausfertigung: '2003-12-24'
 quelle: https://www.gesetze-im-internet.de/sgb_2/
 doknr: BJNR295500003
-builddate: '20261028220010'
+builddate: '20261221215541'
 ---
 
 # Sozialgesetzbuch (SGB) Zweites Buch (II) - Grundsicherung für Arbeitsuchende (SGB 2)
 
-Stand: zuletzt geändert durch Art. 1a G v. 16.4.2026 I Nr. 107
+Stand: zuletzt geändert durch Art. 8 G v. 21.12.2026 I Nr. 393
 
 Quelle: <https://www.gesetze-im-internet.de/sgb_2/>
 
@@ -805,12 +805,12 @@ Bei jeder gemeinsamen Einrichtung nach § 44b wird ein Beirat gebildet. Der Beir
 <!-- gliederung id="BJNG000704126" ebene="3" -->
 #### Unterabschnitt 2 Grundsicherungsgeld
 
-<!-- norm id="BJNE002208360" -->
+<!-- norm id="BJNE002209126" -->
 ##### § 20 Regelbedarf zur Sicherung des Lebensunterhalts
 
 (1) Der Regelbedarf zur Sicherung des Lebensunterhalts umfasst insbesondere Ernährung, Kleidung, Körperpflege, Hausrat, Haushaltsenergie ohne die auf die Heizung und Erzeugung von Warmwasser entfallenden Anteile sowie persönliche Bedürfnisse des täglichen Lebens. Zu den persönlichen Bedürfnissen des täglichen Lebens gehört in vertretbarem Umfang eine Teilhabe am sozialen und kulturellen Leben in der Gemeinschaft. Der Regelbedarf wird als monatlicher Pauschalbetrag berücksichtigt. Über die Verwendung der zur Deckung des Regelbedarfs erbrachten Leistungen entscheiden die Leistungsberechtigten eigenverantwortlich; dabei haben sie das Eintreten unregelmäßig anfallender Bedarfe zu berücksichtigen.
 
-(1a) Der Regelbedarf wird in Höhe der jeweiligen Regelbedarfsstufe entsprechend § 28 des Zwölften Buches in Verbindung mit dem Regelbedarfs-Ermittlungsgesetz und den §§ 28a und 40 des Zwölften Buches in Verbindung mit der für das jeweilige Jahr geltenden Regelbedarfsstufen-Fortschreibungsverordnung anerkannt. Soweit in diesem Buch auf einen Regelbedarf oder eine Regelbedarfsstufe verwiesen wird, ist auf den Betrag der für den jeweiligen Zeitraum geltenden Neuermittlung entsprechend § 28 des Zwölften Buches in Verbindung mit dem Regelbedarfs-Ermittlungsgesetz abzustellen. In Jahren, in denen keine Neuermittlung nach § 28 des Zwölften Buches erfolgt, ist auf den Betrag abzustellen, der sich für den jeweiligen Zeitraum entsprechend der Regelbedarfsstufen-Fortschreibungsverordnung nach den §§ 28a und 40 des Zwölften Buches ergibt.
+(1a) Der Regelbedarf wird in Höhe der jeweiligen Regelbedarfsstufe entsprechend § 28 des Zwölften Buches in Verbindung mit dem Regelbedarfs-Ermittlungsgesetz und den §§ 28a und 40 des Zwölften Buches in Verbindung mit der für den jeweiligen Zeitraum geltenden Regelbedarfsstufen-Fortschreibungsverordnung anerkannt. Soweit in diesem Buch auf einen Regelbedarf oder eine Regelbedarfsstufe verwiesen wird, ist auf den Betrag der für den jeweiligen Zeitraum geltenden Neuermittlung entsprechend § 28 des Zwölften Buches in Verbindung mit dem Regelbedarfs-Ermittlungsgesetz abzustellen. In Jahren, in denen keine Neuermittlung nach § 28 des Zwölften Buches erfolgt, ist auf den Betrag abzustellen, der sich für den jeweiligen Zeitraum entsprechend der Regelbedarfsstufen-Fortschreibungsverordnung nach den §§ 28a und 40 des Zwölften Buches ergibt.
 
 (2) Als Regelbedarf wird bei Personen, die alleinstehend oder alleinerziehend sind oder deren Partnerin oder Partner minderjährig ist, monatlich ein Betrag in Höhe der Regelbedarfsstufe 1 anerkannt. Für sonstige erwerbsfähige Angehörige der Bedarfsgemeinschaft wird als Regelbedarf anerkannt:
 

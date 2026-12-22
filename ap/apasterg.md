@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 22 G v. 3.6.2021 I 1534
 ausfertigung: '2016-03-31'
 quelle: https://www.gesetze-im-internet.de/apasterg/
 doknr: BJNR054900016
-builddate: '20210726213029'
+builddate: '20261221215519'
 ---
 
 # Gesetz zur Einrichtung einer Abschlussprüferaufsichtsstelle beim Bundesamt für Wirtschaft und Ausfuhrkontrolle (APAstErG)
@@ -24,16 +24,16 @@ Quelle: <https://www.gesetze-im-internet.de/apasterg/>
 >
 > Das G wurde als Artikel 2 des G v. 31.3.2016 I 518 vom Bundestag geschlossen. Es ist gem. Artikel 12 Abs. 1 am 17.6.2016, §§ 5 und 6 sind gem. Artikel 12 Abs. 2 am 6.4.2016, in Kraft getreten.
 
-<!-- norm id="BJNE000101118" -->
+<!-- norm id="BJNE000102128" -->
 ## § 1 Organisation
 
-(1) Beim Bundesamt für Wirtschaft und Ausfuhrkontrolle wird eine Abschlussprüferaufsichtsstelle eingerichtet.
+(1) Beim Bundesamt für Wirtschaft und Ausfuhrkontrolle wird eine Abschlussprüferaufsichtsstelle eingerichtet. Sie führt die Bezeichnung Abschlussprüferaufsichtsstelle (APAS).
 
-(2) Die Abschlussprüferaufsichtsstelle beim Bundesamt für Wirtschaft und Ausfuhrkontrolle (Abschlussprüferaufsichtsstelle) erledigt in eigener Zuständigkeit diejenigen Aufgaben auf dem Gebiet der Abschlussprüferaufsicht, die ihr durch die Wirtschaftsprüferordnung oder andere Gesetze zugewiesen sind. Dienstvorgesetzter oder Dienstvorgesetzte der in der Abschlussprüferaufsichtsstelle tätigen Beschäftigten ist der Präsident oder die Präsidentin des Bundesamts für Wirtschaft und Ausfuhrkontrolle.
+(2) Die Abschlussprüferaufsichtsstelle erledigt in eigener Zuständigkeit diejenigen Aufgaben auf dem Gebiet der Abschlussprüferaufsicht, die ihr durch die Wirtschaftsprüferordnung oder andere Gesetze zugewiesen sind. Dienstvorgesetzter oder Dienstvorgesetzte der in der Abschlussprüferaufsichtsstelle tätigen Beschäftigten ist der Präsident oder die Präsidentin des Bundesamts für Wirtschaft und Ausfuhrkontrolle.
 
 (3) Die Abschlussprüferaufsichtsstelle wird von Nichtberufsausübenden geleitet, die in den für Abschlussprüfungen relevanten Bereichen über entsprechende Kenntnisse verfügen. Der Leiter oder die Leiterin sowie seine oder ihre beiden Stellvertreter oder Stellvertreterinnen (Leitung) werden in einem unabhängigen und transparenten Verfahren ausgewählt. Satz 1 gilt entsprechend für die Personen, die Mitglieder einer Beschlusskammer sind.
 
-(4) Unbeschadet des Artikels 21 Unterabsatz 3 der Verordnung (EU) Nr. 537/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über spezifische Anforderungen an die Abschlussprüfung bei Unternehmen von öffentlichem Interesse und zur Aufhebung des Beschlusses 2005/909/EG der Kommission (ABl. L 158 vom 27.5.2014, S. 77) gelten als Nichtberufsausübende natürliche Personen, die während der letzten drei Jahre vor ihrer Beauftragung im Sinne des Absatzes 3 keine Abschlussprüfungen durchgeführt haben, keine Stimmrechte in einer Prüfungsgesellschaft gehalten haben, nicht Mitglied eines Verwaltungs-, Leitungs- oder Aufsichtsorgans einer Prüfungsgesellschaft gewesen sind, nicht bei einer Prüfungsgesellschaft angestellt gewesen sind und nicht in sonstiger Weise mit einer Prüfungsgesellschaft verbunden gewesen sind. Diese Anforderungen gelten entsprechend für die Zeit der Beauftragung dieser Personen im Sinne des Absatzes 3.
+(4) Unbeschadet des Artikels 21 Unterabsatz 3 der Verordnung (EU) Nr. 537/2014 gelten als Nichtberufsausübende natürliche Personen, die während der letzten drei Jahre vor ihrer Beauftragung im Sinne des Absatzes 3 keine Abschlussprüfungen durchgeführt haben, keine Stimmrechte in einer Prüfungsgesellschaft gehalten haben, nicht Mitglied eines Verwaltungs-, Leitungs- oder Aufsichtsorgans einer Prüfungsgesellschaft gewesen sind, nicht bei einer Prüfungsgesellschaft angestellt gewesen sind und nicht in sonstiger Weise mit einer Prüfungsgesellschaft verbunden gewesen sind. Diese Anforderungen gelten entsprechend für die Zeit der Beauftragung dieser Personen im Sinne des Absatzes 3.
 
 (5) Die Abschlussprüferaufsichtsstelle entscheidet durch Beschlusskammern. Einzelheiten regelt das Bundesministerium für Wirtschaft und Energie, soweit gesetzlich nichts anderes bestimmt ist.
 
@@ -45,12 +45,19 @@ Quelle: <https://www.gesetze-im-internet.de/apasterg/>
 >
 > (+++ § 1 Abs. 4: Zur Anwendung vgl. § 3 Abs. 3 +++)
 
-<!-- norm id="BJNE000201125" -->
+<!-- norm id="BJNE000202128" -->
 ## § 2 In der Abschlussprüferaufsichtsstelle tätige Arbeitnehmerinnen und Arbeitnehmer sowie Auszubildende
 
 (1) Auf in der Abschlussprüferaufsichtsstelle tätige Arbeitnehmerinnen und Arbeitnehmer sowie Auszubildende sind die für Arbeitnehmerinnen und Arbeitnehmer sowie Auszubildende des Bundes jeweils geltenden Tarifverträge und sonstigen Bestimmungen anzuwenden.
 
-(2) In der Abschlussprüferaufsichtsstelle tätige Arbeitnehmerinnen und Arbeitnehmer können mit Zustimmung des Bundesministeriums für Wirtschaft und Energie, die der im Einvernehmen mit dem Bundesministerium der Finanzen zu erteilenden Einwilligung des Bundesministeriums des Innern, für Bau und Heimat bedarf, auch oberhalb der höchsten tarifvertraglichen Entgeltgruppe in einem außertariflichen Arbeitsverhältnis beschäftigt werden, soweit dies für die Durchführung der Aufgaben der Abschlussprüferaufsichtsstelle erforderlich ist. Satz 1 gilt für die sonstige Gewährung von über- oder außertariflichen Leistungen entsprechend.
+(2) In der Abschlussprüferaufsichtsstelle tätige Arbeitnehmerinnen und Arbeitnehmer können mit Zustimmung des Bundesministeriums für Wirtschaft und Energie, die der im Einvernehmen mit dem Bundesministerium der Finanzen zu erteilenden Einwilligung des Bundesministeriums des Innern bedarf, auch oberhalb der höchsten tarifvertraglichen Entgeltgruppe in einem außertariflichen Arbeitsverhältnis beschäftigt werden, soweit dies für die Durchführung der Aufgaben der Abschlussprüferaufsichtsstelle erforderlich ist. Satz 1 gilt für die sonstige Gewährung von über- oder außertariflichen Leistungen entsprechend.
+
+<!-- norm id="BJNE000800128" -->
+## § 2a Stellenzulage
+
+(1) Die bei der Abschlussprüferaufsichtsstelle verwendeten Beamten erhalten eine nicht ruhegehaltfähige Stellenzulage in Höhe von 80 Prozent der Zulage nach Anlage I Vorbemerkung Nummer 7 zum Bundesbesoldungsgesetz.
+
+(2) Das Bundesamt für Wirtschaft und Ausfuhrkontrolle kann den Tarifbeschäftigten der Abschlussprüferaufsichtsstelle mit Zustimmung des Bundesministeriums für Wirtschaft und Energie eine der Zulage nach Absatz 1 entsprechende Zulage gewähren. Die Zustimmung des Bundesministeriums für Wirtschaft und Energie bedarf des Einvernehmens mit dem Bundesministerium des Innern sowie mit dem Bundesministerium der Finanzen.
 
 <!-- norm id="BJNE000300000" -->
 ## § 3 Fachbeirat
@@ -90,7 +97,7 @@ Quelle: <https://www.gesetze-im-internet.de/apasterg/>
 
 (4) Ein Widerspruchsrecht der übergehenden Beschäftigten nach Absatz 2 gegen den Übergang ihrer Arbeitsverhältnisse ist ausgeschlossen.
 
-<!-- norm id="BJNE000601125" -->
+<!-- norm id="BJNE000602128" -->
 ## § 6 Übergang der weiteren im Bereich der Aufsicht über Prüfer von Unternehmen von öffentlichem Interesse tätigen Beschäftigten
 
 (1) Das Bundesamt für Wirtschaft und Ausfuhrkontrolle tritt zum 17. Juni 2016 kraft Gesetzes und nach Maßgabe der folgenden Absätze in die Rechte und Pflichten der zu diesem Zeitpunkt zwischen der Wirtschaftsprüferkammer und den übergehenden Beschäftigten bestehenden Arbeitsverhältnisse ein.
@@ -105,7 +112,7 @@ Quelle: <https://www.gesetze-im-internet.de/apasterg/>
 - 1\. Die Überleitung der Beschäftigten erfolgt zum 17. Juni 2016 in eine Entgeltgruppe des Tarifvertrags für den öffentlichen Dienst vom 13. September 2005 in der für den Bereich des Bundes jeweils geltenden Fassung (Tarifvertrag für den öffentlichen Dienst) nach Maßgabe des § 12 des Tarifvertrags für den öffentlichen Dienst.
 - 2\. Die Zuordnung zu den Stufen der Entgelttabelle des Tarifvertrags für den öffentlichen Dienst erfolgt entsprechend § 16 des Tarifvertrags für den öffentlichen Dienst. Bei der Berechnung tarifrechtlich maßgebender Zeiten nach § 16 des Tarifvertrags für den öffentlichen Dienst werden die bei der Abschlussprüferaufsichtskommission oder Wirtschaftsprüferkammer am 16. Juni 2016 erreichten Zeiten unbeschadet der übrigen Voraussetzungen so berücksichtigt, als wenn sie beim Bund zurückgelegt worden wären. Bei Eingruppierung in eine der Entgeltgruppen 2 bis 8 erfolgt die Stufenzuordnung oberhalb der Stufe 3, sofern die notwendigen Zeiten im Sinne von § 16 Absatz 4 des Tarifvertrags für den öffentlichen Dienst am 16. Juni 2016 erreicht wurden. Restzeiten, die nach der Zuordnung zu einer Stufe verbleiben, werden auf die Stufenlaufzeit zum Erreichen der jeweils nächsten Stufe beim Bund angerechnet.
 - 3\. Die bei der Abschlussprüferaufsichtskommission oder Wirtschaftsprüferkammer am 16. Juni 2016 erreichte Beschäftigungszeit wird als Beschäftigungszeit im Sinne des § 34 Absatz 3 Satz 1 und 2 des Tarifvertrags für den öffentlichen Dienst fortgeführt.
-- 4\. Weichen die tariflichen Regelungen des Tarifvertrags für den öffentlichen Dienst zum Entgelt gegenüber den mit der Wirtschaftsprüferkammer am 16. Juni 2016 geltenden vertraglichen Vereinbarungen zu Ungunsten der übergegangenen Beschäftigten ab, kann diesen mit Zustimmung des Bundesministeriums für Wirtschaft und Energie, die der im Einvernehmen mit dem Bundesministerium der Finanzen zu erteilenden Einwilligung des Bundesministeriums des Innern, für Bau und Heimat bedarf, eine persönliche Zulage gewährt werden. Einzelheiten der Berechnung und der grundsätzlichen Abschmelzung der Zulage werden in einer gesonderten Regelung des Bundesministeriums für Wirtschaft und Energie, die der im Einvernehmen mit dem Bundesministerium der Finanzen zu erteilenden Einwilligung des Bundesministeriums des Innern, für Bau und Heimat bedarf, geregelt.
+- 4\. Weichen die tariflichen Regelungen des Tarifvertrags für den öffentlichen Dienst zum Entgelt gegenüber den mit der Wirtschaftsprüferkammer am 16. Juni 2016 geltenden vertraglichen Vereinbarungen zu Ungunsten der übergegangenen Beschäftigten ab, kann diesen mit Zustimmung des Bundesministeriums für Wirtschaft und Energie, die der im Einvernehmen mit dem Bundesministerium der Finanzen zu erteilenden Einwilligung des Bundesministeriums des Innern bedarf, eine persönliche Zulage gewährt werden. Einzelheiten der Berechnung und der grundsätzlichen Abschmelzung der Zulage werden in einer gesonderten Regelung des Bundesministeriums für Wirtschaft und Energie, die der im Einvernehmen mit dem Bundesministerium der Finanzen zu erteilenden Einwilligung des Bundesministeriums des Innern bedarf, geregelt.
 - 5\. Für übergegangene Beschäftigte, denen vor dem Übergang zum Bund eine betriebliche Altersversorgung zugesagt worden war und die nach Maßgabe des Tarifvertrags über die betriebliche Altersversorgung der Beschäftigten des öffentlichen Dienstes nicht pflichtversichert werden können, kann der Arbeitgeber die bisherige betriebliche Altersversorgung fortsetzen, soweit die Versicherungsbedingungen dies zulassen.
 
 (4) Das Bundesamt für Wirtschaft und Ausfuhrkontrolle unterrichtet die übergehenden Beschäftigten nach Absatz 2 vor dem Übergang über die rechtlichen, wirtschaftlichen und sozialen Folgen des Übergangs. Die Beschäftigten können dem Übergang ihrer Arbeitsverhältnisse widersprechen. Der Widerspruch kann gegenüber dem bisherigen Arbeitgeber oder dem Bundesamt für Wirtschaft und Ausfuhrkontrolle innerhalb eines Monats nach der Unterrichtung schriftlich erklärt werden.

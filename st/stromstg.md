@@ -2,16 +2,16 @@
 abkuerzung: StromStG
 jurabk: StromStG
 titel: Stromsteuergesetz
-stand: Zuletzt geändert durch Art. 1 G v. 22.12.2025 I Nr. 340
+stand: Zuletzt geändert durch Art. 15 G v. 21.12.2026 I Nr. 393
 ausfertigung: '1999-03-24'
 quelle: https://www.gesetze-im-internet.de/stromstg/
 doknr: BJNR037810999
-builddate: '20260506174545'
+builddate: '20261221215518'
 ---
 
 # Stromsteuergesetz (StromStG)
 
-Stand: Zuletzt geändert durch Art. 1 G v. 22.12.2025 I Nr. 340
+Stand: Zuletzt geändert durch Art. 15 G v. 21.12.2026 I Nr. 393
 
 Quelle: <https://www.gesetze-im-internet.de/stromstg/>
 

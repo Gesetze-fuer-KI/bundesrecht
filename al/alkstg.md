@@ -2,16 +2,16 @@
 abkuerzung: AlkStG
 jurabk: AlkStG
 titel: Alkoholsteuergesetz
-stand: Zuletzt geändert durch Art. 5 G v. 24.10.2022 I 1838
+stand: Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 393
 ausfertigung: '2013-06-21'
 quelle: https://www.gesetze-im-internet.de/alkstg/
 doknr: BJNR165100013
-builddate: '20230223213505'
+builddate: '20261221215532'
 ---
 
 # Alkoholsteuergesetz (AlkStG)
 
-Stand: Zuletzt geändert durch Art. 5 G v. 24.10.2022 I 1838
+Stand: Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 393
 
 Quelle: <https://www.gesetze-im-internet.de/alkstg/>
 

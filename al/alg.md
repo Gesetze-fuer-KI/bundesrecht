@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 7b G v. 24.7.2026 I Nr. 228
 ausfertigung: '1994-07-29'
 quelle: https://www.gesetze-im-internet.de/alg/
 doknr: BJNR189100994
-builddate: '20261217215528'
+builddate: '20261221215535'
 ---
 
 # Gesetz über die Alterssicherung der Landwirte (ALG)
@@ -609,10 +609,10 @@ Der Zuschuss zum Beitrag wird auf volle Euro gerundet.
 <!-- gliederung id="BJNG002100320" ebene="2" -->
 ### Dritter Abschnitt Betriebs- und Haushaltshilfe oder sonstige Leistungen zur Aufrechterhaltung des Unternehmens der Landwirtschaft
 
-<!-- norm id="BJNE011315126" -->
+<!-- norm id="BJNE011316126" -->
 #### § 36 Betriebs- und Haushaltshilfe bei Arbeitsunfähigkeit, Schwangerschaft und medizinischen Vorsorge- und Rehabilitationsleistungen
 
-(1) Betriebshilfe kann bei Arbeitsunfähigkeit des Versicherten oder Teilarbeitsunfähigkeit des Versicherten nach § 44c Absatz 1 Satz 1 des Fünften Buches Sozialgesetzbuch erbracht werden, wenn die Leistung zur Aufrechterhaltung des Unternehmens der Landwirtschaft erforderlich ist. Haushaltshilfe kann in den in Satz 1 genannten Fällen erbracht werden, wenn dem Versicherten die Weiterführung des Haushalts nicht möglich und diese auf andere Weise nicht sicherzustellen ist. Eine Leistung nach den Sätzen 1 und 2 ist ausgeschlossen, wenn sie durch die landwirtschaftliche Krankenkasse oder die landwirtschaftliche Berufsgenossenschaft erbracht oder nur deshalb nicht erbracht wird, weil insoweit in der Satzung die Möglichkeiten zur Ausweitung der Leistungsansprüche nicht ausgeschöpft wurden. Eine Leistung nach Satz 1 und 2 ist auch ausgeschlossen, wenn sie von einem Träger der Sozialversicherung nur deshalb nicht erbracht wird, weil der Anspruch auf Leistungen nach § 8 Abs. 2a des Zweiten Gesetzes über die Krankenversicherung der Landwirte oder nach § 16 Abs. 3a des Fünften Buches Sozialgesetzbuch ruht. Eine Leistung nach Satz 2 ist ferner ausgeschlossen, soweit sie von anderen als den in Satz 3 genannten Trägern der Sozialversicherung kraft Gesetzes oder infolge satzungsmäßiger Ausweitung der Leistungsverpflichtung erbracht wird.
+(1) Betriebshilfe kann bei Arbeitsunfähigkeit des Versicherten erbracht werden, wenn die Leistung zur Aufrechterhaltung des Unternehmens der Landwirtschaft erforderlich ist. Haushaltshilfe kann bei Arbeitsunfähigkeit des Versicherten erbracht werden, wenn die Weiterführung des Haushalts nicht möglich und diese auf andere Weise nicht sicherzustellen ist. Eine Leistung nach den Sätzen 1 und 2 ist ausgeschlossen, wenn sie durch die landwirtschaftliche Krankenkasse oder die landwirtschaftliche Berufsgenossenschaft erbracht oder nur deshalb nicht erbracht wird, weil insoweit in der Satzung die Möglichkeiten zur Ausweitung der Leistungsansprüche nicht ausgeschöpft wurden. Eine Leistung nach Satz 1 und 2 ist auch ausgeschlossen, wenn sie von einem Träger der Sozialversicherung nur deshalb nicht erbracht wird, weil der Anspruch auf Leistungen nach § 8 Abs. 2a des Zweiten Gesetzes über die Krankenversicherung der Landwirte oder nach § 16 Abs. 3a des Fünften Buches Sozialgesetzbuch ruht. Eine Leistung nach Satz 2 ist ferner ausgeschlossen, soweit sie von anderen als den in Satz 3 genannten Trägern der Sozialversicherung kraft Gesetzes oder infolge satzungsmäßiger Ausweitung der Leistungsverpflichtung erbracht wird.
 
 (2) Absatz 1 gilt entsprechend bei
 
@@ -955,7 +955,10 @@ Der monatliche Beitrag für ein Kalenderjahr ergibt sich, indem der Beitragssatz
 > Bek. v. 5.12.2024 I Nr. 404 (ALBeitrBek 2025)
 >
 > für das Kalenderjahr 2026 vgl.
-> Bek. v. 5.12.2025 I Nr. 316 (ALBeitrBek 2026) +++)
+> Bek. v. 5.12.2025 I Nr. 316 (ALBeitrBek 2026)
+>
+> für das Kalenderjahr 2027 vgl.
+> Bek. v. 16.12.2026 I Nr. 392 (ALBeitrBek 2027) +++)
 > ```
 
 <!-- norm id="BJNE014603301" -->

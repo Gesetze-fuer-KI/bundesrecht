@@ -3,16 +3,16 @@ abkuerzung: BwFinSVermG
 jurabk: BwFinSVermG
 titel: Gesetz zur Finanzierung der Bundeswehr und zur Errichtung eines „Sondervermögens Bundeswehr“
 kurztitel: Bundeswehrfinanzierungs- und sondervermögensgesetz
-stand: Zuletzt geändert durch Art. 6 G v. 30.9.2025 I Nr. 231
+stand: Zuletzt geändert durch Art. 6 G v. 21.12.2026 I Nr. 393
 ausfertigung: '2022-07-01'
 quelle: https://www.gesetze-im-internet.de/bwfinsvermg/
 doknr: BJNR103010022
-builddate: '20260506175320'
+builddate: '20261221215523'
 ---
 
 # Gesetz zur Finanzierung der Bundeswehr und zur Errichtung eines „Sondervermögens Bundeswehr“ (BwFinSVermG)
 
-Stand: Zuletzt geändert durch Art. 6 G v. 30.9.2025 I Nr. 231
+Stand: Zuletzt geändert durch Art. 6 G v. 21.12.2026 I Nr. 393
 
 Quelle: <https://www.gesetze-im-internet.de/bwfinsvermg/>
 

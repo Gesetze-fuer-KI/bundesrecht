@@ -3,13 +3,16 @@ abkuerzung: ASchulG
 jurabk: ASchulG
 titel: Gesetz über die Förderung Deutscher Auslandsschulen
 kurztitel: Auslandsschulgesetz
+stand: Geändert durch Art. 13 G v. 21.12.2026 I Nr. 393
 ausfertigung: '2013-08-26'
 quelle: https://www.gesetze-im-internet.de/aschulg/
 doknr: BJNR330600013
-builddate: '20260506175921'
+builddate: '20261221215544'
 ---
 
 # Gesetz über die Förderung Deutscher Auslandsschulen (ASchulG)
+
+Stand: Geändert durch Art. 13 G v. 21.12.2026 I Nr. 393
 
 Quelle: <https://www.gesetze-im-internet.de/aschulg/>
 

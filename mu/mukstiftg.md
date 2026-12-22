@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 3 Abs. 1 G v. 22.11.2020 I 2466
 ausfertigung: '1984-07-13'
 quelle: https://www.gesetze-im-internet.de/mukstiftg/
 doknr: BJNR008800984
-builddate: '20260506174848'
+builddate: '20261221215510'
 ---
 
 # Gesetz zur Errichtung einer Stiftung "Mutter und Kind - Schutz des ungeborenen Lebens" (MuKStiftG)

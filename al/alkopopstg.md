@@ -3,16 +3,16 @@ abkuerzung: AlkopopStG
 jurabk: AlkopopStG
 titel: Gesetz über die Erhebung einer Sondersteuer auf alkoholhaltige Süßgetränke (Alkopops) zum Schutz junger Menschen
 kurztitel: Alkopopsteuergesetz
-stand: Zuletzt geändert durch Art. 7 G v. 30.3.2021 I 607
+stand: Zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 393
 ausfertigung: '2004-07-23'
 quelle: https://www.gesetze-im-internet.de/alkopopstg/
 doknr: BJNR185710004
-builddate: '20260917215508'
+builddate: '20261221215534'
 ---
 
 # Gesetz über die Erhebung einer Sondersteuer auf alkoholhaltige Süßgetränke (Alkopops) zum Schutz junger Menschen (AlkopopStG)
 
-Stand: Zuletzt geändert durch Art. 7 G v. 30.3.2021 I 607
+Stand: Zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 393
 
 Quelle: <https://www.gesetze-im-internet.de/alkopopstg/>
 
@@ -20,6 +20,11 @@ Quelle: <https://www.gesetze-im-internet.de/alkopopstg/>
 >
 > ```text
 > (+++ Textnachweis ab: 1.7.2004 +++)
+>
+> (+++ Amtlicher Hinweis des Normgebers auf EG-Recht:
+> Notifizierung gem. der
+> EURL 2015/1535 (CELEX Nr: 32015L1535) vgl.
+> Art. 4 G v. 21.12.2026 I Nr. 393 +++)
 > ```
 >
 > Das G wurde als Artikel 1 des G v. 23.7.2004 I 1857 vom Bundestag beschlossen. Es ist gem. Art. 5 Abs. 1 dieses G am 1.7.2004 in Kraft getreten.

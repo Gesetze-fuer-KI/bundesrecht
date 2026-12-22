@@ -3,16 +3,16 @@ abkuerzung: Pkw-EnVKV
 jurabk: Pkw-EnVKV
 titel: Verordnung über Verbraucherinformationen zu Kraftstoffverbrauch, Stromverbrauch, CO2-Emissionen und Energiekosten neuer Personenkraftwagen
 kurztitel: Pkw-Energieverbrauchskennzeichnungsverordnung
-stand: Zuletzt geändert durch Art. 1 V v. 2.3.2026 I Nr. 55
+stand: Zuletzt geändert durch Art. 1 V v. 15.12.2026 I Nr. 390a
 ausfertigung: '2004-05-28'
 quelle: https://www.gesetze-im-internet.de/pkw-envkv/
 doknr: BJNR103700004
-builddate: '20260506174600'
+builddate: '20261221215524'
 ---
 
 # Verordnung über Verbraucherinformationen zu Kraftstoffverbrauch, Stromverbrauch, CO2-Emissionen und Energiekosten neuer Personenkraftwagen (Pkw-EnVKV)
 
-Stand: Zuletzt geändert durch Art. 1 V v. 2.3.2026 I Nr. 55
+Stand: Zuletzt geändert durch Art. 1 V v. 15.12.2026 I Nr. 390a
 
 Quelle: <https://www.gesetze-im-internet.de/pkw-envkv/>
 
@@ -262,10 +262,10 @@ Es ist verboten, in Hinweisen und Aushängen, im Leitfaden, in Werbeschriften un
 - 2\. Irrtümer oder Missverständnisse über diese Angaben hervorzurufen oder
 - 3\. die Vergleichbarkeit der Angaben zu unterschiedlichen neuen Personenkraftwagen einzuschränken.
 
-<!-- norm id="BJNE000803128" -->
+<!-- norm id="BJNE000804128" -->
 ## § 7 Ordnungswidrigkeiten
 
-Ordnungswidrig im Sinne des § 15 Absatz 1 Nummer 1 des Energieverbrauchskennzeichnungsgesetzes handelt, wer vorsätzlich oder fahrlässig
+Ordnungswidrig im Sinne des § 15 Absatz 1 Nummer 2 des Energieverbrauchskennzeichnungsgesetzes handelt, wer vorsätzlich oder fahrlässig
 
 - 1\. entgegen § 3 Absatz 1 Satz 1 nicht sicherstellt, dass ein Hinweis oder ein Aushang an einer dort genannten Stelle angebracht ist,
 - 2\. entgegen § 3 Absatz 3 Satz 1, auch in Verbindung mit § 5 Absatz 3, oder entgegen § 4 Absatz 6 Satz 1 eine Angabe nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig übermittelt,

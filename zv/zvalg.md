@@ -2,16 +2,16 @@
 abkuerzung: ZVALG
 jurabk: ZVALG
 titel: Gesetz über die Errichtung einer Zusatzversorgungskasse für Arbeitnehmer in der Land- und Forstwirtschaft
-stand: Zuletzt geändert durch Art. 57 Abs. 19 G v. 12.12.2019 I 2652
+stand: Zuletzt geändert durch Art. 14 G v. 21.12.2026 I Nr. 393
 ausfertigung: '1974-07-31'
 quelle: https://www.gesetze-im-internet.de/zvalg/
 doknr: BJNR016600974
-builddate: '20200527212509'
+builddate: '20261221215512'
 ---
 
 # Gesetz über die Errichtung einer Zusatzversorgungskasse für Arbeitnehmer in der Land- und Forstwirtschaft (ZVALG)
 
-Stand: Zuletzt geändert durch Art. 57 Abs. 19 G v. 12.12.2019 I 2652
+Stand: Zuletzt geändert durch Art. 14 G v. 21.12.2026 I Nr. 393
 
 Quelle: <https://www.gesetze-im-internet.de/zvalg/>
 

@@ -3,16 +3,16 @@ abkuerzung: FSAAKV
 jurabk: FlusAAGV
 titel: Verordnung über die Erhebung von Kosten für die Inanspruchnahme von Diensten und Einrichtungen der Flugsicherung beim An- und Abflug
 kurztitel: FS-An- und Abflug-Kostenverordnung
-stand: Zuletzt geändert durch Art. 3 V v. 19.12.2025 I Nr. 378
+stand: Zuletzt geändert durch Art. 1 V v. 18.12.2026 I Nr. 392a
 ausfertigung: '1989-09-28'
 quelle: https://www.gesetze-im-internet.de/flusaagv/
 doknr: BJNR018090989
-builddate: '20260506174542'
+builddate: '20261221215513'
 ---
 
 # Verordnung über die Erhebung von Kosten für die Inanspruchnahme von Diensten und Einrichtungen der Flugsicherung beim An- und Abflug (FSAAKV)
 
-Stand: Zuletzt geändert durch Art. 3 V v. 19.12.2025 I Nr. 378
+Stand: Zuletzt geändert durch Art. 1 V v. 18.12.2026 I Nr. 392a
 
 Quelle: <https://www.gesetze-im-internet.de/flusaagv/>
 

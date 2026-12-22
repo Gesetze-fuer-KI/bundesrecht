@@ -3,16 +3,16 @@ abkuerzung: StromStV
 jurabk: StromStV
 titel: Verordnung zur Durchführung des Stromsteuergesetzes
 kurztitel: Stromsteuer-Durchführungsverordnung
-stand: Zuletzt geändert durch Art. 3 G v. 22.12.2025 I Nr. 340
+stand: Zuletzt geändert durch Art. 16 G v. 21.12.2026 I Nr. 393
 ausfertigung: '2000-05-31'
 quelle: https://www.gesetze-im-internet.de/stromstv/
 doknr: BJNR079400000
-builddate: '20260506174553'
+builddate: '20261221215523'
 ---
 
 # Verordnung zur Durchführung des Stromsteuergesetzes (StromStV)
 
-Stand: Zuletzt geändert durch Art. 3 G v. 22.12.2025 I Nr. 340
+Stand: Zuletzt geändert durch Art. 16 G v. 21.12.2026 I Nr. 393
 
 Quelle: <https://www.gesetze-im-internet.de/stromstv/>
 
