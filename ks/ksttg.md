@@ -6,7 +6,7 @@ kurztitel: Kryptowerte-Steuertransparenz-Gesetz
 ausfertigung: '2025-12-22'
 quelle: https://www.gesetze-im-internet.de/ksttg/
 doknr: BJNR1600B0025
-builddate: '20261124215513'
+builddate: '20261222215559'
 ---
 
 # Gesetz über die Meldepflicht von Anbietern und den automatischen Austausch von Informationen in Steuersachen bei Kryptowerte-Dienstleistungen (KStTG)

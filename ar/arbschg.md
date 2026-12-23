@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 7 G v. 22.12.2025 I Nr. 369
 ausfertigung: '1996-08-07'
 quelle: https://www.gesetze-im-internet.de/arbschg/
 doknr: BJNR124610996
-builddate: '20260506174606'
+builddate: '20261222215554'
 ---
 
 # Gesetz über die Durchführung von Maßnahmen des Arbeitsschutzes zur Verbesserung der Sicherheit und des Gesundheitsschutzes der Beschäftigten bei der Arbeit (ArbSchG)

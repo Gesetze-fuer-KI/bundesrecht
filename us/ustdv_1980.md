@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 7 V v. 19.12.2025 I Nr. 372
 ausfertigung: '1979-12-21'
 quelle: https://www.gesetze-im-internet.de/ustdv_1980/
 doknr: BJNR023590979
-builddate: '20261123220009'
+builddate: '20261222215536'
 ---
 
 # Umsatzsteuer-Durchführungsverordnung (UStDV)

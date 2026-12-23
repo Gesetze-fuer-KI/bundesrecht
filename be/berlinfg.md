@@ -7,7 +7,7 @@ stand: zuletzt geändert durch Art. 23 G v. 20.8.2021 I 3932
 ausfertigung: '1950-03-07'
 quelle: https://www.gesetze-im-internet.de/berlinfg/
 doknr: BJNR000410950
-builddate: '20241231222004'
+builddate: '20261222215504'
 ---
 
 # Gesetz zur Förderung der Berliner Wirtschaft (BerlinFG 1990)

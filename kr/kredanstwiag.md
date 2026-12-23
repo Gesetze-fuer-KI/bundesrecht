@@ -2,16 +2,16 @@
 abkuerzung: KredAnstWiAG
 jurabk: KredAnstWiAG
 titel: Gesetz über die Kreditanstalt für Wiederaufbau
-stand: Zuletzt geändert durch Art. 271 V v. 19.6.2020 I 1328
+stand: Zuletzt geändert durch Art. 9 G v. 21.12.2026 I Nr. 412
 ausfertigung: '1948-11-05'
 quelle: https://www.gesetze-im-internet.de/kredanstwiag/
 doknr: BJNR701230948
-builddate: '20200714212521'
+builddate: '20261222215612'
 ---
 
 # Gesetz über die Kreditanstalt für Wiederaufbau (KredAnstWiAG)
 
-Stand: Zuletzt geändert durch Art. 271 V v. 19.6.2020 I 1328
+Stand: Zuletzt geändert durch Art. 9 G v. 21.12.2026 I Nr. 412
 
 Quelle: <https://www.gesetze-im-internet.de/kredanstwiag/>
 

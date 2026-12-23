@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 46 G v. 2.12.2024 I Nr. 387
 ausfertigung: '1995-10-11'
 quelle: https://www.gesetze-im-internet.de/ststatg_1995/
 doknr: BJNR140900995
-builddate: '20250217223513'
+builddate: '20261222215558'
 ---
 
 # Gesetz über Steuerstatistiken (StStatG)

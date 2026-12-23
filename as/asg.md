@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 13 G v. 22.12.2025 I Nr. 370
 ausfertigung: '1968-07-09'
 quelle: https://www.gesetze-im-internet.de/asg/
 doknr: BJNR007870968
-builddate: '20260618215513'
+builddate: '20261222215524'
 ---
 
 # Gesetz zur Sicherstellung von Arbeitsleistungen für Zwecke der Verteidigung einschließlich des Schutzes der Zivilbevölkerung (ASG)

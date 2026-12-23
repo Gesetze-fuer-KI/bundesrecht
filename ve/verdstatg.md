@@ -3,16 +3,16 @@ abkuerzung: VerdStatG
 jurabk: VerdStatG
 titel: Gesetz über die Statistik der Verdienste und Arbeitskosten
 kurztitel: Verdienststatistikgesetz
-stand: Zuletzt geändert durch Art. 5 G v. 22.12.2025 I Nr. 354
+stand: Zuletzt geändert durch Art. 7 G v. 21.12.2026 I Nr. 409
 ausfertigung: '2006-12-21'
 quelle: https://www.gesetze-im-internet.de/verdstatg/
 doknr: BJNR329100006
-builddate: '20260601215502'
+builddate: '20261222215611'
 ---
 
 # Gesetz über die Statistik der Verdienste und Arbeitskosten (VerdStatG)
 
-Stand: Zuletzt geändert durch Art. 5 G v. 22.12.2025 I Nr. 354
+Stand: Zuletzt geändert durch Art. 7 G v. 21.12.2026 I Nr. 409
 
 Quelle: <https://www.gesetze-im-internet.de/verdstatg/>
 
@@ -94,18 +94,18 @@ Die Erhebungen werden als Stichprobenerhebungen durchgeführt. Die Auswahl der E
 
 (3) Die Erhebung erstreckt sich auf die Wirtschaftszweige nach § 4 Absatz 2. Zusätzlich ausgenommen sind die Wirtschaftszweige nach Abschnitt A – Land- und Forstwirtschaft, Fischerei.
 
-<!-- norm id="BJNE000603126" -->
+<!-- norm id="BJNE000604131" -->
 ## § 6 Verdienstverlaufsstatistik
 
 (1) Das Statistische Bundesamt und die statistischen Ämter der Länder führen eine Verdienstverlaufsstatistik für alle Beschäftigten der Erhebungseinheiten, bei denen die Arbeitsverdienste nach § 4 erhoben werden.
 
-(2) Das jeweils zuständige statistische Landesamt erstellt für jede Beschäftigte und jeden Beschäftigten ein eindeutiges, verschlüsseltes und nicht rückverfolgbares Pseudonym nach dem Stand der Technik. Das Pseudonym wird aus den Hilfsmerkmalen nach § 7 Nummer 3 gebildet. Das Pseudonym wird spätestens nach Abschluss der statistischen Aufbereitung erstellt. Daran anschließend werden diese Hilfsmerkmale gelöscht.
+(2) Das jeweils zuständige statistische Landesamt erstellt für jede Beschäftigte und jeden Beschäftigten ein kryptografisch erzeugtes Pseudonym nach dem Stand der Technik. Das Pseudonym wird aus den Hilfsmerkmalen nach § 7 Nummer 3 gebildet. Das Pseudonym wird spätestens nach Abschluss der statistischen Aufbereitung erstellt. Daran anschließend werden diese Hilfsmerkmale unverzüglich gelöscht.
 
 (3) Die Einzelangaben werden mit den Pseudonymen auf einem nach dem Stand der Technik sicheren Kommunikationsweg an eine zentrale Datenbank des Statistischen Bundesamtes übermittelt und dort gespeichert. Eine Übermittlung der Pseudonyme an die Erhebungseinheiten ist nicht zulässig.
 
 (4) Mit Hilfe der Pseudonyme dürfen die Einzelangaben mit den entsprechenden Einzelangaben zurückliegender Monate von den statistischen Ämtern des Bundes und der Länder für den jeweiligen Zuständigkeitsbereich zusammengeführt werden, um Analysen über Verdienstverläufe durchzuführen.
 
-(5) Die Pseudonyme werden drei Jahre nach der letzten Erhebung zu der oder dem Beschäftigten gelöscht. Die in Absatz 4 dargestellten Zusammenführungen werden 15 Jahre nach der letzten Erhebung gelöscht.
+(5) Die Pseudonyme werden fünf Jahre nach der letzten Erhebung zu der oder dem Beschäftigten gelöscht. Die in Absatz 4 dargestellten Zusammenführungen werden 15 Jahre nach der letzten Erhebung gelöscht.
 
 <!-- norm id="BJNE000703126" -->
 ## § 7 Hilfsmerkmale

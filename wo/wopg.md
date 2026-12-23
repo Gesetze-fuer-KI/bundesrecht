@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 27 G v. 12.12.2019 I 2451
 ausfertigung: '1952-03-17'
 quelle: https://www.gesetze-im-internet.de/wopg/
 doknr: BJNR001390952
-builddate: '20260506174714'
+builddate: '20261222215504'
 ---
 
 # Wohnungsbau-Prämiengesetz (WoPG 1996)

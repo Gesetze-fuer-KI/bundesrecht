@@ -3,16 +3,16 @@ abkuerzung: FStrBAG
 jurabk: FStrBAG
 titel: Gesetz zur Errichtung eines Fernstraßen-Bundesamtes
 kurztitel: Fernstraßen-Bundesamt-Errichtungsgesetz
-stand: Zuletzt geändert durch Art. 3 G v. 31.5.2021 I 1221
+stand: Zuletzt geändert durch Art. 14 G v. 22.7.2026 I Nr. 224
 ausfertigung: '2017-08-14'
 quelle: https://www.gesetze-im-internet.de/fstrbag/
 doknr: BJNR314300017
-builddate: '20260729215528'
+builddate: '20261222215609'
 ---
 
 # Gesetz zur Errichtung eines Fernstraßen-Bundesamtes (FStrBAG)
 
-Stand: Zuletzt geändert durch Art. 3 G v. 31.5.2021 I 1221
+Stand: Zuletzt geändert durch Art. 14 G v. 22.7.2026 I Nr. 224
 
 Quelle: <https://www.gesetze-im-internet.de/fstrbag/>
 
@@ -20,11 +20,11 @@ Quelle: <https://www.gesetze-im-internet.de/fstrbag/>
 >
 > ```text
 > (+++ Textnachweis ab: 18.8.2017 +++)
+>
 > (+++ Zur Nichtanwendung vgl. § 3 Abs. 2 +++)
 > ```
 >
-> Das G wurde als Artikel 14 des G v. 14.8.2017 I 3122 vom Bundestag mit Zustimmung des Bundesrates beschlossen. Es ist gem. Art. 25 Abs. 1 dieses G am 18.8.2017 in Kraft getreten. Die §§ 2 und 3 Absatz 1 und 2 treten gem. Art. 25 Abs. 4 Nr. 1 dieses G am 1.1.2021 in Kraft.
->
+> Das G wurde als Artikel 14 des G v. 14.8.2017 I 3122 vom Bundestag mit Zustimmung des Bundesrates beschlossen. Es ist gem. Art. 25 Abs. 1 dieses G am 18.8.2017 in Kraft getreten. Die §§ 2 und 3 Absatz 1 und 2 treten gem. Art. 25 Abs. 4 Nr. 1 dieses G am 1.1.2021 in Kraft.  
 > Vgl. Organisationserlass zur Errichtung des Fernstraßen-Bundesamtes v. 26.9.2018 BAnz AT 28.09.2018 B4 (FStrBAOrgErl 2018)
 
 <!-- norm id="BJNE000101119" -->

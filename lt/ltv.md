@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 1 V v. 15.12.2025 I Nr. 328
 ausfertigung: '2009-01-26'
 quelle: https://www.gesetze-im-internet.de/ltv/
 doknr: BJNR009710009
-builddate: '20260506174529'
+builddate: '20261222215525'
 ---
 
 # Verordnung über die Tarifordnung für die Seelotsreviere (LTV)

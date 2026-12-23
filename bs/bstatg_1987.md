@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 14 G v. 8.5.2024 I Nr. 152
 ausfertigung: '1987-01-22'
 quelle: https://www.gesetze-im-internet.de/bstatg_1987/
 doknr: BJNR004620987
-builddate: '20240515220510'
+builddate: '20261222215520'
 ---
 
 # Gesetz über die Statistik für Bundeszwecke (BStatG)
@@ -219,7 +219,7 @@ Die statistischen Ämter der Länder wirken bei der Pflege des Anschriftenregist
 
 (3) Zur Pflege der Register nach den Absätzen 1 und 2 übermittelt das Bundesamt für Kartographie und Geodäsie dem Statistischen Bundesamt ab dem 1. November 2022 jährlich zum 1. November den jeweils aktuellen Datenbestand „Georeferenzierte Adressdaten“, soweit vorhanden.
 
-<!-- norm id="BJNE003004128" -->
+<!-- norm id="BJNE003005360" -->
 ## § 13a Zusammenführung von Daten
 
 Soweit es zur Gewinnung von statistischen Informationen ohne zusätzliche statistische Erhebungen sowie zur Erfüllung der Zwecke nach § 13 Absatz 1 erforderlich ist, dürfen folgende Daten zusammengeführt werden:

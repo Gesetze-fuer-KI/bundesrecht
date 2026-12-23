@@ -6,7 +6,7 @@ kurztitel: Kraftstoffpreisanpassungsgesetz
 ausfertigung: '2026-03-27'
 quelle: https://www.gesetze-im-internet.de/kpang/
 doknr: BJNR0520B0026
-builddate: '20260506175139'
+builddate: '20261222215545'
 ---
 
 # Gesetz zur Anpassung von Kraftstoffpreisen (KPAnG)

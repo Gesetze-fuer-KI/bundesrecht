@@ -3,16 +3,16 @@ abkuerzung: HdlDlStatG
 jurabk: HdlDlStatG
 titel: Gesetz über die Statistik im Handels- und Dienstleistungsbereich
 kurztitel: Handels- und Dienstleistungsstatistikgesetz
-stand: Zuletzt geändert durch Art. 2 G v. 22.12.2025 I Nr. 354
+stand: Zuletzt geändert durch Art. 5 G v. 21.12.2026 I Nr. 409
 ausfertigung: '2021-02-22'
 quelle: https://www.gesetze-im-internet.de/hdldlstatg/
 doknr: BJNR026610021
-builddate: '20260506174543'
+builddate: '20261222215543'
 ---
 
 # Gesetz über die Statistik im Handels- und Dienstleistungsbereich (HdlDlStatG)
 
-Stand: Zuletzt geändert durch Art. 2 G v. 22.12.2025 I Nr. 354
+Stand: Zuletzt geändert durch Art. 5 G v. 21.12.2026 I Nr. 409
 
 Quelle: <https://www.gesetze-im-internet.de/hdldlstatg/>
 
@@ -145,7 +145,7 @@ Absatz 1 Satz 2 und 3 gilt entsprechend. Erzielen Erhebungseinheiten erstmals ei
 
 (3) Maßgebend für die Auswahl der einzubeziehenden Erhebungseinheiten sind die Daten, die im Statistikregister nach § 13 Absatz 1 des Bundesstatistikgesetzes zum Zeitpunkt der Auswahl gespeichert sind.
 
-<!-- norm id="BJNE000902128" -->
+<!-- norm id="BJNE000903128" -->
 ### § 9 Erhebungsmerkmale für strukturstatistische Erhebungen
 
 (1) Erhebungsmerkmale für die strukturstatistischen Erhebungen sind:
@@ -156,7 +156,7 @@ Absatz 1 Satz 2 und 3 gilt entsprechend. Erzielen Erhebungseinheiten erstmals ei
 - 2\. Zahl der tätigen Personen sowie Personalaufwand:
   - a) Zahl der tätigen Personen nach Stellung im Beruf sowie nach Voll- und Teilzeittätigkeit jeweils nach dem Stand vom 30. September,
   - b) Summe der Bruttolöhne und -gehälter,
-  - c) gesetzliche und übrige Sozialaufwendungen der Arbeitgeber;
+  - c) Summe der gesetzlichen und übrigen Sozialaufwendungen der Arbeitgeber;
 - 3\. Umsätze, Vorleistungen sowie Steuern und Subventionen:
   - a) Umsätze oder Einnahmen nach In- und Ausland und sonstige betriebliche Erträge, für Erhebungseinheiten der Wirtschaftszweige des Abschnitts G auch Verkaufserlöse aus Sachanlagen,
   - b) Auslandsumsätze oder -einnahmen nach Sitz des Auftraggebers innerhalb und außerhalb der Europäischen Union,
@@ -171,7 +171,7 @@ Absatz 1 Satz 2 und 3 gilt entsprechend. Erzielen Erhebungseinheiten erstmals ei
   - a) Bruttoinvestitionen in Sachanlagen und immaterielle Vermögensgegenstände nach Arten,
   - b) Wert der selbst erstellten Sachanlagen und immateriellen Vermögensgegenstände.
 
-(2) Bei Erhebungseinheiten mit Umsätzen oder Einnahmen von weniger als 300 000 Euro im Berichtsjahr werden die Angaben nach Absatz 1 Nummer 2 Buchstabe a nur nach Stellung im Beruf erhoben und die Angaben nach Absatz 1 Nummer 2 Buchstabe c, Nummer 3 Buchstabe a, f und g sowie Nummer 4 jeweils nur als Summe erfasst. Abweichend von Absatz 1 werden bei Erhebungseinheiten der Wirtschaftszweige aus den Abschnitten G und I die Angaben zu Umsatz oder Einnahmen nach Absatz 1 Nummer 3 Buchstabe a nicht nach In- und Ausland differenziert.
+(2) Bei Erhebungseinheiten mit Umsätzen oder Einnahmen von weniger als 300 000 Euro im Berichtsjahr werden die Angaben nach Absatz 1 Nummer 2 Buchstabe a nur nach Stellung im Beruf erhoben und die Angaben nach Absatz 1 Nummer 3 Buchstabe a, f und g sowie Nummer 4 jeweils nur als Summe erfasst. Abweichend von Absatz 1 werden bei Erhebungseinheiten der Wirtschaftszweige aus den Abschnitten G und I die Angaben zu Umsatz oder Einnahmen nach Absatz 1 Nummer 3 Buchstabe a nicht nach In- und Ausland differenziert.
 
 (3) Bei Erhebungseinheiten mit Niederlassungen in mehreren Bundesländern und Umsätzen oder Einnahmen von 300 000 Euro und mehr im Berichtsjahr werden folgende Angaben zusätzlich unterteilt nach Bundesländern erfasst:
 

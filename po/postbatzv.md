@@ -3,16 +3,16 @@ abkuerzung: PostBATZV
 jurabk: PostBATZV
 titel: Verordnung über die Bewilligung von Altersteilzeit und die Gewährung eines Altersteilzeitzuschlags für die Beamtinnen und Beamten bei der Deutschen Post AG
 kurztitel: Postbeamtenaltersteilzeitverordnung
-stand: Zuletzt geändert durch Art. 3 V v. 1.12.2025 I Nr. 299
+stand: Zuletzt geändert durch Art. 1 V v. 16.12.2026 I Nr. 400
 ausfertigung: '2015-12-07'
 quelle: https://www.gesetze-im-internet.de/postbatzv/
 doknr: BJNR220410015
-builddate: '20260506174620'
+builddate: '20261222215602'
 ---
 
 # Verordnung über die Bewilligung von Altersteilzeit und die Gewährung eines Altersteilzeitzuschlags für die Beamtinnen und Beamten bei der Deutschen Post AG (PostBATZV)
 
-Stand: Zuletzt geändert durch Art. 3 V v. 1.12.2025 I Nr. 299
+Stand: Zuletzt geändert durch Art. 1 V v. 16.12.2026 I Nr. 400
 
 Quelle: <https://www.gesetze-im-internet.de/postbatzv/>
 
@@ -20,6 +20,7 @@ Quelle: <https://www.gesetze-im-internet.de/postbatzv/>
 >
 > ```text
 > (+++ Textnachweis ab: 1.1.2016 +++)
+>
 > (+++ Zur Anwendung vgl. § 78 Abs. 1 BBesG +++)
 > ```
 >

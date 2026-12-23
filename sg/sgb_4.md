@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 2 G v. 24.7.2026 I Nr. 228
 ausfertigung: '1976-12-23'
 quelle: https://www.gesetze-im-internet.de/sgb_4/
 doknr: BJNR138450976
-builddate: '20261221215531'
+builddate: '20261222215557'
 ---
 
 # Sozialgesetzbuch (SGB) Viertes Buch (IV) - Gemeinsame Vorschriften für die Sozialversicherung - (Artikel I des Gesetzes vom 23. Dezember 1976, BGBl. I S. 3845) (SGB 4)

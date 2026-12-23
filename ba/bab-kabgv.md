@@ -3,16 +3,16 @@ abkuerzung: BAB-KAbgV
 jurabk: BAB-KAbgV
 titel: Verordnung über Höhe und Erhebung der Konzessionsabgabe für das Betreiben eines Nebenbetriebs an der Bundesautobahn
 kurztitel: BAB-Konzessionsabgabenverordnung
-stand: Zuletzt geändert durch Art. 15 G v. 2.3.2023 I Nr. 56
+stand: Zuletzt geändert durch Art. 12 Abs. 1 G v. 21.12.2026 I Nr. 412
 ausfertigung: '1997-06-24'
 quelle: https://www.gesetze-im-internet.de/bab-kabgv/
 doknr: BJNR151300997
-builddate: '20230308213034'
+builddate: '20261222215559'
 ---
 
 # Verordnung über Höhe und Erhebung der Konzessionsabgabe für das Betreiben eines Nebenbetriebs an der Bundesautobahn (BAB-KAbgV)
 
-Stand: Zuletzt geändert durch Art. 15 G v. 2.3.2023 I Nr. 56
+Stand: Zuletzt geändert durch Art. 12 Abs. 1 G v. 21.12.2026 I Nr. 412
 
 Quelle: <https://www.gesetze-im-internet.de/bab-kabgv/>
 

@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 3 G v. 22.12.2025 I Nr. 352
 ausfertigung: '2015-12-21'
 quelle: https://www.gesetze-im-internet.de/fkaustg/
 doknr: BJNR253110015
-builddate: '20260506175825'
+builddate: '20261222215603'
 ---
 
 # Gesetz zum automatischen Austausch von Informationen über Finanzkonten in Steuersachen (FKAustG)

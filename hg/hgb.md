@@ -2,16 +2,16 @@
 abkuerzung: HGB
 jurabk: HGB
 titel: Handelsgesetzbuch
-stand: Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 398
+stand: Zuletzt geändert durch Art. 6 G v. 21.12.2026 I Nr. 412
 ausfertigung: '1897-05-10'
 quelle: https://www.gesetze-im-internet.de/hgb/
 doknr: BJNR002190897
-builddate: '20261221215507'
+builddate: '20261222215517'
 ---
 
 # Handelsgesetzbuch (HGB)
 
-Stand: Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 398
+Stand: Zuletzt geändert durch Art. 6 G v. 21.12.2026 I Nr. 412
 
 Quelle: <https://www.gesetze-im-internet.de/hgb/>
 

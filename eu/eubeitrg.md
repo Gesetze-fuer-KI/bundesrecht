@@ -7,7 +7,7 @@ stand: Geändert durch Art. 21 G v. 26.6.2013 I 1809
 ausfertigung: '2011-12-07'
 quelle: https://www.gesetze-im-internet.de/eubeitrg/
 doknr: BJNR259210011
-builddate: '20130725220102'
+builddate: '20261222215606'
 ---
 
 # Gesetz über die Durchführung der Amtshilfe bei der Beitreibung von Forderungen in Bezug auf bestimmte Steuern, Abgaben und sonstige Maßnahmen zwischen den Mitgliedstaaten der Europäischen Union (EUBeitrG)

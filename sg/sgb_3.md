@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 10b G v. 14.12.2026 I Nr. 383
 ausfertigung: '1997-03-24'
 quelle: https://www.gesetze-im-internet.de/sgb_3/
 doknr: BJNR059500997
-builddate: '20261221215521'
+builddate: '20261222215547'
 ---
 
 # Sozialgesetzbuch (SGB) Drittes Buch (III) - Arbeitsförderung - (Artikel 1 des Gesetzes vom 24. März 1997, BGBl. I S. 594) (SGB 3)

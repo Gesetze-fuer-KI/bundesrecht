@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 15 Abs. 14 G v. 3.7.2026 I Nr. 199
 ausfertigung: '2017-07-18'
 quelle: https://www.gesetze-im-internet.de/vdg/
 doknr: BJNR274510017
-builddate: '20261211215514'
+builddate: '20261222215607'
 ---
 
 # Vertrauensdienstegesetz (VDG)
@@ -155,9 +155,6 @@ Angaben über die Vertretungsmacht dürfen nur dann in das qualifizierte Zertifi
 
 (2) Soweit eine Person, die einen qualifizierten Vertrauensdienst nutzen will, bereits zu einem früheren Zeitpunkt nach Artikel 24 Absatz 2 Buchstabe d der Verordnung (EU) Nr. 910/2014 sowie nach Absatz 1 unterrichtet worden ist und sich keine Änderungen ergeben haben, kann eine erneute Unterrichtung unterbleiben.
 
-<!-- gliederung id="BJNG000301119" ebene="1" -->
-## Teil 3 Qualifizierte elektronische Signaturen und Siegel
-
 <!-- norm id="BJNE001501119" -->
 ### § 12 Widerruf qualifizierter Zertifikate
 
@@ -179,16 +176,13 @@ Weitere Widerrufsgründe können vertraglich vereinbart werden. Wurde ein qualif
 
 (3) Liegen die in Absatz 1 Satz 1 Nummer 3 oder eine der in Absatz 1 Satz 1 Nummer 4 genannten Voraussetzungen vor, so kann die Aufsichtsstelle den Widerruf eines qualifizierten Zertifikats anordnen.
 
-<!-- gliederung id="BJNG000401119" ebene="1" -->
-## Teil 4 Elektronische Attributsbescheinigungen
-
 <!-- norm id="BJNE001601119" -->
 ### § 13 Langfristige Beweiserhaltung
 
 Sofern hierfür Bedarf besteht, sind qualifiziert elektronisch signierte, gesiegelte oder zeitgestempelte Daten durch geeignete Maßnahmen neu zu schützen, bevor der Sicherheitswert der vorhandenen Signaturen, Siegel oder Zeitstempel durch Zeitablauf geringer wird. Die neue Sicherung muss nach dem Stand der Technik erfolgen.
 
-<!-- gliederung id="BJNG000501119" ebene="1" -->
-## Teil 5 Schlussvorschriften
+<!-- gliederung id="BJNG000301119" ebene="1" -->
+## Teil 3 Qualifizierte elektronische Signaturen und Siegel
 
 <!-- norm id="BJNE001801119" -->
 ### § 14 Benannte Stellen nach Artikel 30 Absatz 1 der Verordnung (EU) Nr. 910/2014
@@ -207,6 +201,9 @@ Die Erstellung der fachlichen Kriterien erfolgt unter maßgeblicher Berücksicht
 
 (3) Das Bundesamt für Sicherheit in der Informationstechnik ist die öffentliche Stelle gemäß Artikel 30 Absatz 1 der Verordnung (EU) Nr. 910/2014 sowie gemäß Artikel 39 Absatz 2 in Verbindung mit Artikel 30 Absatz 1 der Verordnung (EU) Nr. 910/2014.
 
+<!-- gliederung id="BJNG000401119" ebene="1" -->
+## Teil 4 Elektronische Attributsbescheinigungen
+
 <!-- norm id="BJNE001902119" -->
 ### § 15 Zentrale Anlaufstelle für öffentliche Stellen
 
@@ -216,6 +213,9 @@ Die Erstellung der fachlichen Kriterien erfolgt unter maßgeblicher Berücksicht
 - 2\. Herstellung der erforderlichen Kontakte zu anderen zuständigen Behörden zur Unterstützung der Ausstellung elektronischer Attributsbescheinigungen nach Artikel 3 Nummer 46 der Verordnung (EU) Nr. 910/2014.
 
 (2) Die zentrale Anlaufstelle stellt wesentliche Informationen auf ihrer Internetseite bereit.
+
+<!-- gliederung id="BJNG000501119" ebene="1" -->
+## Teil 5 Schlussvorschriften
 
 <!-- norm id="BJNE002001119" -->
 ### § 16 Bußgeldvorschriften

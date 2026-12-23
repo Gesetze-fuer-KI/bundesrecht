@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 15 Abs. 8 G v. 4.5.2021 I 882
 ausfertigung: '2007-03-17'
 quelle: https://www.gesetze-im-internet.de/erws_ag/
 doknr: BJNR031410007
-builddate: '20260506175102'
+builddate: '20261222215544'
 ---
 
 # Gesetz zur Ausführung des Haager Übereinkommens vom 13. Januar 2000 über den internationalen Schutz von Erwachsenen (ErwSÜAG)
@@ -132,7 +132,7 @@ Die Feststellung nach Artikel 23 des Übereinkommens, dass die Voraussetzungen f
 
 (2) Für die Entscheidung über den Antrag ist das Betreuungsgericht ausschließlich zuständig, das im ersten Rechtszug über die Anerkennungsfeststellung oder Vollstreckbarerklärung entschieden hat.
 
-<!-- norm id="BJNE001304125" -->
+<!-- norm id="BJNE001305131" -->
 ### § 12 Widerspruch im Konsultationsverfahren
 
 (1) Das Gericht soll insbesondere dann nach Artikel 33 Abs. 2 des Übereinkommens einer Unterbringung im Inland widersprechen, wenn
@@ -144,7 +144,7 @@ Die Feststellung nach Artikel 23 des Übereinkommens, dass die Voraussetzungen f
 - 5\. einer erforderlichen Genehmigung der Ausländerbehörde Gründe entgegenstehen oder
 - 6\. die Übernahme der Kosten für die Unterbringung nicht geregelt ist.
 
-(2) Im Fall einer Unterbringung, die mit Freiheitsentzug verbunden ist, oder einer Maßnahme im Sinn des § 1831 Absatz 4 oder § 1832 Absatz 1 oder Absatz 4 des Bürgerlichen Gesetzbuchs spricht sich das Gericht unbeschadet des Absatzes 1 nach Artikel 33 Abs. 2 des Übereinkommens gegen das Ersuchen aus, wenn
+(2) Im Fall einer Unterbringung, die mit Freiheitsentzug verbunden ist, oder einer Maßnahme im Sinn des § 1831 Absatz 4 oder § 1832 Absatz 1, 2 oder 5 des Bürgerlichen Gesetzbuchs spricht sich das Gericht unbeschadet des Absatzes 1 nach Artikel 33 Abs. 2 des Übereinkommens gegen das Ersuchen aus, wenn
 
 - 1\. im ersuchenden Staat über die ersuchte Maßnahme kein Gericht entscheidet oder
 - 2\. bei Zugrundelegung des mitgeteilten Sachverhalts nach innerstaatlichem Recht die Anordnung der ersuchten Maßnahme nicht zulässig wäre.
@@ -155,7 +155,7 @@ Die Feststellung nach Artikel 23 des Übereinkommens, dass die Voraussetzungen f
 
 (5) Der Widerspruch nach Artikel 33 Abs. 2 des Übereinkommens ist der ersuchenden Behörde unverzüglich bekannt zu machen. Die Entscheidung, von einem Widerspruch abzusehen, ist dem Betroffenen selbst und, falls ein solcher bestellt ist, dem Betreuer oder einer Person mit vergleichbaren Aufgaben sowie dem Leiter der Einrichtung bekannt zu machen, in welcher der Betroffene untergebracht werden soll. Der Beschluss ist unanfechtbar.
 
-(6) Im Übrigen sind auf das Verfahren die §§ 316, 317 Absatz 1 Satz 1, Absatz 5, 6, die §§ 318, 325 Absatz 1 und § 338 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit sowie § 8 Abs. 1 Satz 1, Abs. 3 und 4 entsprechend anzuwenden.
+(6) Im Übrigen sind auf das Verfahren die §§ 316, 317 Absatz 1 Satz 1, Absatz 3, 4, die §§ 318, 325 Absatz 1 und § 338 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit sowie § 8 Abs. 1 Satz 1, Abs. 3 und 4 entsprechend anzuwenden.
 
 <!-- norm id="BJNE001400000" -->
 ### § 13 Bescheinigungen über inländische Schutzmaßnahmen

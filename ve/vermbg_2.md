@@ -3,16 +3,16 @@ abkuerzung: 5. VermBG
 jurabk: VermBG 2
 titel: Fünftes Gesetz zur Förderung der Vermögensbildung der Arbeitnehmer
 kurztitel: Fünftes Vermögensbildungsgesetz
-stand: zuletzt geändert durch Art. 51 G v. 2.12.2024 I Nr. 387
+stand: zuletzt geändert durch Art. 12 Abs. 3 G v. 21.12.2026 I Nr. 412
 ausfertigung: '1965-07-01'
 quelle: https://www.gesetze-im-internet.de/vermbg_2/
 doknr: BJNR005850965
-builddate: '20250320223504'
+builddate: '20261222215520'
 ---
 
 # Fünftes Gesetz zur Förderung der Vermögensbildung der Arbeitnehmer (5. VermBG)
 
-Stand: zuletzt geändert durch Art. 51 G v. 2.12.2024 I Nr. 387
+Stand: zuletzt geändert durch Art. 12 Abs. 3 G v. 21.12.2026 I Nr. 412
 
 Quelle: <https://www.gesetze-im-internet.de/vermbg_2/>
 

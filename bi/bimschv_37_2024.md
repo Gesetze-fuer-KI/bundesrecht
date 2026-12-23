@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 2 G v. 1.6.2026 I Nr. 163
 ausfertigung: '2024-04-17'
 quelle: https://www.gesetze-im-internet.de/bimschv_37_2024/
 doknr: BJNR0830A0024
-builddate: '20261208215508'
+builddate: '20261222215549'
 ---
 
 # Siebenunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes (Verordnung zur Anrechnung von strombasierten Kraftstoffen und mitverarbeiteten biogenen Rohstoffen auf die Treibhausgasquote und zur Anrechnung auf die Verpflichtung nach Artikel 4 in Verbindung mit Anhang I der Verordnung (EU) 2023/2405) (37. BImSchV)
@@ -167,7 +167,7 @@ Für erneuerbaren Kraftstoff nicht biogenen Ursprungs zum Einsatz als Erfüllung
 - 1\. synthetische Flugkraftstoffe, die in der Europäischen Union hergestellt worden sind, und erneuerbaren Wasserstoff für die Luftfahrt, der in der Europäischen Union hergestellt worden ist, und
 - 2\. synthetische Flugkraftstoffe, die aus Staaten, die nicht Mitgliedstaaten der Europäischen Union sind (Drittstaaten), importiert werden, und erneuerbaren Wasserstoff für die Luftfahrt, der aus Drittstaaten importiert wird.
 
-<!-- norm id="BJNE005900130" -->
+<!-- norm id="BJNE005901129" -->
 ### § 3b Mindestanteil an erneuerbaren Kraftstoffen nicht biogenen Ursprungs
 
 (1) Verpflichtete nach § 37a Absatz 1 Satz 1 und 2 in Verbindung mit Absatz 4 Satz 1 bis 3 des Bundes-Immissionsschutzgesetzes haben jährlich einen Mindestanteil an erneuerbaren Kraftstoffen nicht biogenen Ursprungs in Verkehr zu bringen. Die Höhe des Mindestanteils beträgt
@@ -185,7 +185,7 @@ Für erneuerbaren Kraftstoff nicht biogenen Ursprungs zum Einsatz als Erfüllung
 - 11\. 9,0 Prozent ab dem Kalenderjahr 2039,
 - 12\. 10,0 Prozent ab dem Kalenderjahr 2040.
 
-(2) Der Mindestanteil bezieht sich auf die energetische Menge der bei der Berechnung des Referenzwerts nach § 37a Absatz 4 Satz 3 des Bundes-Immissionsschutzgesetzes zu berücksichtigenden Kraftstoffe zuzüglich der energetischen Menge der eingesetzten Erfüllungsoptionen.
+(2) Der Mindestanteil bezieht sich auf die energetische Menge der bei der Berechnung des Referenzwerts nach § 37a Absatz 4 Satz 3 des Bundes-Immissionsschutzgesetzes zu berücksichtigenden Kraftstoffe zuzüglich der energetischen Menge der eingesetzten Erfüllungsoptionen. Ab dem Verpflichtungsjahr 2027 bleiben dabei die Faktoren nach § 5 Absatz 3 und § 7 Absatz 6 der Verordnung zur Festlegung weiterer Bestimmungen zur Treibhausgasminderung bei Kraftstoffen vom 8. Dezember 2017 (BGBl. I S. 3892), die zuletzt durch Artikel 3 der Verordnung vom 17. Dezember 2026 (BGBl. 2026 I Nr. 401) geändert worden ist, in der jeweils geltenden Fassung, sowie nach § 3 Absatz 5 und § 13 Absatz 4 unberücksichtigt.
 
 (3) Erneuerbare Kraftstoffe nicht biogenen Ursprungs sind nicht auf den Mindestanteil nach Absatz 1 anrechenbar, wenn keine Vor-Ort-Kontrollen nach § 4b Absatz 1 der Verordnung zur Festlegung weiterer Bestimmungen zur Treibhausgasminderung bei Kraftstoffen gestattet werden. Satz 1 gilt nur für Kraftstoffe, die ab dem Verpflichtungsjahr 2027 in Verkehr gebracht werden oder als in Verkehr gebracht gelten.
 
@@ -560,7 +560,7 @@ Nachweise sind unwirksam, wenn
 
 Anerkannte Zertifikate sind Zertifikate, die nach § 25 ausgestellt worden sind.
 
-<!-- norm id="BJNE002701130" -->
+<!-- norm id="BJNE002702129" -->
 #### § 25 Ausstellung von Zertifikaten
 
 (1) Zur Ausstellung von Zertifikaten sind nur anerkannte Zertifizierungsstellen nach § 30 berechtigt. Die Zertifikate müssen in dem Zertifizierungssystem nach Absatz 2 Nummer 1 ausgestellt werden.
@@ -579,7 +579,7 @@ Anerkannte Zertifikate sind Zertifikate, die nach § 25 ausgestellt worden sind.
 
 (3) Nach Ablauf der Gültigkeit eines Zertifikates kann Schnittstellen und Lieferanten auf Antrag ein neues Zertifikat ausgestellt werden, wenn ein Re-Zertifizierungsverfahren ergeben hat, dass die Anforderungen gemäß Absatz 2 weiterhin erfüllt sind.
 
-(4) Zwischen dem Abschluss der letzten Tätigkeiten vor Ort im Rahmen der Evaluierung gemäß Kapitel 7.4 der DIN EN ISO/IEC 17065, Ausgabe Januar 2013, und der Ausstellung eines Zertifikates darf ein Zeitraum von höchstens 42 Tagen liegen. Wenn die Re-Zertifizierungstätigkeiten vor Ablauf der bestehenden Zertifizierung erfolgreich abgeschlossen werden, kann das Ablaufdatum der neuen Zertifizierung auf dem vorangegangenen Zertifizierungszyklus basieren. Das Ausgabedatum des neuen Zertifikates muss dem Tag der Re-Zertifizierungsentscheidung oder einem späteren entsprechen. Wenn die Zertifizierungsstelle vor Ablauf des Zertifizierungsdatums die Re-Zertifizierung nicht abschließen kann oder außerstande ist, die Umsetzung von Korrekturen und Korrekturmaßnahmen für eine beliebige Nichtkonformität zu verifizieren, dann darf keine Empfehlung für die Re-Zertifizierung ausgesprochen werden und darf die Gültigkeit der Zertifizierung nicht verlängert werden. In diesem Fall ist der Antragsteller hierüber zu informieren; dabei sind ihm die Konsequenzen der nicht verlängerten Gültigkeit zu erläutern. Unter der Voraussetzung, dass die ausstehenden Re-Zertifizierungstätigkeiten nach Ablauf der letzten Zertifizierung abgeschlossen worden sind, kann die Zertifizierungsstelle innerhalb von drei Monaten nach Ablauf der Zertifizierung die Zertifizierung wiederherstellen. Das Gültigkeitsdatum des Zertifikates muss dem Ausgabedatum nach Satz 3 entsprechend datiert sein und das Ablaufdatum der neuen Zertifizierung muss auf dem vorangegangenen Zertifizierungszyklus basieren.
+(4) Zwischen dem Abschluss der letzten Tätigkeiten vor Ort im Rahmen der Evaluierung gemäß Kapitel 7.4 der DIN EN ISO/IEC 17065, Ausgabe Januar 2013, und der Ausstellung eines Zertifikates darf ein Zeitraum von höchstens 60 Tagen liegen. Wenn die Re-Zertifizierungstätigkeiten vor Ablauf der bestehenden Zertifizierung erfolgreich abgeschlossen werden, kann das Ablaufdatum der neuen Zertifizierung auf dem vorangegangenen Zertifizierungszyklus basieren. Das Ausgabedatum des neuen Zertifikates muss dem Tag der Re-Zertifizierungsentscheidung oder einem späteren entsprechen. Wenn die Zertifizierungsstelle vor Ablauf des Zertifizierungsdatums die Re-Zertifizierung nicht abschließen kann oder außerstande ist, die Umsetzung von Korrekturen und Korrekturmaßnahmen für eine beliebige Nichtkonformität zu verifizieren, dann darf keine Empfehlung für die Re-Zertifizierung ausgesprochen werden und darf die Gültigkeit der Zertifizierung nicht verlängert werden. In diesem Fall ist der Antragsteller hierüber zu informieren; dabei sind ihm die Konsequenzen der nicht verlängerten Gültigkeit zu erläutern. Unter der Voraussetzung, dass die ausstehenden Re-Zertifizierungstätigkeiten nach Ablauf der letzten Zertifizierung abgeschlossen worden sind, kann die Zertifizierungsstelle innerhalb von drei Monaten nach Ablauf der Zertifizierung die Zertifizierung wiederherstellen. Das Gültigkeitsdatum des Zertifikates muss dem Ausgabedatum nach Satz 3 entsprechend datiert sein und das Ablaufdatum der neuen Zertifizierung muss auf dem vorangegangenen Zertifizierungszyklus basieren.
 
 <!-- norm id="BJNE002801130" -->
 #### § 26 Inhalt der Zertifikate
@@ -987,12 +987,12 @@ Ordnungswidrig im Sinne des § 62 Absatz 2 Nummer 3b des Bundes-Immissionsschutz
 - 4\. einer vollziehbaren Anordnung nach § 31a Absatz 4 Satz 1 oder § 42 Absatz 3a Satz 1 zuwiderhandelt oder
 - 5\. entgegen § 38 Absatz 3 Satz 1 eine Kontrolle nicht duldet.
 
-<!-- norm id="BJNE005501130" -->
+<!-- norm id="BJNE005502129" -->
 ### § 53 Übergangsvorschrift
 
 (1) Diese Verordnung ist auf erneuerbare Kraftstoffe nicht biogenen Ursprungs anzuwenden, die ab dem 1. Juli 2024 in Verkehr gebracht werden. Für erneuerbare Kraftstoffe nicht biogenen Ursprungs, die bis einschließlich 30. Juni 2024 in Verkehr gebracht werden, gelten die Regelungen der Verordnung zur Anrechnung von strombasierten Kraftstoffen und mitverarbeiteten biogenen Ölen auf die Treibhausgasquote vom 15. Mai 2017 (BGBl. I S. 1195) in ihrer bis einschließlich 19. April 2024 geltenden Fassung.
 
-(2) Zertifizierungsstellen, die am 6. Juni 2026 bereits nach § 43 in der bis zum 6. Juni 2026 geltenden Fassung anerkannt waren oder bis zum Ablauf des 6. Juni 2026 einen vollständigen Antrag nach § 43 in der bis zum 6. Juni 2026 geltenden Fassung gestellt haben, gelten längstens bis zum 31. Dezember 2026 als anerkannte Zertifizierungsstelle im Sinne des § 30, wenn die Voraussetzungen nach den Absätzen 3 und 4 erfüllt sind.
+(2) Zertifizierungsstellen, die am 6. Juni 2026 bereits nach § 43 in der bis zum 6. Juni 2026 geltenden Fassung anerkannt waren oder bis zum Ablauf des 6. Juni 2026 einen vollständigen Antrag nach § 43 in der bis zum 6. Juni 2026 geltenden Fassung gestellt haben, gelten längstens bis zum 31. Dezember 2027 als anerkannte Zertifizierungsstelle im Sinne des § 30, wenn die Voraussetzungen nach den Absätzen 3 und 4 erfüllt sind.
 
 (3) Die Zertifizierungsstellen nach Absatz 2, mit Sitz in Deutschland, haben bis zum Ablauf des 7. Juli 2026 bei der nationalen Akkreditierungsstelle gemäß § 1 Absatz 1 des Akkreditierungsstellengesetzes und der Verordnung (EG) 765/2008 einen Antrag auf Akkreditierung zum Nachweis der Qualifikationsanforderungen gemäß Artikel 11 Absatz 1 der Durchführungsverordnung (EU) 2022/996 zu stellen.
 

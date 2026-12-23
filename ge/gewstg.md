@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 8 G v. 29.6.2026 I Nr. 197
 ausfertigung: '1936-12-01'
 quelle: https://www.gesetze-im-internet.de/gewstg/
 doknr: BJNR009790936
-builddate: '20261125215503'
+builddate: '20261222215525'
 ---
 
 # Gewerbesteuergesetz (GewStG)

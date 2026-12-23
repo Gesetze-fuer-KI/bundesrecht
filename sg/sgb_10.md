@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 2 G v. 15.10.2026 I Nr. 307
 ausfertigung: '1980-08-18'
 quelle: https://www.gesetze-im-internet.de/sgb_10/
 doknr: BJNR114690980
-builddate: '20261020215508'
+builddate: '20261222215551'
 ---
 
 # Zehntes Buch Sozialgesetzbuch - Sozialverwaltungsverfahren und Sozialdatenschutz - (SGB X)

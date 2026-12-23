@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 10 G v. 22.6.2026 I Nr. 192
 ausfertigung: '1974-04-17'
 quelle: https://www.gesetze-im-internet.de/erbstg_1974/
 doknr: BJNR109330974
-builddate: '20260810220011'
+builddate: '20261222215550'
 ---
 
 # Erbschaftsteuer- und Schenkungsteuergesetz (ErbStG)

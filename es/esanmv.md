@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 1 V v. 4.11.2024 I Nr. 341
 ausfertigung: '2020-01-02'
 quelle: https://www.gesetze-im-internet.de/esanmv/
 doknr: BJNR000300020
-builddate: '20241231222003'
+builddate: '20261222215503'
 ---
 
 # Verordnung zur Bestimmung von Mindestanforderungen für energetische Maßnahmen bei zu eigenen Wohnzwecken genutzten Gebäuden nach § 35c des Einkommensteuergesetzes (ESanMV)

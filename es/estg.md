@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 3 G v. 8.12.2026 I Nr. 371
 ausfertigung: '1934-10-16'
 quelle: https://www.gesetze-im-internet.de/estg/
 doknr: BJNR010050934
-builddate: '20261211215503'
+builddate: '20261222215527'
 ---
 
 # Einkommensteuergesetz (EStG)
@@ -5063,7 +5063,7 @@ so ist der Gewinn, den ein Steuerpflichtiger, der im Sinne eines Abkommens zur V
 > (+++ § 51a Abs. 2a S 1 (FG. 2015-07-23): Zur Anwendung vgl. § 52 Abs. 32a Satz 1 u. 2 (F. 2015-07-16) +++)  
 > (+++ § 51a Abs. 2c u. 2e (FG. 2013-06-30): Zur Anwendung vgl. § 52 Abs. 49 (F. 2014-07-25) +++)
 
-<!-- norm id="BJNE052303123" -->
+<!-- norm id="BJNE054800123" -->
 ### § 52 Anwendungsvorschriften
 
 (1) ¹Diese Fassung des Gesetzes ist, soweit in den folgenden Absätzen nichts anderes bestimmt ist, erstmals für den Veranlagungszeitraum 2026 anzuwenden. ²Beim Steuerabzug vom Arbeitslohn gilt Satz 1 mit der Maßgabe, dass diese Fassung erstmals auf den laufenden Arbeitslohn anzuwenden ist, der für einen nach dem 31. Dezember 2025 endenden Lohnzahlungszeitraum gezahlt wird, und auf sonstige Bezüge, die nach dem 31. Dezember 2025 zufließen. ³Beim Steuerabzug vom Kapitalertrag gilt Satz 1 mit der Maßgabe, dass diese Fassung des Gesetzes erstmals auf Kapitalerträge anzuwenden ist, die dem Gläubiger nach dem 31. Dezember 2025 zufließen.
@@ -5115,7 +5115,7 @@ so ist der Gewinn, den ein Steuerpflichtiger, der im Sinne eines Abkommens zur V
 
 (15a) ¹Die Inanspruchnahme der Sonderabschreibungen nach § 7b in der Fassung des Artikels 1 des Gesetzes vom 4. August 2019 (BGBl. I S. 1122) kann erstmalig für den Veranlagungszeitraum 2018 und letztmalig für den Veranlagungszeitraum 2026, in den Fällen des § 4a letztmalig für Wirtschaftsjahre, die vor dem 1. Januar 2027 enden, geltend gemacht werden. ²Das gilt auch dann, wenn der Abschreibungszeitraum nach § 7b Absatz 1 noch nicht abgelaufen ist. ³§ 7b Absatz 5 in der Fassung des Artikels 4 des Gesetzes vom 16. Dezember 2022 (BGBl. I S. 2294) gilt für Sonderabschreibungen, die für neue Wohnungen in Anspruch genommen werden, die aufgrund eines nach dem 31. Dezember 2022 und vor dem 1. Oktober 2029 gestellten Bauantrags oder einer in diesem Zeitraum getätigten Bauanzeige hergestellt werden.
 
-(15b) § 7c in der Fassung des Artikels 2 des Gesetzes vom 12. Dezember 2019 (BGBl. I S. 2451) ist für nach dem 31. Dezember 2019 und vor dem 1. Januar 2031 angeschaffte neue Elektrolieferfahrzeuge anzuwenden.
+(15b) (weggefallen)
 
 (16) ¹§ 7g Absatz 1 Satz 1, 2 Nummer 1, Absatz 2 Satz 1 und 3, Absatz 4 Satz 1 sowie Absatz 6 in der Fassung des Artikels 1 des Gesetzes vom 21. Dezember 2020 (BGBl. I S. 3096) ist erstmals für Investitionsabzugsbeträge und Sonderabschreibungen anzuwenden, die in nach dem 31. Dezember 2019 endenden Wirtschaftsjahren in Anspruch genommen werden; bei nach § 4a vom Kalenderjahr abweichenden Wirtschaftsjahren ist § 7g Absatz 1 Satz 2 Nummer 1 und Absatz 6 Nummer 1 spätestens für Investitionsabzugsbeträge und Sonderabschreibungen anzuwenden, die in nach dem 17. Juli 2020 endenden Wirtschaftsjahren in Anspruch genommen werden. ²§ 7g Absatz 2 Satz 2 und Absatz 7 in der Fassung des Artikels 1 des Gesetzes vom 21. Dezember 2020 (BGBl. I S. 3096) ist erstmals für Investitionsabzugsbeträge anzuwenden, die in nach dem 31. Dezember 2020 endenden Wirtschaftsjahren in Anspruch genommen werden. ³Bei in nach dem 31. Dezember 2016 und vor dem 1. Januar 2018 endenden Wirtschaftsjahren beanspruchten Investitionsabzugsbeträgen endet die Investitionsfrist abweichend von § 7g Absatz 3 Satz 1 erst zum Ende des sechsten auf das Wirtschaftsjahr des Abzugs folgenden Wirtschaftsjahres. ⁴Bei in nach dem 31. Dezember 2017 und vor dem 1. Januar 2019 endenden Wirtschaftsjahren beanspruchten Investitionsabzugsbeträgen endet die Investitionsfrist abweichend von § 7g Absatz 3 Satz 1 erst zum Ende des fünften auf das Wirtschaftsjahr des Abzugs folgenden Wirtschaftsjahres. ⁵Bei in nach dem 31. Dezember 2018 und vor dem 1. Januar 2020 endenden Wirtschaftsjahren beanspruchten Investitionsabzugsbeträgen endet die Investitionsfrist abweichend von § 7g Absatz 3 Satz 1 erst zum Ende des vierten auf das Wirtschaftsjahr des Abzugs folgenden Wirtschaftsjahres. ⁶§ 7g Absatz 5 in der Fassung des Artikels 3 des Gesetzes vom 27. März 2024 (BGBl. 2024 I Nr. 108) ist erstmals für abnutzbare bewegliche Wirtschaftsgüter des Anlagevermögens anzuwenden, die nach dem 31. Dezember 2023 angeschafft oder hergestellt werden.
 

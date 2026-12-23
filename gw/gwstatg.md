@@ -2,16 +2,16 @@
 abkuerzung: GWStatG
 jurabk: GWStatG
 titel: Gesetz über die Statistik zu globalen Wertschöpfungsketten
-stand: Geändert durch Art. 10 G v. 22.12.2025 I Nr. 354
+stand: Zuletzt geändert durch Art. 6 G v. 21.12.2026 I Nr. 409
 ausfertigung: '2024-01-17'
 quelle: https://www.gesetze-im-internet.de/gwstatg/
 doknr: BJNR00D0B0024
-builddate: '20260506174902'
+builddate: '20261222215526'
 ---
 
 # Gesetz über die Statistik zu globalen Wertschöpfungsketten (GWStatG)
 
-Stand: Geändert durch Art. 10 G v. 22.12.2025 I Nr. 354
+Stand: Zuletzt geändert durch Art. 6 G v. 21.12.2026 I Nr. 409
 
 Quelle: <https://www.gesetze-im-internet.de/gwstatg/>
 
@@ -21,7 +21,7 @@ Quelle: <https://www.gesetze-im-internet.de/gwstatg/>
 > (+++ Textnachweis ab: 23.1.2024 +++)
 > ```
 >
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 354 +++)  
+> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 354 u. G v. 21.12.2026 I Nr. 409 +++)  
 > Das G wurde als Artikel 1 des G v. 17.1.2024 I Nr. 13 vom Bundestag beschlossen. Es ist gem. Art. 4 dieses G am 23.1.2024 in Kraft getreten.
 
 <!-- norm id="BJNE000100000" -->
@@ -69,10 +69,10 @@ Im Sinne dieses Gesetzes sind
 
 (3) Maßgebend für die Auswahl der einzubeziehenden Erhebungseinheiten sind die Daten, die im Statistikregister nach § 13 Absatz 1 des Bundesstatistikgesetzes zum Zeitpunkt der Auswahl gespeichert sind.
 
-<!-- norm id="BJNE000600000" -->
+<!-- norm id="BJNE000601128" -->
 ## § 6 Erhebungsmerkmale
 
-(1) Erhebungsmerkmale sind die Merkmale zu dem Thema „globale Wertschöpfungsketten“ nach der Verordnung (EU) 2019/2152 in der jeweils geltenden Fassung sowie nach der Durchführungsverordnung (EU) 2022/918 in der jeweils geltenden Fassung.
+(1) Erhebungsmerkmale sind die Merkmale zu dem Thema „globale Wertschöpfungsketten“ nach der Verordnung (EU) 2019/2152 in der jeweils geltenden Fassung sowie nach der Durchführungsverordnung (EU) 2022/918 in der jeweils geltenden Fassung. Ausgenommen hiervon sind das Merkmal „Zahl der Lohn- und Gehaltsempfänger und Selbstständigen“ gemäß der Durchführungsverordnung (EU) 2022/918 sowie alle Merkmale, die in dieser Verordnung als freiwillig gekennzeichnet sind.
 
 (2) Das Statistische Bundesamt stellt über öffentlich zugängliche Netze Informationen zu der Verordnung (EU) 2019/2152 in der jeweils geltenden Fassung sowie zu den Rechtsakten, die auf der Grundlage dieser Verordnung erlassen werden, in der jeweils geltenden Fassung bereit. Das Statistische Bundesamt informiert dabei insbesondere über
 

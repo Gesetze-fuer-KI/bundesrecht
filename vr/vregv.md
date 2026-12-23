@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 1 V v. 17.8.2026 I Nr. 238
 ausfertigung: '2005-02-21'
 quelle: https://www.gesetze-im-internet.de/vregv/
 doknr: BJNR031800005
-builddate: '20260930215531'
+builddate: '20261222215544'
 ---
 
 # Verordnung über das Zentrale Vorsorgeregister (VRegV)
@@ -28,7 +28,7 @@ Quelle: <https://www.gesetze-im-internet.de/vregv/>
 
 Auf Grund des § 78a Abs. 3 der Bundesnotarordnung, der durch Artikel 2b des Gesetzes vom 23. April 2004 (BGBl. I S. 598) eingefügt worden ist, verordnet das Bundesministerium der Justiz:
 
-<!-- norm id="BJNE000205131" -->
+<!-- norm id="BJNE000206131" -->
 ## § 1 Inhalt des Zentralen Vorsorgeregisters
 
 (1) Im Zentralen Vorsorgeregister können folgende Vorsorgeverfügungen nach § 78a Absatz 1 Satz 1 der Bundesnotarordnung registriert werden:

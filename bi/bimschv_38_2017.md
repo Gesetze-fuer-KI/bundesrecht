@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 2 V v. 23.12.2025 I Nr. 367
 ausfertigung: '2017-12-08'
 quelle: https://www.gesetze-im-internet.de/bimschv_38_2017/
 doknr: BJNR389200017
-builddate: '20261125215516'
+builddate: '20261222215612'
 ---
 
 # Achtunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes (38. BImSchV)
@@ -309,7 +309,7 @@ Die nach § 20 Absatz 1 zuständige Stelle kann verlangen, dass der Dritte inner
 <!-- gliederung id="BJNG000700000" ebene="1" -->
 ## Teil 3 Indirekte Landnutzungsänderungen
 
-<!-- norm id="BJNE001503130" -->
+<!-- norm id="BJNE001504129" -->
 ### § 13 Obergrenze für die Anrechenbarkeit von Biokraftstoffen aus Nahrungs- und Futtermittelpflanzen
 
 (1) Übersteigt in einem Verpflichtungsjahr der energetische Anteil der Biokraftstoffe aus Nahrungs- und Futtermittelpflanzen
@@ -323,15 +323,15 @@ Die nach § 20 Absatz 1 zuständige Stelle kann verlangen, dass der Dritte inner
 - 7\. ab dem Kalenderjahr 2032 5,5 Prozent,
 - 8\. ab dem Kalenderjahr 2033 5,8 Prozent,
 
-so wird für die Treibhausgasemissionen der diesen Anteil übersteigenden Biokraftstoffe aus Nahrungs- und Futtermittelpflanzen der Basiswert zugrunde gelegt. Im Fall von biogenem Flüssiggas wird abweichend von Satz 1 anstelle des Basiswertes der Wert nach Anlage 2 Buchstabe a zugrunde gelegt. Im Fall von Biomethan wird abweichend von Satz 1 anstelle des Basiswertes der Wert nach Anlage 2 Buchstabe b zugrunde gelegt. Im Fall von verflüssigtem Biomethan nach § 12a wird abweichend von Satz 1 anstelle des Basiswerts der Wert nach Anlage 2 Buchstabe c zugrunde gelegt.
+so wird für die Treibhausgasemissionen der diesen Anteil übersteigenden Biokraftstoffe aus Nahrungs- und Futtermittelpflanzen der Basiswert zugrunde gelegt.
 
-(2) Die Obergrenze nach Absatz 1 bezieht sich prozentual auf die energetische Menge der bei der Berechnung des Referenzwertes nach § 37a Absatz 4 Satz 3 des Bundes-Immissionsschutzgesetzes zu berücksichtigenden Kraftstoffe.
+(2) Die Obergrenze nach Absatz 1 bezieht sich prozentual auf die energetische Menge der bei der Berechnung des Referenzwertes nach § 37a Absatz 4 Satz 3 des Bundes-Immissionsschutzgesetzes zu berücksichtigenden Kraftstoffe und Erfüllungsoptionen. Ab dem Verpflichtungsjahr 2027 bleiben dabei die Faktoren nach § 3 Absatz 5 und § 13 Absatz 5 Nummer 1 der Verordnung zur Anrechnung von strombasierten Kraftstoffen und mitverarbeiteten biogenen Rohstoffen auf die Treibhausgasquote und zur Anrechnung auf die Verpflichtung nach Artikel 4 in Verbindung mit Anhang I der Verordnung (EU) 2023/2405 vom 17. April 2024 (BGBl. 2024 I Nr. 131), die zuletzt durch Artikel 1 der Verordnung vom 17. Dezember 2026 (BGBl. 2026 I Nr. 401) geändert worden ist, sowie nach § 5 Absatz 3 und § 7 Absatz 6 unberücksichtigt.
 
 (3) Biokraftstoffe aus Nahrungs- und Futtermittelpflanzen können Gegenstand eines Vertrages nach § 37a Absatz 7 Satz 1 des Bundes-Immissionsschutzgesetzes sein. Der Vertrag muss zusätzlich die Angaben nach § 37a Absatz 6 Satz 2 und 3 des Bundes-Immissionsschutzgesetzes enthalten. § 37a Absatz 6 Satz 7 des Bundes-Immissionsschutzgesetzes gilt entsprechend.
 
 (4) Für die Obergrenze nach Absatz 1 gilt § 37c Absatz 5 des Bundes-Immissionsschutzgesetzes entsprechend, soweit sich aus den Regelungen des Absatzes 1 nichts anderes ergibt.
 
-<!-- norm id="BJNE003101130" -->
+<!-- norm id="BJNE003102129" -->
 ### § 13a Obergrenze für die Anrechenbarkeit von abfallbasierten Biokraftstoffen
 
 Übersteigt der energetische Anteil der Biokraftstoffe, die aus den in Anlage 4 genannten Rohstoffen hergestellt wurden,
@@ -343,9 +343,9 @@ so wird für die Treibhausgasemissionen der diesen Anteil übersteigenden Biokra
 - 5\. ab dem Kalenderjahr 2037 2,6 Prozent,
 - 6\. ab dem Kalenderjahr 2039 2,8 Prozent,
 
-so wird für die Treibhausgasemissionen der diesen Anteil übersteigenden Biokraftstoffe, die aus den in Anlage 4 genannten Rohstoffen hergestellt wurden, der Basiswert zugrunde gelegt. § 13 Absatz 1 Satz 2, 3 und 4 sowie § 13 Absatz 2 bis 4 gelten entsprechend.
+so wird für die Treibhausgasemissionen der diesen Anteil übersteigenden Biokraftstoffe, die aus den in Anlage 4 genannten Rohstoffen hergestellt wurden, der Basiswert zugrunde gelegt. § 13 Absatz 2 bis 4 gilt entsprechend.
 
-<!-- norm id="BJNE003201130" -->
+<!-- norm id="BJNE003202129" -->
 ### § 13b Obergrenze für die Anrechenbarkeit von Biokraftstoffen aus Rohstoffen mit hohem Risiko indirekter Landnutzungsänderung
 
 (1) Übersteigt in einem Verpflichtungsjahr der energetische Anteil der Biokraftstoffe aus Rohstoffen mit hohen Risiko indirekter Landnutzungsänderung nach Artikel 3 der Verordnung (EU) 2019/807
@@ -353,18 +353,18 @@ so wird für die Treibhausgasemissionen der diesen Anteil übersteigenden Biokra
 - 1\. ab dem Kalenderjahr 2022 0,9 Prozent,
 - 2\. ab dem Kalenderjahr 2023 0 Prozent,
 
-so wird für die Treibhausgasemissionen der diesen Anteil übersteigenden Biokraftstoffe aus Rohstoffen mit hohem Risiko indirekter Landnutzungsänderung nach Artikel 3 der Verordnung (EU) 2019/807 der Basiswert zugrunde gelegt. § 13 Absatz 1 Satz 2, 3 und 4 sowie § 13 Absatz 2 bis 4 gelten entsprechend.
+so wird für die Treibhausgasemissionen der diesen Anteil übersteigenden Biokraftstoffe aus Rohstoffen mit hohem Risiko indirekter Landnutzungsänderung nach Artikel 3 der Verordnung (EU) 2019/807 der Basiswert zugrunde gelegt. § 13 Absatz 2 bis 4 gilt entsprechend.
 
 (2) Absatz 1 gilt nicht für Biokraftstoffe, die nach Artikel 4 der Verordnung (EU) 2019/807 zertifiziert sind.
 
 (3) Absatz 1 gilt für Biokraftstoffe, die aufgrund der Verordnung (EU) 2019/807 erstmals als Biokraftstoff aus Rohstoffen mit hohem Risiko indirekter Landnutzungsänderung gelten, erst ab dem folgenden Verpflichtungsjahr.
 
-<!-- norm id="BJNE003400130" -->
+<!-- norm id="BJNE003401129" -->
 ### § 13c Obergrenze für die Anrechenbarkeit von tierischen Fetten der Kategorie 3
 
-Übersteigt in einem Verpflichtungsjahr der energetische Anteil der Biokraftstoffe, die vollständig oder teilweise aus tierischen Fetten und Ölen der Kategorie 3 gemäß Artikel 10 der Verordnung (EG) Nr. 1069/2009 0,3 Prozent, so wird für die Treibhausgasemissionen der diesen Anteil übersteigenden Biokraftstoffe aus tierischen Fetten und Ölen der Kategorie 3 der Basiswert zugrunde gelegt. § 13 Absatz 1 Satz 2 bis 4 sowie Absatz 2 bis 4 gilt entsprechend.
+Übersteigt in einem Verpflichtungsjahr der energetische Anteil der Biokraftstoffe, die vollständig oder teilweise aus tierischen Fetten und Ölen der Kategorie 3 gemäß Artikel 10 der Verordnung (EG) Nr. 1069/2009 hergestellt wurden, 0,3 Prozent, so wird für die Treibhausgasemissionen der diesen Anteil übersteigenden Biokraftstoffe aus tierischen Fetten und Ölen der Kategorie 3 der Basiswert zugrunde gelegt. § 13 Absatz 2 bis 4 gilt entsprechend.
 
-<!-- norm id="BJNE001603130" -->
+<!-- norm id="BJNE001604129" -->
 ### § 14 Mindestanteil fortschrittlicher Biokraftstoffe
 
 (1) Verpflichtete nach § 37a Absatz 1 Satz 1 und 2 in Verbindung mit Absatz 4 Satz 1 bis 3 des Bundes-Immissionsschutzgesetzes haben jährlich einen Mindestanteil Kraftstoffe, die aus den in der Anlage 1 genannten Rohstoffen hergestellt wurden (fortschrittliche Biokraftstoffe), in Verkehr zu bringen. Als Inverkehrbringen gilt die Versteuerung nach § 2 Absatz 1 Nummer 1, 4, 7, 8 oder Absatz 2 des Energiesteuergesetzes. Soweit Kraftstoffe nach Satz 1 keine Energieerzeugnisse nach § 1 Absatz 2 und 3 des Energiesteuergesetzes sind, gelten sie durch Abgabe an Letztverbraucher zur Verwendung im Straßenverkehr nach § 37a Absatz 1 Satz 1 und 2 des Bundes-Immissionsschutzgesetzes als in Verkehr gebracht. In diesem Fall erfolgt das Inverkehrbringen der Kraftstoffe durch den Betreiber der Tankstelle. Betreiber der Tankstelle ist diejenige Person, die die ausschlaggebende wirtschaftliche Verfügungsmacht über den technischen Betrieb der Tankstelle besitzt. Die Höhe des Mindestanteils nach Satz 1 beträgt
@@ -385,7 +385,7 @@ so wird für die Treibhausgasemissionen der diesen Anteil übersteigenden Biokra
 - 14\. ab dem Kalenderjahr 2039 8 Prozent,
 - 15\. ab dem Kalenderjahr 2040 9 Prozent.
 
-(2) Der Mindestanteil bezieht sich auf die energetische Menge der bei der Berechnung des Referenzwertes nach § 37a Absatz 4 Satz 3 des Bundes-Immissionsschutzgesetzes zu berücksichtigenden Kraftstoffe zuzüglich der energetischen Menge der eingesetzten Erfüllungsoptionen.
+(2) Der Mindestanteil bezieht sich auf die energetische Menge der bei der Berechnung des Referenzwertes nach § 37a Absatz 4 Satz 3 des Bundes-Immissionsschutzgesetzes zu berücksichtigenden Kraftstoffe zuzüglich der energetischen Menge der eingesetzten Erfüllungsoptionen. Ab dem Verpflichtungsjahr 2027 bleiben dabei die Faktoren nach § 3 Absatz 5 und § 13 Absatz 5 Nummer 1 der Verordnung zur Anrechnung von strombasierten Kraftstoffen und mitverarbeiteten biogenen Rohstoffen auf die Treibhausgasquote und zur Anrechnung auf die Verpflichtung nach Artikel 4 in Verbindung mit Anhang I der Verordnung (EU) 2023/2405 sowie nach § 5 Absatz 3 und § 7 Absatz 6 unberücksichtigt.
 
 (3) Für den Mindestanteil gelten § 37a Absatz 4 Satz 7 bis 10, Absatz 6 und 7 und § 37b des Bundes-Immissionsschutzgesetzes entsprechend. Soweit Verpflichtete der Verpflichtung nach Absatz 1 nicht nachkommen, setzt die zuständige Stelle für die nach dem Energiegehalt berechnete Fehlmenge eine Abgabe fest. § 37c Absatz 2 Satz 2 und 7 des Bundes-Immissionsschutzgesetzes gilt entsprechend. Die Höhe der Abgabe ergibt sich aus § 37c Absatz 2 Satz 3 des Bundes-Immissionsschutzgesetzes. Weiterhin gilt § 37c Absatz 3 Satz 4 und 5 und Absatz 5 des Bundes-Immissionsschutzgesetzes entsprechend, soweit sich aus den Regelungen der Absätze 1 und 2 nichts anderes ergibt.
 

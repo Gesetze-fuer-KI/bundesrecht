@@ -2,16 +2,16 @@
 abkuerzung: HGBEG
 jurabk: HGBEG
 titel: Einführungsgesetz zum Handelsgesetzbuch
-stand: Zuletzt geändert durch Art. 8 G v. 22.10.2026 I Nr. 321
+stand: Zuletzt geändert durch Art. 7 G v. 21.12.2026 I Nr. 412
 ausfertigung: '1897-05-10'
 quelle: https://www.gesetze-im-internet.de/hgbeg/
 doknr: BJNR004370897
-builddate: '20261109215504'
+builddate: '20261222215519'
 ---
 
 # Einführungsgesetz zum Handelsgesetzbuch (HGBEG)
 
-Stand: Zuletzt geändert durch Art. 8 G v. 22.10.2026 I Nr. 321
+Stand: Zuletzt geändert durch Art. 7 G v. 21.12.2026 I Nr. 412
 
 Quelle: <https://www.gesetze-im-internet.de/hgbeg/>
 

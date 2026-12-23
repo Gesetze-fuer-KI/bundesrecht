@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 8 G v. 22.12.2025 I Nr. 354
 ausfertigung: '2010-11-04'
 quelle: https://www.gesetze-im-internet.de/vwdvg_2010/
 doknr: BJNR148010010
-builddate: '20260506175451'
+builddate: '20261222215558'
 ---
 
 # Gesetz über die Verwendung von Verwaltungsdaten für Zwecke der Wirtschaftsstatistiken (VwDVG)
@@ -25,7 +25,7 @@ Quelle: <https://www.gesetze-im-internet.de/vwdvg_2010/>
 > (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 354 +++)  
 > Das G wurde als Artikel 1 des G v. 4.11.2010 I 1480 vom Bundestag beschlossen. Es ist gem. Artikel 8 Satz 1 dieses G am 12.11.2010 in Kraft getreten.
 
-<!-- norm id="BJNE000102126" -->
+<!-- norm id="BJNE000103360" -->
 ## § 1 Übermittlung und Verwendung
 
 (1) Die Finanzbehörden und die Bundesagentur für Arbeit übermitteln dem Statistischen Bundesamt und den statistischen Ämtern der Länder für die in Absatz 2 bestimmten Zwecke monatlich die bei ihnen vorhandenen Daten nach Maßgabe der §§ 2 und 3 und der nach § 5 erlassenen Rechtsverordnung. Die Bundesanstalt für Finanzdienstleistungsaufsicht und die Deutsche Bundesbank übermitteln dem Statistischen Bundesamt für die in Absatz 2 bestimmten Zwecke jährlich die bei ihnen vorhandenen Daten nach Maßgabe der §§ 3a und 3b und der nach § 5 erlassenen Rechtsverordnung. Die in den Sätzen 1 und 2 genannten Stellen informieren das Statistische Bundesamt und die statistischen Ämter der Länder so früh wie möglich über anstehende Änderungen der zu übermittelnden Daten, soweit diese Änderungen die Verwendung der Daten nach Absatz 2 beeinträchtigen könnten. Nach Maßgabe des § 3c übermitteln die betreffenden Bundesbehörden dem Statistischen Bundesamt die bei ihnen vorhandenen Daten anlassbezogen für die in Absatz 2 bestimmten Zwecke.
@@ -46,7 +46,7 @@ Die Daten werden für die unter den Nummern 1 bis 3 genannten Zwecke nur verwend
 
 (5) Das Statistische Bundesamt trifft, vorbehaltlich anderweitiger Rechtsvorschriften, die Entscheidungen, die nach den Absätzen 3 und 4 erforderlich sind, im Benehmen mit den statistischen Ämtern der Länder und nach pflichtgemäßem Ermessen.
 
-<!-- norm id="BJNE000201126" -->
+<!-- norm id="BJNE000202360" -->
 ## § 2 Daten der Finanzbehörden
 
 Die Finanzbehörden übermitteln dem Statistischen Bundesamt und den statistischen Ämtern der Länder jeweils für deren Zuständigkeitsbereich folgende Daten zu Steuerpflichtigen, die zur Abgabe von Umsatzsteuervoranmeldungen verpflichtet sind:
@@ -68,7 +68,7 @@ Die Finanzbehörden übermitteln dem Statistischen Bundesamt und den statistisch
 
 Zusätzlich übermitteln die Finanzbehörden aktuelle Daten über die Zusammensetzung von umsatzsteuerlichen Organschaften, für die Daten nach Satz 1 geliefert werden.
 
-<!-- norm id="BJNE000300000" -->
+<!-- norm id="BJNE000301360" -->
 ## § 3 Daten der Bundesagentur für Arbeit
 
 Die Bundesagentur für Arbeit übermittelt dem Statistischen Bundesamt folgende Daten von Betrieben, die für Beschäftigte Meldungen nach § 28a des Vierten Buches Sozialgesetzbuch erstatten:
@@ -82,7 +82,7 @@ Die Bundesagentur für Arbeit übermittelt dem Statistischen Bundesamt folgende 
 
 Das Statistische Bundesamt übermittelt die Daten an die statistischen Ämter der Länder jeweils für deren Zuständigkeitsbereich.
 
-<!-- norm id="BJNE000601128" -->
+<!-- norm id="BJNE000602360" -->
 ## § 3a Daten der Bundesanstalt für Finanzdienstleistungsaufsicht
 
 Die Bundesanstalt für Finanzdienstleistungsaufsicht übermittelt dem Statistischen Bundesamt folgende Daten der unter Bundesaufsicht stehenden Unternehmen der Wirtschaftsgruppen 64.2 – Beteiligungsgesellschaften und Finanzierungs-Conduits, 64.3 – Treuhand- und sonstige Fonds und ähnliche Finanzinstitutionen, 65.1 – Versicherungen, 65.2 – Rückversicherungen und 65.3 – Pensionskassen und Pensionsfonds, 66.3 – Fondsmanagement nach Anhang I der Verordnung (EG) Nr. 1893/2006 in Verbindung mit der vom Statistischen Bundesamt daraus erstellten Klassifikation der Wirtschaftszweige, soweit sie der Bundesanstalt für Finanzdienstleistungsaufsicht vorliegen:
@@ -96,7 +96,7 @@ Die Bundesanstalt für Finanzdienstleistungsaufsicht übermittelt dem Statistisc
 
 Die in § 309 Absatz 1 Satz 1 des Versicherungsaufsichtsgesetzes genannten Personen sind insoweit von ihrer Verschwiegenheitspflicht befreit. Das Statistische Bundesamt übermittelt die Daten an die statistischen Ämter der Länder jeweils für deren Zuständigkeitsbereich. Im Übrigen gilt für die nach dieser Vorschrift erhaltenen Informationen die Verschwiegenheitspflicht gemäß § 309 Absatz 1 Satz 1 des Versicherungsaufsichtsgesetzes für die bei dem Statistischen Bundesamt und den statistischen Ämtern der Länder beschäftigten Personen entsprechend.
 
-<!-- norm id="BJNE000702128" -->
+<!-- norm id="BJNE000703360" -->
 ## § 3b Daten der Deutschen Bundesbank
 
 Die Deutsche Bundesbank übermittelt dem Statistischen Bundesamt jährlich folgende Daten der zu den Wirtschaftsgruppen 64.1 – Zentralbanken und Kreditinstitute, 64.9 – Sonstige Finanzierungsinstitutionen, 66.1 – Mit Finanzdienstleistungen verbundene Tätigkeiten und 66.3 – Fondsmanagement gehörenden rechtlichen Einheiten nach Anhang I der Verordnung (EG) Nr. 1893/2006 in Verbindung mit der vom Statistischen Bundesamt daraus erstellten Klassifikation der Wirtschaftszweige, soweit sie der Deutschen Bundesbank vorliegen:
@@ -122,7 +122,7 @@ Bundesbehörden, die über die erforderlichen Daten verfügen, übermitteln dem 
 
 Das Statistische Bundesamt übermittelt die Daten auf Anforderung an die statistischen Ämter der Länder jeweils für deren Zuständigkeitsbereich für statistische Aufbereitungen auf regionaler Ebene. § 8 Absatz 1 Satz 3 des Bundesstatistikgesetzes gilt für die statistischen Ämter der Länder entsprechend.
 
-<!-- norm id="BJNE000401126" -->
+<!-- norm id="BJNE000402360" -->
 ## § 4 Rückfragen
 
 Das Statistische Bundesamt und die statistischen Ämter der Länder dürfen zur Klärung von Unstimmigkeiten in den übermittelten Daten nach den §§ 2 und 3 bei den betroffenen Wirtschaftseinheiten im Einzelfall Rückfragen stellen, sofern dies zur Erfüllung der nach § 1 Absatz 2 Satz 1 Nummer 1 bis 3 genannten Zwecke erforderlich ist. Für die nach § 3 übermittelten Daten gilt dies nur, wenn die Bundesagentur für Arbeit die Unstimmigkeiten nicht selbst fristgerecht beheben kann. Die Leiterinnen und Leiter der betroffenen Wirtschaftseinheiten sind auskunftspflichtig. Das Statistische Bundesamt darf zur Klärung von Unstimmigkeiten, die sich aus den übermittelten Daten nach § 3c oder bei einer Zusammenführung nach § 1 Absatz 2 Nummer 4 ergeben haben, den betroffenen datenhaltenden Stellen im Einzelfall Rückfragen stellen.

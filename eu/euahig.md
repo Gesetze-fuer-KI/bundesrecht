@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 3 G v. 22.12.2025 I Nr. 353
 ausfertigung: '2013-06-26'
 quelle: https://www.gesetze-im-internet.de/euahig/
 doknr: BJNR180910013
-builddate: '20260506175544'
+builddate: '20261222215601'
 ---
 
 # Gesetz über die Durchführung der gegenseitigen Amtshilfe in Steuersachen zwischen den Mitgliedstaaten der Europäischen Union (EUAHiG)

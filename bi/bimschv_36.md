@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 4 G v. 1.6.2026 I Nr. 163
 ausfertigung: '2007-01-29'
 quelle: https://www.gesetze-im-internet.de/bimschv_36/
 doknr: BJNR006010007
-builddate: '20261211215502'
+builddate: '20261222215521'
 ---
 
 # Sechsunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes (36. BImSchV)
@@ -58,10 +58,10 @@ Der Verpflichtete hat die Biokraftstoffeigenschaft nachzuweisen. Der Nachweis is
 
 Wird FAME Dieselkraftstoff beigemischt, gelten abweichend von § 37b Absatz 2 des Bundes-Immissionsschutzgesetzes in Verbindung mit § 5 der Verordnung über die Beschaffenheit und die Auszeichnung der Qualitäten von Kraft- und Brennstoffen vom 8. Dezember 2010 (BGBl. I S. 1849), die durch Artikel 1 der Verordnung vom 1. Dezember 2014 (BGBl. I S. 1890) geändert worden ist, die in der DIN EN 14214, Ausgabe April 2010, im Nationalen Anhang NB unter Punkt 3 geregelten klimatisch abhängigen Anforderungen für den FAME-Anteil mit der Maßgabe, dass für den Zeitraum vom 16. November eines Jahres bis zum 28. Februar, in Schaltjahren bis zum 29. Februar, des Folgejahres der CFPP-Wert höchstens -10 Grad C beträgt; der FAME-Anteil muss jedoch so beschaffen sein, dass durch Hinzufügung geeigneter Additive ein CFPP-Wert von -20 Grad C erreicht werden könnte. Der Verpflichtete hat dies der nach § 8 zuständigen Stelle auf deren Verlangen durch eine entsprechende Bescheinigung des Herstellers oder mit Zustimmung der nach § 8 zuständigen Stelle in anderer geeigneter Form nachzuweisen.
 
-<!-- norm id="BJNE000702116" -->
+<!-- norm id="BJNE000703129" -->
 ## § 6 Mitteilungspflichten des Dritten
 
-Der Dritte hat der nach § 8 zuständigen Stelle die nach § 37c Absatz 1 Satz 4 bis 6 des Bundes-Immissionsschutzgesetzes erforderlichen Angaben bis zum 15. April des Jahres, das auf die Entstehung der Quotenverpflichtung folgt, mitzuteilen. Auf Verlangen der nach § 8 zuständigen Stelle ist diese Mitteilung durch die Vorlage der in § 3 Absatz 2 genannten Aufzeichnungen zu belegen.
+Der Dritte hat der nach § 8 zuständigen Stelle die nach § 37c Absatz 1 Satz 4 bis 6 des Bundes-Immissionsschutzgesetzes erforderlichen Angaben bis zum 1. Juni des Jahres, das auf die Entstehung der Quotenverpflichtung folgt, mitzuteilen. Auf Verlangen der nach § 8 zuständigen Stelle ist diese Mitteilung durch die Vorlage der in § 3 Absatz 2 genannten Aufzeichnungen zu belegen.
 
 <!-- norm id="BJNE000904116" -->
 ## § 7 Bagatellgrenze

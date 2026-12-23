@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 4 G v. 8.12.2026 I Nr. 371
 ausfertigung: '2016-07-19'
 quelle: https://www.gesetze-im-internet.de/invstg_2018/
 doknr: BJNR173010016
-builddate: '20261211215510'
+builddate: '20261222215600'
 ---
 
 # Investmentsteuergesetz (InvStG)

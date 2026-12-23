@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 5 G v. 22.12.2025 I Nr. 352
 ausfertigung: '2022-12-20'
 quelle: https://www.gesetze-im-internet.de/psttg/
 doknr: BJNR273010022
-builddate: '20260506175846'
+builddate: '20261222215606'
 ---
 
 # Gesetz über die Meldepflicht und den automatischen Austausch von Informationen meldender Plattformbetreiber in Steuersachen (PStTG)

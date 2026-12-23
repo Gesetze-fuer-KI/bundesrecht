@@ -2,16 +2,16 @@
 abkuerzung: ProdGewStatG
 jurabk: ProdGewStatG
 titel: Gesetz über die Statistik im Produzierenden Gewerbe
-stand: zuletzt geändert durch Art. 4 G v. 22.12.2025 I Nr. 354
+stand: Zuletzt geändert durch Art. 1 G v. 21.12.2026 I Nr. 409
 ausfertigung: '1975-11-06'
 quelle: https://www.gesetze-im-internet.de/prodgewstatg/
 doknr: BJNR027790975
-builddate: '20260506175051'
+builddate: '20261222215543'
 ---
 
 # Gesetz über die Statistik im Produzierenden Gewerbe (ProdGewStatG)
 
-Stand: zuletzt geändert durch Art. 4 G v. 22.12.2025 I Nr. 354
+Stand: Zuletzt geändert durch Art. 1 G v. 21.12.2026 I Nr. 409
 
 Quelle: <https://www.gesetze-im-internet.de/prodgewstatg/>
 
@@ -21,7 +21,7 @@ Quelle: <https://www.gesetze-im-internet.de/prodgewstatg/>
 > (+++ Textnachweis Geltung ab: 21.3.1980 +++)
 > ```
 >
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 354 +++)  
+> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 354 u. G v. 21.12.2026 I Nr. 409 +++)  
 > Überschrift: Buchstabenabkürzung eingef. durch Art. 1 Nr. 1 G v. 21.3.2002 I 1178 mWv 1.1.2002
 
 <!-- norm id="BJNE000503377" -->
@@ -63,7 +63,7 @@ Die Erhebungen werden durchgeführt bei den produzierenden Betrieben von höchst
     - 3\. den Umsatz,
     - 4\. die Investitionen.
 
-<!-- norm id="BJNE000707125" -->
+<!-- norm id="BJNE000708128" -->
 ### § 3 Erhebungen bei Unternehmen
 
 Die Erhebungen erfassen
@@ -85,7 +85,7 @@ Die Erhebungen erfassen
     - 6\. die Kosten nach Kostenarten,
     - 7\. die Umsatzsteuer,
     - 8\. die Subventionen;
-- B. alle vier Jahre, beginnend 2003 für 2002, bei höchstens 12 000 Unternehmen des Bergbaus und der Gewinnung von Steinen und Erden sowie des Verarbeitenden Gewerbes den Material- und Wareneingang nach Arten.
+- B. für das Berichtsjahr 2026, sowie beginnend ab dem Berichtsjahr 2030 alle fünf Jahre, bei höchstens 12 000 Unternehmen des Bergbaus und der Gewinnung von Steinen und Erden sowie des Verarbeitenden Gewerbes den Material- und Wareneingang nach Arten.
 
 <!-- gliederung id="BJNG000201377" ebene="1" -->
 ## 2. Abschnitt Baugewerbe
@@ -154,7 +154,7 @@ Die Erhebungen erfassen jährlich
 <!-- gliederung id="BJNG000303377" ebene="1" -->
 ## 3. Abschnitt Energieversorgung, Wasserversorgung, Abwasser- und Abfallentsorgung und Beseitigung von Umweltverschmutzungen
 
-<!-- norm id="BJNE001005125" -->
+<!-- norm id="BJNE001006128" -->
 ### § 6 Erhebungen bei Betrieben und Unternehmen der Energieversorgung
 
 Die Erhebungen erfassen
@@ -188,8 +188,7 @@ Die Erhebungen erfassen
       - f) den Wert der Ein- und Ausfuhr von Wasser;
     - 3\. für die fachlichen Unternehmensteile
       - a) die von anderen Unternehmen und den fachlichen Unternehmensteilen bezogenen Erzeugnisse und Dienstleistungen,
-      - b) die Lieferungen und Leistungen an die fachlichen Unternehmensteile;
-  - III. bei den nicht nach Ziffer I erfassten Unternehmen, die Erd- oder Erdölgas gewinnen oder Erd- oder Erdölgasleitungen erstellen oder betreiben, die Investitionen.
+      - b) die Lieferungen und Leistungen an die fachlichen Unternehmensteile.
 
 <!-- norm id="BJNE002201125" -->
 ### § 6a Erhebungen bei Betrieben und Unternehmen der Wasserversorgung, der Abwasser- und Abfallentsorgung und der Beseitigung von Umweltverschmutzungen

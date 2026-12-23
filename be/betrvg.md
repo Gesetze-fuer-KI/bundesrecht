@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 1 G v. 19.7.2024 I Nr. 248
 ausfertigung: '1972-01-15'
 quelle: https://www.gesetze-im-internet.de/betrvg/
 doknr: BJNR000130972
-builddate: '20260713215501'
+builddate: '20261222215502'
 ---
 
 # Betriebsverfassungsgesetz (BetrVG)

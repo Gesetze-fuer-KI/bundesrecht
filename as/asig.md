@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 3 Abs. 5 G v. 20.4.2013 I 868
 ausfertigung: '1973-12-12'
 quelle: https://www.gesetze-im-internet.de/asig/
 doknr: BJNR018850973
-builddate: '20260506175006'
+builddate: '20261222215536'
 ---
 
 # Gesetz über Betriebsärzte, Sicherheitsingenieure und andere Fachkräfte für Arbeitssicherheit (ASiG)

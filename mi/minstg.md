@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 1 G v. 22.12.2025 I Nr. 353
 ausfertigung: '2023-12-21'
 quelle: https://www.gesetze-im-internet.de/minstg/
 doknr: BJNR18D0B0023
-builddate: '20260506175557'
+builddate: '20261222215601'
 ---
 
 # Gesetz zur Gewährleistung einer globalen Mindestbesteuerung für Unternehmensgruppen (MinStG)

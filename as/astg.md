@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 6 G v. 22.12.2025 I Nr. 353
 ausfertigung: '1972-09-08'
 quelle: https://www.gesetze-im-internet.de/astg/
 doknr: BJNR117130972
-builddate: '20260506175349'
+builddate: '20261222215552'
 ---
 
 # Gesetz über die Besteuerung bei Auslandsbeziehungen (AStG)

@@ -2,16 +2,16 @@
 abkuerzung: FGO
 jurabk: FGO
 titel: Finanzgerichtsordnung
-stand: zuletzt geändert durch Art. 14 G v. 22.10.2026 I Nr. 321
+stand: zuletzt geändert durch Art. 24 G v. 21.12.2026 I Nr. 408
 ausfertigung: '1965-10-06'
 quelle: https://www.gesetze-im-internet.de/fgo/
 doknr: BJNR014770965
-builddate: '20261109215513'
+builddate: '20261222215535'
 ---
 
 # Finanzgerichtsordnung (FGO)
 
-Stand: zuletzt geändert durch Art. 14 G v. 22.10.2026 I Nr. 321
+Stand: zuletzt geändert durch Art. 24 G v. 21.12.2026 I Nr. 408
 
 Quelle: <https://www.gesetze-im-internet.de/fgo/>
 
@@ -416,18 +416,18 @@ Mehrere Klagebegehren können vom Kläger in einer Klage zusammen verfolgt werde
 
 (3) Absatz 2 gilt sinngemäß bei einer Klage, die sich gegen die Feststellung von Besteuerungsgrundlagen oder gegen die Festsetzung eines Steuermessbetrags richtet, wenn sie bei der Stelle angebracht wird, die zur Erteilung des Steuerbescheids zuständig ist.
 
-<!-- norm id="BJNE006703125" -->
+<!-- norm id="BJNE006704131" -->
 #### § 48
 
-(1) Gegen Bescheide über die gesonderte und einheitliche Feststellung von Besteuerungsgrundlagen können Klage erheben:
+(1) Gegen alle Verwaltungsakte, die nach der Abgabenordnung und den Steuergesetzen mit der gesonderten und einheitlichen Feststellung zusammenhängen, können Klage erheben:
 
 - 1\. bei rechtsfähigen Personenvereinigungen:
   - a) die Personenvereinigung,
-  - b) wenn die rechtsfähige Personenvereinigung nicht mehr besteht, jeder Gesellschafter oder Gemeinschafter, gegen den der Feststellungsbescheid ergangen ist oder zu ergehen hätte;
+  - b) wenn die rechtsfähige Personenvereinigung nicht mehr besteht, jeder Gesellschafter oder Gemeinschafter, gegen den der Verwaltungsakt ergangen ist oder zu ergehen hätte;
 - 2\. bei nicht rechtsfähigen Personenvereinigungen und in sonstigen Fällen:
-  - a) der Klagebefugte im Sinne des Absatzes 2,
-  - b) wenn Personen nach Buchstabe a nicht vorhanden sind, jeder Gesellschafter, Gemeinschafter oder Mitberechtigte, gegen den der Feststellungsbescheid ergangen ist oder zu ergehen hätte;
-- 3\. in den Fällen des § 183 Absatz 2 Satz 1 Nummer 2 oder des § 183a Absatz 2 Satz 1 Nummer 2 der Abgabenordnung jeder Gesellschafter, Gemeinschafter oder Mitberechtigte, gegen den der Feststellungsbescheid ergangen ist oder zu ergehen hätte;
+  - a) der Klagebefugte nach Absatz 2,
+  - b) wenn Personen nach Buchstabe a nicht vorhanden sind, jeder Gesellschafter, Gemeinschafter oder Mitberechtigte, gegen den der Verwaltungsakt ergangen ist oder zu ergehen hätte;
+- 3\. in den Fällen des § 183 Absatz 2 Satz 1 Nummer 2 oder des § 183a Absatz 2 Satz 1 Nummer 2 der Abgabenordnung jeder Gesellschafter, Gemeinschafter oder Mitberechtigte, gegen den der Verwaltungsakt ergangen ist oder zu ergehen hätte;
 - 4\. soweit es sich darum handelt, wer an dem festgestellten Betrag beteiligt ist und wie dieser sich auf die einzelnen Beteiligten verteilt, jeder, der durch die Feststellungen hierzu berührt wird;
 - 5\. soweit es sich um eine Frage handelt, die einen Beteiligten persönlich angeht, jeder, der durch die Feststellungen über die Frage berührt wird.
 

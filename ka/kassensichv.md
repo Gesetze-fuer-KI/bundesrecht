@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 3 V v. 14.1.2026 I Nr. 10
 ausfertigung: '2017-09-26'
 quelle: https://www.gesetze-im-internet.de/kassensichv/
 doknr: BJNR351500017
-builddate: '20260506175930'
+builddate: '20261222215611'
 ---
 
 # Verordnung zur Bestimmung der technischen Anforderungen an elektronische Aufzeichnungs- und Sicherungssysteme im Geschäftsverkehr (KassenSichV)
