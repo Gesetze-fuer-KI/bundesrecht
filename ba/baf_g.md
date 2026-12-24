@@ -7,7 +7,7 @@ stand: zuletzt geändert durch Art. 11 Abs. 1 G v. 16.4.2026 I Nr. 107
 ausfertigung: '1971-08-26'
 quelle: https://www.gesetze-im-internet.de/baf_g/
 doknr: BJNR014090971
-builddate: '20261222215534'
+builddate: '20261223215511'
 ---
 
 # Bundesgesetz über individuelle Förderung der Ausbildung (BAföG)
@@ -692,7 +692,7 @@ Satz 1 Nummer 2 und 3 findet keine Anwendung auf Ehegatten oder Lebenspartner un
 >
 > (+++ Hinweis: Zur Höhe des nach § 23 Abs. 1 Satz 1 Nr. 1 iVm Abs. 6 Satz 1 bis 3 maßgebenden Betrages  
 > ab dem 1.1.2026 vgl. Bek. v. 18.11.2025 I Nr. 279 (BAföG§23Abs1S1Nr1FbBek)  
-> ab dem 1.1.2027 vgl. Bek. v. 18.12.2026 I Nr. 407a (BAföG§23Abs1S1Nr1FbBek 2026) +++)
+> ab dem 1.1.2027 vgl. Bek. v. 18.12.2026 I Nr. 407a (BAföG§23Abs1S1Nr1FbBek 2027) +++)
 
 <!-- norm id="BJNE004110310" -->
 ### § 24 Berechnungszeitraum für das Einkommen der Eltern und des Ehegatten oder Lebenspartners

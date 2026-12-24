@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 1 V v. 29.9.2025 I Nr. 228
 ausfertigung: '2008-12-10'
 quelle: https://www.gesetze-im-internet.de/versmedv/
 doknr: BJNR241200008
-builddate: '20260506175812'
+builddate: '20261223215537'
 ---
 
 # Verordnung zur Durchführung des § 1 Abs. 1 und 3, des § 30 Abs. 1 und des § 35 Abs. 1 des Bundesversorgungsgesetzes (VersMedV)

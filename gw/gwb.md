@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 9 G v. 20.7.2026 I Nr. 215
 ausfertigung: '1998-08-26'
 quelle: https://www.gesetze-im-internet.de/gwb/
 doknr: BJNR252110998
-builddate: '20261031220013'
+builddate: '20261223215540'
 ---
 
 # Gesetz gegen Wettbewerbsbeschränkungen (GWB)
@@ -53,7 +53,8 @@ Quelle: <https://www.gesetze-im-internet.de/gwb/>
 > G v. 22.12.2023 I Nr. 405 +++)
 >
 >
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 12.5.2026 I Nr. 137 +++)
+> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 12.5.2026 I Nr. 137 u.
+> G v. 21.12.2026 I Nr. 424 +++)
 > ```
 >
 > Das G wurde als Artikel 1 G 703-4/1 v. 26.8.1998 I 2521 (WettbewGÄndG 6) vom Bundestag mit Zustimmung des Bundesrates beschlossen. Es ist gem. Art. 4 dieses G am 1.1.1999 in Kraft getreten.

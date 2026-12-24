@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 11 Abs. 10 G v. 16.4.2026 I Nr. 107
 ausfertigung: '1996-07-23'
 quelle: https://www.gesetze-im-internet.de/alttzg_1996/
 doknr: BJNR107810996
-builddate: '20261222215549'
+builddate: '20261223215523'
 ---
 
 # Altersteilzeitgesetz (AltTZG 1996)

@@ -6,7 +6,7 @@ kurztitel: BAFA Besondere Gebührenverordnung
 ausfertigung: '2021-09-21'
 quelle: https://www.gesetze-im-internet.de/bafabgebv/
 doknr: BJNR431700021
-builddate: '20210930213159'
+builddate: '20261223215546'
 ---
 
 # Besondere Gebührenverordnung des Bundesministeriums für Wirtschaft und Energie für individuell zurechenbare öffentliche Leistungen des Bundesamts für Wirtschaft und Ausfuhrkontrolle (BAFABGebV)
@@ -17,6 +17,9 @@ Quelle: <https://www.gesetze-im-internet.de/bafabgebv/>
 >
 > ```text
 > (+++ Textnachweis ab: 1.10.2021 +++)
+>
+> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte
+> V v. 17.12.2026 I Nr. 414 +++)
 > ```
 
 <!-- norm id="BJNE000100000" -->
@@ -27,7 +30,7 @@ Das Bundesministerium für Wirtschaft und Energie verordnet auf Grund
 - – des § 22 Absatz 4 Satz 1 in Verbindung mit Absatz 1 Satz 2 des Bundesgebührengesetzes vom 7. August 2013 (BGBl. I S. 3154) sowie
 - – des § 31 Absatz 3 Satz 2 bis 8 der Gewerbeordnung in der Fassung der Bekanntmachung vom 22. Februar 1999 (BGBl. I S. 202), § 31 Absatz 3 Satz 2 zuletzt geändert durch Artikel 222 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328), im Einvernehmen mit dem Bundesministerium des Innern, für Bau und Heimat:
 
-<!-- norm id="BJNE000200000" -->
+<!-- norm id="BJNE000202131" -->
 ## § 1 Erhebung von Gebühren und Auslagen
 
 (1) Das Bundesamt für Wirtschaft und Ausfuhrkontrolle erhebt in seinem Zuständigkeitsbereich Gebühren und Auslagen für individuell zurechenbare öffentliche Leistungen (gebührenfähige Leistungen), die aufgrund der folgenden Rechtsvorschriften erbracht werden:
@@ -36,11 +39,10 @@ Das Bundesministerium für Wirtschaft und Energie verordnet auf Grund
 - 2\. Satellitendatensicherheitsgesetz,
 - 3\. Kraft-Wärme-Kopplungsgesetz,
 - 4\. KWK-Ausschreibungsverordnung,
-- 5\. Erdölbevorratungsgesetz,
-- 6\. Erneuerbare-Energien-Gesetz,
-- 7\. Verordnung (EU) 2015/936 des Europäischen Parlaments und des Rates vom 9. Juni 2015 über die gemeinsame Regelung der Einfuhren von Textilwaren aus bestimmten Drittländern, die nicht unter bilaterale Abkommen, Protokolle, andere Vereinbarungen oder eine spezifische Einfuhrregelung der Union fallen (ABl. L 160 vom 25.6.2015, S. 1), die zuletzt durch die Delegierte Verordnung (EU) 2018/173 (ABl. L 32 vom 6.2.2018, S. 12) geändert worden ist, in der jeweils geltenden Fassung,
-- 8\. Durchführungsverordnung (EU) 2016/2148 der Kommission vom 7. Dezember 2016 zur Festlegung der Regeln für die Verwaltung und Aufteilung bestimmter durch die Verordnung (EU) 2015/936 des Europäischen Parlaments und des Rates für das Jahr 2017 eingeführter Höchstmengen für Textilwaren (ABl. L 333 vom 8.12.2016, S. 32), die zuletzt durch die Durchführungsverordnung (EU) 2017/992 (ABl. L 149 vom 13.6.2017, S. 66) geändert worden ist, in der jeweils geltenden Fassung,
-- 9\. Durchführungsverordnung (EU) Nummer 498/2012 der Kommission vom 12. Juni 2012 über die Zuteilung von Zollkontingenten für Holzausfuhren aus der Russischen Föderation in die Europäische Union (ABl. L 152 vom 13.6.2012, S. 28), die zuletzt durch die Durchführungsverordnung (EU) 2021/11 (ABl. L 5 vom 8.1.2021, S. 1) geändert worden ist, in der jeweils geltenden Fassung.
+- 5\. Energiefinanzierungsgesetz,
+- 6\. Verordnung (EU) 2015/936,
+- 7\. Durchführungsverordnung (EU) 2016/2148,
+- 8\. Durchführungsverordnung (EU) Nr. 498/2012.
 
 (2) Die Erhebung von Gebühren und Auslagen für gebührenfähige Leistungen, die vom Bundesamt für Wirtschaft und Ausfuhrkontrolle aufgrund anderer als der in Absatz 1 genannten Rechtsvorschriften erbracht werden, wird durch diese Verordnung nicht berührt.
 
@@ -58,12 +60,17 @@ Das Bundesministerium für Wirtschaft und Energie verordnet auf Grund
 
 Für die Erhebung von Gebühren und Auslagen für eine gebührenfähige Leistung, die vor dem 1. Oktober 2021 beantragt oder begonnen, aber noch nicht vollständig erbracht wurde, sind die bis einschließlich zum 30. September 2021 geltenden gebührenrechtlichen Regelungen weiter anzuwenden.
 
+<!-- norm id="BJNE000700131" -->
+## § 3a Übergangsvorschrift für gebührenfähige Leistungen nach dem Erneuerbare-Energien-Gesetz
+
+Für die Erhebung von Gebühren und Auslagen für eine gebührenfähige Leistung, die aufgrund des Erneuerbare-Energien-Gesetzes im Zeitraum vom 1. Oktober 2021 bis zum Ablauf des 31. Dezember 2022 beantragt oder begonnen, aber noch nicht vollständig erbracht wurde, ist § 1 Absatz 1 Nummer 6 in Verbindung mit Abschnitt 6 der Anlage dieser Verordnung in der am 31. Dezember 2022 geltenden Fassung anzuwenden.
+
 <!-- norm id="BJNE000500000" -->
 ## § 4 Inkrafttreten; Außerkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2021 in Kraft. Gleichzeitig tritt die Besondere-Ausgleichsregelung-Gebührenverordnung vom 5. März 2013 (BGBl. I S. 448), die zuletzt durch Artikel 8 des Gesetzes vom 21. Dezember 2020 (BGBl. I S. 3138) geändert worden ist, außer Kraft.
 
-<!-- norm id="BJNE000600000" -->
+<!-- norm id="BJNE000602131" -->
 ## Anlage (zu § 2 Absatz 1)Gebühren- und Auslagenverzeichnis
 
 **Abschnitt 1**
@@ -164,83 +171,70 @@ Diese Verordnung tritt am 1. Oktober 2021 in Kraft. Gleichzeitig tritt die Beson
 
 **Abschnitt 5**
 
-**Erdölbevorratungsgesetz (ErdölBevG)**
+**Energiefinanzierungsgesetz (EnFG)**
 
 | Nummer | Gebühren- oder Auslagentatbestand | Gebühren/Auslagen<br>in Euro |
 |---|---|---|
-| 1 | Zustimmung zur Übernahme von Aufgaben zur Vorratshaltung nach § 10 Absatz 2 ErdölBevG | 111,62 je erstes<br>zu bevorratendes Produkt zuzüglich Mehraufwand von 37,21 je weiteres Produkt |
+| 1 | Begrenzung der Umlagen für Strom, der von stromkostenintensiven Unternehmen und selbstständigen Unternehmensteilen selbst verbraucht wird, nach § 29 Absatz 1 Nummer 1 und den §§ 30 bis 35 und § 67 EnFG |  |
+| 1.1 | Grundgebühr je antragstellendem Unternehmen oder selbstständigem Unternehmensteil mit einer Abnahmestelle nach § 29 Absatz 1 Nummer 1 und den §§ 30 bis 35 und § 67 EnFG | 1 300 |
+| 1.2 | je weiterer beantragter Abnahmestelle | zusätzlich zur<br>Grundgebühr nach<br>Nummer 1.1: 180 |
+| 1.3 | je antragstellendem Unternehmen, wenn ein Begrenzungsbescheid nach § 31 Nummer 2 Buchstabe b Doppelbuchstabe aa EnFG, nach § 31 Nummer 3 Buchstabe b Doppelbuchstabe aa EnFG oder nach § 67 Absatz 2 Satz 3 EnFG ergeht | zusätzlich zur<br>Grundgebühr nach<br>Nummer 1.1: 110 |
+| 1.4 | je antragstellendem Unternehmen, wenn ein Begrenzungsbescheid nach § 31 Nummer 3 Buchstabe a EnFG, § 31 Nummer 3 Buchstabe b EnFG oder nach § 67 Absatz 2 EnFG ergeht (Höchstbetrag) | zusätzlich zur<br>Grundgebühr nach<br>Nummer 1.1: 440 |
+| 1.5 | je Abnahmestelle, für die ein Begrenzungsbescheid nach § 67 Absatz 2 EnFG ergeht | zusätzlich zur<br>Grundgebühr nach<br>Nummer 1.1: 180 |
+| 1.6 | je erstmalig zu prüfendem Nachweisjahr, das über das letzte abgeschlossene Geschäftsjahr hinausgeht, beim Antrag nach § 31 Nummer 3 Buchstabe a EnFG, § 31 Nummer 3 Buchstabe b EnFG oder § 67 Absatz 2 EnFG | zusätzlich zur<br>Grundgebühr nach<br>Nummer 1.1: 370 |
+| 1.7 | je antragstellendem Unternehmen, das einen Antrag als selbstständiger Unternehmensteil nach § 34 EnFG stellt | zusätzlich zur<br>Grundgebühr nach<br>Nummer 1.1: 630 |
+| 1.8 | je antragstellendem Unternehmen, das einen Antrag nach § 33 EnFG stellt | zusätzlich zur<br>Grundgebühr nach<br>Nummer 1.1: 520 |
+| 2 | Begrenzung der Umlagen für Strom, der von Unternehmen oder selbst-ständigen Unternehmensteilen für die Herstellung von Wasserstoff selbst verbraucht wird, nach § 29 Absatz 1 Nummer 2 und § 36 EnFG |  |
+| 2.1 | Grundgebühr je antragstellendem Unternehmen oder selbstständigem Unternehmensteil mit einer Abnahmestelle | 1 300 |
+| 2.2 | je weiterer beantragter Abnahmestelle | zusätzlich zur<br>Grundgebühr nach<br>Nummer 2.1: 90 |
+| 2.3 | je antragstellendem Unternehmen, wenn ein Begrenzungsbescheid nach § 31 Nummer 3 Buchstabe a EnFG ergeht (Höchstbetrag) | zusätzlich zur<br>Grundgebühr nach<br>Nummer 2.1: 440 |
+| 2.4 | je erstmals zu prüfendem Nachweisjahr, das über das letzte abgeschlossene Geschäftsjahr hinausgeht, bei Antrag nach § 31 Nummer 3 Buchstabe a EnFG | zusätzlich zur<br>Grundgebühr nach<br>Nummer 2.1: 370 |
+| 2.5 | je antragstellendem Unternehmen, das einen Antrag als selbstständiger Unternehmensteil stellt | zusätzlich zur<br>Grundgebühr nach<br>Nummer 2.1: 850 |
+| 2.6 | je antragstellendem Unternehmen, das einen Antrag nach Maßgabe des § 36 Absatz 2 EnFG stellt | zusätzlich zur<br>Grundgebühr nach<br>Nummer 2.1: 520 |
+| 3 | Begrenzung der Umlagen für Strom, der von einer Schienenbahn selbst verbraucht wird, nach § 29 Absatz 1 Nummer 3 und § 37 EnFG |  |
+| 3.1 | Grundgebühr je antragstellender Schienenbahn | 1 220 |
+| 3.2 | je Antrag einer Schienenbahn aufgrund von prognostizierten Stromverbrauchsmengen nach § 37 Absatz 3 oder 4 EnFG | zusätzlich zur<br>Grundgebühr nach Nummer 3.1: 520 |
+| 3.3 | je antragstellender Schienenbahn, die den Antrag nach § 37 Absatz 5 in Verbindung mit § 33 EnFG stellt | zusätzlich zur<br>Grundgebühr nach Nummer 3.1: 520 |
+| 4 | Begrenzung der Umlagen für Strom, der von Verkehrsunternehmen für elektrisch betriebene Busse im Linienverkehr verbraucht wird, nach § 29 Absatz 1 Nummer 4 und § 38 EnFG |  |
+| 4.1 | Grundgebühr je antragstellendem Verkehrsunternehmen | 1 220 |
+| 4.2 | je Antrag eines Verkehrsunternehmens aufgrund von prognostizierten Stromverbrauchsmengen nach § 38 Absatz 2 oder 3 EnFG | zusätzlich zur<br>Grundgebühr nach Nummer 4.1: 520 |
+| 4.3 | je antragstellendem Verkehrsunternehmen, das den Antrag nach § 38 Absatz 4 in Verbindung mit § 33 EnFG stellt | zusätzlich zur<br>Grundgebühr nach Nummer 4.1: 520 |
+| 5 | Begrenzung der Umlagen bei einer Landstromanlage für die Belieferung von Seeschiffen mit Strom nach § 29 Absatz 1 Nummer 5 und § 39 EnFG |  |
+| 5.1 | Grundgebühr je antragstellender Landstromanlage | 1 220 |
+| 5.2 | je Antrag einer Landstromanlage aufgrund von prognostizierten Stromverbrauchsmengen nach § 39 Absatz 3 EnFG | zusätzlich zur<br>Grundgebühr nach Nummer 5.1: 520 |
+| 6 | Gebührenbestandteil nach Stromverbrauchsmenge |  |
+| 6.1 | für ein stromkostenintensives Unternehmen oder einen selbstständigen Unternehmensteil je Stromverbrauchsmenge über 1 Gigawattstunde an einer beantragten Abnahmestelle nach § 29 Absatz 1 Nummer 1, den §§ 30 bis 35 und § 67 EnFG im letzten abgeschlossenen Geschäftsjahr; maßgeblich ist die angefangene und an der Abnahmestelle selbst verbrauchte Gigawattstunde | zusätzlich zu den Nummern 1.1 bis 1.8 je antragstellendem Unternehmen<br>40 Euro je GWh, höchstens jedoch<br>65 000 |
+| 6.2 | für ein stromkostenintensives Unternehmen oder einen selbstständigen Unternehmensteil je Stromverbrauchsmenge an einer beantragten Abnahmestelle nach den § 29 Absatz 1 Nummer 2 und § 36 EnFG im letzten abgeschlossenen Geschäftsjahr; maßgeblich ist die angefangene und an der Abnahmestelle selbst verbrauchte Gigawattstunde | zusätzlich zu den Nummern 2.1 bis 2.6 je antragstellendem Unternehmen<br>40 Euro je GWh, höchstens jedoch<br>65 000 |
+| 6.3 | für ein Schienenbahnunternehmen je Stromverbrauchsmenge über 1 GWh an der betreffenden Abnahmestelle nach den § 29 Absatz 1 Nummer 3 und § 37 EnFG im letzten abgeschlossenen Geschäftsjahr; maßgeblich ist die angefangene und an der Abnahmestelle selbst verbrauchte Gigawattstunde | zusätzlich zu den Nummern 3.1 bis 3.3 je antragstellender Schienenbahn<br>40 Euro je GWh, höchstens jedoch<br>65 000 |
+| 6.4 | für ein Verkehrsunternehmen je Stromverbrauchsmenge an der betreffenden Abnahmestelle nach den § 29 Absatz 1 Nummer 4 und § 38 EnFG im letzten abgeschlossenen Geschäftsjahr; maßgeblich ist die angefangene und an der Abnahmestelle selbst verbrauchte Gigawattstunde | zusätzlich zu den Nummern 4.1 bis 4.3 je antragstellendem Verkehrsunternehmen<br>40 Euro je GWh, höchstens jedoch<br>65 000 |
+| 7 | Umschreibung und Übertragung von Begrenzungsbescheiden |  |
+| 7.1 | Umschreibung eines Begrenzungsbescheides, soweit die Umschreibung nicht allein infolge eines Wechsels des Netznutzers oder des Übertragungsnetzbetreibers beantragt wird | 180 |
+| 7.2 | Übertragung eines Begrenzungsbescheides nach § 41 EnFG | 1 300 |
+| 7.3 | Übertragung eines Begrenzungsbescheides nach § 67 Absatz 1 EnFG i. V. m. § 67 Absatz 3 Satz 1 EEG 2021 | 1 340 |
+| 8 | Zurücknahme und Ablehnung von Anträgen |  |
+| 8.1 | Zurücknahme eines Antrags auf Begrenzung der Umlagen oder eines Antrags auf Umschreibung oder Übertragung eines Begrenzungsbescheides, sofern mit der Bearbeitung dieser Anträge bereits begonnen wurde | bis zu 40 Prozent der Gebühr nach den Nummern 1 bis 5 oder Nummer 7 |
+| 8.2 | Ablehnung eines Antrags auf Begrenzung der Umlagen oder eines Antrags auf Umschreibung oder Übertragung eines Begrenzungsbescheides | bis zu 70 Prozent der Gebühr nach den Nummern 1 bis 5 oder Nummer 7 |
+| 8.3 | Ablehnung eines Antrags auf Begrenzung auf einen Höchstbetrag wegen Unvollständigkeit der fristrelevanten Unterlagen | bis zu 50 Prozent der Gebühr nach der Nummer 1.1 oder Nummer 2.1 |
 
 **Abschnitt 6**
 
-**Erneuerbare-Energien-Gesetz (EEG 2021)**
-
-| Nummer | Gebühren- oder Auslagentatbestand | Gebühren/Auslagen<br>in Euro |
-|---|---|---|
-| 1 | Begrenzung der EEG-Umlage für Strom, der von stromkostenintensiven Unternehmen und selbständigen Unternehmensteilen selbst verbraucht wird, nach den §§ 63, 64, 103 EEG 2021 |  |
-| 1.1 | Grundgebühr je antragstellendem Unternehmen oder selbständigem Unternehmensteil mit einer Abnahmestelle nach den §§ 63, 64, 103 EEG 2021 | 1 640 |
-| 1.2 | je weiterer beantragter Abnahmestelle außer bei nach § 64 Absatz 5a EEG 2021 begrenzten Abnahmestellen | zusätzlich zur Grundgebühr nach Nummer 1.1: 340 |
-| 1.3 | je antragstellendem Unternehmen, wenn mindestens ein Begrenzungsbescheid für eine Abnahmestelle den Höchstbetrag nach § 64 Absatz 2 Nummer 3 EEG 2021 enthält | zusätzlich zur Grundgebühr nach Nummer 1.1: 340 |
-| 1.4 | je Abnahmestelle, für die ein Begrenzungsbescheid nach § 103 Absatz 4 EEG 2021 ergeht | zusätzlich zur Grundgebühr nach Nummer 1.1: 170 |
-| 1.5 | je antragstellendem Unternehmen, wenn ein Begrenzungsbescheid nach § 64 Absatz 5a EEG 2021 ergeht | zusätzlich zur Grundgebühr nach Nummer 1.1: 820 |
-| 1.6 | je erstmalig zu prüfendem Nachweisjahr, das über das letzte abgeschlossene Geschäftsjahr hinausgeht | zusätzlich zur Grundgebühr nach Nummer 1.1: 340 |
-| 1.7 | je antragstellendem Unternehmen, für das im Rahmen der Antragsprüfung eine Umwandlung nach § 3 Nummer 45 EEG 2021 und § 67 EEG 2021 geprüft wurde | zusätzlich zur Grundgebühr nach Nummer 1.1: 1 230 |
-| 1.8 | je antragstellendem Unternehmen, das einen Antrag als selbständiger Unternehmensteil nach § 64 Absatz 5 EEG 2021 stellt | zusätzlich zur Grundgebühr nach Nummer 1.1: 820 |
-| 1.9 | je antragstellendem Unternehmen, das einen Antrag als neugegründetes Unternehmen nach § 64 Absatz 4 EEG 2021 stellt | zusätzlich zur Grundgebühr nach Nummer 1.1: 510 |
-| 2 | Begrenzung der EEG-Umlage für Strom, der von Unternehmen, selbständigen und nichtselbständigen Unternehmensteilen für die Herstellung von Wasserstoff verbraucht wird, nach §§ 63, 64a EEG 2021 |  |
-| 2.1 | Grundgebühr je antragstellendem Unternehmen, selbständigem oder nichtselbständigem Unternehmensteil mit einer Abnahmestelle | 1 300 |
-| 2.2 | je weiterer beantragter Abnahmestelle | zusätzlich zur Grundgebühr nach Nummer 2.1: 170 |
-| 2.3 | je Antrag nach § 64a Absatz 3 Satz 2 EEG 2021 (Höchstbetrag) | zusätzlich zur Grundgebühr nach Nummer 2.1: 340 |
-| 2.4 | je erstmals zu prüfendem Nachweisjahr, das über das letzte abgeschlossene Geschäftsjahr hinausgeht, bei Antrag nach § 64a Absatz 3 Satz 2 EEG 2021 | zusätzlich zur Grundgebühr nach Nummer 2.1: 340 |
-| 2.5 | je antragstellendem Unternehmen, für das eine Umwandlung nach § 3 Nummer 45 EEG 2021 und § 67 EEG 2021 geprüft wurde | zusätzlich zur Grundgebühr nach Nummer 2.1: 1 230 |
-| 2.6 | je antragstellendem Unternehmen, das einen Antrag als selbständiger Unternehmensteil nach § 64a Absatz 5 EEG 2021 stellt | zusätzlich zur Grundgebühr nach Nummer 2.1: 820 |
-| 2.7 | je antragstellendem Unternehmen, das einen Antrag alternativ nach § 64a Absatz 6 EEG 2021 als nichtselbständiger Unternehmensteil stellt | zusätzlich zur Grundgebühr nach Nummer 2.1: 410 |
-| 2.8 | je antragstellendem Unternehmen, das einen Antrag als neugegründetes Unternehmen nach § 64a Absatz 4 EEG 2021 stellt | zusätzlich zur Grundgebühr nach Nummer 2.1: 510 |
-| 3 | Begrenzung der EEG-Umlage für Strom, der von einer Schienenbahn für den Fahrbetrieb im Schienenbahnverkehr selbst verbraucht wird, nach den §§ 63, 65, 103 EEG 2021 |  |
-| 3.1 | Grundgebühr je antragstellender Schienenbahn | 1 160 |
-| 3.2 | je Antrag einer Schienenbahn aufgrund von prognostizierten Stromverbrauchsmengen nach § 65 Absatz 3 und 4 EEG 2021 | zusätzlich zur Grundgebühr nach Nummer 3.1: 510 |
-| 3.3 | je Antrag einer Schienenbahn als neugegründete Schienenbahn nach § 65 Absatz 5 EEG 2021 | zusätzlich zur Grundgebühr nach Nummer 3.1: 510 |
-| 3.4 | je Antrag einer Schienenbahn, für die eine Umwandlung nach § 3 Nummer 45 EEG 2021 und § 67 EEG 2021 geprüft wurde | zusätzlich zur Grundgebühr nach Nummer 3.1: 1 230 |
-| 4 | Begrenzung der EEG-Umlage für Strom, der von Verkehrsunternehmen für elektrisch betriebene Busse im Linienverkehr verbraucht wird, nach den §§ 63, 65a EEG 2021 |  |
-| 4.1 | Grundgebühr je antragstellendem Verkehrsunternehmen | 1 160 |
-| 4.2 | je Antrag eines Verkehrsunternehmens aufgrund von prognostizierten Stromverbrauchsmengen nach § 65a Absatz 3 und 4 EEG 2021 | zusätzlich zur Grundgebühr nach Nummer 4.1: 510 |
-| 4.3 | je Antrag eines Verkehrsunternehmens als neugegründetes Verkehrsunternehmen nach § 65a Absatz 5 EEG 2021 | zusätzlich zur Grundgebühr nach Nummer 4.1: 510 |
-| 4.4 | je Antrag eines Verkehrsunternehmens, für das eine Umwandlung nach § 3 Nummer 45 EEG 2021 und § 67 EEG 2021 geprüft wurde | zusätzlich zur Grundgebühr nach Nummer 4.1: 1 230 |
-| 5 | Begrenzung der EEG-Umlage bei einer Landstromanlage für die Belieferung von Seeschiffen mit Strom nach § 65b EEG 2021 |  |
-| 5.1 | Grundgebühr je antragstellende Landstromanlage | 700 |
-| 5.2 | je Antrag einer Landstromanlage nach Neuinbetriebnahme nach § 65b Absatz 4 EEG 2021 | zusätzlich 300 |
-| 6 | Gebührenbestandteil nach Stromverbrauchsmenge |  |
-| 6.1 | für ein stromkostenintensives Unternehmen oder einen selbständigen Unternehmensteil je Stromverbrauchsmenge über 1 Gigawattstunde an einer beantragten Abnahmestelle nach den §§ 64 Absatz 1 und 103 Absatz 4 EEG 2021 im letzten abgeschlossenen Geschäftsjahr; maßgeblich ist die angefangene und an der Abnahmestelle selbst verbrauchte Gigawattstunde | zusätzlich zu den Nummern 1.1<br>bis 1.9 je antragstellendem Unternehmen 70 Euro<br>je GWh, höchstens jedoch 100 000 |
-| 6.2 | für ein Unternehmen, das einen Antrag nach § 64 Absatz 5a EEG 2021 stellt, je Stromverbrauchsmenge, die im letzten abgeschlossenen Geschäftsjahr selbst verbraucht wurde; maßgeblich ist die angefangene selbst verbrauchte Gigawattstunde des Unternehmens | zusätzlich zu den Nummern 1.1<br>bis 1.9 je antragstellendem Unternehmen 60 Euro<br>je GWh, höchstens jedoch 100 000 |
-| 6.3 | für ein stromkostenintensives Unternehmen, einen selbständigen oder nichtselbständigen Unternehmensteil je Stromverbrauchsmenge an einer beantragten Abnahmestelle nach § 64a Absatz 1 EEG 2021 im letzten abgeschlossenen Geschäftsjahr; maßgeblich ist die angefangene und an der Abnahmestelle selbst verbrauchte Gigawattstunde | zusätzlich zu den Nummern 2.1<br>bis 2.8 je antragstellendem Unternehmen 70 Euro<br>je GWh, höchstens jedoch 100 000 |
-| 6.4 | für ein Schienenbahnunternehmen je Stromverbrauchsmenge an der betreffenden Abnahmestelle nach § 65 Absatz 1 EEG 2021 im letzten abgeschlossenen Geschäftsjahr; maßgeblich ist die angefangene und an der Abnahmestelle selbst verbrauchte Gigawattstunde | zusätzlich zu den Nummern 3.1<br>bis 3.4 je antragstellende Schienenbahn 70 Euro<br>je GWh, höchstens jedoch 100 000 |
-| 6.5 | für ein Verkehrsunternehmen je Stromverbrauchsmenge an der betreffenden Abnahmestelle nach § 65a Absatz 1 EEG 2021 im letzten abgeschlossenen Geschäftsjahr; maßgeblich ist die angefangene und an der Abnahmestelle selbst verbrauchte Gigawattstunde | zusätzlich zu den Nummern 4.1<br>bis 4.3 je antragstellendem Unternehmen 70 Euro<br>je GWh, höchstens jedoch 100 000 |
-| 7 | Umschreibung und Übertragung von Begrenzungsbescheiden |  |
-| 7.1 | Umschreibung eines Begrenzungsbescheides, soweit die Umschreibung nicht allein infolge eines Wechsels des Energieversorgungsunternehmens oder des Übertragungsnetzbetreibers beantragt wird | 170 |
-| 7.2 | Übertragung eines Begrenzungsbescheides nach § 67 Absatz 3 Satz 1 EEG 2021 | 1 230 |
-| 8 | Zurücknahme und Ablehnung von Anträgen |  |
-| 8.1 | Zurücknahme eines Antrags auf Begrenzung der EEG-Umlage oder eines Antrags auf Umschreibung oder Übertragung eines Begrenzungsbescheides, sofern mit der Bearbeitung dieser Anträge bereits begonnen wurde | bis zu 40 % der Gebühr nach den Nummern 1 bis 5 oder 7 |
-| 8.2 | Ablehnung eines Antrags auf Begrenzung der EEG-Umlage oder eines Antrags auf Umschreibung oder Übertragung eines Begrenzungsbescheides | bis zu 70 % der Gebühr nach den Nummern 1 bis 5 oder 7 |
-| 8.3 | Ablehnung eines Antrags wegen Unvollständigkeit der fristrelevanten Unterlagen | bis zu 50 % der Gebühr nach den Nummern 1 bis 5 |
-
-**Abschnitt 7**
-
-**Verordnung (EU) 2015/936 des Europäischen Parlaments und des Rates vom 9. Juni 2015 über die gemeinsame Regelung der Einfuhren von Textilwaren aus bestimmten Drittländern, die nicht unter bilaterale Abkommen, Protokolle, andere Vereinbarungen oder eine spezifische Einfuhrregelung der Union fallen**
+**Verordnung (EU) 2015/936**
 
 | Nummer | Gebühren- oder Auslagentatbestand | Gebühren/Auslagen<br>in Euro |
 |---|---|---|
 | 1 | Erteilung einer Einfuhrgenehmigung im Textilbereich nach Artikel 18 Absatz 1 i. V. m. Artikel 19 Satz 1 Verordnung (EU) 2015/936 | 20 |
 
-**Abschnitt 8**
+**Abschnitt 7**
 
-**Durchführungsverordnung (EU) 2016/2148 der Kommission vom 7. Dezember 2016 zur Festlegung der Regeln für die Verwaltung und Aufteilung bestimmter durch die Verordnung (EU) 2015/936 des Europäischen Parlaments und des Rates für das Jahr 2017 eingeführter Höchstmengen für Textilwaren**
+**Durchführungsverordnung (EU) 2016/2148**
 
 | Nummer | Gebühren- oder Auslagentatbestand | Gebühren/Auslagen<br>in Euro |
 |---|---|---|
 | 1 | Verlängerung der Dauer einer Einfuhrgenehmigung im Textilbereich nach Artikel 4 Absatz 3 Satz 2 Durchführungsverordnung (EU) 2016/2148 | 8 |
 
-**Abschnitt 9**
+**Abschnitt 8**
 
-**Durchführungsverordnung (EU) Nummer 498/2012 der Kommission vom 12. Juni 2012 über die Zuteilung von Zollkontingenten für Holzausfuhren aus der Russischen Föderation in die Europäische Union**
+**Durchführungsverordnung (EU) Nr. 498/2012**
 
 | Nummer | Gebühren- oder Auslagentatbestand | Gebühren/Auslagen<br>in Euro |
 |---|---|---|

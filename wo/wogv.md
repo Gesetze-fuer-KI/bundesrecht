@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 2 V v. 21.10.2024 I Nr. 314
 ausfertigung: '1971-12-21'
 quelle: https://www.gesetze-im-internet.de/wogv/
 doknr: BJNR020650971
-builddate: '20260506175014'
+builddate: '20261223215512'
 ---
 
 # Wohngeldverordnung (WoGV)

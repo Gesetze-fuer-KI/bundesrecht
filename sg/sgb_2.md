@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 8 G v. 21.12.2026 I Nr. 393
 ausfertigung: '2003-12-24'
 quelle: https://www.gesetze-im-internet.de/sgb_2/
 doknr: BJNR295500003
-builddate: '20261222215608'
+builddate: '20261223215542'
 ---
 
 # Sozialgesetzbuch (SGB) Zweites Buch (II) - Grundsicherung für Arbeitsuchende (SGB 2)

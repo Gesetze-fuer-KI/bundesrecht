@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 1 V v. 19.12.2025 I Nr. 379
 ausfertigung: '1992-04-10'
 quelle: https://www.gesetze-im-internet.de/bedggstv/
 doknr: BJNR008660992
-builddate: '20260528215504'
+builddate: '20261223215508'
 ---
 
 # Bedarfsgegenständeverordnung (BedGgstV)
@@ -129,7 +129,7 @@ Zubereitungen zum Einfärben von Lebensmittelbedarfsgegenständen sowie Dekorfar
 
 Bei dem gewerbsmäßigen Herstellen oder Behandeln der in Anlage 1 aufgeführten Bedarfsgegenstände dürfen die dort genannten Stoffe nicht verwendet werden.
 
-<!-- norm id="BJNE000514130" -->
+<!-- norm id="BJNE000515129" -->
 ## § 4 Zugelassene Stoffe
 
 (1) Bei dem gewerbsmäßigen Herstellen von Lebensmittelbedarfsgegenständen aus den in § 2 Nr. 2 Buchstabe a und b genannten Zellglasfolien dürfen nur die in Anlage 2 aufgeführten Stoffe unter Einhaltung der dort in Spalte 2 genannten Verwendungsbeschränkungen verwendet werden. Die Stoffe dürfen nur verwendet werden, wenn sie den in Spalte 4 festgesetzten Reinheitsanforderungen entsprechen. Soweit in Spalte 4 keine Reinheitsanforderungen festgelegt sind, müssen die verwendeten Stoffe im Hinblick auf ihren Einsatzbereich handelsüblichen Reinheitsanforderungen genügen. Abweichend von Satz 1 dürfen auch andere als die dort genannten Stoffe als Farbstoff und Klebstoff verwendet werden, sofern ein Übergang der Stoffe auf die mit der Folie in Berührung kommenden Lebensmittel oder deren Oberfläche nach einer anerkannten Analysenmethode nicht festzustellen ist.
@@ -143,7 +143,7 @@ Bei dem gewerbsmäßigen Herstellen oder Behandeln der in Anlage 1 aufgeführten
 - 3\. Hilfsstoffe bei der Herstellung von Kunststoffen außer Lösungsmittel sowie
 - 4\. durch mikrobielle Fermentation gewonnene Makromoleküle
 
-nur die in Anhang I Nummer 1 Tabelle 1 der Verordnung (EU) Nr. 10/2011 in der Fassung vom 21. Februar 2025 aufgeführten Stoffe unter Einhaltung der Beschränkungen und Spezifikationen nach Anhang I Nummer 1 Tabelle 1 Spalte 10 und Nummer 4 der Verordnung (EU) Nr. 10/2011 in der Fassung vom 21. Februar 2025 verwendet werden. Die Stoffe dürfen nur verwendet werden, wenn sie den allgemeinen Anforderungen nach Artikel 8 Satz 1 der Verordnung (EU) Nr. 10/2011 in der Fassung vom 21. Februar 2025 entsprechen. Artikel 6 Absatz 3 der Verordnung (EU) Nr. 10/2011 in der Fassung vom 21. Februar 2025 gilt entsprechend.
+nur die in Anhang I Nummer 1 Tabelle 1 der Verordnung (EU) Nr. 10/2011 in der Fassung vom 2. Februar 2026 aufgeführten Stoffe unter Einhaltung der Beschränkungen und Spezifikationen nach Anhang I Nummer 1 Tabelle 1 Spalte 10 und Nummer 4 der Verordnung (EU) Nr. 10/2011 in der Fassung vom 2. Februar 2026 verwendet werden. Die Stoffe dürfen nur verwendet werden, wenn sie den allgemeinen Anforderungen nach Artikel 8 Satz 1 der Verordnung (EU) Nr. 10/2011 in der Fassung vom 2. Februar 2026 entsprechen. Artikel 6 Absatz 3 der Verordnung (EU) Nr. 10/2011 in der Fassung vom 2. Februar 2026 gilt entsprechend.
 
 (3) (weggefallen)
 
@@ -189,13 +189,13 @@ Absatz 5 Satz 5 gilt entsprechend.
 
 Bei dem Herstellen der in Anlage 4 aufgeführten Bedarfsgegenstände dürfen die dort genannten Verfahren nicht angewendet werden.
 
-<!-- norm id="BJNE000709130" -->
+<!-- norm id="BJNE000710129" -->
 ## § 6 Höchstmengen
 
 Gewerbsmäßig dürfen nicht in den Verkehr gebracht werden
 
 - 1\. Lebensmittelbedarfsgegenstände aus Zellglasfolie, wenn sie die in Anlage 2 aufgeführten Stoffe über die dort in Spalte 3 festgesetzten Höchstmengen hinaus enthalten,
-- 2\. Lebensmittelbedarfsgegenstände im Sinne des § 2 Nummer 2 Buchstabe c, wenn sie hinsichtlich der Beschichtung die in Anhang I Nummer 1 Tabelle 1 der Verordnung (EU) Nr. 10/2011 in der Fassung vom 21. Februar 2025 aufgeführten Stoffe über die dort jeweils in Spalte 10 festgesetzten Höchstmengen hinaus enthalten,
+- 2\. Lebensmittelbedarfsgegenstände im Sinne des § 2 Nummer 2 Buchstabe c, wenn sie hinsichtlich der Beschichtung die in Anhang I Nummer 1 Tabelle 1 der Verordnung (EU) Nr. 10/2011 in der Fassung vom 2. Februar 2026 aufgeführten Stoffe über die dort jeweils in Spalte 10 festgesetzten Höchstmengen hinaus enthalten,
 - 3\. in Anlage 5 aufgeführte Bedarfsgegenstände, wenn sie die dort in Spalte 3 genannten Stoffe über die in Spalte 4 festgesetzten Höchstmengen hinaus enthalten,
 - 4\. in Anlage 5a aufgeführte Bedarfsgegenstände, wenn sie die in Spalte 3 dieser Anlage aufgeführten Stoffe über die in Spalte 4 festgesetzten Höchstmengen nach den dort genannten Maßgaben freisetzen.
 
@@ -242,7 +242,7 @@ Satz 1 Nr. 1 gilt nicht, soweit die Beschichtung aus Kunststoff im Sinne des § 
 
 In Anlage 7 aufgeführte Bedarfsgegenstände dürfen gewerbsmäßig nur in den Verkehr gebracht werden, wenn die dort aufgeführten Warnhinweise an der dort genannten Stelle unverwischbar, deutlich sichtbar, leicht lesbar und in deutscher Sprache angegeben sind.
 
-<!-- norm id="BJNE001112130" -->
+<!-- norm id="BJNE001113129" -->
 ## § 10 Kennzeichnung, Nachweispflichten
 
 (1) (weggefallen)
@@ -263,9 +263,9 @@ Darüber hinaus müssen der Hersteller oder der Einführer für Zwecke der Über
 
 (4) Wer Bedarfsgegenstände in Verkehr bringt, hat die Angaben nach Artikel 15 Abs. 1 Buchstabe a und b der Verordnung (EG) Nr. 1935/2004 in deutscher Sprache anzubringen.
 
-(5) Die in Artikel 1 Absatz 2 der Verordnung (EU) 2024/3190 in der Fassung vom 19. Dezember 2024 bezeichneten Materialien und Gegenstände dürfen nur in den Verkehr gebracht werden, wenn ihnen die in Artikel 8 Absatz 1 der Verordnung (EU) 2024/3190 in der Fassung vom 19. Dezember 2024 genannte schriftliche Konformitätserklärung beigefügt ist und diese den Anforderungen des Anhangs III der Verordnung (EU) 2024/3190 in der Fassung vom 19. Dezember 2024 entspricht.
+(5) Die in Artikel 1 Absatz 2 der Verordnung (EU) 2024/3190 in der Fassung vom 2. Februar 2026 bezeichneten Materialien und Gegenstände dürfen nur in den Verkehr gebracht werden, wenn ihnen die in Artikel 8 Absatz 1 der Verordnung (EU) 2024/3190 in der Fassung vom 2. Februar 2026 genannte schriftliche Konformitätserklärung beigefügt ist und diese den Anforderungen des Anhangs III der Verordnung (EU) 2024/3190 in der Fassung vom 2. Februar 2026 entspricht.
 
-(6) Der in Artikel 2 Absatz 3 Nummer 4 der Verordnung (EU) 2022/1616 in der Fassung vom 21. Februar 2025 bezeichnete recycelte Kunststoff darf nur in den Verkehr gebracht werden, wenn ihm die in Artikel 5 Absatz 2 in Verbindung mit Artikel 29 der Verordnung (EU) 2022/1616 in der Fassung vom 21. Februar 2025 genannte schriftliche Konformitätserklärung beigefügt ist und diese den Anforderungen des Anhangs III der Verordnung (EU) 2022/1616 in der Fassung vom 21. Februar 2025 entspricht.
+(6) Der in Artikel 2 Absatz 3 Nummer 4 der Verordnung (EU) 2022/1616 in der Fassung vom 12. November 2025 bezeichnete recycelte Kunststoff darf nur in den Verkehr gebracht werden, wenn ihm die in Artikel 5 Absatz 2 in Verbindung mit Artikel 29 der Verordnung (EU) 2022/1616 in der Fassung vom 12. November 2025 genannte schriftliche Konformitätserklärung beigefügt ist und diese den Anforderungen des Anhangs III der Verordnung (EU) 2022/1616 in der Fassung vom 12. November 2025 entspricht.
 
 <!-- norm id="BJNE003002310" -->
 ## § 10a Kennzeichnung von Schuherzeugnissen
@@ -312,7 +312,7 @@ Die in Anlage 10 genannten Untersuchungen sind nach den dort aufgeführten Unter
 
 (2) Sendungen von Lebensmittelbedarfsgegenständen nach Artikel 1 in Verbindung mit Artikel 2 Buchstabe a der Verordnung (EU) Nr. 284/2011 dürfen aus Drittländern nur über einen der benannten spezifischen Orte der ersten Einführung im Sinne des Artikels 5 der Verordnung (EU) Nr. 284/2011 eingeführt werden. Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit macht die Liste der benannten spezifischen Orte der ersten Einführung im Sinne des Artikels 5 der Verordnung (EU) Nr. 284/2011 im Bundesanzeiger und nachrichtlich auf seiner Internetseite bekannt.
 
-<!-- norm id="BJNE001315130" -->
+<!-- norm id="BJNE001316129" -->
 ## § 12 Straftaten und Ordnungswidrigkeiten
 
 (1) Nach § 58 Absatz 1 Nummer 18 des Lebensmittel- und Futtermittelgesetzbuches wird bestraft, wer
@@ -332,14 +332,14 @@ Die in Anlage 10 genannten Untersuchungen sind nach den dort aufgeführten Unter
   - a) entgegen Artikel 3 bei der Herstellung der dort genannten Materialien oder Gegenstände BFDGE verwendet oder
   - b) entgegen Artikel 4 bei der Herstellung der dort genannten Materialien oder Gegenstände NOGE verwendet oder
 - 2\. gegen die Verordnung (EG) Nr. 450/2009 in der Fassung vom 29. Mai 2009 verstößt, indem er entgegen Artikel 5 Absatz 1 in Verbindung mit Absatz 2 Buchstabe c Ziffer i oder ii einen der dort genannten Stoffe benutzt,
-- 3\. gegen die Verordnung (EU) 2022/1616 in der Fassung vom 21. Februar 2025 verstößt, indem er entgegen Artikel 4 Absatz 1 Materialien oder Gegenstände aus recyceltem Kunststoff in den Verkehr bringt, die die Anforderungen
-  - a) des Artikels 4 Absatz 2 in Verbindung mit Artikel 5 Absatz 1 oder Artikel 9 Absatz 1 Buchstabe c der Verordnung (EU) Nr. 10/2011 in der Fassung vom 21. Februar 2025, jeweils auch in Verbindung mit Artikel 13 Absatz 1 oder Artikel 14 Absatz 1 der Verordnung (EU) Nr. 10/2011 in der Fassung vom 21. Februar 2025, an die Zusammensetzung der Materialien und Gegenstände aus recyceltem Kunststoff,
+- 3\. gegen die Verordnung (EU) 2022/1616 in der Fassung vom 12. November 2025 verstößt, indem er entgegen Artikel 4 Absatz 1 Materialien oder Gegenstände aus recyceltem Kunststoff in den Verkehr bringt, die die Anforderungen
+  - a) des Artikels 4 Absatz 2 in Verbindung mit Artikel 5 Absatz 1 oder Artikel 9 Absatz 1 Buchstabe c der Verordnung (EU) Nr. 10/2011 in der Fassung vom 2. Februar 2026, jeweils auch in Verbindung mit Artikel 13 Absatz 1 oder Artikel 14 Absatz 1 der Verordnung (EU) Nr. 10/2011 in der Fassung vom 2. Februar 2026, an die Zusammensetzung der Materialien und Gegenstände aus recyceltem Kunststoff,
   - b) des Artikels 4 Absatz 3 Buchstabe a an den Einsatz einer geeigneten Recyclingtechnologie,
   - c) des Artikels 4 Absatz 4 Buchstabe a an das Erfordernis der Zulassung des Recyclingverfahrens,
   - d) des Artikels 4 Absatz 4 Buchstabe b in Verbindung mit Artikel 6 Absatz 1 an die Sammlung und Vorbehandlung von Kunststoffabfällen oder
   - e) des Artikels 4 Absatz 4 Buchstabe b in Verbindung mit Artikel 7 Absatz 1 oder 2 Satz 1 an die Dekontaminierung des Kunststoff-Eingangsmaterials
   nicht erfüllen oder
-- 4\. gegen die Verordnung (EU) 2024/3190 in der Fassung vom 19. Dezember 2024 verstößt, indem er entgegen Artikel 3 Absatz 1 Bisphenol A oder seine Salze verwendet oder die dort genannten Lebensmittelkontaktmaterialien oder -gegenstände in Verkehr bringt.
+- 4\. gegen die Verordnung (EU) 2024/3190 in der Fassung vom 2. Februar 2026 verstößt, indem er entgegen Artikel 3 Absatz 1 Bisphenol A verwendet oder die dort genannten Lebensmittelkontaktmaterialien oder -gegenstände in Verkehr bringt.
 
 (3) Nach § 59 Absatz 1 Nummer 21 Buchstabe a des Lebensmittel- und Futtermittelgesetzbuches wird bestraft, wer entgegen § 6 Satz 1 Bedarfsgegenstände in den Verkehr bringt, wenn sie dort genannte Stoffe über die festgesetzten Höchstmengen oder Restgehalte hinaus enthalten oder freisetzen.
 
@@ -370,12 +370,12 @@ Die in Anlage 10 genannten Untersuchungen sind nach den dort aufgeführten Unter
 - 3\. gegen die Verordnung (EG) Nr. 450/2009 in der Fassung vom 29. Mai 2009 verstößt, indem er
   - a) entgegen Artikel 4 Buchstabe f in Verbindung mit Artikel 12 Absatz 1 und 2 Materialien und Gegenstände in Verkehr bringt oder
   - b) entgegen Artikel 13 eine Unterlage nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig zur Verfügung stellt,
-- 4\. gegen die Verordnung (EU) 2022/1616 in der Fassung vom 21. Februar 2025 verstößt, indem er
+- 4\. gegen die Verordnung (EU) 2022/1616 in der Fassung vom 12. November 2025 verstößt, indem er
   - a) entgegen Artikel 9 Absatz 1 Unterabsatz 2 in Verbindung mit Unterabsatz 3 Satz 1 die zuständige Behörde nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig informiert,
   - b) entgegen Artikel 10 Absatz 2 Unterabsatz 1 in Verbindung mit Unterabsatz 2 eine Meldung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
   - c) als Entwickler entgegen Artikel 10 Absatz 3 Unterabsatz 3 Satz 1 eine dort genannte Information nicht zur Verfügung stellt oder
   - d) entgegen Artikel 25 Absatz 1 Buchstabe a eine Meldung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht oder
-- 5\. als Unternehmer entgegen Artikel 8 Absatz 3 Satz 2 der Verordnung (EU) 2024/3190 in der Fassung vom 19. Dezember 2024 eine Unterlage nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig zur Verfügung stellt.
+- 5\. als Unternehmer entgegen Artikel 8 Absatz 3 Satz 2 der Verordnung (EU) 2024/3190 in der Fassung vom 2. Februar 2026 eine Unterlage nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig zur Verfügung stellt.
 
 > **Fußnote**
 >
@@ -455,7 +455,7 @@ kann weiterhin in Verkehr gebracht werden, soweit das Abfülldatum auf dem Leben
 
 Der Bundesrat hat zugestimmt.
 
-<!-- norm id="BJNE002013116" -->
+<!-- norm id="BJNE002014129" -->
 ## Anlage 1 (zu § 3)Stoffe, die bei dem Herstellen oder Behandeln von bestimmten Bedarfsgegenständen nicht verwendet werden dürfen
 
 |  |  |  |  |
@@ -494,7 +494,7 @@ Der Bundesrat hat zugestimmt.
 | 4-Amino-azobenzol | 60-09-3 | 611-008-00-4 | 200-453-6 |
 | 8. | a)Spielzeug und Babyartikel | Folgende Phthalate (oder andere CAS- und EINECS-Nummern, die diesen Stoff betreffen):<br>Di(2-ethylhexyl)phthalat (DEHP)<br>CAS-Nr. 117-81-7<br>EINECS-Nr. 204-211-0<br>Dibutylphthalat (DBP)<br>CAS-Nr. 84-74-2<br>EINECS-Nr. 201-557-4<br>Benzylbutylphthalat (BBP)<br>CAS-Nr. 85-68-7<br>EINECS-Nr. 201-622-7; |  |
 | b)Spielzeug und Babyartikel, die von Kindern in den Mund genommen werden können | Di-isononylphthalat (DINP)<br>CAS-Nrn. 28553-12-0 und 68515-48-0<br>EINECS-Nrn. 249-079-5 und 271-090-9<br>Di-isodecylphthalat (DIDP)<br>CAS-Nrn. 26761-40-0 und 68515-49-1<br>EINECS-Nrn. 247-977-1 und 271-091-4<br>Di-n-octylphthalat (DNOP)<br>CAS-Nr. 117-84-0<br>EINECS-Nr. 204-214-7<br>Zu a) und b):<br>Phthalate gelten als nicht verwendet, sofern ihre Konzentration im weichmacherhaltigen Material des Endproduktes insgesamt 0,1% nicht übersteigt. |  |  |
-| 9. | Materialien und Gegenstände aus Kunststoff im Sinne des Artikels 3 Nummer 1 der Verordnung (EU) Nr. 10/2011 und Lebensmittelbedarfsgegenstände im Sinne des § 2 Nummer 2 Buchstabe c hinsichtlich der Beschichtung | 2,4,4´-Trichlor-2´-hydroxydiphenylether<br>CAS-Nr.<br>0003380-34-5<br>PEM/REF-Nr. 93930 |  |
+| 9. | (weggefallen) |  |  |
 | 10. | (weggefallen) |  |  |
 
 <!-- norm id="BJNE002103310" -->
@@ -721,7 +721,7 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
 | 2. | Textilien mit einem Massengehalt von mehr als 0,15 vom Hundert an freiem Formaldehyd, die beim bestimmungsgemäßen Gebrauch mit der Haut in Berührung kommen und mit einer Ausrüstung versehen sind | "Enthält Formaldehyd. Es wird empfohlen, das Kleidungsstück zur besseren Hautverträglichkeit vor dem ersten Tragen zu waschen." | Bedarfsgegenstand oder Verpackung oder Etikett, das sich auf dem Bedarfsgegenstand oder seiner Verpackung befindet |
 | 3. | Reinigungs- und Pflegemittel, die für den häuslichen Bedarf bestimmt sind, mit einem Massengehalt von mehr als 0,1 vom Hundert Formaldehyd | "Enthält Formaldehyd." | Bedarfsgegenstand oder Verpackung oder Etikett, das sich auf dem Bedarfsgegenstand oder seiner Verpackung befindet |
 
-<!-- norm id="BJNE002915130" -->
+<!-- norm id="BJNE002916129" -->
 ## Anlage 10 (zu § 11)Verfahren zur Untersuchung bestimmter Bedarfsgegenstände
 
 |  |  |  |
@@ -730,7 +730,7 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
 | 1 | 2 | 3 |
 | 1. | (weggefallen) |  |
 | 2. | Bestimmung der Höchstmengen von Blei und Cadmium, die von Lebensmittelbedarfsgegenständen aus Keramik auf Lebensmittel übergehen dürfen | Grundregeln und Analysenmethode, die in den Anhängen I und II der Richtlinie 84/500/EWG in der Fassung vom 29. April 2005 genannt sind. |
-| 3. | Bestimmung des Vinylchloridgehaltes bei Bedarfsgegenständen aus Vinylchloridpolymerisaten | Analysenmethode, die in der Amtlichen Sammlung von Untersuchungsverfahren nach § 64 Abs. 1 des Lebensmittel- und Futtermittelgesetzbuches 1) unter der Gliederungsnummer B 80.32-1 (EG), Stand November 1981, veröffentlicht ist |
+| 3. | (weggefallen) |  |
 | 4. | (weggefallen) |  |
 | 5a. | Referenzprüfverfahren zur Bestimmung der Nickellässigkeit bei Bedarfsgegenständen im Sinne der Anlage 5a Nr. 1 bis 3 dieser Verordnung | Analysenmethode, die in der Amtlichen Sammlung von Untersuchungsverfahren nach § 64 Abs. 1 des Lebensmittel- und Futtermittelgesetzbuches unter der Gliederungsnummer B 82.02 - 6 (DIN EN 1811), Stand Oktober 1999, veröffentlicht ist |
 | 5b. | Simulierte Abrieb- und Korrosionsprüfung zum Nachweis der Nickelabgabe von mit Beschichtungen versehenen Bedarfsgegenständen im Sinne der Anlage 5a Nr. 2 dieser Verordnung | Analysenmethode, die in der Amtlichen Sammlung von Untersuchungsverfahren nach § 64 Abs. 1 des Lebensmittel- und Futtermittelgesetzbuches unter der Gliederungsnummer B 82.02 - 7 (DIN EN 12 472), Stand Oktober 1999, veröffentlicht ist |
@@ -775,7 +775,7 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
 <!-- norm id="BJNE003703130" -->
 ## Anlage 13 (weggefallen)
 
-<!-- norm id="BJNE003802130" -->
+<!-- norm id="BJNE003803129" -->
 ## Anlage 14
 
 Die nachfolgenden Tabellen 1 und 2 enthalten die folgenden Informationen:
@@ -1356,7 +1356,7 @@ Spalte 8 (Andere Beschränkungen, Spezifikationen und Reinheitsanforderungen): A
 | Stearinsäure, Cersalz | 0010119-53-6 | 89150 | 540 |  |  |  | x |  |  |  | Cergehalt 1 mg/kg |
 | Tri-n-butylammonium-boro-di-salicylat | 0022450-96-0 |  | 595 |  |  |  | x |  | NN |  | SMG berechnet als Tributylamin<br>nur für die Verwendung auf der vom Lebensmittel abgewandten Seite<br>nur zur Verwendung hinter einer PET-Schicht<br>die Migration der Summe der Substanz und ihres Dissoziationsproduktes Tributylamin darf nicht nachweisbar sein |
 | Wachse und wachsartige Substanzen, Reiskleie, oxidiert | 1883583-80-9 |  | 596 |  |  |  | x |  | 5 |  | nur für die Verwendung auf der vom Lebensmittel abgewandten Seite<br>nur zur Verwendung für Gegenstände für den Kontakt mit trockenen Lebensmitteln<br>nur zur Verwendung bei Raumtemperatur |
-| 2-Pyrrolidinon,1-(2-Hydroxyethyl)-2-pyrrolidinone | 0003445-11-2 |  | 597 |  |  | x |  |  | 5 |  | nur für die Verwendung auf der vom Lebensmittel abgewandten Seite<br>nur zur Verwendung für Gegenstände für den Kontakt mit trockenen Lebensmitteln, für die in der Verordnung (EU) Nr. 10/2011 das Lebensmittelsimulanz E festgelegt ist |
+| 1-(2-Hydroxyethyl)-2-pyrrolidinon | 0003445-11-2 |  | 597 |  |  | x |  |  | 5 |  | nur für die Verwendung auf der vom Lebensmittel abgewandten Seite<br>nur zur Verwendung für Gegenstände für den Kontakt mit trockenen Lebensmitteln, für die in der Verordnung (EU) Nr. 10/2011 das Lebensmittelsimulanz E festgelegt ist |
 | Hexan, 1,6-Diisocyanat-,Homopolymer, geblockt mit Butylglycidylether und Polyethylenglycol-mono-methylether, Reaktionsprodukt mit Propylenimin | 2416007-57-1 |  | 598 | x |  |  |  |  | 0,05 |  |  |
 | 1,1,1-Trimethylolpropan, ethoxyliert<br>(n = 6 – 8), Ester mit 2-Benzoylbenzoesäure | 2134159-36-5 |  | 599 |  |  |  |  | x | 0,05 |  | nur für die Verwendung auf der vom Lebensmittel abgewandten Seite<br>Methyl-2-benzoylbenzoat<br>(CAS-Nr. 0000606-28-0) darf maximal mit 0,05 mg/kg migrieren |
 | Neodecansäure | 0026896-20-8 |  | 600 |  |  |  | x |  | 4 |  |  |
@@ -1365,6 +1365,8 @@ Spalte 8 (Andere Beschränkungen, Spezifikationen und Reinheitsanforderungen): A
 | 3-Methoxy-3-Methyl-1-Butanol | 0056539-66-3 |  | 603 |  |  | x |  |  | 5 |  | nur für die Verwendung auf der vom Lebensmittel abgewandten Seite |
 | Pentaerythritol, ethoxyliert, Ester mit Acrylsäure | 0051728-26-8 |  | 604 | x |  |  |  |  | 0,05 |  | nur für die Verwendung auf der vom Lebensmittel abgewandten Seite |
 | Kohlenwasserstoffe, C11-C13,<br>Isoalkane, < 2 % Aromaten | 0246538-78-3 |  | 605 |  |  | x |  |  | 5 |  | Zusammensetzung entsprechend EG-Nr.* 920-901-0<br>* gemäß Verordnung (EG) Nr. 1272/2008 |
+| 2-Hydroxy-<br>1-[4-[4-(2-hydroxy-2-methylpropanoyl)phenoxy]phenyl]-2-methylpropan-1-on | 0071868-15-0 |  | 611 |  |  |  |  | x | 0,05 |  | nur für die Verwendung auf der vom Lebensmittel abgewandten Seite |
+| Dimethylcarbonat | 0000616-38-6 |  | 612 | x |  |  |  |  | 0,05 |  | nur zur Herstellung von Polycarbonaten, sofern die Migration aller Polycarbonat-Oligomere mit einem Molekulargewicht unter 1000 Da zusammen nicht mehr als 0,05 mg/kg Lebensmittel beträgt |
 
 ****Tabelle 2****
 
@@ -1504,7 +1506,7 @@ Spalte 4 (Gruppengrenzwert-Spezifikation): Bezeichnung des Stoffes, dessen Molek
 | Lithium | 0,6 |
 | Mangan | 0,6 |
 | Zink | 25 |
-| Primäre aromatische Amine, ausgenommen in Tabelle 1 genannte | Ein Übergang auf Lebensmittel darf nicht nachweisbar sein. Als nicht nachweisbar gilt ein Übergang bis zu 0,01 Milligramm der Summe an primären aromatischen Aminen pro Kilogramm des Lebensmittels. Für die in Anlage 1 Nummer 7 genannten primären aromatischen Amine gilt zusätzlich je Einzelsubstanz die Nachweisgrenze 0,002 Milligramm pro Kilogramm des Lebensmittels. |
+| Primäre aromatische Amine, ausgenommen in Tabelle 1 genannte | Ein Übergang auf Lebensmittel darf nicht nachweisbar sein. Als nicht nachweisbar gilt ein Übergang bis zu 0,01 Milligramm der Summe an primären aromatischen Aminen pro Kilogramm des Lebensmittels. Für die in Anhang XVII Anlage 8 zu Eintrag 43 der Verordnung (EG) Nr. 1907/2006 in der Fassung vom 1. Juni 2026 genannten primären aromatischen Amine gilt zusätzlich je Einzelsubstanz die Nachweisgrenze 0,002 Milligramm pro Kilogramm des Lebensmittels. |
 
 > **Fußnote**
 >

@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 8 Abs. 4 G v. 12.5.2026 I Nr. 137
 ausfertigung: '2009-04-20'
 quelle: https://www.gesetze-im-internet.de/aentg_2009/
 doknr: BJNR079900009
-builddate: '20261222215548'
+builddate: '20261223215519'
 ---
 
 # Gesetz über zwingende Arbeitsbedingungen für grenzüberschreitend entsandte und für regelmäßig im Inland beschäftigte Arbeitnehmer und Arbeitnehmerinnen (AEntG)

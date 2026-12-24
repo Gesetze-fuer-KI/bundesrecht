@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 1 V v. 28.4.2014 I 442
 ausfertigung: '2001-06-20'
 quelle: https://www.gesetze-im-internet.de/frhfbremhgrv_2001/
 doknr: BJNR120100001
-builddate: '20140722220041'
+builddate: '20261223215525'
 ---
 
 # Verordnung über die Grenze des Freihafens Bremerhaven (FrHfBremhGrV 2001)

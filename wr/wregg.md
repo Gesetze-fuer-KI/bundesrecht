@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 4 G v. 12.5.2026 I Nr. 137
 ausfertigung: '2017-07-18'
 quelle: https://www.gesetze-im-internet.de/wregg/
 doknr: BJNR273910017
-builddate: '20260630215606'
+builddate: '20261223215541'
 ---
 
 # Gesetz zur Einrichtung und zum Betrieb eines Registers zum Schutz des Wettbewerbs um öffentliche Aufträge und Konzessionen (WRegG)

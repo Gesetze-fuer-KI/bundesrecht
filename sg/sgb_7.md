@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 3 G v. 12.5.2026 I Nr. 140
 ausfertigung: '1996-08-07'
 quelle: https://www.gesetze-im-internet.de/sgb_7/
 doknr: BJNR125410996
-builddate: '20261222215555'
+builddate: '20261223215526'
 ---
 
 # Siebtes Buch Sozialgesetzbuch - Gesetzliche Unfallversicherung - (Artikel 1 des Gesetzes vom 7. August 1996, BGBl. I S. 1254) (SGB 7)

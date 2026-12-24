@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 17 G v. 18.12.2025 I Nr. 347
 ausfertigung: '2016-08-29'
 quelle: https://www.gesetze-im-internet.de/messbg/
 doknr: BJNR203410016
-builddate: '20260506175642'
+builddate: '20261223215533'
 ---
 
 # Gesetz über den Messstellenbetrieb und die Datenkommunikation in intelligenten Energienetzen (MsbG)

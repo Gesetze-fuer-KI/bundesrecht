@@ -2,16 +2,16 @@
 abkuerzung: ProdGewStatG
 jurabk: ProdGewStatG
 titel: Gesetz über die Statistik im Produzierenden Gewerbe
-stand: Zuletzt geändert durch Art. 1 G v. 21.12.2026 I Nr. 409
+stand: Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 409
 ausfertigung: '1975-11-06'
 quelle: https://www.gesetze-im-internet.de/prodgewstatg/
 doknr: BJNR027790975
-builddate: '20261222215543'
+builddate: '20261223215517'
 ---
 
 # Gesetz über die Statistik im Produzierenden Gewerbe (ProdGewStatG)
 
-Stand: Zuletzt geändert durch Art. 1 G v. 21.12.2026 I Nr. 409
+Stand: Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 409
 
 Quelle: <https://www.gesetze-im-internet.de/prodgewstatg/>
 

@@ -2,16 +2,16 @@
 abkuerzung: SGG
 jurabk: SGG
 titel: Sozialgerichtsgesetz
-stand: zuletzt geändert durch Art. 12 G v. 22.10.2026 I Nr. 321
+stand: zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 424
 ausfertigung: '1953-09-03'
 quelle: https://www.gesetze-im-internet.de/sgg/
 doknr: BJNR012390953
-builddate: '20261109215511'
+builddate: '20261223215509'
 ---
 
 # Sozialgerichtsgesetz (SGG)
 
-Stand: zuletzt geändert durch Art. 12 G v. 22.10.2026 I Nr. 321
+Stand: zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 424
 
 Quelle: <https://www.gesetze-im-internet.de/sgg/>
 
@@ -283,7 +283,7 @@ Der Vorsitzende kann gegen einen ehrenamtlichen Richter, der sich der Erfüllung
 
 (2) Mehrere Länder können ein gemeinsames Landessozialgericht errichten.
 
-<!-- norm id="BJNE005018131" -->
+<!-- norm id="BJNE005019131" -->
 #### § 29
 
 (1) Die Landessozialgerichte entscheiden im zweiten Rechtszug über die Berufung gegen die Urteile und die Beschwerden gegen andere Entscheidungen der Sozialgerichte.
@@ -301,7 +301,7 @@ Der Vorsitzende kann gegen einen ehrenamtlichen Richter, der sich der Erfüllung
 - 1\. Streitigkeiten zwischen gesetzlichen Krankenkassen untereinander betreffend den Risikostrukturausgleich sowie zwischen gesetzlichen Krankenkassen oder ihren Verbänden und dem Bundesamt für Soziale Sicherung betreffend den Risikostrukturausgleich, die Anerkennung von strukturierten Behandlungsprogrammen und die Verwaltung des Gesundheitsfonds,
 - 2\. Streitigkeiten betreffend den Finanzausgleich der gesetzlichen Pflegeversicherung,
 - 3\. Streitigkeiten betreffend den Ausgleich unter den gewerblichen Berufsgenossenschaften nach dem Siebten Buch Sozialgesetzbuch,
-- 4\. Streitigkeiten über Entscheidungen des Bundeskartellamts, die die freiwillige Vereinigung von Krankenkassen nach § 172a des Fünften Buches Sozialgesetzbuch betreffen.
+- 4\. Streitigkeiten über Entscheidungen des Bundeskartellamts, die die freiwillige Vereinigung von Krankenkassen nach § 158 des Fünften Buches Sozialgesetzbuch betreffen.
 
 (4) Das Landessozialgericht Berlin-Brandenburg entscheidet im ersten Rechtszug über
 
@@ -310,8 +310,6 @@ Der Vorsitzende kann gegen einen ehrenamtlichen Richter, der sich der Erfüllung
 - 3\. Klagen gegen Entscheidungen und Richtlinien des Gemeinsamen Bundesausschusses (§§ 91, 92 des Fünften Buches Sozialgesetzbuch), Klagen in Aufsichtsangelegenheiten gegenüber dem Gemeinsamen Bundesausschuss, Klagen gegen die Festsetzung von Festbeträgen durch die Spitzenverbände der Krankenkassen oder den Spitzenverband Bund der Krankenkassen, Klagen gegen Entscheidungen der Schiedsstellen nach den §§ 125, 129, 130b, 131, 134, 134a des Fünften Buches Sozialgesetzbuch und der Schlichtungsstelle nach § 319 des Fünften Buches Sozialgesetzbuch sowie Klagen gegen Entscheidungen des Schlichtungsausschusses Bund nach § 19 des Krankenhausfinanzierungsgesetzes in der Fassung der Bekanntmachung vom 10. April 1991 (BGBl. I S. 886), das zuletzt durch Artikel 3 des Gesetzes vom 14. Dezember 2019 (BGBl. I S. 2789) geändert worden ist,
 - 4\. Klagen gegen Entscheidungen des Qualitätsausschusses nach § 113b Absatz 1 des Elften Buches Sozialgesetzbuch sowie des erweiterten Qualitätsausschusses nach § 113b Absatz 3 des Elften Buches Sozialgesetzbuch und gegen Entscheidungen des Bundesministeriums für Gesundheit nach § 113b Absatz 9 des Elften Buches Sozialgesetzbuch gegenüber dem Qualitätsausschuss und dem erweiterten Qualitätsausschuss sowie über Klagen, welche die Mitwirkung an den Richtlinien des Medizinischen Dienstes Bund betreffen (§ 17 Absatz 1 und 1c, § 112a Absatz 2, § 114a Absatz 7 und § 114c Absatz 1 des Elften Buches Sozialgesetzbuch),
 - 5\. Streitigkeiten betreffend die Veröffentlichung des Transparenzverzeichnisses nach § 135d des Fünften Buches Sozialgesetzbuch.
-
-(5) (weggefallen)
 
 <!-- norm id="BJNE005101310" -->
 #### § 30
@@ -1962,10 +1960,10 @@ Für Ansprüche, die beim Bundessozialgericht entstehen, gelten das Justizverwal
 <!-- gliederung id="BJNG002200314" ebene="1" -->
 ## Dritter Teil Übergangs- und Schlußvorschriften
 
-<!-- norm id="BJNE022309125" -->
+<!-- norm id="BJNE022310131" -->
 ### § 202
 
-Soweit dieses Gesetz keine Bestimmungen über das Verfahren enthält, sind das Gerichtsverfassungsgesetz und die Zivilprozeßordnung einschließlich der §§ 129a, 278 Absatz 5 und § 278a entsprechend anzuwenden, wenn die grundsätzlichen Unterschiede der beiden Verfahrensarten dies nicht ausschließen; das Leitentscheidungsverfahren nach den §§ 552b und 565 der Zivilprozessordnung ist nicht anzuwenden. Die Vorschriften des Siebzehnten Titels des Gerichtsverfassungsgesetzes sind mit der Maßgabe entsprechend anzuwenden, dass an die Stelle des Oberlandesgerichts das Landessozialgericht, an die Stelle des Bundesgerichtshofs das Bundessozialgericht und an die Stelle der Zivilprozessordnung das Sozialgerichtsgesetz tritt. In Streitigkeiten über Entscheidungen des Bundeskartellamts, die die freiwillige Vereinigung von Krankenkassen nach § 172a des Fünften Buches Sozialgesetzbuch betreffen, sind die §§ 63 bis 80 des Gesetzes gegen Wettbewerbsbeschränkungen mit der Maßgabe entsprechend anzuwenden, dass an die Stelle des Oberlandesgerichts das Landessozialgericht, an die Stelle des Bundesgerichtshofs das Bundessozialgericht und an die Stelle der Zivilprozessordnung das Sozialgerichtsgesetz tritt.
+Soweit dieses Gesetz keine Bestimmungen über das Verfahren enthält, sind das Gerichtsverfassungsgesetz und die Zivilprozeßordnung einschließlich der §§ 129a, 278 Absatz 5 und § 278a entsprechend anzuwenden, wenn die grundsätzlichen Unterschiede der beiden Verfahrensarten dies nicht ausschließen; das Leitentscheidungsverfahren nach den §§ 552b und 565 der Zivilprozessordnung ist nicht anzuwenden. Die Vorschriften des Siebzehnten Titels des Gerichtsverfassungsgesetzes sind mit der Maßgabe entsprechend anzuwenden, dass an die Stelle des Oberlandesgerichts das Landessozialgericht, an die Stelle des Bundesgerichtshofs das Bundessozialgericht und an die Stelle der Zivilprozessordnung das Sozialgerichtsgesetz tritt. In Streitigkeiten über Entscheidungen des Bundeskartellamts, die die freiwillige Vereinigung von Krankenkassen nach § 158 des Fünften Buches Sozialgesetzbuch betreffen, sind die §§ 63 bis 80 des Gesetzes gegen Wettbewerbsbeschränkungen mit der Maßgabe entsprechend anzuwenden, dass an die Stelle des Oberlandesgerichts das Landessozialgericht, an die Stelle des Bundesgerichtshofs das Bundessozialgericht und an die Stelle der Zivilprozessordnung das Sozialgerichtsgesetz tritt.
 
 <!-- norm id="BJNE022400314" -->
 ### § 203

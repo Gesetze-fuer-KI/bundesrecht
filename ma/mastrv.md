@@ -3,16 +3,16 @@ abkuerzung: MaStRV
 jurabk: MaStRV
 titel: Verordnung über das zentrale elektronische Verzeichnis energiewirtschaftlicher Daten
 kurztitel: Marktstammdatenregisterverordnung
-stand: Zuletzt geändert durch Art. 1 V v. 8.10.2026 I Nr. 291
+stand: Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 426
 ausfertigung: '2017-04-10'
 quelle: https://www.gesetze-im-internet.de/mastrv/
 doknr: BJNR084210017
-builddate: '20261014215502'
+builddate: '20261223215520'
 ---
 
 # Verordnung über das zentrale elektronische Verzeichnis energiewirtschaftlicher Daten (MaStRV)
 
-Stand: Zuletzt geändert durch Art. 1 V v. 8.10.2026 I Nr. 291
+Stand: Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 426
 
 Quelle: <https://www.gesetze-im-internet.de/mastrv/>
 

@@ -3,16 +3,16 @@ abkuerzung: StromNEV
 jurabk: StromNEV
 titel: Verordnung über die Entgelte für den Zugang zu Elektrizitätsversorgungsnetzen
 kurztitel: Stromnetzentgeltverordnung
-stand: Zuletzt geändert durch Art. 3 G v. 22.12.2023 I Nr. 405
+stand: Zuletzt geändert durch Art. 6 G v. 21.12.2026 I Nr. 425
 ausfertigung: '2005-07-25'
 quelle: https://www.gesetze-im-internet.de/stromnev/
 doknr: BJNR222500005
-builddate: '20260506175747'
+builddate: '20261223215535'
 ---
 
 # Verordnung über die Entgelte für den Zugang zu Elektrizitätsversorgungsnetzen (StromNEV)
 
-Stand: Zuletzt geändert durch Art. 3 G v. 22.12.2023 I Nr. 405
+Stand: Zuletzt geändert durch Art. 6 G v. 21.12.2026 I Nr. 425
 
 Quelle: <https://www.gesetze-im-internet.de/stromnev/>
 

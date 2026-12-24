@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 2 Abs. 20 G v. 20.12.2022 I 2752
 ausfertigung: '1972-07-24'
 quelle: https://www.gesetze-im-internet.de/tierschg/
 doknr: BJNR012770972
-builddate: '20231231214134'
+builddate: '20261223215510'
 ---
 
 # Tierschutzgesetz (TierSchG)

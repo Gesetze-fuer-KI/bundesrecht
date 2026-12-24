@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 25 G v. 21.12.2020 I 3096
 ausfertigung: '1992-08-11'
 quelle: https://www.gesetze-im-internet.de/eustbv_1993/
 doknr: BJNR015260992
-builddate: '20260506174944'
+builddate: '20261223215511'
 ---
 
 # Einfuhrumsatzsteuer-Befreiungsverordnung (EUStBV 1993)

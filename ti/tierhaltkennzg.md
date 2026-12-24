@@ -3,16 +3,16 @@ abkuerzung: TierHaltKennzG
 jurabk: TierHaltKennzG
 titel: Gesetz zur Kennzeichnung von Lebensmitteln mit der Haltungsform der Tiere, von denen die Lebensmittel gewonnen wurden
 kurztitel: Tierhaltungskennzeichnungsgesetz
-stand: Zuletzt geändert durch Art. 1 G v. 4.2.2026 I Nr. 34
+stand: Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 422
 ausfertigung: '2023-08-17'
 quelle: https://www.gesetze-im-internet.de/tierhaltkennzg/
 doknr: BJNR0DC0A0023
-builddate: '20260506174558'
+builddate: '20261223215520'
 ---
 
 # Gesetz zur Kennzeichnung von Lebensmitteln mit der Haltungsform der Tiere, von denen die Lebensmittel gewonnen wurden (TierHaltKennzG)
 
-Stand: Zuletzt geändert durch Art. 1 G v. 4.2.2026 I Nr. 34
+Stand: Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 422
 
 Quelle: <https://www.gesetze-im-internet.de/tierhaltkennzg/>
 

@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 3 G v. 20.5.2026 I Nr. 152
 ausfertigung: '1950-09-12'
 quelle: https://www.gesetze-im-internet.de/zpo/
 doknr: BJNR005330950
-builddate: '20261130215505'
+builddate: '20261223215504'
 ---
 
 # Zivilprozessordnung (ZPO)
@@ -1003,7 +1003,8 @@ Maßgeblich sind die Beträge, die zum Zeitpunkt der Bewilligung der Prozesskost
 > ab dem 1.1.2023 vgl. Bek. v. 22.12.2022 I 2843 (PKHB 2023)  
 > ab dem 1.1.2024 vgl. Bek. v. 22.12.2023 I Nr. 403 (PKHB 2024)  
 > ab dem 1.1.2025 vgl. Bek. v. 18.12.2024 I Nr. 429 (PKHB 2025)  
-> ab dem 1.1.2026 vgl. Bek. v. 19.12.2025 I Nr. 360 (PKHB 2026) +++)
+> ab dem 1.1.2026 vgl. Bek. v. 19.12.2025 I Nr. 360 (PKHB 2026)  
+> ab dem 1.1.2027 vgl. Bek. v. 18.12.2026 I Nr. 420 (PKHB 2027) +++)
 
 <!-- norm id="BJNE157302311" -->
 ##### § 116 Partei kraft Amtes; juristische Person; parteifähige Vereinigung

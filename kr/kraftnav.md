@@ -3,16 +3,16 @@ abkuerzung: KraftNAV
 jurabk: KraftNAV
 titel: Verordnung zur Regelung des Netzanschlusses von Anlagen zur Erzeugung von elektrischer Energie
 kurztitel: Kraftwerks-Netzanschlussverordnung
-stand: Geändert durch Art. 1 V v. 23.12.2025 I Nr. 368
+stand: Zuletzt geändert durch Art. 5 G v. 21.12.2026 I Nr. 425
 ausfertigung: '2007-06-26'
 quelle: https://www.gesetze-im-internet.de/kraftnav/
 doknr: BJNR118700007
-builddate: '20260506174605'
+builddate: '20261223215525'
 ---
 
 # Verordnung zur Regelung des Netzanschlusses von Anlagen zur Erzeugung von elektrischer Energie (KraftNAV)
 
-Stand: Geändert durch Art. 1 V v. 23.12.2025 I Nr. 368
+Stand: Zuletzt geändert durch Art. 5 G v. 21.12.2026 I Nr. 425
 
 Quelle: <https://www.gesetze-im-internet.de/kraftnav/>
 

@@ -3,16 +3,16 @@ abkuerzung: UnbilligkeitsV
 jurabk: UnbilligkeitsV
 titel: Verordnung zur Vermeidung unbilliger Härten durch Inanspruchnahme einer vorgezogenen Altersrente
 kurztitel: Unbilligkeitsverordnung
-stand: Geändert durch V v. 4.10.2016 I 2210
+stand: Zuletzt geändert durch Art. 1 V v. 18.12.2026 I Nr. 416
 ausfertigung: '2008-04-14'
 quelle: https://www.gesetze-im-internet.de/unbilligkeitsv/
 doknr: BJNR073400008
-builddate: '20180717212555'
+builddate: '20261223215518'
 ---
 
 # Verordnung zur Vermeidung unbilliger Härten durch Inanspruchnahme einer vorgezogenen Altersrente (UnbilligkeitsV)
 
-Stand: Geändert durch V v. 4.10.2016 I 2210
+Stand: Zuletzt geändert durch Art. 1 V v. 18.12.2026 I Nr. 416
 
 Quelle: <https://www.gesetze-im-internet.de/unbilligkeitsv/>
 

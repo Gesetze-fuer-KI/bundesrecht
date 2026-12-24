@@ -3,16 +3,16 @@ abkuerzung: WindSeeG
 jurabk: WindSeeG
 titel: Gesetz zur Entwicklung und Förderung der Windenergie auf See
 kurztitel: Windenergie-auf-See-Gesetz
-stand: Zuletzt geändert durch Art. 6 G v. 29.3.2026 I Nr. 84
+stand: Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 425
 ausfertigung: '2016-10-13'
 quelle: https://www.gesetze-im-internet.de/windseeg/
 doknr: BJNR231000016
-builddate: '20260506174621'
+builddate: '20261223215536'
 ---
 
 # Gesetz zur Entwicklung und Förderung der Windenergie auf See (WindSeeG)
 
-Stand: Zuletzt geändert durch Art. 6 G v. 29.3.2026 I Nr. 84
+Stand: Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 425
 
 Quelle: <https://www.gesetze-im-internet.de/windseeg/>
 
@@ -20,6 +20,8 @@ Quelle: <https://www.gesetze-im-internet.de/windseeg/>
 >
 > ```text
 > (+++ Textnachweis ab: 1.1.2017 +++)
+>
+> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 351 +++)
 >
 > (+++ zur Anwendung in der am 31.12.2022 geltenden Fassung vgl. § 102 Abs. 3 u.
 > Abs. 4 Satz 1 u. 2 +++)
@@ -59,8 +61,6 @@ Quelle: <https://www.gesetze-im-internet.de/windseeg/>
 > (+++ § 70a Abs. 1 Satz 1 u. 2: Zur Anwendung vgl. § 70b Abs. 1 Satz 12 +++)
 > (+++ § 70a Abs. 3 Satz 1 u. 3 bis 5: Zur Anwendung vgl. § 70b Abs. 3 Satz 2 +++)
 > (+++ §§ 99 bis 101: Zur Anwendung vgl. § 102 Abs. 1 Satz 3 +++)
->
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 351 +++)
 > ```
 >
 > Das G wurde als Artikel 2 des G v. 13.10.2016 I 2258 vom Bundestag beschlossen. Es ist gem. Art. 25 Abs. 1 Satz 1 dieses G am 1.1.2017 in Kraft getreten.

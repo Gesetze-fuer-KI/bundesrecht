@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 2 G v. 24.7.2026 I Nr. 228
 ausfertigung: '1976-12-23'
 quelle: https://www.gesetze-im-internet.de/sgb_4/
 doknr: BJNR138450976
-builddate: '20261222215557'
+builddate: '20261223215528'
 ---
 
 # Sozialgesetzbuch (SGB) Viertes Buch (IV) - Gemeinsame Vorschriften für die Sozialversicherung - (Artikel I des Gesetzes vom 23. Dezember 1976, BGBl. I S. 3845) (SGB 4)
@@ -821,7 +821,7 @@ Der für die Erstattung zuständige Leistungsträger kann
 <!-- gliederung id="BJNG002103308" ebene="2" -->
 ### Erster Titel Meldungen des Arbeitgebers und ihre Weiterleitung
 
-<!-- norm id="BJNE022944126" -->
+<!-- norm id="BJNE022946126" -->
 #### § 28a Meldepflicht
 
 (1) Der Arbeitgeber oder ein anderer Meldepflichtiger hat der Einzugsstelle für jeden in der Kranken-, Pflege-, Rentenversicherung oder nach dem Recht der Arbeitsförderung kraft Gesetzes Versicherten
@@ -904,7 +904,7 @@ Zusätzlich sind anzugeben
 
 (3c) Der Arbeitgeber oder eine Zahlstelle nach § 202 Absatz 2 des Fünften Buches können in den Fällen, in denen ihnen trotz vorheriger Aufforderung an den Beschäftigten keine, unvollständige oder falsche Angaben über die Mitgliedschaft in einer Krankenkasse des Beschäftigten für die Erstattung von Meldungen vorliegen, über den Spitzenverband Bund der Krankenkassen die aktuelle Mitgliedschaft des Beschäftigten in einer gesetzlichen Krankenkasse elektronisch abfragen. Der Spitzenverband Bund der Krankenkassen ermittelt die aktuelle Mitgliedschaft durch eine Abfrage bei den Krankenkassen. Für die Abfrage sind Name, Vorname, Geburtsdatum, Geburtsort und Versicherungsnummer des Versicherten anzugeben. Der Spitzenverband Bund der Krankenkassen hat der anfragenden Stelle nach Satz 1 unverzüglich eine Rückmeldung mit der Betriebsnummer der Krankenkasse, in der der Beschäftigte zum Zeitpunkt der Abfrage Mitglied ist, zu erstatten.
 
-(3d) Die Bundesagentur für Arbeit und die für die Durchführung der Grundsicherung für Arbeitsuchende zuständigen Stellen können bei Vorliegen einer Meldepflicht nach § 203a des Fünften Buches über den Spitzenverband Bund der Krankenkassen die aktuelle Mitgliedschaft in einer gesetzlichen Krankenkasse eines Versicherten elektronisch abfragen, wenn ihnen trotz vorheriger Aufforderung an den Versicherten keine, unvollständige oder falsche Angaben über die Mitgliedschaft des Versicherten in einer Krankenkasse vorliegen; Absatz 3c Satz 2 und 3 gilt entsprechend. Absatz 3c Satz 1 gilt entsprechend für den Abruf von Daten nach § 109a durch die Bundesagentur für Arbeit.
+(3d) Die Bundesagentur für Arbeit und die für die Durchführung der Grundsicherung für Arbeitsuchende zuständigen Stellen können bei Vorliegen einer Meldepflicht nach § 203a des Fünften Buches über den Spitzenverband Bund der Krankenkassen die aktuelle Mitgliedschaft in einer gesetzlichen Krankenkasse eines Versicherten elektronisch abfragen; Absatz 3c Satz 2 und 3 gilt entsprechend. Satz 1 gilt für die Bundesagentur für Arbeit bei Vorliegen der Meldepflicht nach § 200 Absatz 1 Satz 1 Nummer 2 des Fünften Buches, für den Abruf von Daten nach § 109a sowie im Verfahren nach den §§ 14 und 15 des Neunten Buches, wenn eine Weiterleitung des Antrags auf Leistungen zur Teilhabe an die gesetzliche Krankenkasse vorgesehen ist, entsprechend.
 
 (3e) Das Nähere zum Verfahren und zum Datensatz nach den Absätzen 3c und 3d regelt der Spitzenverband Bund der Krankenkassen in Grundsätzen, die vom Bundesministerium für Arbeit und Soziales im Einvernehmen mit dem Bundesministerium für Gesundheit zu genehmigen sind; die Bundesagentur für Arbeit und die Bundesvereinigung der Deutschen Arbeitgeberverbände sind vorher anzuhören. In den Fällen, in denen die Grundsätze Auswirkungen auf die Verfahren der für die Durchführung der Grundsicherung für Arbeitsuchende zuständigen Stellen haben, ist der Bund-Länder-Ausschuss nach § 18c des Zweiten Buches anzuhören.
 

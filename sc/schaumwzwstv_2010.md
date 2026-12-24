@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 8 G v. 24.10.2022 I 1838
 ausfertigung: '2009-10-05'
 quelle: https://www.gesetze-im-internet.de/schaumwzwstv_2010/
 doknr: BJNR330200009
-builddate: '20260506175921'
+builddate: '20261223215545'
 ---
 
 # Verordnung zur Durchführung des Schaumwein- und Zwischenerzeugnissteuergesetzes (SchaumwZwStV)

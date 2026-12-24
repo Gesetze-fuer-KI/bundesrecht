@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 113 G v. 10.8.2021 I 3436
 ausfertigung: '2011-07-11'
 quelle: https://www.gesetze-im-internet.de/holzsig/
 doknr: BJNR134500011
-builddate: '20260506175429'
+builddate: '20261223215527'
 ---
 
 # Gesetz gegen den Handel mit illegal eingeschlagenem Holz (HolzSiG)
@@ -20,6 +20,7 @@ Quelle: <https://www.gesetze-im-internet.de/holzsig/>
 >
 > ```text
 > (+++ Textnachweis ab: 15.7.2011 +++)
+>
 > (+++ Amtlicher Hinweis des Normgebers auf EG-Recht:
 > Durchführung der
 > EGV 2173/2005 (CELEX Nr: 32005R2173) vgl. § 1 +++)

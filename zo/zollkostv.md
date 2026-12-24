@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 3 V v. 21.10.2019 I 1514
 ausfertigung: '2009-09-06'
 quelle: https://www.gesetze-im-internet.de/zollkostv/
 doknr: BJNR300100009
-builddate: '20211130213203'
+builddate: '20261223215543'
 ---
 
 # Zollkostenverordnung (ZollKostV)

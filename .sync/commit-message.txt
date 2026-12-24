@@ -1,78 +1,49 @@
-Stand 2026-12-23: 68 geändert, 8 neu, 0 entfernt
+Stand 2026-12-24: 46 geändert, 1 neu, 0 entfernt
 
-- 36. BImSchV: Zuletzt geändert durch Art. 4 G v. 1.6.2026 I Nr. 163
-- 37. BImSchV: Zuletzt geändert durch Art. 2 G v. 1.6.2026 I Nr. 163
-- 38. BImSchV: Zuletzt geändert durch Art. 2 V v. 23.12.2025 I Nr. 367
-- 5. VermBG: zuletzt geändert durch Art. 12 Abs. 3 G v. 21.12.2026 I Nr. 412
 - AEntG: Zuletzt geändert durch Art. 8 Abs. 4 G v. 12.5.2026 I Nr. 137
+- AlkStV: Zuletzt geändert durch Art. 10 G v. 24.10.2022 I 1838
 - AltTZG 1996: Zuletzt geändert durch Art. 11 Abs. 10 G v. 16.4.2026 I Nr. 107
-- AO: zuletzt geändert durch Art. 6 G v. 22.10.2026 I Nr. 320
-- ArbSchG: Zuletzt geändert durch Art. 7 G v. 22.12.2025 I Nr. 369
-- ASG: Zuletzt geändert durch Art. 13 G v. 22.12.2025 I Nr. 370
-- ASiG: Zuletzt geändert durch Art. 3 Abs. 5 G v. 20.4.2013 I 868
-- AStG: Zuletzt geändert durch Art. 6 G v. 22.12.2025 I Nr. 353
 - AÜG: zuletzt geändert durch Art. 10 G v. 22.12.2025 I Nr. 369
-- BAB-KAbgV: Zuletzt geändert durch Art. 12 Abs. 1 G v. 21.12.2026 I Nr. 412
+- BAFABGebV: geändert
 - BAföG: zuletzt geändert durch Art. 11 Abs. 1 G v. 16.4.2026 I Nr. 107
 - BArtSchV: Zuletzt geändert durch Art. 10 G v. 21.1.2013 I 95
-- BerlinFG 1990: zuletzt geändert durch Art. 23 G v. 20.8.2021 I 3932
-- BetrVG: Zuletzt geändert durch Art. 1 G v. 19.7.2024 I Nr. 248
-- BewG: zuletzt geändert durch Art. 19 G v. 22.6.2026 I Nr. 192
-- BGB: zuletzt geändert durch Art. 1 G v. 21.12.2026 I Nr. 410
-- BiomasseV: Zuletzt geändert durch Art. 1 V v. 18.12.2026 I Nr. 403a
-- BStatG: Zuletzt geändert durch Art. 14 G v. 8.5.2024 I Nr. 152
-- EGAO: Zuletzt geändert durch Art. 4 G v. 29.6.2026 I Nr. 197
-- ErbStG: zuletzt geändert durch Art. 10 G v. 22.6.2026 I Nr. 192
-- ErwSÜAG: Zuletzt geändert durch Art. 15 Abs. 8 G v. 4.5.2021 I 882
-- ESanMV: Zuletzt geändert durch Art. 1 V v. 4.11.2024 I Nr. 341
-- EStG: zuletzt geändert durch Art. 3 G v. 8.12.2026 I Nr. 371
-- EUAHiG: Zuletzt geändert durch Art. 3 G v. 22.12.2025 I Nr. 353
-- EUBeitrG: Geändert durch Art. 21 G v. 26.6.2013 I 1809
-- FamFG: Zuletzt geändert durch Art. 10 G v. 22.10.2026 I Nr. 321
-- FGO: zuletzt geändert durch Art. 24 G v. 21.12.2026 I Nr. 408
-- FKAustG: Zuletzt geändert durch Art. 3 G v. 22.12.2025 I Nr. 352
-- FStrBAG: Zuletzt geändert durch Art. 14 G v. 22.7.2026 I Nr. 224
-- FVG: zuletzt geändert durch Art. 5 G v. 8.12.2026 I Nr. 371
-- FZulG: Zuletzt geändert durch Art. 3 G v. 22.12.2025 I Nr. 363
-- GewStG: zuletzt geändert durch Art. 8 G v. 29.6.2026 I Nr. 197
-- GWStatG: Zuletzt geändert durch Art. 6 G v. 21.12.2026 I Nr. 409
-- HdlDlStatG: Zuletzt geändert durch Art. 5 G v. 21.12.2026 I Nr. 409
-- HGB: Zuletzt geändert durch Art. 6 G v. 21.12.2026 I Nr. 412
-- HGBEG: Zuletzt geändert durch Art. 7 G v. 21.12.2026 I Nr. 412
-- InvStG: Zuletzt geändert durch Art. 4 G v. 8.12.2026 I Nr. 371
-- KassenSichV: Zuletzt geändert durch Art. 3 V v. 14.1.2026 I Nr. 10
-- KPAnG: geändert
-- KredAnstWiAG: Zuletzt geändert durch Art. 9 G v. 21.12.2026 I Nr. 412
-- KStG: zuletzt geändert durch Art. 30 G v. 4.2.2026 I Nr. 33
-- KStTG: geändert
-- LStDV: zuletzt geändert durch Art. 3 V v. 19.12.2025 I Nr. 372
-- LTV: Zuletzt geändert durch Art. 1 V v. 15.12.2025 I Nr. 328
+- BedGgstV: Zuletzt geändert durch Art. 1 V v. 19.12.2025 I Nr. 379
+- EEG 2023: Zuletzt geändert durch 2 G v. 21.12.2026 I Nr. 425
+- EF-VO: geändert
+- EnWG: Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 399
+- EUStBV 1993: Zuletzt geändert durch Art. 25 G v. 21.12.2020 I 3096
+- FrHfBremhGrV 2001: Zuletzt geändert durch Art. 1 V v. 28.4.2014 I 442
+- GrenzAV 2014: geändert
+- GWB: Zuletzt geändert durch Art. 9 G v. 20.7.2026 I Nr. 215
+- HolzSiG: Zuletzt geändert durch Art. 113 G v. 10.8.2021 I 3436
+- KHPG: geändert
+- KraftNAV: Zuletzt geändert durch Art. 5 G v. 21.12.2026 I Nr. 425
+- KWKG 2025: Zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 425
 - LuftVZO: Neufassung durch Bek. v. 10.7.2008 I 1229;
-- MinStG: Zuletzt geändert durch Art. 1 G v. 22.12.2025 I Nr. 353
-- NABEG: Zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 399
-- PostBATZV: Zuletzt geändert durch Art. 1 V v. 16.12.2026 I Nr. 400
-- ProdGewStatG: Zuletzt geändert durch Art. 1 G v. 21.12.2026 I Nr. 409
-- PStTG: Zuletzt geändert durch Art. 5 G v. 22.12.2025 I Nr. 352
+- MaStRV: Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 426
+- MsbG: Zuletzt geändert durch Art. 17 G v. 18.12.2025 I Nr. 347
+- ProdGewStatG: Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 409
+- SchaumwZwStV: Zuletzt geändert durch Art. 8 G v. 24.10.2022 I 1838
 - SGB 2: zuletzt geändert durch Art. 8 G v. 21.12.2026 I Nr. 393
-- SGB 3: Zuletzt geändert durch Art. 10b G v. 14.12.2026 I Nr. 383
 - SGB 4: zuletzt geändert durch Art. 2 G v. 24.7.2026 I Nr. 228
 - SGB 5: Zuletzt geändert durch Art. 2 G v. 6.10.2026 I Nr. 289
 - SGB 7: Zuletzt geändert durch Art. 3 G v. 12.5.2026 I Nr. 140
 - SGB IX: Zuletzt geändert durch Art. 2b G v. 24.7.2026 I Nr. 228
 - SGB X: zuletzt geändert durch Art. 2 G v. 15.10.2026 I Nr. 307
-- StStatG: Zuletzt geändert durch Art. 46 G v. 2.12.2024 I Nr. 387
-- UStDV: zuletzt geändert durch Art. 7 V v. 19.12.2025 I Nr. 372
-- UStG: zuletzt geändert durch Art. 5 G v. 29.6.2026 I Nr. 197
-- VDG: Zuletzt geändert durch Art. 15 Abs. 14 G v. 3.7.2026 I Nr. 199
-- VerdStatG: Zuletzt geändert durch Art. 7 G v. 21.12.2026 I Nr. 409
-- VRegV: Zuletzt geändert durch Art. 1 V v. 17.8.2026 I Nr. 238
-- VwDVG: Zuletzt geändert durch Art. 8 G v. 22.12.2025 I Nr. 354
-- WoPG 1996: zuletzt geändert durch Art. 27 G v. 12.12.2019 I 2451
-- neu: BAföG§23Abs1S1Nr1FbBek 2027 (Bekanntmachung des Freibetrags für Auszubildende nach § 23 Absatz 1 Satz 1 Nummer 1 des Bundesausbildungsförderungsgesetzes)
-- neu: KHPG (Kraftstoffhöchstpreisgesetz)
-- neu: Münz20EuroBek 2026-12-11 (Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 20 Euro (Goldmünze „Wisent“))
-- neu: Münz35EuroBek 2026-12-11 (Bekanntmachung über die Ausprägung von deutschen Euro-Sammlermünzen im Nennwert von 35 Euro (Sammlermünze „Margot Friedländer“))
-- neu: Münz50EuroBek 2026-12-11 (Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 50 Euro (Goldmünze „Gestaltung“))
-- neu: SVBLehrV (Verordnung über die besondere Lehrverpflichtung des hauptberuflichen wissenschaftlichen Personals am Fachbereich Sozialversicherung der Hochschule des Bundes für öffentliche Verwaltung)
-- neu: SysdUVorbG (Gesetz zur Vorbereitung eines neuen Systems der Unternehmensstatistiken)
-- neu: VersorgAusglUmrFaktorBek 2027 (Bekanntmachung der Umrechnungsfaktoren für den Versorgungsausgleich in der Rentenversicherung im Jahr 2027)
+- SGG: zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 424
+- StromNEV: Zuletzt geändert durch Art. 6 G v. 21.12.2026 I Nr. 425
+- TierHaltKennzG: Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 422
+- TierSchG: zuletzt geändert durch Art. 2 Abs. 20 G v. 20.12.2022 I 2752
+- TrZollV: Geändert durch Art. 9 Abs. 11 G v. 3.12.2015 I 2178
+- UnbilligkeitsV: Zuletzt geändert durch Art. 1 V v. 18.12.2026 I Nr. 416
+- VersMedV: Zuletzt geändert durch Art. 1 V v. 29.9.2025 I Nr. 228
+- WindSeeG: Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 425
+- WoGG: Zuletzt geändert durch Art. 11 Abs. 8 G v. 16.4.2026 I Nr. 107
+- WoGV: zuletzt geändert durch Art. 2 V v. 21.10.2024 I Nr. 314
+- WRegG: Zuletzt geändert durch Art. 4 G v. 12.5.2026 I Nr. 137
+- ZollKostV: Zuletzt geändert durch Art. 3 V v. 21.10.2019 I 1514
+- ZollV: Zuletzt geändert durch Art. 26 G v. 21.12.2020 I 3096
+- ZPO: zuletzt geändert durch Art. 3 G v. 20.5.2026 I Nr. 152
+- ZT 1986: geändert
+- ZTV 1986: Zuletzt geändert durch Art. 1 V v. 3.9.2000 II 1138
+- neu: PKHB 2027 (Bekanntmachung zu § 115 der Zivilprozessordnung)

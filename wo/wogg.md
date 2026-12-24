@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 11 Abs. 8 G v. 16.4.2026 I Nr. 107
 ausfertigung: '2008-09-24'
 quelle: https://www.gesetze-im-internet.de/wogg/
 doknr: BJNR185610008
-builddate: '20260630215553'
+builddate: '20261223215530'
 ---
 
 # Wohngeldgesetz (WoGG)
