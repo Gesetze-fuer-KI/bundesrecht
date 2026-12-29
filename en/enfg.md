@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 25 G v. 18.12.2025 I Nr. 347
 ausfertigung: '2022-07-20'
 quelle: https://www.gesetze-im-internet.de/enfg/
 doknr: BJNR127200022
-builddate: '20261020215514'
+builddate: '20261228215537'
 ---
 
 # Gesetz zur Finanzierung der Energiewende im Stromsektor durch Zahlungen des Bundes und Erhebung von Umlagen (EnFG)

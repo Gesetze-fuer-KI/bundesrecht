@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 10 G v. 24.10.2022 I 1838
 ausfertigung: '2017-03-06'
 quelle: https://www.gesetze-im-internet.de/alkstv/
 doknr: BJNR043100017
-builddate: '20261223215518'
+builddate: '20261228215528'
 ---
 
 # Verordnung zur Durchführung des Alkoholsteuergesetzes (AlkStV)

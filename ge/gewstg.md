@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 8 G v. 29.6.2026 I Nr. 197
 ausfertigung: '1936-12-01'
 quelle: https://www.gesetze-im-internet.de/gewstg/
 doknr: BJNR009790936
-builddate: '20261222215525'
+builddate: '20261228215513'
 ---
 
 # Gewerbesteuergesetz (GewStG)
@@ -72,13 +72,13 @@ Die Gemeinden erheben eine Gewerbesteuer als Gemeindesteuer.
 
 ¹Als Gewerbebetrieb gilt nicht die Tätigkeit der Arbeitsgemeinschaften, deren alleiniger Zweck in der Erfüllung eines einzigen Werkvertrags oder Werklieferungsvertrags besteht. ²Die Betriebsstätten der Arbeitsgemeinschaften gelten insoweit anteilig als Betriebsstätten der Beteiligten.
 
-<!-- norm id="BJNE001549123" -->
+<!-- norm id="BJNE001550123" -->
 ### § 3 Befreiungen
 
 Von der Gewerbesteuer sind befreit
 
 - 1\. das Bundeseisenbahnvermögen, die staatlichen Lotterieunternehmen, die zugelassenen öffentlichen Spielbanken mit ihren der Spielbankenabgabe unterliegenden Tätigkeiten und der Erdölbevorratungsverband nach § 2 Absatz 1 des Erdölbevorratungsgesetzes vom 16. Januar 2012 (BGBl. I S. 74) in der jeweils geltenden Fassung;
-- 2\. die Deutsche Bundesbank, die Kreditanstalt für Wiederaufbau, die DEG – Deutsche Investitions- und Entwicklungsgesellschaft mbH, die Landwirtschaftliche Rentenbank, die Bayerische Landesanstalt für Aufbaufinanzierung, die Bremer Aufbau-Bank GmbH, die Landeskreditbank Baden-Württemberg - Förderbank, die Bayerische Landesbodenkreditanstalt, die Investitionsbank Berlin, die Hamburgische Investitions- und Förderbank, die NRW.Bank, die Investitions- und Förderbank Niedersachsen, die Saarländische Investitionskreditbank Aktiengesellschaft, die Investitionsbank Schleswig-Holstein, die Investitionsbank des Landes Brandenburg, die Sächsische Aufbaubank - Förderbank -, die Thüringer Aufbaubank, die Investitionsbank Sachsen-Anhalt, die Investitions- und Strukturbank Rheinland-Pfalz, das Landesförderinstitut Mecklenburg-Vorpommern - Geschäftsbereich der Norddeutschen Landesbank Girozentrale -, die Wirtschafts- und Infrastrukturbank Hessen – rechtlich unselbständige Anstalt in der Landesbank Hessen-Thüringen Girozentrale und die Liquiditäts-Konsortialbank Gesellschaft mit beschränkter Haftung;
+- 2\. die Deutsche Bundesbank, die Kreditanstalt für Wiederaufbau, die DEG – Deutsche Investitions- und Entwicklungsgesellschaft mbH, die Landwirtschaftliche Rentenbank, die LfA Förderbank Bayern, die Bremer Aufbau-Bank GmbH, die Landeskreditbank Baden-Württemberg - Förderbank, die Bayerische Landesbodenkreditanstalt, die Investitionsbank Berlin, die Hamburgische Investitions- und Förderbank, die NRW.Bank, die Investitions- und Förderbank Niedersachsen, die Saarländische Investitionskreditbank Aktiengesellschaft, die Investitionsbank Schleswig-Holstein, die Investitionsbank des Landes Brandenburg, die Sächsische Aufbaubank - Förderbank -, die Thüringer Aufbaubank, die Investitionsbank Sachsen-Anhalt, die Investitions- und Strukturbank Rheinland-Pfalz, das Landesförderinstitut Mecklenburg-Vorpommern - Geschäftsbereich der Norddeutschen Landesbank Girozentrale -, die Wirtschafts- und Infrastrukturbank Hessen – rechtlich unselbständige Anstalt in der Landesbank Hessen-Thüringen Girozentrale und die Liquiditäts-Konsortialbank Gesellschaft mit beschränkter Haftung;
 - 3\. die Bundesanstalt für vereinigungsbedingte Sonderaufgaben;
 - 4\. (weggefallen)
 - 5\. Hauberg-, Wald-, Forst- und Laubgenossenschaften und ähnliche Realgemeinden. ²Unterhalten sie einen Gewerbebetrieb, der über den Rahmen eines Nebenbetriebs hinausgeht, so sind sie insoweit steuerpflichtig;
@@ -239,7 +239,7 @@ Dem Gewinn aus Gewerbebetrieb (§ 7) werden folgende Beträge wieder hinzugerech
 
 (weggefallen)
 
-<!-- norm id="BJNE006103123" -->
+<!-- norm id="BJNE006104123" -->
 ### § 9 Kürzungen
 
 Die Summe des Gewinns und der Hinzurechnungen wird gekürzt um
@@ -290,7 +290,7 @@ Die Summe des Gewinns und der Hinzurechnungen wird gekürzt um
   Der Haftungsbetrag wird durch Haftungsbescheid des Finanzamts festgesetzt; die Befugnis der Gemeinde zur Erhebung der entgangenen Gewerbesteuer bleibt unberührt.
   § 184 Abs. 3 der Abgabenordnung gilt sinngemäß.
 - 6\. (weggefallen)
-- 7\. die Gewinne aus Anteilen an einer Kapitalgesellschaft mit Geschäftsleitung und Sitz außerhalb des Geltungsbereichs dieses Gesetzes, wenn die Beteiligung zu Beginn des Erhebungszeitraums mindestens 15 Prozent des Nennkapitals beträgt und die Gewinnanteile bei der Ermittlung des Gewinns (§ 7) angesetzt worden sind. ²§ 9 Nummer 2a Satz 3 bis 5 gilt entsprechend;
+- 7\. die Gewinne aus Anteilen an einer Kapitalgesellschaft mit Geschäftsleitung und Sitz außerhalb des Geltungsbereichs dieses Gesetzes, wenn die Beteiligung zu Beginn des Erhebungszeitraums mindestens 15 Prozent des Nennkapitals beträgt und die Gewinnanteile bei der Ermittlung des Gewinns (§ 7) angesetzt worden sind. ²§ 9 Nummer 2a Satz 3 bis 5 gilt entsprechend. ³Satz 1 gilt für Gewinne aus Anteilen, auf die die Mitgliedstaaten der Europäischen Union Artikel 4 Absatz 1 der Richtlinie 2011/96/EU anzuwenden haben, mit der Maßgabe, dass die Beteiligung zu Beginn des Erhebungszeitraums mindestens 10 Prozent beträgt;
 - 8\. die Gewinne aus Anteilen an einer ausländischen Gesellschaft, die nach einem Abkommen zur Vermeidung der Doppelbesteuerung unter der Voraussetzung einer Mindestbeteiligung von der Gewerbesteuer befreit sind, wenn die Beteiligung mindestens 15 Prozent beträgt und die Gewinnanteile bei der Ermittlung des Gewinns (§ 7) angesetzt worden sind; ist in einem Abkommen zur Vermeidung der Doppelbesteuerung eine niedrigere Mindestbeteiligungsgrenze vereinbart, ist diese maßgebend. ²§ 9 Nr. 2a Satz 3 gilt entsprechend. ³§ 9 Nr. 2a Satz 4 gilt entsprechend. ⁴Satz 1 ist bei Lebens- und Krankenversicherungsunternehmen auf Gewinne aus Anteilen, die den Kapitalanlagen zuzurechnen sind, nicht anzuwenden; für Pensionsfonds gilt Entsprechendes.
 - 9\. u. 10. (weggefallen)
 
@@ -453,7 +453,7 @@ Die Vorauszahlungen auf die Gewerbesteuer entstehen mit Beginn des Kalenderviert
 
 ²Dies gilt nicht, wenn dadurch auf keine Gemeinde ein Zerlegungsanteil oder der Steuermessbetrag entfallen würde.
 
-<!-- norm id="BJNE004112123" -->
+<!-- norm id="BJNE004113123" -->
 ### § 29 Zerlegungsmaßstab
 
 (1) Zerlegungsmaßstab ist
@@ -470,7 +470,7 @@ Die Vorauszahlungen auf die Gewerbesteuer entstehen mit Beginn des Kalenderviert
     zur gesamten installierten Leistung im Sinne von § 3 Nummer 31 des Erneuerbare-Energien-Gesetzes des Betriebs steht.
     Neuanlagen sind Anlagen, die nach dem 30. Juni 2013 zur Erzeugung von Strom und anderen Energieträgern sowie Wärme aus solarer Strahlungsenergie genehmigt wurden.
     Die übrigen Anlagen sind Anlagen, die nicht unter Satz 3 fallen;
-- 3\. bei Betrieben, die ausschließlich Energiespeicheranlagen im Sinne des § 3 Nummer 15d des Energiewirtschaftsgesetzes betreiben, zu einem Zehntel das in Nummer 1 bezeichnete Verhältnis und zu neun Zehnteln das Verhältnis, in dem die Summe der installierten Leistung in allen Betriebsstätten (§ 28) zur installierten Leistung in den einzelnen Betriebsstätten steht.
+- 3\. bei Betrieben, die ausschließlich Energiespeicheranlagen im Sinne des § 3 Nummer 36 des Energiewirtschaftsgesetzes betreiben, zu einem Zehntel das in Nummer 1 bezeichnete Verhältnis und zu neun Zehnteln das Verhältnis, in dem die Summe der installierten Leistung in allen Betriebsstätten (§ 28) zur installierten Leistung in den einzelnen Betriebsstätten steht.
 
 (2) Bei der Zerlegung nach Absatz 1 sind die Arbeitslöhne anzusetzen, die in den Betriebsstätten der beteiligten Gemeinden (§ 28) während des Erhebungszeitraums (§ 14) erzielt oder gezahlt worden sind.
 
@@ -589,7 +589,7 @@ Erstreckt sich die Betriebsstätte auf mehrere Gemeinden, so ist der Steuermessb
 <!-- gliederung id="BJNG001004301" ebene="1" -->
 ## Abschnitt X Schlussvorschriften
 
-<!-- norm id="BJNE006207123" -->
+<!-- norm id="BJNE006208123" -->
 ### § 36 Zeitlicher Anwendungsbereich
 
 (1) Die vorstehende Fassung dieses Gesetzes ist, soweit in den folgenden Absätzen nichts anderes bestimmt ist, erstmals für den Erhebungszeitraum 2021 anzuwenden.
@@ -608,7 +608,7 @@ Erstreckt sich die Betriebsstätte auf mehrere Gemeinden, so ist der Steuermessb
 
 (4b) ¹§ 9 Nummer 1 Satz 1 in der Fassung des Artikels 9 des Gesetzes vom 2. Dezember 2024 (BGBl. 2024 I Nr. 387) ist erstmals für den Erhebungszeitraum 2025 anzuwenden. ²§ 9 Nummer 1 Satz 3 Buchstabe b in der Fassung des Artikels 19 des Gesetzes vom 27. März 2024 (BGBl. 2024 I Nr. 108) ist erstmals für den Erhebungszeitraum 2023 anzuwenden.
 
-(5) ¹§ 9 Nummer 3 Satz 1 erster Halbsatz in der Fassung des Artikels 16 des Gesetzes vom 20. Dezember 2016 (BGBl. I S. 3000) ist erstmals für den Erhebungszeitraum 2017 anzuwenden. ²§ 9 Nummer 5 Satz 12 in der Fassung des Artikels 8 des Gesetzes vom 12. Dezember 2019 (BGBl. I S. 2451) ist erstmals für Zuwendungen anzuwenden, die nach dem 31. Dezember 2019 geleistet werden.
+(5) ¹§ 9 Nummer 3 Satz 1 erster Halbsatz in der Fassung des Artikels 16 des Gesetzes vom 20. Dezember 2016 (BGBl. I S. 3000) ist erstmals für den Erhebungszeitraum 2017 anzuwenden. ²§ 9 Nummer 5 Satz 12 in der Fassung des Artikels 8 des Gesetzes vom 12. Dezember 2019 (BGBl. I S. 2451) ist erstmals für Zuwendungen anzuwenden, die nach dem 31. Dezember 2019 geleistet werden. ³§ 9 Nummer 7 Satz 3 in der Fassung des Artikels 7 des Gesetzes vom 21. Dezember 2026 (BGBl. 2026 I Nr. 408) ist auf alle offenen Fälle anzuwenden.
 
 (5a) § 10a in der Fassung des Artikels 9 des Gesetzes vom 21. Dezember 2020 (BGBl. I S. 3096) ist auch für Erhebungszeiträume vor 2020 anzuwenden.
 

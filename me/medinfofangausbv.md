@@ -2,16 +2,16 @@
 abkuerzung: MedInfoFAngAusbV
 jurabk: MedInfoFAngAusbV
 titel: Verordnung über die Berufsausbildung zum Fachangestellten für Medien- und Informationsdienste/zur Fachangestellten für Medien- und Informationsdienste
-stand: Zuletzt geändert durch Art. 1 V v. 15.3.2000 I 222
+stand: Zuletzt geändert durch Art. 2 V v. 18.12.2026 I Nr. 430a
 ausfertigung: '1998-06-03'
 quelle: https://www.gesetze-im-internet.de/medinfofangausbv/
 doknr: BJNR125700998
-builddate: '20251022215008'
+builddate: '20261228215536'
 ---
 
 # Verordnung über die Berufsausbildung zum Fachangestellten für Medien- und Informationsdienste/zur Fachangestellten für Medien- und Informationsdienste (MedInfoFAngAusbV)
 
-Stand: Zuletzt geändert durch Art. 1 V v. 15.3.2000 I 222
+Stand: Zuletzt geändert durch Art. 2 V v. 18.12.2026 I Nr. 430a
 
 Quelle: <https://www.gesetze-im-internet.de/medinfofangausbv/>
 
@@ -267,10 +267,10 @@ Der Auszubildende hat ein Berichtsheft in Form eines Ausbildungsnachweises zu f�
 
 (2) Für Berufsausbildungsverhältnisse, die bis zum 1. Oktober 1998 beginnen, können die Vertragsparteien die Anwendung der bisherigen Vorschriften vereinbaren.
 
-<!-- norm id="BJNE001401308" -->
-## § 14 Inkrafttreten/Außerkrafttreten
+<!-- norm id="BJNE001402131" -->
+## § 14 Außerkrafttreten
 
-Diese Verordnung tritt am 1. August 1998 in Kraft.
+Diese Verordnung tritt mit Ablauf des 31. Juli 2027 außer Kraft.
 
 <!-- norm id="BJNE001501308" -->
 ## Anlage 1 (zu § 4) Ausbildungsrahmenplan für die Berufsausbildung zum/zur Fachangestellten für Medien- und Informationsdienste

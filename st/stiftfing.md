@@ -6,7 +6,7 @@ kurztitel: Stiftungsfinanzierungsgesetz
 ausfertigung: '2023-12-19'
 quelle: https://www.gesetze-im-internet.de/stiftfing/
 doknr: BJNR17F0A0023
-builddate: '20240103213507'
+builddate: '20261228215544'
 ---
 
 # Gesetz zur Finanzierung politischer Stiftungen aus dem Bundeshaushalt (StiftFinG)

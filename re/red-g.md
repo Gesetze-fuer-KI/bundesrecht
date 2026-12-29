@@ -7,7 +7,7 @@ stand: Zuletzt geändert Art. 12 Abs. 5 G v. 22.10.2026 I Nr. 318
 ausfertigung: '2012-08-20'
 quelle: https://www.gesetze-im-internet.de/red-g/
 doknr: BJNR179810012
-builddate: '20261028220006'
+builddate: '20261228215543'
 ---
 
 # Gesetz zur Errichtung einer standardisierten zentralen Datei von Polizeibehörden und Nachrichtendiensten von Bund und Ländern zur Bekämpfung des gewaltbezogenen Rechtsextremismus (RED-G)

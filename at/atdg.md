@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 12 Abs. 6 G v. 22.10.2026 I Nr. 318
 ausfertigung: '2006-12-22'
 quelle: https://www.gesetze-im-internet.de/atdg/
 doknr: BJNR340910006
-builddate: '20261028220013'
+builddate: '20261228215604'
 ---
 
 # Gesetz zur Errichtung einer standardisierten zentralen Antiterrordatei von Polizeibehörden und Nachrichtendiensten von Bund und Ländern (ATDG)

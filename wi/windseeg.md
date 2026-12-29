@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 425
 ausfertigung: '2016-10-13'
 quelle: https://www.gesetze-im-internet.de/windseeg/
 doknr: BJNR231000016
-builddate: '20261223215536'
+builddate: '20261228215555'
 ---
 
 # Gesetz zur Entwicklung und Förderung der Windenergie auf See (WindSeeG)

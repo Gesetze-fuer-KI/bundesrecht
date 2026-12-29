@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 5 G v. 21.2.2025 I Nr. 51
 ausfertigung: '2015-02-17'
 quelle: https://www.gesetze-im-internet.de/ausglmechv_2015/
 doknr: BJNR014610015
-builddate: '20260506174937'
+builddate: '20261228215519'
 ---
 
 # Verordnung zur Durchführung des Erneuerbare-Energien-Gesetzes und des Windenergie-auf-See-Gesetzes (EEV)

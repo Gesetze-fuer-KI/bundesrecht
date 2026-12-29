@@ -7,7 +7,7 @@ stand: Geändert durch Art. 27 G v. 6.5.2024 I Nr. 149
 ausfertigung: '2013-03-22'
 quelle: https://www.gesetze-im-internet.de/mtskraftv/
 doknr: BJNR059500013
-builddate: '20260506175151'
+builddate: '20261228215528'
 ---
 
 # Verordnung zur Markttransparenzstelle für Kraftstoffe (MTSKraftV)
@@ -68,7 +68,7 @@ Außerdem hat der Meldepflichtige glaubhaft zu machen, dass es sich bei ihm um e
 
 (2) Die Markttransparenzstelle hebt die Befreiung auf, wenn der Gesamtdurchsatz von Otto- und Dieselkraftstoffen in einem der Folgejahre mehr als 750 Kubikmeter beträgt oder keine unzumutbare Härte mehr vorliegt. Alle hierfür relevanten Tatsachen sind der Markttransparenzstelle unverzüglich zu übermitteln.
 
-<!-- norm id="BJNE000501000" -->
+<!-- norm id="BJNE000502128" -->
 ## § 4 Übermittlung der Grund- und Preisdaten
 
 (1) Der Meldepflichtige hat der Markttransparenzstelle folgende Daten (Grunddaten) zu den Tankstellen, bei denen er über die Preissetzungshoheit verfügt, zu übermitteln:
@@ -80,7 +80,7 @@ Außerdem hat der Meldepflichtige glaubhaft zu machen, dass es sich bei ihm um e
 
 Änderungen der Grunddaten sind der Markttransparenzstelle in der Woche vor ihrer Geltung zu übermitteln.
 
-(2) Der Meldepflichtige hat der Markttransparenzstelle für jede der Tankstellen, bei denen er über die Preissetzungshoheit verfügt, bei jeder Änderung eines der Kraftstoffpreise für die Kraftstoffsorten Super E5, Super E10 und Diesel den jeweils neuen Verkaufspreis der betreffenden Kraftstoffsorte zu übermitteln (Preisdaten). Die Preisänderungen sind der Markttransparenzstelle unter Angabe ihres Änderungszeitpunktes innerhalb von fünf Minuten nach der Änderung zu übermitteln. Der Änderungszeitpunkt ist der Zeitpunkt, zu dem die Änderung an der Zapfsäule wirksam wird.
+(2) Der Meldepflichtige hat der Markttransparenzstelle für jede der Tankstellen, bei denen er über die Preissetzungshoheit verfügt, bei jeder Änderung des Preises für eine Kraftstoffsorte nach § 47k Absatz 2 des Gesetzes gegen Wettbewerbsbeschränkungen den jeweils neuen Verkaufspreis der betreffenden Kraftstoffsorte zu übermitteln (Preisdaten). Die Preisänderungen sind der Markttransparenzstelle unter Angabe ihres Änderungszeitpunktes innerhalb von fünf Minuten nach der Änderung zu übermitteln. Der Änderungszeitpunkt ist der Zeitpunkt, zu dem die Änderung an der Zapfsäule wirksam wird.
 
 (3) Die Verpflichtungen nach den Absätzen 1 und 2 können durch einen Erfüllungsgehilfen des Meldepflichtigen (Preismelder) erfüllt werden, wenn der Meldepflichtige
 

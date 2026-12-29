@@ -3,13 +3,16 @@ abkuerzung: BewachRV
 jurabk: BewachRV
 titel: Verordnung über das Bewacherregister
 kurztitel: Bewacherregisterverordnung
+stand: Geändert durch Art. 22 Abs. 16 G v. 22.12.2026 I Nr. 429
 ausfertigung: '2019-06-24'
 quelle: https://www.gesetze-im-internet.de/bewachrv/
 doknr: BJNR088210019
-builddate: '20260506175243'
+builddate: '20261228215529'
 ---
 
 # Verordnung über das Bewacherregister (BewachRV)
+
+Stand: Geändert durch Art. 22 Abs. 16 G v. 22.12.2026 I Nr. 429
 
 Quelle: <https://www.gesetze-im-internet.de/bewachrv/>
 

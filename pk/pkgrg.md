@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 10 G v. 19.4.2021 I 771
 ausfertigung: '2009-07-29'
 quelle: https://www.gesetze-im-internet.de/pkgrg/
 doknr: BJNR234610009
-builddate: '20211231214735'
+builddate: '20261228215556'
 ---
 
 # Gesetz über die parlamentarische Kontrolle nachrichtendienstlicher Tätigkeit des Bundes (PKGrG)

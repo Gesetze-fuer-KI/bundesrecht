@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 7 Abs. 29 G v. 12.5.2021 I 990
 ausfertigung: '2012-10-11'
 quelle: https://www.gesetze-im-internet.de/nd_v/
 doknr: BJNR211700012
-builddate: '20210625213053'
+builddate: '20261228215554'
 ---
 
 # Verordnung über die Übermittlung von Auskünften an die Nachrichtendienste des Bundes (NDÜV)

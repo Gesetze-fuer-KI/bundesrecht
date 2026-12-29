@@ -2,16 +2,16 @@
 abkuerzung: GewO
 jurabk: GewO
 titel: Gewerbeordnung
-stand: Zuletzt geändert durch Art. 1 G v. 20.7.2026 I Nr. 215
+stand: Zuletzt geändert durch Art. 22 Abs. 11 G v. 22.12.2026 I Nr. 429
 ausfertigung: '1869-06-21'
 quelle: https://www.gesetze-im-internet.de/gewo/
 doknr: BJNR002450869
-builddate: '20261119215513'
+builddate: '20261228215504'
 ---
 
 # Gewerbeordnung (GewO)
 
-Stand: Zuletzt geändert durch Art. 1 G v. 20.7.2026 I Nr. 215
+Stand: Zuletzt geändert durch Art. 22 Abs. 11 G v. 22.12.2026 I Nr. 429
 
 Quelle: <https://www.gesetze-im-internet.de/gewo/>
 

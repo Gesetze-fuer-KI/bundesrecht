@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 3 G v. 7.12.2016 I 2826
 ausfertigung: '1990-11-02'
 quelle: https://www.gesetze-im-internet.de/hstatg_1990/
 doknr: BJNR024140990
-builddate: '20260506175032'
+builddate: '20261228215521'
 ---
 
 # Gesetz über die Statistik für das Hochschulwesen sowie für die Berufsakademien (HStatG)

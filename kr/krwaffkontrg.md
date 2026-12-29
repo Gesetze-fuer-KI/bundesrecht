@@ -7,7 +7,7 @@ stand: zuletzt geändert durch Art. 1 V v. 19.2.2025 I Nr. 47
 ausfertigung: '1961-04-20'
 quelle: https://www.gesetze-im-internet.de/krwaffkontrg/
 doknr: BJNR004440961
-builddate: '20250224223001'
+builddate: '20261228215505'
 ---
 
 # Ausführungsgesetz zu Artikel 26 Abs. 2 des Grundgesetzes (KrWaffKontrG)

@@ -5,7 +5,7 @@ titel: Straßenverkehr-Transportbegleitungsverordnung
 ausfertigung: '2023-08-28'
 quelle: https://www.gesetze-im-internet.de/sttbv/
 doknr: BJNR0EC0B0023
-builddate: '20260506175310'
+builddate: '20261228215531'
 ---
 
 # Straßenverkehr-Transportbegleitungsverordnung (StTbV)

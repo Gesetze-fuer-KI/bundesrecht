@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 4 G v. 12.5.2026 I Nr. 137
 ausfertigung: '2017-07-18'
 quelle: https://www.gesetze-im-internet.de/wregg/
 doknr: BJNR273910017
-builddate: '20261223215541'
+builddate: '20261228215601'
 ---
 
 # Gesetz zur Einrichtung und zum Betrieb eines Registers zum Schutz des Wettbewerbs um öffentliche Aufträge und Konzessionen (WRegG)
@@ -64,7 +64,7 @@ Quelle: <https://www.gesetze-im-internet.de/wregg/>
 >
 > (+++ § 2: Zur Anwendung vgl. § 12 Abs. 2 Satz 1 +++)
 
-<!-- norm id="BJNE000303125" -->
+<!-- norm id="BJNE000305128" -->
 ## § 3 Inhalt der Eintragung in das Wettbewerbsregister
 
 (1) Die Registerbehörde speichert folgende Daten, die ihr von einer nach § 4 zur Mitteilung verpflichteten Behörde übermittelt wurden, in einer elektronischen Datenbank:
@@ -80,7 +80,7 @@ Quelle: <https://www.gesetze-im-internet.de/wregg/>
   - e) die Postanschrift des Unternehmens,
   - f) bei inländischen Unternehmen das Registergericht und die Registernummer aus dem Handels-, Genossenschafts-, Gesellschafts-, Vereins-, Partnerschafts- oder bei vergleichbaren amtlichen Registern die Registernummer und die registerführende Stelle, soweit vorhanden,
   - g) bei ausländischen Unternehmen anstelle der in Buchstabe f genannten Angaben eine der Registernummer vergleichbare Nummer und die registerführende Stelle, soweit vorhanden, sowie
-  - h) soweit vorhanden, die Umsatzsteueridentifikationsnummer,
+  - h) soweit vorhanden, die Umsatzsteuer-Identifikationsnummer und die bundeseinheitliche Wirtschaftsnummer für Unternehmen,
 - 5\. von der natürlichen Person, gegen die sich die einzutragende Entscheidung richtet oder die im Bußgeldbescheid nach § 30 des Gesetzes gegen Ordnungswidrigkeiten genannt wird,
   - a) den Familiennamen, den Geburtsnamen und den Vornamen der natürlichen Person,
   - b) das Geburtsdatum, den Geburtsort und den Staat der Geburt der natürlichen Person
@@ -92,7 +92,7 @@ Quelle: <https://www.gesetze-im-internet.de/wregg/>
 
 (3) Die in dem Wettbewerbsregister gespeicherten Daten und die Verfahrensakten der Registerbehörde sind vertraulich.
 
-(4) Die Registerbehörde kann zur Überprüfung und Vervollständigung der in Absatz 1 Nummer 4 genannten Daten das Bundeszentralamt für Steuern um Übermittlung der gültigen Umsatzsteuer-Identifikationsnummer eines Unternehmens, das in das Wettbewerbsregister eingetragen ist oder eingetragen werden soll, ersuchen. In dem Ersuchen hat die Registerbehörde Name oder Firma sowie Rechtsform und Anschrift des betroffenen Unternehmens anzugeben. § 27a Absatz 2 Satz 2 des Umsatzsteuergesetzes bleibt unberührt.
+(4) Die Registerbehörde kann zur Überprüfung und Vervollständigung der in Absatz 1 Nummer 4 genannten Daten das Bundeszentralamt für Steuern um Übermittlung der gültigen Umsatzsteuer-Identifikationsnummer sowie das Statistische Bundesamt um Übermittlung von Unternehmensbasisdaten eines Unternehmens, das in das Wettbewerbsregister eingetragen ist oder eingetragen werden soll, ersuchen. In dem Ersuchen hat die Registerbehörde Name oder Firma sowie Rechtsform und Anschrift des betroffenen Unternehmens anzugeben; im Falle des Ersuchens beim Statistischen Bundesamt kann sie alternativ oder zusätzlich die Daten nach Absatz 1 Nummer 4 Buchstabe f oder die bundeseinheitliche Wirtschaftsnummer angeben. § 27a Absatz 2 Satz 2 des Umsatzsteuergesetzes bleibt unberührt.
 
 <!-- norm id="BJNE000400000" -->
 ## § 4 Mitteilungen
@@ -160,7 +160,7 @@ Quelle: <https://www.gesetze-im-internet.de/wregg/>
 
 (2) Ist eine Eintragung im Wettbewerbsregister nach Absatz 1 oder § 8 gelöscht worden, so darf die der Eintragung zugrunde liegende Straftat oder Ordnungswidrigkeit in Vergabeverfahren nicht mehr zum Nachteil des betroffenen Unternehmens verwertet werden. Die Ablehnung eines Löschungsantrags nach § 8 Absatz 1 durch die Registerbehörde ist für den Auftraggeber nicht bindend.
 
-<!-- norm id="BJNE000801125" -->
+<!-- norm id="BJNE000803128" -->
 ## § 8 Vorzeitige Löschung der Eintragung aus dem Wettbewerbsregister wegen Selbstreinigung; Gebühren und Auslagen
 
 (1) Ist ein Unternehmen in das Wettbewerbsregister eingetragen worden, so kann es bei der Registerbehörde beantragen, dass die Eintragung wegen Selbstreinigung vor Ablauf der Löschungsfrist nach § 7 Absatz 1 aus dem Wettbewerbsregister gelöscht wird. Der Antrag ist zulässig, wenn das Unternehmen ein berechtigtes Interesse an der vorzeitigen Löschung glaubhaft macht. Die Eintragung ist zu löschen, wenn das Unternehmen gegenüber der Registerbehörde die Selbstreinigung im Fall des § 2 Absatz 1 Nummer 1 Buchstabe c und d entsprechend § 123 Absatz 4 Satz 2 des Gesetzes gegen Wettbewerbsbeschränkungen, im Übrigen entsprechend § 125 des Gesetzes gegen Wettbewerbsbeschränkungen für die Zwecke des Vergabeverfahrens nachgewiesen hat.
@@ -178,7 +178,7 @@ Die §§ 57 und 59 bis 59b des Gesetzes gegen Wettbewerbsbeschränkungen sind en
 
 (5) Die Registerbehörde erlässt Leitlinien zur Anwendung der Absätze 1 bis 4.
 
-(6) Bei Anträgen auf vorzeitige Löschung aus dem Wettbewerbsregister wegen Selbstreinigung werden zur Deckung des Verwaltungsaufwands der Registerbehörde Gebühren und Auslagen erhoben. § 62 des Gesetzes gegen Wettbewerbsbeschränkungen und die auf dieser Grundlage erlassenen Rechtsverordnungen sind entsprechend anzuwenden; der Gebührenrahmen richtet sich nach § 62 Absatz 2 Satz 2 Nummer 2 des Gesetzes gegen Wettbewerbsbeschränkungen.
+(6) Bei Anträgen auf vorzeitige Löschung aus dem Wettbewerbsregister wegen Selbstreinigung werden zur Deckung des Verwaltungsaufwands der Registerbehörde Gebühren und Auslagen erhoben. § 62 des Gesetzes gegen Wettbewerbsbeschränkungen und die auf dieser Grundlage erlassenen Rechtsverordnungen sind entsprechend anzuwenden; der Gebührenrahmen richtet sich nach § 62 Absatz 2 Satz 2 Nummer 4 des Gesetzes gegen Wettbewerbsbeschränkungen.
 
 > **Fußnote**
 >
@@ -208,10 +208,10 @@ Die Bundesregierung erlässt mit Zustimmung des Bundesrates eine Rechtsverordnun
 - 7\. Anforderungen an vom Antragsteller vorzulegende geeignete Gutachten und Unterlagen nach § 8 Absatz 2 Satz 3 Nummer 2, insbesondere auch an die Zulassung von Systemen unabhängiger Stellen durch die Registerbehörde, mit denen geeignete Vorsorgemaßnahmen zur Verhinderung zukünftiger Verfehlungen für die Zwecke des Vergabeverfahrens belegt werden können und
 - 8\. den Gebührensatz und die Erhebung der Gebühr vom Kostenschuldner bei Erteilung der Auskunft nach § 5 Absatz 2 Satz 1 sowie die Erstattung von Auslagen.
 
-<!-- norm id="BJNE001101125" -->
+<!-- norm id="BJNE001102128" -->
 ## § 11 Rechtsweg
 
-(1) Gegen Entscheidungen der Registerbehörde ist die Beschwerde zulässig. § 63 Absatz 1 Nummer 1 und 2, die §§ 64, 69, 70 Absatz 1 und 2, die §§ 71 bis 73 Absatz 1 Satz 2, Absatz 2 Satz 1 in Verbindung mit § 54 Absatz 2 Nummer 1 und 2, § 73 Absatz 3 und 4 Satz 1 erster Halbsatz und Satz 2, die §§ 74, 75 Absatz 1 bis 3, § 76 Absatz 1 Satz 1 und 2, Absatz 2 und 4 bis 6 sowie § 171 Absatz 3 des Gesetzes gegen Wettbewerbsbeschränkungen sind entsprechend anzuwenden, soweit nichts anderes bestimmt ist.
+(1) Gegen Entscheidungen der Registerbehörde ist die Beschwerde zulässig. § 63 Absatz 1 Nummer 1 und 2, die §§ 64, 69, 70 Absatz 1 und 2, die § 71 Satz 1, 2 und 4, die §§ 72 bis 73 Absatz 1 Satz 3 und Absatz 2 in Verbindung mit § 54 Absatz 2 Nummer 1 und 2, § 73 Absatz 3 und 4 Satz 1 erster Halbsatz und Satz 2, die §§ 74, 75 Absatz 1 bis 3, § 76 Absatz 1 Satz 1 und 2, Absatz 2 und 4 bis 6 sowie § 171 Absatz 3 des Gesetzes gegen Wettbewerbsbeschränkungen sind entsprechend anzuwenden, soweit nichts anderes bestimmt ist.
 
 (2) Das Beschwerdegericht entscheidet durch eines seiner Mitglieder als Einzelrichter. Der Einzelrichter überträgt das Verfahren dem Beschwerdegericht zur Entscheidung in der im Gerichtsverfassungsgesetz vorgeschriebenen Besetzung, wenn
 

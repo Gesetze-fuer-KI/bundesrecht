@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 5 G v. 30.11.2020 I 2600
 ausfertigung: '1964-08-05'
 quelle: https://www.gesetze-im-internet.de/vereinsg/
 doknr: BJNR005930964
-builddate: '20260506174812'
+builddate: '20261228215505'
 ---
 
 # Gesetz zur Regelung des öffentlichen Vereinsrechts (VereinsG)

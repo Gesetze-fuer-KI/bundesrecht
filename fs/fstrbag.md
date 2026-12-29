@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 14 G v. 22.7.2026 I Nr. 224
 ausfertigung: '2017-08-14'
 quelle: https://www.gesetze-im-internet.de/fstrbag/
 doknr: BJNR314300017
-builddate: '20261222215609'
+builddate: '20261228215603'
 ---
 
 # Gesetz zur Errichtung eines Fernstraßen-Bundesamtes (FStrBAG)
@@ -85,10 +85,10 @@ Bei Planergänzungen oder ergänzenden Verfahren kann an die Stelle des Antrags 
 
 (4) Bei Zuständigkeit einer nach Landesrecht zuständigen Behörde ist das Bundesministerium für Verkehr berechtigt, die Zuständigkeit für die Befugnisse nach § 2 Absatz 2 und 3 dem Fernstraßen-Bundesamt zu übertragen, sofern es tatsächliche Anhaltspunkte gibt, dass ein Land seiner Aufgabe zur Schaffung von Baurecht nach den §§ 17 bis 17e des Bundesfernstraßengesetzes nicht ordnungsgemäß nachkommt. Die Übertragung der Befugnisse auf das Fernstraßen-Bundesamt wird mit Beginn des zweiten auf die Entscheidung des Bundesministeriums für Verkehr folgenden Kalenderjahres wirksam und der Bund trägt ab diesem Zeitpunkt die Kosten. Absatz 2 gilt entsprechend, so dass die bis zum Zeitpunkt der wirksamen Übertragung auf das Fernstraßen-Bundesamt eingeleiteten Verfahren von dem jeweiligen Land fortgeführt werden und das Fernstraßen-Bundesamt dem jeweiligen Land die Kosten ab dem Zeitpunkt der wirksamen Übertragung erstattet. Das Bundesministerium für Verkehr wird den Zeitpunkt der wirksamen Übertragung im Bundesanzeiger veröffentlichen.
 
-<!-- norm id="BJNE000401124" -->
+<!-- norm id="BJNE000402119" -->
 ## § 4 Straßenverkehrsrechtliche Aufgaben des Fernstraßen-Bundesamtes
 
-(1) Das Bundesministerium für Verkehr und digitale Infrastruktur wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates dem Fernstraßen-Bundesamt Aufgaben zur Durchführung des Straßenverkehrsgesetzes und der auf Grund des Straßenverkehrsgesetzes erlassenen Rechtsverordnungen zu übertragen und dabei den Übergang laufender Verfahren auf das Fernstraßen-Bundesamt zu regeln. Übertragbar sind straßenverkehrsrechtliche Aufgaben auf Bundesautobahnen in der Baulast des Bundes und auf Bundesstraßen in Bundesverwaltung, die
+(1) Das Bundesministerium für Verkehr wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates dem Fernstraßen-Bundesamt Aufgaben zur Durchführung des Straßenverkehrsgesetzes, des Elektromobilitätsgesetzes und der auf Grund des Straßenverkehrsgesetzes oder des Elektromobilitätsgesetzes erlassenen Rechtsverordnungen zu übertragen und dabei den Übergang laufender Verfahren auf das Fernstraßen-Bundesamt zu regeln. Übertragbar sind straßenverkehrsrechtliche Aufgaben auf Bundesautobahnen in der Baulast des Bundes und auf Bundesstraßen in Bundesverwaltung, die
 
 - 1\. im Zusammenhang mit dem Bau, Betrieb oder der Erhaltung der vorgenannten Straßen stehen,
 - 2\. Maßnahmen über den Straßenverkehr betreffen, die erforderlich sind
@@ -97,8 +97,9 @@ Bei Planergänzungen oder ergänzenden Verfahren kann an die Stelle des Antrags 
   - c) zur Verhütung einer über das verkehrsübliche Maß hinausgehenden Abnutzung der vorgenannten Straßen,
   - d) zur Verhütung von Belästigungen oder
   - e) zur Erhaltung der öffentlichen Sicherheit,
-- 3\. Maßnahmen über das Verhalten im Straßenverkehr zum Schutz vor den von Fahrzeugen ausgehenden schädlichen Umwelteinwirkungen im Sinne des Bundes-Immissionsschutzgesetzes betreffen oder
-- 4\. Maßnahmen betreffen zur Beschränkung des Straßenverkehrs zum Zweck der Erforschung des Unfallgeschehens, des Verkehrsverhaltens, der Verkehrsabläufe oder die der Erprobung geplanter verkehrssichernder oder verkehrsregelnder Regelungen dienen.
+- 3\. Maßnahmen über das Verhalten im Straßenverkehr zum Schutz vor den von Fahrzeugen ausgehenden schädlichen Umwelteinwirkungen im Sinne des Bundes-Immissionsschutzgesetzes betreffen,
+- 4\. Maßnahmen betreffen zur Beschränkung des Straßenverkehrs zum Zweck der Erforschung des Unfallgeschehens, des Verkehrsverhaltens, der Verkehrsabläufe oder die der Erprobung geplanter verkehrssichernder oder verkehrsregelnder Regelungen dienen oder
+- 5\. Maßnahmen zur Bevorrechtigung elektrisch betriebener Fahrzeuge unter Beachtung der Anforderungen des Elektromobilitätsgesetzes betreffen.
 
 Auf Bundesstraßen in Bundesverwaltung zählen zu den übertragbaren Aufgaben außerdem solche, die
 

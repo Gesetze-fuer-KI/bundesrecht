@@ -3,16 +3,16 @@ abkuerzung: WaffRG
 jurabk: WaffRG
 titel: Gesetz über das Nationale Waffenregister
 kurztitel: Waffenregistergesetz
-stand: Geändert durch Art. 8 G v. 2.7.2026 I Nr. 198
+stand: Zuletzt geändert durch Art. 22 Abs. 17 G v. 22.12.2026 I Nr. 429
 ausfertigung: '2020-02-17'
 quelle: https://www.gesetze-im-internet.de/waffrg/
 doknr: BJNR018400020
-builddate: '20260709215534'
+builddate: '20261228215521'
 ---
 
 # Gesetz über das Nationale Waffenregister (WaffRG)
 
-Stand: Geändert durch Art. 8 G v. 2.7.2026 I Nr. 198
+Stand: Zuletzt geändert durch Art. 22 Abs. 17 G v. 22.12.2026 I Nr. 429
 
 Quelle: <https://www.gesetze-im-internet.de/waffrg/>
 

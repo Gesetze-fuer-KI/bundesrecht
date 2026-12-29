@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 13 G v. 9.1.2026 I Nr. 7
 ausfertigung: '2021-06-09'
 quelle: https://www.gesetze-im-internet.de/bpersvg_2021/
 doknr: BJNR161410021
-builddate: '20260506175515'
+builddate: '20261228215542'
 ---
 
 # Bundespersonalvertretungsgesetz (BPersVG)

@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 2 G v. 2.12.2025 I Nr. 301
 ausfertigung: '1990-12-20'
 quelle: https://www.gesetze-im-internet.de/bndg/
 doknr: BJNR029790990
-builddate: '20260506175055'
+builddate: '20261228215524'
 ---
 
 # Gesetz über den Bundesnachrichtendienst (BNDG)

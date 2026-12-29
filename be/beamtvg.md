@@ -3,16 +3,16 @@ abkuerzung: BeamtVG
 jurabk: BeamtVG
 titel: Gesetz über die Versorgung der Beamten und Richter des Bundes
 kurztitel: Beamtenversorgungsgesetz
-stand: zuletzt geändert durch Art. 11 G v. 27.2.2025 I Nr. 72
+stand: zuletzt geändert durch Art. 8 G v. 22.12.2026 I Nr. 429
 ausfertigung: '1976-08-24'
 quelle: https://www.gesetze-im-internet.de/beamtvg/
 doknr: BJNR024850976
-builddate: '20260506175040'
+builddate: '20261228215522'
 ---
 
 # Gesetz über die Versorgung der Beamten und Richter des Bundes (BeamtVG)
 
-Stand: zuletzt geändert durch Art. 11 G v. 27.2.2025 I Nr. 72
+Stand: zuletzt geändert durch Art. 8 G v. 22.12.2026 I Nr. 429
 
 Quelle: <https://www.gesetze-im-internet.de/beamtvg/>
 

@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 9 G v. 20.7.2026 I Nr. 215
 ausfertigung: '1998-08-26'
 quelle: https://www.gesetze-im-internet.de/gwb/
 doknr: BJNR252110998
-builddate: '20261223215540'
+builddate: '20261228215558'
 ---
 
 # Gesetz gegen Wettbewerbsbeschränkungen (GWB)
@@ -94,7 +94,7 @@ Vereinbarungen zwischen miteinander im Wettbewerb stehenden Unternehmen und Besc
 <!-- gliederung id="BJNG002206118" ebene="2" -->
 ### Kapitel 2 Marktbeherrschung, sonstiges wettbewerbsbeschränkendes Verhalten
 
-<!-- norm id="BJNE022003125" -->
+<!-- norm id="BJNE022004128" -->
 #### § 18 Marktbeherrschung
 
 (1) Ein Unternehmen ist marktbeherrschend, soweit es als Anbieter oder Nachfrager einer bestimmten Art von Waren oder gewerblichen Leistungen auf dem sachlich und räumlich relevanten Markt
@@ -107,6 +107,8 @@ Vereinbarungen zwischen miteinander im Wettbewerb stehenden Unternehmen und Besc
 
 (2a) Der Annahme eines Marktes steht nicht entgegen, dass eine Leistung unentgeltlich erbracht wird.
 
+(2b) Der sachlich relevante Markt kann digitale und nicht-digitale Angebote umfassen.
+
 (3) Bei der Bewertung der Marktstellung eines Unternehmens im Verhältnis zu seinen Wettbewerbern ist insbesondere Folgendes zu berücksichtigen:
 
 - 1\. sein Marktanteil,
@@ -116,8 +118,9 @@ Vereinbarungen zwischen miteinander im Wettbewerb stehenden Unternehmen und Besc
 - 5\. Verflechtungen mit anderen Unternehmen,
 - 6\. rechtliche oder tatsächliche Schranken für den Marktzutritt anderer Unternehmen,
 - 7\. der tatsächliche oder potenzielle Wettbewerb durch Unternehmen, die innerhalb oder außerhalb des Geltungsbereichs dieses Gesetzes ansässig sind,
-- 8\. die Fähigkeit, sein Angebot oder seine Nachfrage auf andere Waren oder gewerbliche Leistungen umzustellen, sowie
-- 9\. die Möglichkeit der Marktgegenseite, auf andere Unternehmen auszuweichen.
+- 8\. die Fähigkeit, sein Angebot oder seine Nachfrage auf andere Waren oder gewerbliche Leistungen umzustellen,
+- 9\. die Möglichkeit der Marktgegenseite, auf andere Unternehmen auszuweichen,
+- 10\. der Wettbewerbsdruck digitaler Angebote.
 
 (3a) Insbesondere bei mehrseitigen Märkten und Netzwerken sind bei der Bewertung der Marktstellung eines Unternehmens auch zu berücksichtigen:
 
@@ -146,7 +149,7 @@ Vereinbarungen zwischen miteinander im Wettbewerb stehenden Unternehmen und Besc
 - 1\. die Wettbewerbsbedingungen zwischen ihnen wesentlichen Wettbewerb erwarten lassen oder
 - 2\. die Gesamtheit der Unternehmen im Verhältnis zu den übrigen Wettbewerbern keine überragende Marktstellung hat.
 
-(8) Das Bundesministerium für Wirtschaft und Energie berichtet den gesetzgebenden Körperschaften nach Ablauf von drei Jahren nach Inkrafttreten der Regelungen in den Absätzen 2a und 3a über die Erfahrungen mit den Vorschriften.
+(8) (weggefallen)
 
 <!-- norm id="BJNE002307125" -->
 #### § 19 Verbotenes Verhalten von marktbeherrschenden Unternehmen
@@ -163,7 +166,7 @@ Vereinbarungen zwischen miteinander im Wettbewerb stehenden Unternehmen und Besc
 
 (3) Absatz 1 in Verbindung mit Absatz 2 Nummer 1 und Nummer 5 gilt auch für Vereinigungen von miteinander im Wettbewerb stehenden Unternehmen im Sinne der §§ 2, 3 und 28 Absatz 1, § 30 Absatz 2a, 2b und § 31 Absatz 1 Nummer 1, 2 und 4. Absatz 1 in Verbindung mit Absatz 2 Nummer 1 gilt auch für Unternehmen, die Preise nach § 28 Absatz 2 oder § 30 Absatz 1 Satz 1 oder § 31 Absatz 1 Nummer 3 binden.
 
-<!-- norm id="BJNE029500125" -->
+<!-- norm id="BJNE029501128" -->
 #### § 19a Missbräuchliches Verhalten von Unternehmen mit überragender marktübergreifender Bedeutung für den Wettbewerb
 
 (1) Das Bundeskartellamt kann durch Verfügung feststellen, dass einem Unternehmen, das in erheblichem Umfang auf Märkten im Sinne des § 18 Absatz 3a tätig ist, eine überragende marktübergreifende Bedeutung für den Wettbewerb zukommt. Bei der Feststellung der überragenden marktübergreifenden Bedeutung eines Unternehmens für den Wettbewerb sind insbesondere zu berücksichtigen:
@@ -200,7 +203,7 @@ Dies gilt nicht, soweit die jeweilige Verhaltensweise sachlich gerechtfertigt is
 
 (3) Die §§ 19 und 20 bleiben unberührt.
 
-(4) Das Bundesministerium für Wirtschaft und Energie berichtet den gesetzgebenden Körperschaften nach Ablauf von vier Jahren nach Inkrafttreten der Regelungen in den Absätzen 1 und 2 über die Erfahrungen mit der Vorschrift.
+(4) (weggefallen)
 
 <!-- norm id="BJNE002414360" -->
 #### § 20 Verbotenes Verhalten von Unternehmen mit relativer oder überlegener Marktmacht
@@ -267,73 +270,16 @@ Die Vorschriften des Kapitels 2 bleiben unberührt. In anderen Fällen richtet s
 <!-- norm id="BJNE002704360" -->
 #### § 23 (weggefallen)
 
-<!-- gliederung id="BJNG002804118" ebene="2" -->
-### Kapitel 4 Wettbewerbsregeln
+<!-- gliederung id="BJNG002805128" ebene="2" -->
+### Kapitel 4 (weggefallen)
 
-<!-- norm id="BJNE002903360" -->
-#### § 24 Begriff, Antrag auf Anerkennung
-
-(1) Wirtschafts- und Berufsvereinigungen können für ihren Bereich Wettbewerbsregeln aufstellen.
-
-(2) Wettbewerbsregeln sind Bestimmungen, die das Verhalten von Unternehmen im Wettbewerb regeln zu dem Zweck, einem den Grundsätzen des lauteren oder der Wirksamkeit eines leistungsgerechten Wettbewerbs zuwiderlaufenden Verhalten im Wettbewerb entgegenzuwirken und ein diesen Grundsätzen entsprechendes Verhalten im Wettbewerb anzuregen.
-
-(3) Wirtschafts- und Berufsvereinigungen können bei der Kartellbehörde die Anerkennung von Wettbewerbsregeln beantragen.
-
-(4) Der Antrag auf Anerkennung von Wettbewerbsregeln hat zu enthalten:
-
-- 1\. Name, Rechtsform und Anschrift der Wirtschafts- oder Berufsvereinigung;
-- 2\. Name und Anschrift der Person, die sie vertritt;
-- 3\. die Angabe des sachlichen und örtlichen Anwendungsbereichs der Wettbewerbsregeln;
-- 4\. den Wortlaut der Wettbewerbsregeln.
-
-Dem Antrag sind beizufügen:
-
-- 1\. die Satzung der Wirtschafts- oder Berufsvereinigung;
-- 2\. der Nachweis, dass die Wettbewerbsregeln satzungsmäßig aufgestellt sind;
-- 3\. eine Aufstellung von außenstehenden Wirtschafts- oder Berufsvereinigungen und Unternehmen der gleichen Wirtschaftsstufe sowie der Lieferanten- und Abnehmervereinigungen und der Bundesorganisationen der beteiligten Wirtschaftsstufen des betreffenden Wirtschaftszweiges.
-
-In dem Antrag dürfen keine unrichtigen oder unvollständigen Angaben gemacht oder benutzt werden, um für den Antragsteller oder einen anderen die Anerkennung einer Wettbewerbsregel zu erschleichen.
-
-(5) Änderungen und Ergänzungen anerkannter Wettbewerbsregeln sind der Kartellbehörde mitzuteilen.
-
-<!-- norm id="BJNE003004360" -->
-#### § 25 Stellungnahme Dritter
-
-Die Kartellbehörde hat nichtbeteiligten Unternehmen der gleichen Wirtschaftsstufe, Wirtschafts- und Berufsvereinigungen der durch die Wettbewerbsregeln betroffenen Lieferanten und Abnehmer sowie den Bundesorganisationen der beteiligten Wirtschaftsstufen Gelegenheit zur Stellungnahme zu geben. Gleiches gilt für Verbraucherzentralen und andere Verbraucherverbände, die mit öffentlichen Mitteln gefördert werden, wenn die Interessen der Verbraucher erheblich berührt sind. Die Kartellbehörde kann eine öffentliche mündliche Verhandlung über den Antrag auf Anerkennung durchführen, in der es jedermann freisteht, Einwendungen gegen die Anerkennung zu erheben.
-
-<!-- norm id="BJNE003105118" -->
-#### § 26 Anerkennung
-
-(1) Die Anerkennung erfolgt durch Verfügung der Kartellbehörde. Sie hat zum Inhalt, dass die Kartellbehörde von den ihr nach Kapitel 6 zustehenden Befugnissen keinen Gebrauch machen wird.
-
-(2) Soweit eine Wettbewerbsregel gegen das Verbot des § 1 verstößt und nicht nach den §§ 2 und 3 freigestellt ist oder andere Bestimmungen dieses Gesetzes, des Gesetzes gegen den unlauteren Wettbewerb oder eine andere Rechtsvorschrift verletzt, hat die Kartellbehörde den Antrag auf Anerkennung abzulehnen.
-
-(3) Wirtschafts- und Berufsvereinigungen haben die Außerkraftsetzung von ihnen aufgestellter, anerkannter Wettbewerbsregeln der Kartellbehörde mitzuteilen.
-
-(4) Die Kartellbehörde hat die Anerkennung zurückzunehmen oder zu widerrufen, wenn sie nachträglich feststellt, dass die Voraussetzungen für die Ablehnung der Anerkennung nach Absatz 2 vorliegen.
-
-<!-- norm id="BJNE003205360" -->
-#### § 27 Veröffentlichung von Wettbewerbsregeln, Bekanntmachungen
-
-(1) Anerkannte Wettbewerbsregeln sind im Bundesanzeiger zu veröffentlichen.
-
-(2) Im Bundesanzeiger sind bekannt zu machen
-
-- 1\. die Anträge nach § 24 Absatz 3;
-- 2\. die Anberaumung von Terminen zur mündlichen Verhandlung nach § 25 Satz 3;
-- 3\. die Anerkennung von Wettbewerbsregeln, ihrer Änderungen und Ergänzungen;
-- 4\. die Ablehnung der Anerkennung nach § 26 Absatz 2, die Rücknahme oder der Widerruf der Anerkennung von Wettbewerbsregeln nach § 26 Absatz 4.
-
-(3) Mit der Bekanntmachung der Anträge nach Absatz 2 Nummer 1 ist darauf hinzuweisen, dass die Wettbewerbsregeln, deren Anerkennung beantragt ist, bei der Kartellbehörde zur öffentlichen Einsichtnahme ausgelegt sind.
-
-(4) Soweit die Anträge nach Absatz 2 Nummer 1 zur Anerkennung führen, genügt für die Bekanntmachung der Anerkennung eine Bezugnahme auf die Bekanntmachung der Anträge.
-
-(5) Die Kartellbehörde erteilt zu anerkannten Wettbewerbsregeln, die nicht nach Absatz 1 veröffentlicht worden sind, auf Anfrage Auskunft über die Angaben nach § 24 Absatz 4 Satz 1.
+<!-- norm id="BJNE002904128" -->
+#### (XXXX) §§ 24 bis 27 (weggefallen)
 
 <!-- gliederung id="BJNG003304118" ebene="2" -->
 ### Kapitel 5 Sonderregeln für bestimmte Wirtschaftsbereiche
 
-<!-- norm id="BJNE003405360" -->
+<!-- norm id="BJNE003406128" -->
 #### § 28 Landwirtschaft
 
 (1) § 1 gilt nicht für Vereinbarungen von landwirtschaftlichen Erzeugerbetrieben sowie für Vereinbarungen und Beschlüsse von Vereinigungen von landwirtschaftlichen Erzeugerbetrieben und Vereinigungen von solchen Erzeugervereinigungen über
@@ -345,7 +291,9 @@ sofern sie keine Preisbindung enthalten und den Wettbewerb nicht ausschließen. 
 
 (2) Für vertikale Preisbindungen, die die Sortierung, Kennzeichnung oder Verpackung von landwirtschaftlichen Erzeugnissen betreffen, gilt § 1 nicht.
 
-(3) Landwirtschaftliche Erzeugnisse sind die in Anhang I des Vertrages über die Arbeitsweise der Europäischen Union aufgeführten Erzeugnisse sowie die durch Be- oder Verarbeitung dieser Erzeugnisse gewonnenen Waren, deren Be- oder Verarbeitung durch landwirtschaftliche Erzeugerbetriebe oder ihre Vereinigungen durchgeführt zu werden pflegt.
+(3) Landwirtschaftliche Erzeugnisse im Sinne der vorstehenden Absätze sind die in Anhang I des Vertrages über die Arbeitsweise der Europäischen Union aufgeführten Erzeugnisse sowie die durch Be- oder Verarbeitung dieser Erzeugnisse gewonnenen Waren, deren Be- oder Verarbeitung durch landwirtschaftliche Erzeugerbetriebe oder ihre Vereinigungen durchgeführt zu werden pflegt.
+
+(4) Bei der Anwendung von § 1 gilt Artikel 210a Absatz 1 bis 4 der Verordnung (EU) Nr. 1308/2013. Dies gilt auch, soweit die dort genannten Vereinbarungen, Beschlüsse und aufeinander abgestimmten Verhaltensweisen nicht geeignet sind, den Handel zwischen den Mitgliedstaaten der Europäischen Union zu beeinträchtigen.
 
 <!-- norm id="BJNE003506125" -->
 #### § 29 Energiewirtschaft
@@ -368,8 +316,8 @@ Kosten, die sich ihrem Umfang nach im Wettbewerb nicht einstellen würden, dürf
 
 (4) Das Bundesministerium für Wirtschaft und Energie berichtet den gesetzgebenden Körperschaften nach Ablauf von fünf Jahren nach dem 1. April 2026 über die Erfahrung mit dieser Regelung.
 
-<!-- norm id="BJNE003606118" -->
-#### § 30 Presse
+<!-- norm id="BJNE003607128" -->
+#### § 30 Presse und Medien
 
 (1) § 1 gilt nicht für vertikale Preisbindungen, durch die ein Unternehmen, das Zeitungen oder Zeitschriften herstellt, die Abnehmer dieser Erzeugnisse rechtlich oder wirtschaftlich bindet, bei der Weiterveräußerung bestimmte Preise zu vereinbaren oder ihren Abnehmern die gleiche Bindung bis zur Weiterveräußerung an den letzten Verbraucher aufzuerlegen. Zu Zeitungen und Zeitschriften zählen auch Produkte, die Zeitungen oder Zeitschriften reproduzieren oder substituieren und bei Würdigung der Gesamtumstände als überwiegend verlagstypisch anzusehen sind, sowie kombinierte Produkte, bei denen eine Zeitung oder eine Zeitschrift im Vordergrund steht.
 
@@ -377,7 +325,7 @@ Kosten, die sich ihrem Umfang nach im Wettbewerb nicht einstellen würden, dürf
 
 (2a) § 1 gilt nicht für Branchenvereinbarungen zwischen Vereinigungen von Unternehmen, die nach Absatz 1 Preise für Zeitungen oder Zeitschriften binden (Presseverlage), einerseits und Vereinigungen von deren Abnehmern, die im Preis gebundene Zeitungen und Zeitschriften mit Remissionsrecht beziehen und mit Remissionsrecht an Letztveräußerer verkaufen (Presse-Grossisten), andererseits für die von diesen Vereinigungen jeweils vertretenen Unternehmen, soweit in diesen Branchenvereinbarungen der flächendeckende und diskriminierungsfreie Vertrieb von Zeitungs- und Zeitschriftensortimenten durch die Presse-Grossisten, insbesondere dessen Voraussetzungen und dessen Vergütungen sowie die dadurch abgegoltenen Leistungen geregelt sind. Insoweit sind die in Satz 1 genannten Vereinigungen und die von ihnen jeweils vertretenen Presseverlage und Presse-Grossisten zur Sicherstellung eines flächendeckenden und diskriminierungsfreien Vertriebs von Zeitungen und Zeitschriften im stationären Einzelhandel im Sinne von Artikel 106 Absatz 2 des Vertrages über die Arbeitsweise der Europäischen Union mit Dienstleistungen von allgemeinem wirtschaftlichem Interesse betraut. Die §§ 19 und 20 bleiben unberührt.
 
-(2b) § 1 gilt nicht für Vereinbarungen zwischen Zeitungs- oder Zeitschriftenverlagen über eine verlagswirtschaftliche Zusammenarbeit, soweit die Vereinbarung den Beteiligten ermöglicht, ihre wirtschaftliche Basis für den intermedialen Wettbewerb zu stärken. Satz 1 gilt nicht für eine Zusammenarbeit im redaktionellen Bereich. Die Unternehmen haben auf Antrag einen Anspruch auf eine Entscheidung der Kartellbehörde nach § 32c, wenn
+(2b) § 1 gilt nicht für Vereinbarungen zwischen Zeitungs- oder Zeitschriftenverlagen über eine verlagswirtschaftliche Zusammenarbeit, soweit die Vereinbarung den Beteiligten ermöglicht, ihre wirtschaftliche Basis für den intermedialen Wettbewerb zu stärken. Satz 1 gilt nicht für eine Zusammenarbeit im redaktionellen Bereich. Die Sätze 1 und 2 gelten entsprechend für Vereinbarungen zwischen privaten Rundfunkanbietern über die rundfunkwirtschaftliche Zusammenarbeit. Bei Vereinbarungen zwischen öffentlich-rechtlichen Rundfunkanstalten und privaten Rundfunkanbietern über die Zusammenarbeit im nicht-redaktionellen Bereich ist das Ziel, ihre wirtschaftliche Basis im intermedialen Wettbewerb zu stärken, bei der Anwendung des § 1 besonders zu berücksichtigen. Die Unternehmen haben auf Antrag einen Anspruch auf eine Entscheidung der Kartellbehörde nach § 32c, wenn
 
 - 1\. bei einer Vereinbarung nach Satz 1 die Voraussetzungen für ein Verbot nach Artikel 101 Absatz 1 des Vertrages über die Arbeitsweise der Europäischen Union nach den der Kartellbehörde vorliegenden Erkenntnissen nicht gegeben sind und
 - 2\. die Antragsteller ein erhebliches rechtliches und wirtschaftliches Interesse an dieser Entscheidung haben.
@@ -390,6 +338,8 @@ Die §§ 19 und 20 bleiben unberührt.
 - 2\. die Preisbindung oder ihre Verbindung mit anderen Wettbewerbsbeschränkungen geeignet ist, die gebundenen Waren zu verteuern oder ein Sinken ihrer Preise zu verhindern oder ihre Erzeugung oder ihren Absatz zu beschränken.
 
 Soweit eine Branchenvereinbarung nach Absatz 2a oder eine Vereinbarung nach Absatz 2b einen Missbrauch der Freistellung darstellt, kann das Bundeskartellamt diese ganz oder teilweise für unwirksam erklären.
+
+(4) § 1 ist nicht anzuwenden auf Vereinbarungen zwischen öffentlich-rechtlichen Rundfunkanstalten, soweit diese gemäß § 30e Absatz 5 des Medienstaatsvertrages mit der Erbringung von Dienstleistungen von allgemeinem wirtschaftlichem Interesse im Sinne des Artikels 106 Absatz 2 des Vertrages über die Arbeitsweise der Europäischen Union betraut sind und die Anwendung des § 1 die Erfüllung der ihnen übertragenen besonderen Aufgaben rechtlich oder tatsächlich behindert.
 
 (4) Das Bundesministerium für Wirtschaft und Energie berichtet den gesetzgebenden Körperschaften nach Ablauf von fünf Jahren nach Inkrafttreten der Regelung in den Absätzen 2b und 3 Satz 2 über die Erfahrungen mit der Vorschrift.
 
@@ -455,7 +405,7 @@ Soweit eine Branchenvereinbarung nach Absatz 2a oder eine Vereinbarung nach Absa
 <!-- gliederung id="BJNG019200118" ebene="3" -->
 #### Abschnitt 1 Befugnisse der Kartellbehörden
 
-<!-- norm id="BJNE003906118" -->
+<!-- norm id="BJNE003907128" -->
 ##### § 32 Abstellung und nachträgliche Feststellung von Zuwiderhandlungen
 
 (1) Die Kartellbehörde kann Unternehmen oder Vereinigungen von Unternehmen verpflichten, eine Zuwiderhandlung gegen eine Vorschrift dieses Teils oder gegen Artikel 101 oder 102 des Vertrages über die Arbeitsweise der Europäischen Union abzustellen.
@@ -464,7 +414,7 @@ Soweit eine Branchenvereinbarung nach Absatz 2a oder eine Vereinbarung nach Absa
 
 (2a) In der Abstellungsverfügung kann die Kartellbehörde eine Rückerstattung der aus dem kartellrechtswidrigen Verhalten erwirtschafteten Vorteile anordnen. Die in den erwirtschafteten Vorteilen enthaltenen Zinsvorteile können geschätzt werden. Nach Ablauf der in der Abstellungsverfügung bestimmten Frist für die Rückerstattung sind die bis zu diesem Zeitpunkt erwirtschafteten Vorteile entsprechend § 288 Absatz 1 Satz 2 und § 289 Satz 1 des Bürgerlichen Gesetzbuchs zu verzinsen.
 
-(3) Soweit ein berechtigtes Interesse besteht, kann die Kartellbehörde auch eine Zuwiderhandlung feststellen, nachdem diese beendet ist.
+(3) Die Kartellbehörde kann eine Zuwiderhandlung auch feststellen, nachdem diese beendet ist.
 
 <!-- norm id="BJNE018003125" -->
 ##### § 32a Einstweilige Maßnahmen
@@ -484,7 +434,7 @@ Soweit eine Branchenvereinbarung nach Absatz 2a oder eine Vereinbarung nach Absa
 - 2\. die beteiligten Unternehmen ihre Verpflichtungen nicht einhalten oder
 - 3\. die Verfügung auf unvollständigen, unrichtigen oder irreführenden Angaben der Parteien beruht.
 
-<!-- norm id="BJNE018205125" -->
+<!-- norm id="BJNE018206128" -->
 ##### § 32c Kein Anlass zum Tätigwerden
 
 (1) Sind die Voraussetzungen für ein Verbot nach den §§ 1, 19 bis 21 und 29, nach Artikel 101 Absatz 1 oder Artikel 102 des Vertrages über die Arbeitsweise der Europäischen Union nach den der Kartellbehörde vorliegenden Erkenntnissen nicht gegeben, so kann sie entscheiden, dass für sie kein Anlass besteht, tätig zu werden. Die Entscheidung hat zum Inhalt, dass die Kartellbehörde vorbehaltlich neuer Erkenntnisse von ihren Befugnissen nach den §§ 32 und 32a keinen Gebrauch machen wird. Sie hat keine Freistellung von einem Verbot im Sinne des Satzes 1 zum Inhalt.
@@ -493,14 +443,14 @@ Soweit eine Branchenvereinbarung nach Absatz 2a oder eine Vereinbarung nach Absa
 
 (3) Das Bundeskartellamt kann allgemeine Verwaltungsgrundsätze über die Ausübung seines nach Absatz 1 und 2 bestehenden Ermessens festlegen.
 
-(4) Unternehmen oder Unternehmensvereinigungen haben auf Antrag gegenüber dem Bundeskartellamt einen Anspruch auf eine Entscheidung nach Absatz 1, wenn im Hinblick auf eine Zusammenarbeit mit Wettbewerbern ein erhebliches rechtliches und wirtschaftliches Interesse an einer solchen Entscheidung besteht. Das Bundeskartellamt soll innerhalb von sechs Monaten über einen Antrag nach Satz 1 entscheiden.
+(4) Unternehmen oder Unternehmensvereinigungen haben auf Antrag gegenüber dem Bundeskartellamt einen Anspruch auf eine Entscheidung nach Absatz 1, wenn im Hinblick auf eine Zusammenarbeit ein erhebliches rechtliches und wirtschaftliches Interesse an einer solchen Entscheidung besteht. Das Bundeskartellamt soll innerhalb von sechs Monaten über einen Antrag nach Satz 1 entscheiden.
 
 <!-- norm id="BJNE018303360" -->
 ##### § 32d Entzug der Freistellung
 
 Haben Vereinbarungen, Beschlüsse von Unternehmensvereinigungen oder aufeinander abgestimmte Verhaltensweisen, die unter eine Gruppenfreistellungsverordnung fallen, in einem Einzelfall Wirkungen, die mit § 2 Absatz 1 oder mit Artikel 101 Absatz 3 des Vertrages über die Arbeitsweise der Europäischen Union unvereinbar sind und auf einem Gebiet im Inland auftreten, das alle Merkmale eines gesonderten räumlichen Marktes aufweist, so kann die Kartellbehörde den Rechtsvorteil der Gruppenfreistellung in diesem Gebiet entziehen.
 
-<!-- norm id="BJNE018407125" -->
+<!-- norm id="BJNE018408128" -->
 ##### § 32e Untersuchungen einzelner Wirtschaftszweige und einzelner Arten von Vereinbarungen
 
 (1) Lassen Umstände vermuten, dass der Wettbewerb im Inland möglicherweise eingeschränkt oder verfälscht ist, können das Bundeskartellamt und die obersten Landesbehörden die Untersuchung eines bestimmten Wirtschaftszweiges oder – Sektor übergreifend – einer bestimmten Art von Vereinbarungen oder Verhaltensweisen durchführen (Sektoruntersuchung).
@@ -511,7 +461,7 @@ Haben Vereinbarungen, Beschlüsse von Unternehmensvereinigungen oder aufeinander
 
 (4) Das Bundeskartellamt veröffentlicht einen Bericht über die Ergebnisse der Sektoruntersuchung, die obersten Landesbehörden können einen solchen Bericht veröffentlichen. Das Bundeskartellamt und die obersten Landesbehörden können Dritte um Stellungnahme bitten. Das Bundeskartellamt kann in dem Bericht nach Satz 1 wettbewerbspolitische Empfehlungen aussprechen; es leitet in diesem Fall den Bericht der Bundesregierung zu.
 
-(5) § 49 Absatz 1 sowie die §§ 57 bis 59b und 61 gelten entsprechend.
+(5) § 49 Absatz 1 sowie die §§ 56b bis 59b und 61 gelten entsprechend.
 
 (6) Die Absätze 1 bis 4 Satz 1 und 2 und Absatz 5 gelten entsprechend bei begründetem Verdacht des Bundeskartellamts auf erhebliche, dauerhafte oder wiederholte Verstöße gegen verbraucherrechtliche Vorschriften, die nach ihrer Art oder ihrem Umfang die Interessen einer Vielzahl von Verbraucherinnen und Verbrauchern beeinträchtigen. Dies gilt nicht, wenn die Durchsetzung der Vorschriften nach Satz 1 in die Zuständigkeit anderer Bundesbehörden fällt. Absatz 5 gilt mit der Maßgabe, dass die Regelungen zum Betreten von Räumlichkeiten der Betroffenen zum Zweck der Einsichtnahme und Prüfung von Unterlagen gemäß § 59a sowie die Regelungen zur Beschlagnahme nach § 58, zu Durchsuchungen nach § 59b keine Anwendung finden.
 
@@ -574,6 +524,13 @@ Eine Störung des Wettbewerbs ist fortwährend, wenn diese über einen Zeitraum 
 (2) Das Bundeskartellamt kann alle für die Untersuchung nach Absatz 1 erforderlichen Ermittlungen durchführen. Die §§ 57 bis 59b und 61 gelten entsprechend. Sofern die Ermittlungen einen möglichen Verstoß gegen Artikel 7 der Verordnung (EU) 2022/1925 zum Gegenstand haben, gibt das Bundeskartellamt der Bundesnetzagentur die Möglichkeit zur Stellungnahme.
 
 (3) Das Bundeskartellamt erstattet der Europäischen Kommission Bericht über die Ergebnisse der Untersuchung nach Absatz 1. Es kann einen Bericht über die Ergebnisse der Untersuchung veröffentlichen.
+
+<!-- norm id="BJNE032100128" -->
+##### § 32h Vergabescreening
+
+(1) Das Bundeskartellamt kann die Daten, die beim Datenservice Öffentlicher Einkauf nach § 114 Absatz 4 gespeichert sind, sowie die zur Veröffentlichung bestimmten Daten der dazugehörigen Bekanntmachungen verdachtsunabhängig und systematisch im Hinblick auf Anhaltspunkte für Verstöße gegen § 1 dieses Gesetzes oder Artikel 101 des Vertrages über die Arbeitsweise der Europäischen Union auswerten und für weitere Ermittlungen verwenden; dies gilt auch in den Fällen des § 82 Absatz 2 Satz 1. Hierzu kann das Bundeskartellamt vom Datenservice Öffentlicher Einkauf die Übermittlung der in Satz 1 genannten Daten in elektronischer Form verlangen. Das Bundeskartellamt ist insoweit zur Erhebung befugt.
+
+(2) Das Bundeskartellamt darf die Daten nach Absatz 1 für einen Zeitraum von bis zu fünf Jahren ab dem Zeitpunkt der Übermittlung durch den Datenservice Öffentlicher Einkauf speichern. Soweit die Daten in ein Verfahren zur Verfolgung der in Absatz 1 genannten Verstöße überführt werden, verlängert sich diese Frist um den Zeitraum bis zur Bestandskraft herbeiführenden Beendigung des Verfahrens beim Bundeskartellamt oder bis zum rechtskräftigen Abschluss eines sich daran anschließenden gerichtlichen Verfahrens. Nach Ablauf der in den Sätzen 1 und 2 genannten Fristen sind die Daten zu löschen.
 
 <!-- gliederung id="BJNG019300118" ebene="3" -->
 #### Abschnitt 2 Schadensersatz und Vorteilsabschöpfung
@@ -797,26 +754,19 @@ Soweit das Unternehmen Leistungen nach Satz 1 erst nach der Vorteilsabschöpfung
 <!-- gliederung id="BJNG004204118" ebene="2" -->
 ### Kapitel 7 Zusammenschlusskontrolle
 
-<!-- norm id="BJNE004309125" -->
+<!-- norm id="BJNE004310128" -->
 #### § 35 Geltungsbereich der Zusammenschlusskontrolle
 
 (1) Die Vorschriften über die Zusammenschlusskontrolle finden Anwendung, wenn im letzten Geschäftsjahr vor dem Zusammenschluss
 
-- 1\. die beteiligten Unternehmen insgesamt weltweit Umsatzerlöse von mehr als 500 Millionen Euro und
-- 2\. im Inland mindestens ein beteiligtes Unternehmen Umsatzerlöse von mehr als 50 Millionen Euro und ein anderes beteiligtes Unternehmen Umsatzerlöse von mehr als 17,5 Millionen Euro
+- 1\. die beteiligten Unternehmen insgesamt weltweit Umsatzerlöse von mehr als 750 Millionen Euro erzielt haben sowie
+- 2\. mindestens ein beteiligtes Unternehmen im Inland Umsatzerlöse von mehr als 75 Millionen Euro erzielt hat und
+  - a) ein anderes beteiligtes Unternehmen im Inland Umsatzerlöse von mehr als 20 Millionen Euro erzielt hat oder
+  - b) der Wert der Gegenleistung für den Zusammenschluss mehr als 400 Millionen Euro beträgt und das zu erwerbende Unternehmen in erheblichem Umfang im Inland tätig ist oder voraussichtlich in erheblichem Umfang im Inland tätig werden wird.
 
-erzielt haben.
+(1a) (weggefallen)
 
-(1a) Die Vorschriften über die Zusammenschlusskontrolle finden auch Anwendung, wenn
-
-- 1\. die Voraussetzungen des Absatzes 1 Nummer 1 erfüllt sind,
-- 2\. im Inland im letzten Geschäftsjahr vor dem Zusammenschluss
-  - a) ein beteiligtes Unternehmen Umsatzerlöse von mehr als 50 Millionen Euro erzielt hat und
-  - b) weder das zu erwerbende Unternehmen noch ein anderes beteiligtes Unternehmen Umsatzerlöse von jeweils mehr als 17,5 Millionen Euro erzielt haben,
-- 3\. der Wert der Gegenleistung für den Zusammenschluss mehr als 400 Millionen Euro beträgt und
-- 4\. das zu erwerbende Unternehmen nach Nummer 2 in erheblichem Umfang im Inland tätig ist.
-
-(2) Absatz 1 gilt nicht für Zusammenschlüsse durch die Zusammenlegung öffentlicher Einrichtungen und Betriebe, die mit einer kommunalen Gebietsreform einhergehen. Die Absätze 1 und 1a gelten nicht, wenn alle am Zusammenschluss beteiligten Unternehmen
+(2) Absatz 1 gilt nicht für Zusammenschlüsse durch die Zusammenlegung öffentlicher Einrichtungen und Betriebe, die mit einer kommunalen Gebietsreform einhergehen. Absatz 1 gilt nicht, wenn alle am Zusammenschluss beteiligten Unternehmen
 
 - 1\. Mitglied einer kreditwirtschaftlichen Verbundgruppe im Sinne des § 8b Absatz 4 Satz 8 des Körperschaftsteuergesetzes sind,
 - 2\. im Wesentlichen für die Unternehmen der kreditwirtschaftlichen Verbundgruppe, deren Mitglied sie sind, Dienstleistungen erbringen und
@@ -826,14 +776,14 @@ Satz 2 gilt nicht für Zusammenschlüsse von Zentralbanken und Girozentralen im 
 
 (3) Die Vorschriften dieses Gesetzes finden keine Anwendung, soweit die Europäische Kommission nach der Verordnung (EG) Nr. 139/2004 des Rates vom 20. Januar 2004 über die Kontrolle von Unternehmenszusammenschlüssen in ihrer jeweils geltenden Fassung ausschließlich zuständig ist.
 
-<!-- norm id="BJNE004407125" -->
+<!-- norm id="BJNE004408128" -->
 #### § 36 Grundsätze für die Beurteilung von Zusammenschlüssen
 
 (1) Ein Zusammenschluss, durch den wirksamer Wettbewerb erheblich behindert würde, insbesondere von dem zu erwarten ist, dass er eine marktbeherrschende Stellung begründet oder verstärkt, ist vom Bundeskartellamt zu untersagen. Dies gilt nicht, wenn
 
 - 1\. die beteiligten Unternehmen nachweisen, dass durch den Zusammenschluss auch Verbesserungen der Wettbewerbsbedingungen eintreten und diese Verbesserungen die Behinderung des Wettbewerbs überwiegen, oder
-- 2\. die Untersagungsvoraussetzungen ausschließlich auf Märkten vorliegen, auf denen seit mindestens fünf Jahren Waren oder gewerbliche Leistungen angeboten werden und auf denen im letzten Kalenderjahr im Inland insgesamt weniger als 20 Millionen Euro umgesetzt wurden, es sei denn, es handelt sich um Märkte im Sinne des § 18 Absatz 2a oder einen Fall des § 35 Absatz 1a, oder
-- 3\. die marktbeherrschende Stellung eines Zeitungs- oder Zeitschriftenverlags verstärkt wird, der einen kleinen oder mittleren Zeitungs- oder Zeitschriftenverlag übernimmt, falls nachgewiesen wird, dass der übernommene Verlag in den letzten drei Jahren jeweils in der Gewinn- und Verlustrechnung nach § 275 des Handelsgesetzbuchs einen erheblichen Jahresfehlbetrag auszuweisen hatte und er ohne den Zusammenschluss in seiner Existenz gefährdet wäre. Ferner muss nachgewiesen werden, dass vor dem Zusammenschluss kein anderer Erwerber gefunden wurde, der eine wettbewerbskonformere Lösung sichergestellt hätte.
+- 2\. die Untersagungsvoraussetzungen ausschließlich auf Märkten vorliegen, auf denen seit mindestens fünf Jahren Waren oder gewerbliche Leistungen angeboten werden und auf denen im letzten Kalenderjahr im Inland insgesamt weniger als 20 Millionen Euro umgesetzt wurden, es sei denn, es handelt sich um Märkte im Sinne des § 18 Absatz 2a oder einen Fall des § 35 Absatz 1 Nummer 2 Buchstabe b, oder
+- 3\. es sich um einen Zusammenschluss zwischen zwei Zeitungs- oder Zeitschriftenverlagen handelt, der eine marktbeherrschende Stellung begründet oder verstärkt, falls nachgewiesen wird, dass einer der Beteiligten in den letzten drei Jahren jeweils in der Gewinn- und Verlustrechnung nach § 275 des Handelsgesetzbuchs einen erheblichen Jahresfehlbetrag auszuweisen hatte und ohne den Zusammenschluss in seiner Existenz gefährdet wäre; ferner muss nachgewiesen werden, dass vor dem Zusammenschluss kein anderes Unternehmen gefunden wurde, das eine wettbewerbskonformere Lösung sichergestellt hätte.
 
 (2) Ist ein beteiligtes Unternehmen ein abhängiges oder herrschendes Unternehmen im Sinne des § 17 des Aktiengesetzes oder ein Konzernunternehmen im Sinne des § 18 des Aktiengesetzes, sind die so verbundenen Unternehmen als einheitliches Unternehmen anzusehen. Wirken mehrere Unternehmen derart zusammen, dass sie gemeinsam einen beherrschenden Einfluss auf ein anderes Unternehmen ausüben können, gilt jedes von ihnen als herrschendes.
 
@@ -859,7 +809,7 @@ Satz 2 gilt nicht für Zusammenschlüsse von Zentralbanken und Girozentralen im 
 
 (3) Erwerben Kreditinstitute, Finanzinstitute oder Versicherungsunternehmen Anteile an einem anderen Unternehmen zum Zwecke der Veräußerung, gilt dies nicht als Zusammenschluss, solange sie das Stimmrecht aus den Anteilen nicht ausüben und sofern die Veräußerung innerhalb eines Jahres erfolgt. Diese Frist kann vom Bundeskartellamt auf Antrag verlängert werden, wenn glaubhaft gemacht wird, dass die Veräußerung innerhalb der Frist unzumutbar war.
 
-<!-- norm id="BJNE004608125" -->
+<!-- norm id="BJNE004609128" -->
 #### § 38 Berechnung der Umsatzerlöse, der Marktanteile und des Wertes der Gegenleistung
 
 (1) Für die Ermittlung der Umsatzerlöse gilt § 277 Absatz 1 des Handelsgesetzbuchs. Verwendet ein Unternehmen für seine regelmäßige Rechnungslegung ausschließlich einen anderen international anerkannten Rechnungslegungsstandard, so ist für die Ermittlung der Umsatzerlöse dieser Standard maßgeblich. Umsatzerlöse aus Lieferungen und Leistungen zwischen verbundenen Unternehmen (Innenumsatzerlöse) sowie Verbrauchsteuern bleiben außer Betracht.
@@ -870,21 +820,21 @@ Satz 2 gilt nicht für Zusammenschlüsse von Zentralbanken und Girozentralen im 
 
 (4) An die Stelle der Umsatzerlöse tritt bei Kreditinstituten, Finanzinstituten, Bausparkassen sowie bei externen Kapitalverwaltungsgesellschaften im Sinne des § 17 Absatz 2 Nummer 1 des Kapitalanlagegesetzbuchs der Gesamtbetrag der in § 34 Absatz 2 Satz 1 Nummer 1 Buchstabe a bis e der Kreditinstituts-Rechnungslegungsverordnung in der jeweils geltenden Fassung genannten Erträge abzüglich der Umsatzsteuer und sonstiger direkt auf diese Erträge erhobener Steuern. Bei Versicherungsunternehmen sind die Prämieneinnahmen des letzten abgeschlossenen Geschäftsjahres maßgebend. Prämieneinnahmen sind die Einnahmen aus dem Erst- und Rückversicherungsgeschäft einschließlich der in Rückdeckung gegebenen Anteile.
 
-(4a) Die Gegenleistung nach § 35 Absatz 1a umfasst
+(4a) Die Gegenleistung nach § 35 Absatz 1 Nummer 2 Buchstabe b umfasst
 
 - 1\. alle Vermögensgegenstände und sonstigen geldwerten Leistungen, die der Veräußerer vom Erwerber im Zusammenhang mit dem Zusammenschluss nach § 37 Absatz 1 erhält, (Kaufpreis) und
 - 2\. den Wert etwaiger vom Erwerber übernommener Verbindlichkeiten.
 
-(5) Wird ein Zusammenschluss durch den Erwerb von Teilen eines oder mehrerer Unternehmen bewirkt, so ist unabhängig davon, ob diese Teile eigene Rechtspersönlichkeit besitzen, auf Seiten des Veräußerers nur der Umsatz oder der Marktanteil zu berücksichtigen, der auf die veräußerten Teile entfällt. Dies gilt nicht, sofern beim Veräußerer die Kontrolle im Sinne des § 37 Absatz 1 Nummer 2 oder 25 Prozent oder mehr der Anteile verbleiben. Zwei oder mehr Erwerbsvorgänge im Sinne von Satz 1, die innerhalb von zwei Jahren zwischen denselben Personen oder Unternehmen getätigt werden, werden als ein einziger Zusammenschluss behandelt, wenn dadurch die Umsatzschwellen des § 35 Absatz 1 erreicht oder die Voraussetzungen des § 35 Absatz 1a erfüllt werden; als Zeitpunkt des Zusammenschlusses gilt der letzte Erwerbsvorgang.
+(5) Wird ein Zusammenschluss durch den Erwerb von Teilen eines oder mehrerer Unternehmen bewirkt, so ist unabhängig davon, ob diese Teile eigene Rechtspersönlichkeit besitzen, auf Seiten des Veräußerers nur der Umsatz oder der Marktanteil zu berücksichtigen, der auf die veräußerten Teile entfällt. Dies gilt nicht, sofern beim Veräußerer die Kontrolle im Sinne des § 37 Absatz 1 Nummer 2 oder 25 Prozent oder mehr der Anteile verbleiben. Zwei oder mehr Erwerbsvorgänge im Sinne von Satz 1, die innerhalb von zwei Jahren zwischen denselben Personen oder Unternehmen getätigt werden, werden als ein einziger Zusammenschluss behandelt, wenn dadurch die Umsatzschwellen des § 35 Absatz 1 erreicht oder die Voraussetzungen des § 35 Absatz 1 Nummer 2 Buchstabe b erfüllt werden; als Zeitpunkt des Zusammenschlusses gilt der letzte Erwerbsvorgang.
 
-<!-- norm id="BJNE004714128" -->
+<!-- norm id="BJNE004715128" -->
 #### § 39 Anmelde- und Anzeigepflicht
 
-(1) Zusammenschlüsse sind vor dem Vollzug beim Bundeskartellamt gemäß den Absätzen 2 und 3 anzumelden. Elektronische Anmeldungen sind zulässig über:
+(1) Zusammenschlüsse sind vor dem Vollzug beim Bundeskartellamt gemäß den Absätzen 2 und 3 anzumelden. In den Fällen des § 35 Absatz 1 Nummer 2 Buchstabe b können die Zusammenschlüsse vor der Anmeldung gemäß Absatz 7 angezeigt werden. Anmeldungen und Anzeigen sind ausschließlich zulässig über:
 
-- 1\. (weggefallen)
+- 1\. die vom Bundeskartellamt eingerichtete zentrale E-Mail-Adresse für Dokumente mit qualifizierter elektronischer Signatur,
 - 2\. das besondere elektronische Behördenpostfach gegen ein elektronisches oder ein mit Datum und Unterschrift versehenes schriftliches Empfangsbekenntnis sowie
-- 3\. eine hierfür bestimmte Internetplattform.
+- 3\. eine hierfür eingerichtete Internetplattform.
 
 (2) Zur Anmeldung sind verpflichtet:
 
@@ -895,24 +845,36 @@ Satz 2 gilt nicht für Zusammenschlüsse von Zentralbanken und Girozentralen im 
 
 - 1\. die Firma oder sonstige Bezeichnung und den Ort der Niederlassung oder den Sitz;
 - 2\. die Art des Geschäftsbetriebes;
-- 3\. die Umsatzerlöse im Inland, in der Europäischen Union und weltweit; anstelle der Umsatzerlöse sind bei Kreditinstituten, Finanzinstituten, Bausparkassen sowie bei externen Kapitalverwaltungsgesellschaften im Sinne des § 17 Absatz 2 Nummer 1 des Kapitalanlagegesetzbuchs der Gesamtbetrag der Erträge gemäß § 38 Absatz 4, bei Versicherungsunternehmen die Prämieneinnahmen anzugeben; im Fall des § 35 Absatz 1a ist zusätzlich auch der Wert der Gegenleistung für den Zusammenschluss nach § 38 Absatz 4a, einschließlich der Grundlagen für seine Berechnung, anzugeben;
-- 3a\. im Fall des § 35 Absatz 1a Angaben zu Art und Umfang der Tätigkeit im Inland;
+- 3\. die Umsatzerlöse im Inland, in der Europäischen Union und weltweit; anstelle der Umsatzerlöse sind bei Kreditinstituten, Finanzinstituten, Bausparkassen sowie bei externen Kapitalverwaltungsgesellschaften im Sinne des § 17 Absatz 2 Nummer 1 des Kapitalanlagegesetzbuchs der Gesamtbetrag der Erträge gemäß § 38 Absatz 4, bei Versicherungsunternehmen die Prämieneinnahmen anzugeben; im Fall des § 35 Absatz 1 Nummer 2 Buchstabe b ist zusätzlich auch der Wert der Gegenleistung für den Zusammenschluss nach § 38 Absatz 4a, einschließlich der Grundlagen für seine Berechnung, anzugeben;
+- 3a\. im Fall des § 35 Absatz 1 Nummer 2 Buchstabe b Angaben zu Art und Umfang der Tätigkeit im Inland;
 - 4\. die Marktanteile einschließlich der Grundlagen für ihre Berechnung oder Schätzung, wenn diese im Geltungsbereich dieses Gesetzes oder in einem wesentlichen Teil desselben für die beteiligten Unternehmen zusammen mindestens 20 vom Hundert erreichen;
 - 5\. beim Erwerb von Anteilen an einem anderen Unternehmen die Höhe der erworbenen und der insgesamt gehaltenen Beteiligung;
 - 6\. eine zustellungsbevollmächtigte Person im Inland, sofern sich der Sitz des Unternehmens nicht im Geltungsbereich dieses Gesetzes befindet.
 
-In den Fällen des § 37 Absatz 1 Nummer 1 oder 3 sind die Angaben nach Satz 2 Nummer 1 und 6 auch für den Veräußerer zu machen. Ist ein beteiligtes Unternehmen ein verbundenes Unternehmen, sind die Angaben nach Satz 2 Nummer 1 und 2 auch über die verbundenen Unternehmen und die Angaben nach Satz 2 Nummer 3 und Nummer 4 über jedes am Zusammenschluss beteiligte Unternehmen und die mit ihm verbundenen Unternehmen insgesamt zu machen sowie die Konzernbeziehungen, Abhängigkeits- und Beteiligungsverhältnisse zwischen den verbundenen Unternehmen mitzuteilen. In der Anmeldung dürfen keine unrichtigen oder unvollständigen Angaben gemacht oder benutzt werden, um die Kartellbehörde zu veranlassen, eine Untersagung nach § 36 Absatz 1 oder eine Mitteilung nach § 40 Absatz 1 zu unterlassen.
+In den Fällen des § 37 Absatz 1 Nummer 1 oder 3 sind die Angaben nach Satz 2 Nummer 1 und 6 auch für den Veräußerer zu machen. Ist ein beteiligtes Unternehmen ein verbundenes Unternehmen, sind die Angaben nach Satz 2 Nummer 1 und 2 auch über die verbundenen Unternehmen und die Angaben nach Satz 2 Nummer 3 und Nummer 4 über jedes am Zusammenschluss beteiligte Unternehmen und die mit ihm verbundenen Unternehmen insgesamt zu machen sowie die Konzernbeziehungen, Abhängigkeits- und Beteiligungsverhältnisse zwischen den verbundenen Unternehmen mitzuteilen.
 
 (4) Eine Anmeldung ist nicht erforderlich, wenn die Europäische Kommission einen Zusammenschluss an das Bundeskartellamt verwiesen hat und dem Bundeskartellamt die nach Absatz 3 erforderlichen Angaben in deutscher Sprache vorliegen. Das Bundeskartellamt teilt den beteiligten Unternehmen unverzüglich den Zeitpunkt des Eingangs der Verweisungsentscheidung mit und unterrichtet sie zugleich darüber, inwieweit die nach Absatz 3 erforderlichen Angaben in deutscher Sprache vorliegen.
 
 (5) Das Bundeskartellamt kann von jedem beteiligten Unternehmen Auskunft über Marktanteile einschließlich der Grundlagen für die Berechnung oder Schätzung sowie über den Umsatzerlös bei einer bestimmten Art von Waren oder gewerblichen Leistungen, den das Unternehmen im letzten Geschäftsjahr vor dem Zusammenschluss erzielt hat, sowie über die Tätigkeit eines Unternehmens im Inland einschließlich von Angaben zu Zahlen und Standorten seiner Kunden sowie der Orte, an denen seine Angebote erbracht und bestimmungsgemäß genutzt werden, verlangen.
 
-(6) Anmeldepflichtige Zusammenschlüsse, die entgegen Absatz 1 Satz 1 nicht vor dem Vollzug angemeldet wurden, sind von den beteiligten Unternehmen unverzüglich beim Bundeskartellamt anzuzeigen. § 41 bleibt unberührt.
+(6) Zusammenschlüsse, die entgegen Absatz 1 Satz 1 nicht vor dem Vollzug angemeldet wurden, sind von den beteiligten Unternehmen unverzüglich dem Bundeskartellamt unter Nennung der nach Absatz 3 mitzuteilenden Angaben in der Form des Absatzes 1 Satz 3 bekanntzugeben. § 41 bleibt unberührt.
+
+(7) Die Anzeige nach Absatz 1 Satz 2 muss für jedes am Zusammenschluss beteiligte Unternehmen und für die mit ihm verbundenen Unternehmen insgesamt die folgenden Angaben enthalten:
+
+- 1\. die Angaben nach Absatz 3 Satz 2 Nummer 1 bis 3 und 6,
+- 2\. die Angabe aller aktuellen oder voraussichtlichen Tätigkeiten, bei denen horizontale oder vertikale Beziehungen zwischen dem zu erwerbenden Unternehmen und den übrigen Beteiligten einschließlich aller verbundenen Unternehmen bestehen, sowie
+- 3\. eine Darstellung der strategischen und wirtschaftlichen Beweggründe für den Zusammenschluss.
+
+Absatz 3 Satz 3 gilt entsprechend.
+
+(8) In den Fällen einer Anzeige nach Absatz 1 Satz 2 entfällt die Anmeldepflicht nach Absatz 1 Satz 1, es sei denn, das Bundeskartellamt teilt den anzeigenden Unternehmen binnen zwei Wochen nach Eingang der vollständigen Anzeige mit, dass auf eine Anmeldung nicht verzichtet werden kann. Diese Mitteilung soll erfolgen, wenn die Einleitung eines Hauptprüfverfahrens im Sinne des § 40 Absatz 1 Satz 1 nicht offensichtlich ausgeschlossen ist.
+
+(9) In der Anmeldung oder Anzeige dürfen keine unrichtigen oder unvollständigen Angaben gemacht oder benutzt werden, um das Bundeskartellamt zu veranlassen, eine Untersagung nach § 36 Absatz 1, eine Mitteilung nach Absatz 8, eine Mitteilung nach § 40 Absatz 1 oder eine Verfügung nach § 41 Absatz 3 zu unterlassen.
 
 <!-- norm id="BJNE029601125" -->
 #### § 39a (weggefallen)
 
-<!-- norm id="BJNE004807125" -->
+<!-- norm id="BJNE004808128" -->
 #### § 40 Verfahren der Zusammenschlusskontrolle
 
 (1) Das Bundeskartellamt darf einen Zusammenschluss, der ihm angemeldet worden ist, nur untersagen, wenn es den anmeldenden Unternehmen innerhalb einer Frist von einem Monat seit Eingang der vollständigen Anmeldung mitteilt, dass es in die Prüfung des Zusammenschlusses (Hauptprüfverfahren) eingetreten ist. Das Hauptprüfverfahren soll eingeleitet werden, wenn eine weitere Prüfung des Zusammenschlusses erforderlich ist.
@@ -923,26 +885,33 @@ In den Fällen des § 37 Absatz 1 Nummer 1 oder 3 sind die Angaben nach Satz 2 N
 - 2\. das Bundeskartellamt wegen unrichtiger Angaben oder wegen einer nicht rechtzeitig erteilten Auskunft nach § 39 Absatz 5 oder § 59 die Mitteilung nach Absatz 1 oder die Untersagung des Zusammenschlusses unterlassen hat,
 - 3\. eine zustellungsbevollmächtigte Person im Inland entgegen § 39 Absatz 3 Satz 2 Nummer 6 nicht mehr benannt ist.
 
-Die Frist nach Satz 2 wird gehemmt, wenn das Bundeskartellamt von einem am Zusammenschluss beteiligten Unternehmen eine Auskunft nach § 59 erneut anfordern muss, weil das Unternehmen ein vorheriges Auskunftsverlangen nach § 59 aus Umständen, die von ihm zu vertreten sind, nicht rechtzeitig oder nicht vollständig beantwortet hat. Die Hemmung endet, wenn das Unternehmen dem Bundeskartellamt die Auskunft vollständig übermittelt hat. Die Frist verlängert sich um einen Monat, wenn ein anmeldendes Unternehmen in einem Verfahren dem Bundeskartellamt erstmals Vorschläge für Bedingungen oder Auflagen nach Absatz 3 unterbreitet.
+Die Frist nach Satz 2 wird gehemmt
+
+- 1\. ab dem Zeitpunkt, ab dem das Bundeskartellamt von einem am Zusammenschluss beteiligten Unternehmen eine Auskunft nach § 59 erneut anfordert, weil das Unternehmen ein vorheriges Auskunftsverlangen nach § 59 aus Umständen, die von ihm zu vertreten sind, nicht rechtzeitig oder nicht vollständig beantwortet hat, bis zu dem Zeitpunkt, in dem die Auskunft vollständig übermittelt wurde,
+- 2\. ab dem Zeitpunkt der Einlegung eines Rechtsbehelfs eines am Zusammenschluss beteiligten Unternehmens gegen die Offenlegung von Informationen durch das Bundeskartellamt gegenüber einem anderen beteiligten Unternehmen bis zum rechtskräftigen Abschluss des Rechtsbehelfsverfahrens.
+
+Die Frist nach Satz 2 verlängert sich um einen Monat, wenn ein anmeldendes Unternehmen dem Bundeskartellamt erstmals Vorschläge für Bedingungen oder Auflagen nach Absatz 3 unterbreitet.
 
 (3) Die Freigabe kann mit Bedingungen und Auflagen verbunden werden, um sicherzustellen, dass die beteiligten Unternehmen den Verpflichtungen nachkommen, die sie gegenüber dem Bundeskartellamt eingegangen sind, um eine Untersagung abzuwenden. Die Bedingungen und Auflagen dürfen sich nicht darauf richten, die beteiligten Unternehmen einer laufenden Verhaltenskontrolle zu unterstellen.
 
 (3a) Die Freigabe kann widerrufen oder geändert werden, wenn sie auf unrichtigen Angaben beruht, arglistig herbeigeführt worden ist oder die beteiligten Unternehmen einer mit ihr verbundenen Auflage zuwiderhandeln. Im Falle der Nichterfüllung einer Auflage gilt § 41 Absatz 4 entsprechend.
 
-(4) Vor einer Untersagung ist den obersten Landesbehörden, in deren Gebiet die beteiligten Unternehmen ihren Sitz haben, Gelegenheit zur Stellungnahme zu geben. In Verfahren nach § 172a des Fünften Buches Sozialgesetzbuch ist vor einer Untersagung das Benehmen mit den zuständigen Aufsichtsbehörden nach § 90 des Vierten Buches Sozialgesetzbuch herzustellen. Vor einer Untersagung in Verfahren, die den Bereich der bundesweiten Verbreitung von Fernsehprogrammen durch private Veranstalter betreffen, ist das Benehmen mit der Kommission zur Ermittlung der Konzentration im Medienbereich herzustellen.
+(4) Vor einer Untersagung ist den obersten Landesbehörden, in deren Gebiet die beteiligten Unternehmen ihren Sitz haben, Gelegenheit zur Stellungnahme zu geben. In Verfahren nach § 158 des Fünften Buches Sozialgesetzbuch ist vor einer Untersagung das Benehmen mit den zuständigen Aufsichtsbehörden nach § 90 des Vierten Buches Sozialgesetzbuch herzustellen. Vor einer Untersagung in Verfahren, die den Bereich der bundesweiten Verbreitung von Fernsehprogrammen durch private Veranstalter betreffen, ist das Benehmen mit der Kommission zur Ermittlung der Konzentration im Medienbereich herzustellen.
 
 (5) Die Fristen nach den Absätzen 1 und 2 Satz 2 beginnen in den Fällen des § 39 Absatz 4 Satz 1, wenn die Verweisungsentscheidung beim Bundeskartellamt eingegangen ist und die nach § 39 Absatz 3 erforderlichen Angaben in deutscher Sprache vorliegen.
 
-(6) Wird eine Freigabe des Bundeskartellamts durch gerichtlichen Beschluss rechtskräftig ganz oder teilweise aufgehoben, beginnt die Frist nach Absatz 2 Satz 2 mit Eintritt der Rechtskraft von Neuem.
+(6) Wird eine Freigabe des Bundeskartellamts durch gerichtlichen Beschluss rechtskräftig ganz oder teilweise aufgehoben, ist in einem erneuten Hauptprüfverfahren über die Untersagung oder Freigabe des Zusammenschlusses zu entscheiden. Die Frist nach Absatz 2 Satz 2 beginnt mit Eintritt der Rechtskraft des gerichtlichen Beschlusses von Neuem.
 
-<!-- norm id="BJNE004912118" -->
+<!-- norm id="BJNE004913128" -->
 #### § 41 Vollzugsverbot, Entflechtung
 
-(1) Die Unternehmen dürfen einen Zusammenschluss, der vom Bundeskartellamt nicht freigegeben ist, nicht vor Ablauf der Fristen nach § 40 Absatz 1 Satz 1 und Absatz 2 Satz 2 vollziehen oder am Vollzug dieses Zusammenschlusses mitwirken. Rechtsgeschäfte, die gegen dieses Verbot verstoßen, sind unwirksam. Dies gilt nicht
+(1) Die Unternehmen dürfen einen Zusammenschluss, der vom Bundeskartellamt nicht freigegeben ist, nicht vor Ablauf der Fristen nach § 39 Absatz 8 Satz 1 und § 40 Absatz 1 Satz 1 sowie Absatz 2 Satz 2 vollziehen oder am Vollzug dieses Zusammenschlusses mitwirken. Rechtsgeschäfte, die gegen dieses Verbot verstoßen, sind unwirksam. Dies gilt nicht
 
-- 1\. für Verträge über Grundstücksgeschäfte, sobald sie durch Eintragung in das Grundbuch rechtswirksam geworden sind,
+- 1\. für Grundstücksgeschäfte, sobald sie durch Eintragung in das Grundbuch rechtswirksam geworden sind,
 - 2\. für Verträge über die Umwandlung, Eingliederung oder Gründung eines Unternehmens und für Unternehmensverträge im Sinne der §§ 291 und 292 des Aktiengesetzes, sobald sie durch Eintragung in das zuständige Register rechtswirksam geworden sind, sowie
-- 3\. für andere Rechtsgeschäfte, wenn der nicht angemeldete Zusammenschluss nach Vollzug angezeigt und das Entflechtungsverfahren nach Absatz 3 eingestellt wurde, weil die Untersagungsvoraussetzungen nicht vorlagen, oder die Wettbewerbsbeschränkung infolge einer Auflösungsanordnung nach Absatz 3 Satz 2 in Verbindung mit Satz 3 beseitigt wurde oder eine Ministererlaubnis nach § 42 erteilt worden ist.
+- 3\. für andere Rechtsgeschäfte, wenn der nicht angemeldete Zusammenschluss nach Vollzug bekannt gegeben und das Entflechtungsverfahren nach Absatz 3 eingestellt wurde, weil die Untersagungsvoraussetzungen nicht vorlagen, oder die Wettbewerbsbeschränkung infolge einer Auflösungsanordnung nach Absatz 3 Satz 2 in Verbindung mit Satz 3 beseitigt wurde oder eine Ministererlaubnis nach § 42 erteilt worden ist.
+
+Das Verbot nach Satz 1 gilt in den Fällen des § 40 Absatz 6 nicht für Vollzugshandlungen, die im Zeitraum zwischen der Freigabe oder einer vorhergehenden Befreiung vom Vollzugsverbot und dem Erlass des die Freigabe aufhebenden gerichtlichen Beschlusses vorgenommen worden sind.
 
 (1a) Absatz 1 steht der Verwirklichung von Erwerbsvorgängen nicht entgegen, bei denen die Kontrolle, Anteile oder wettbewerblich erheblicher Einfluss im Sinne von § 37 Absatz 1 oder 2 von mehreren Veräußerern entweder im Wege eines öffentlichen Übernahmeangebots oder im Wege einer Reihe von Rechtsgeschäften mit Wertpapieren, einschließlich solchen, die in andere zum Handel an einer Börse oder an einem ähnlichen Markt zugelassene Wertpapiere konvertierbar sind, über eine Börse erworben werden, sofern der Zusammenschluss gemäß § 39 unverzüglich beim Bundeskartellamt angemeldet wird und der Erwerber die mit den Anteilen verbundenen Stimmrechte nicht oder nur zur Erhaltung des vollen Wertes seiner Investition auf Grund einer vom Bundeskartellamt nach Absatz 2 erteilten Befreiung ausübt.
 
@@ -956,23 +925,23 @@ Die Frist nach Satz 2 wird gehemmt, wenn das Bundeskartellamt von einem am Zusam
 - 2\. die Ausübung des Stimmrechts aus Anteilen an einem beteiligten Unternehmen, die einem anderen beteiligten Unternehmen gehören oder ihm zuzurechnen sind, untersagen oder einschränken,
 - 3\. einen Treuhänder bestellen, der die Auflösung des Zusammenschlusses herbeiführt.
 
-<!-- norm id="BJNE005011118" -->
+<!-- norm id="BJNE005012128" -->
 #### § 42 Ministererlaubnis
 
 (1) Die Bundesministerin oder der Bundesminister für Wirtschaft und Energie erteilt auf Antrag die Erlaubnis zu einem vom Bundeskartellamt untersagten Zusammenschluss, wenn im Einzelfall die Wettbewerbsbeschränkung von gesamtwirtschaftlichen Vorteilen des Zusammenschlusses aufgewogen wird oder der Zusammenschluss durch ein überragendes Interesse der Allgemeinheit gerechtfertigt ist. Hierbei ist auch die Wettbewerbsfähigkeit der beteiligten Unternehmen auf Märkten außerhalb des Geltungsbereichs dieses Gesetzes zu berücksichtigen. Die Erlaubnis darf nur erteilt werden, wenn durch das Ausmaß der Wettbewerbsbeschränkung die marktwirtschaftliche Ordnung nicht gefährdet wird. Weicht die Entscheidung vom Votum der Stellungnahme ab, die die Monopolkommission nach Absatz 5 Satz 1 erstellt hat, ist dies in der Verfügung gesondert zu begründen.
 
 (2) Die Erlaubnis kann mit Bedingungen und Auflagen verbunden werden. § 40 Absatz 3 Satz 2 und Absatz 3a gilt entsprechend.
 
-(3) Der Antrag ist innerhalb einer Frist von einem Monat seit Zustellung der Untersagung oder einer Auflösungsanordnung nach § 41 Absatz 3 Satz 1 ohne vorherige Untersagung beim Bundesministerium für Wirtschaft und Energie schriftlich zu stellen. Wird die Untersagung angefochten, beginnt die Frist in dem Zeitpunkt, in dem die Untersagung unanfechtbar wird. Wird die Auflösungsanordnung nach § 41 Absatz 3 Satz 1 angefochten, beginnt die Frist zu dem Zeitpunkt, zu dem die Auflösungsanordnung unanfechtbar wird.
+(3) Der Antrag ist innerhalb einer Frist von einem Monat seit Zustellung der Untersagung oder einer Auflösungsanordnung nach § 41 Absatz 3 Satz 1 ohne vorherige Untersagung beim Bundesministerium für Wirtschaft und Energie in Schriftform oder in elektronischer Form nach § 3b des Verwaltungsverfahrensgesetzes zu stellen. § 3a Absatz 2 des Verwaltungsverfahrensgesetzes ist nicht anzuwenden. Wird die Untersagung angefochten, beginnt die Frist in dem Zeitpunkt, in dem die Untersagung unanfechtbar wird. Wird die Auflösungsanordnung nach § 41 Absatz 3 Satz 1 angefochten, beginnt die Frist zu dem Zeitpunkt, zu dem die Auflösungsanordnung unanfechtbar wird.
 
-(4) Die Bundesministerin oder der Bundesminister für Wirtschaft und Energie soll über den Antrag innerhalb von vier Monaten entscheiden. Wird die Entscheidung nicht innerhalb dieser Frist getroffen, teilt das Bundesministerium für Wirtschaft und Energie die Gründe hierfür dem Deutschen Bundestag unverzüglich schriftlich mit. Wird die Verfügung den antragstellenden Unternehmen nicht innerhalb von sechs Monaten nach Eingang des vollständigen Antrags zugestellt, gilt der Antrag auf die Ministererlaubnis als abgelehnt. Das Bundesministerium für Wirtschaft und Energie kann die Frist nach Satz 3 auf Antrag der antragstellenden Unternehmen um bis zu zwei Monate verlängern. In diesem Fall ist Satz 3 nicht anzuwenden und die Verfügung ist den antragstellenden Unternehmen innerhalb der Frist nach Satz 4 zuzustellen.
+(4) Die Bundesministerin oder der Bundesminister für Wirtschaft und Energie soll über den Antrag innerhalb von vier Monaten entscheiden. Wird die Entscheidung nicht innerhalb dieser Frist getroffen, teilt das Bundesministerium für Wirtschaft und Energie die Gründe hierfür dem Deutschen Bundestag unverzüglich schriftlich oder elektronisch mit. Wird die Verfügung den antragstellenden Unternehmen nicht innerhalb von sechs Monaten nach Eingang des vollständigen Antrags zugestellt, gilt der Antrag auf die Ministererlaubnis als abgelehnt. Das Bundesministerium für Wirtschaft und Energie kann die Frist nach Satz 3 auf Antrag der antragstellenden Unternehmen um bis zu zwei Monate verlängern. In diesem Fall ist Satz 3 nicht anzuwenden und die Verfügung ist den antragstellenden Unternehmen innerhalb der Frist nach Satz 4 zuzustellen.
 
 (5) Vor der Entscheidung nach Absatz 4 Satz 1 ist eine Stellungnahme der Monopolkommission einzuholen und den obersten Landesbehörden, in deren Gebiet die beteiligten Unternehmen ihren Sitz haben, Gelegenheit zur Stellungnahme zu geben. Im Fall eines Antrags auf Erlaubnis eines untersagten Zusammenschlusses im Bereich der bundesweiten Verbreitung von Fernsehprogrammen durch private Veranstalter ist zusätzlich eine Stellungnahme der Kommission zur Ermittlung der Konzentration im Medienbereich einzuholen. Die Monopolkommission soll ihre Stellungnahme innerhalb von zwei Monaten nach Aufforderung durch das Bundesministerium für Wirtschaft und Energie abgeben.
 
 (6) Das Bundesministerium für Wirtschaft und Energie erlässt Leitlinien über die Durchführung des Verfahrens.
 
-<!-- norm id="BJNE005106360" -->
-#### § 43 Bekanntmachungen
+<!-- norm id="BJNE005107128" -->
+#### § 43 Bekanntmachungen, Veröffentlichungen
 
 (1) Die Einleitung des Hauptprüfverfahrens durch das Bundeskartellamt nach § 40 Absatz 1 Satz 1 und der Antrag auf Erteilung einer Ministererlaubnis sind unverzüglich im Bundesanzeiger bekannt zu machen.
 
@@ -985,10 +954,7 @@ Die Frist nach Satz 2 wird gehemmt, wenn das Bundeskartellamt von einem am Zusam
 
 (3) Bekannt zu machen nach Absatz 1 und 2 sind jeweils die Angaben nach § 39 Absatz 3 Satz 1 sowie Satz 2 Nummer 1 und 2.
 
-<!-- norm id="BJNE029400118" -->
-#### § 43a Evaluierung
-
-Das Bundesministerium für Wirtschaft und Energie berichtet den gesetzgebenden Körperschaften nach Ablauf von drei Jahren nach Inkrafttreten der Vorschrift über die Erfahrungen mit den Regelungen von § 35 Absatz 1a, § 37 Absatz 1 Nummer 1 und § 38 Absatz 4a.
+(4) Das Bundeskartellamt soll jede Entscheidung nach Absatz 2 Nummer 1, 3 und 4 nach Erlass im Volltext auf seiner Internetseite veröffentlichen, soweit nicht wichtige Gründe im Sinne des § 56b Absatz 2 Satz 1 entgegenstehen.
 
 <!-- gliederung id="BJNG005204118" ebene="2" -->
 ### Kapitel 8 Monopolkommission
@@ -1275,12 +1241,12 @@ Diese Stellen können unabhängig von der jeweils gewählten Verfahrensart unter
 <!-- gliederung id="BJNG018002118" ebene="3" -->
 #### Abschnitt 2 Markttransparenzstelle für Kraftstoffe
 
-<!-- norm id="BJNE021807128" -->
+<!-- norm id="BJNE021808128" -->
 ##### § 47k Marktbeobachtung im Bereich Kraftstoffe
 
-(1) Beim Bundeskartellamt wird eine Markttransparenzstelle für Kraftstoffe eingerichtet. Sie beobachtet die Wertschöpfungsstufen der Herstellung von und des Handels mit Kraftstoffen, um den Kartellbehörden die Aufdeckung und Sanktionierung von Verstößen gegen die §§ 1, 19 und 20 dieses Gesetzes und die Artikel 101 und 102 des Vertrages über die Arbeitsweise der Europäischen Union zu erleichtern. Sie nimmt ihre Aufgaben nach Maßgabe der Absätze 2 bis 9 wahr.
+(1) Beim Bundeskartellamt wird eine Markttransparenzstelle für Kraftstoffe eingerichtet. Sie beobachtet die Wertschöpfungsstufen der Herstellung von und des Handels mit Kraftstoffen, um den Kartellbehörden die Aufdeckung und Sanktionierung von Verstößen gegen die §§ 1, 19, 20 und 29a dieses Gesetzes und die Artikel 101 und 102 des Vertrages über die Arbeitsweise der Europäischen Union zu erleichtern. Sie nimmt ihre Aufgaben nach Maßgabe der Absätze 2 bis 9 wahr.
 
-(2) Betreiber von öffentlichen Tankstellen, die Letztverbrauchern Kraftstoffe zu selbst festgesetzten Preisen anbieten, sind verpflichtet, nach Maßgabe der Rechtsverordnung nach Absatz 8
+(2) Betreiber von öffentlichen Tankstellen, die Letztverbrauchern Kraftstoffe zu selbst festgesetzten Preisen anbieten, sind verpflichtet, nach Maßgabe der Rechtsverordnung nach Absatz 8 für die Kraftstoffsorten Super E5, Super E10, Super Plus und Diesel
 
 - 1\. bei jeder Änderung ihrer Kraftstoffpreise diese in Echtzeit und unterschieden nach der jeweiligen Kraftstoffsorte sowie
 - 2\. die im Laufe eines bestimmten Zeitraums abgegebenen Kraftstoffmengen unterschieden nach der jeweiligen Kraftstoffsorte
@@ -1289,7 +1255,7 @@ an die Markttransparenzstelle für Kraftstoffe zu übermitteln. Werden dem Betre
 
 (3) Kraftstoffe im Sinne dieser Vorschrift sind Ottokraftstoffe und Dieselkraftstoffe. Öffentliche Tankstellen sind Tankstellen, die sich an öffentlich zugänglichen Orten befinden und die ohne Beschränkung des Personenkreises aufgesucht werden können.
 
-(4) Bestehen Anhaltspunkte dafür, dass ein Unternehmen gegen die in Absatz 1 genannten gesetzlichen Bestimmungen oder gegen § 2 Absatz 1 des Kraftstoffpreisanpassungsgesetzes verstößt, muss die Markttransparenzstelle für Kraftstoffe in den Fällen eines Verstoßes gegen die in Absatz 1 genannten Bestimmungen umgehend die zuständige Kartellbehörde und in den Fällen eines Verstoßes gegen § 2 Absatz 1 des Kraftstoffpreisanpassungsgesetzes umgehend die Landesbehörde, die für die Verfolgung und Ahndung einer Ordnungswidrigkeit nach § 3 Absatz 1 des Kraftstoffpreisanpassungsgesetzes zuständig ist, informieren und den Vorgang an sie abgeben. In den Fällen des Satzes 1 leitet die Markttransparenzstelle für Kraftstoffe alle bei ihr vorhandenen und von der jeweils zuständigen Behörde für deren Aufgaben nach diesem Gesetz oder nach dem Kraftstoffpreisanpassungsgesetz benötigten Informationen und Daten unverzüglich an diese weiter. Die Markttransparenzstelle für Kraftstoffe stellt die von ihr nach Absatz 2 erhobenen Daten ferner den folgenden Behörden und Stellen zur Verfügung:
+(4) Bestehen Anhaltspunkte dafür, dass ein Unternehmen gegen die in Absatz 1 genannten gesetzlichen Bestimmungen oder gegen § 2 Absatz 1 des Kraftstoffpreisanpassungsgesetzes verstößt, muss die Markttransparenzstelle für Kraftstoffe in den Fällen eines Verstoßes gegen die in Absatz 1 genannten Bestimmungen umgehend die zuständige Kartellbehörde und in den Fällen eines Verstoßes gegen § 2 Absatz 1 des Kraftstoffpreisanpassungsgesetzes umgehend die nach Landesrecht für die Verfolgung und Ahndung einer Ordnungswidrigkeit nach § 3 Absatz 1 des Kraftstoffpreisanpassungsgesetzes zuständige Behörde informieren und den Vorgang an sie abgeben. In den Fällen des Satzes 1 leitet die Markttransparenzstelle für Kraftstoffe alle bei ihr vorhandenen und von der jeweils zuständigen Behörde für deren Aufgaben nach diesem Gesetz oder nach dem Kraftstoffpreisanpassungsgesetz benötigten Informationen und Daten unverzüglich an diese weiter. Im Übrigen gilt für den Informationsaustausch zwischen der Markttransparenzstelle für Kraftstoffe und den für den Vollzug des Kraftstoffpreisanpassungsgesetzes und die diesbezügliche Fachaufsicht zuständigen Behörden § 50f Absatz 1 entsprechend. Die Markttransparenzstelle für Kraftstoffe stellt die von ihr nach Absatz 2 erhobenen Daten ferner den folgenden Behörden und Stellen zur Verfügung:
 
 - 1\. dem Bundesministerium für Wirtschaft und Energie für statistische Zwecke und zu Evaluierungszwecken sowie
 - 2\. der Monopolkommission für deren Aufgaben nach diesem Gesetz.
@@ -1298,9 +1264,9 @@ Standortinformationen, aggregierte oder ältere Daten kann die Markttransparenzs
 
 (5) Die Markttransparenzstelle für Kraftstoffe wird nach Maßgabe der Rechtsverordnung nach Absatz 8 ermächtigt, die nach Absatz 2 erhobenen Preisdaten elektronisch an Anbieter von Verbraucher-Informationsdiensten ausschließlich zum Zweck der Verbraucherinformation weiterzugeben. Bei der Veröffentlichung oder Weitergabe dieser Preisdaten an Verbraucherinnen und Verbraucher müssen die Anbieter von Verbraucher-Informationsdiensten die in der Rechtsverordnung nach Absatz 8 Nummer 5 näher geregelten Vorgaben einhalten. Die Markttransparenzstelle für Kraftstoffe ist befugt, bei Nichteinhaltung dieser Vorgaben von einer Weitergabe der Daten abzusehen.
 
-(6) Die Markttransparenzstelle für Kraftstoffe stellt die operationelle Zuverlässigkeit der Datenbeobachtung sicher und gewährleistet Vertraulichkeit, Integrität und Schutz der eingehenden Informationen.
+(6) Die Markttransparenzstelle für Kraftstoffe stellt die operationelle Zuverlässigkeit der Datenbeobachtung sicher und gewährleistet Vertraulichkeit, Integrität und Schutz der eingehenden Informationen. Auf Anfrage einer Kartellbehörde übermittelt die Markttransparenzstelle für Kraftstoffe alle bei ihr vorhandenen Informationen und Daten, die die jeweils zuständige Behörde für ihre Aufgaben nach diesem Gesetz oder nach den Artikeln 101 und 102 des Vertrages über die Arbeitsweise der Europäischen Union benötigt, unverzüglich an diese weiter.
 
-(7) Zur Erfüllung ihrer Aufgaben hat die Markttransparenzstelle für Kraftstoffe die Befugnisse nach §§ 59, 59a und 59b.
+(7) Bei der Erfüllung der Aufgaben nach den vorstehenden Absätzen, insbesondere der verdachtsunabhängigen Beobachtung nach Absatz 1, sind die §§ 59, 59a und 59b entsprechend anzuwenden. Die Markttransparenzstelle für Kraftstoffe kann zur Erfüllung ihrer Aufgaben darüber hinaus von einem Anbieter von Kraftstoffen, der auf einem der Abgabe von Kraftstoffen an Letztverbraucher vorgelagerten Markt tätig ist, die Übermittlung von aktuellen Preis- und Absatzinformationen, insbesondere von Abnehmern, Absatzmengen, Absatzpreisen, Absatzregionen und Lieferhorizonten verlangen. Die betreffenden Anbieter sind verpflichtet, diese ab dem Zeitpunkt des Verlangens nach Satz 2 innerhalb einer von der Markttransparenzstelle für Kraftstoffe bestimmten, angemessenen Frist in regelmäßigen Abständen an die Markttransparenzstelle für Kraftstoffe zu übermitteln. Ein Verlangen nach Satz 2 soll einen Mitteilungszeitraum von insgesamt sechs Monaten nicht überschreiten. Ein erneutes Verlangen nach Ablauf der nach Satz 4 genannten Frist ist zulässig. § 59 Absatz 1 Satz 3, 5 bis 8, Absatz 2 bis 5 ist im Rahmen der Sätze 2 bis 5 entsprechend anzuwenden. Im Übrigen sind die §§ 50f, 54, 56 bis 58, 61 Absatz 1 und 2, die §§ 63, 64, 66, 67, 70, 73 bis 80, 82a, 83, 85, 91 und 92 entsprechend anzuwenden.
 
 (8) Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, im Wege der Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, Vorgaben zu den Meldepflichten nach Absatz 2 und zur Weitergabe der Preisdaten nach Absatz 5 zu erlassen, insbesondere
 
@@ -1321,10 +1287,10 @@ Die Rechtsverordnung ist dem Bundestag vom Bundesministerium für Wirtschaft und
 <!-- gliederung id="BJNG018102118" ebene="3" -->
 #### Abschnitt 3 Evaluierung
 
-<!-- norm id="BJNE021902118" -->
+<!-- norm id="BJNE021903128" -->
 ##### § 47l Evaluierung der Markttransparenzstellen
 
-Das Bundesministerium für Wirtschaft und Energie berichtet den gesetzgebenden Körperschaften über die Ergebnisse der Arbeit der Markttransparenzstellen und die hieraus gewonnenen Erfahrungen. Die Berichterstattung für den Großhandel mit Strom und Gas erfolgt fünf Jahre nach Beginn der Mitteilungspflichten nach § 47e Absatz 2 bis 5 in Verbindung mit der Rechtsverordnung nach § 47f. Die Berichterstattung für den Kraftstoffbereich erfolgt drei Jahre nach Beginn der Meldepflicht nach § 47k Absatz 2 in Verbindung mit der Rechtsverordnung nach § 47k Absatz 8 und soll insbesondere auf die Preisentwicklung und die Situation der mittelständischen Mineralölwirtschaft eingehen.
+Das Bundesministerium für Wirtschaft und Energie berichtet den gesetzgebenden Körperschaften über die Ergebnisse der Arbeit der Markttransparenzstellen und die hieraus gewonnenen Erfahrungen. Die Berichterstattung für den Großhandel mit Strom und Gas erfolgt fünf Jahre nach Beginn der Mitteilungspflichten nach § 47e Absatz 2 bis 5 in Verbindung mit der Rechtsverordnung nach § 47f.
 
 <!-- gliederung id="BJNG005604118" ebene="1" -->
 ## Teil 2 Kartellbehörden
@@ -1377,7 +1343,7 @@ Das Bundesministerium für Wirtschaft und Energie berichtet den gesetzgebenden K
 
 (3) Die erhobenen Informationen werden in entsprechender Anwendung des § 50d ausgetauscht und verwendet.
 
-<!-- norm id="BJNE018705125" -->
+<!-- norm id="BJNE018706128" -->
 #### § 50b Zustellung im Netzwerk der europäischen Wettbewerbsbehörden
 
 (1) Auf Ersuchen der Wettbewerbsbehörde eines anderen Mitgliedstaates der Europäischen Union stellt das Bundeskartellamt in deren Namen einem Unternehmen, einer Unternehmensvereinigung oder einer natürlichen Person im Inland folgende Unterlagen zu:
@@ -1397,7 +1363,7 @@ Das Bundesministerium für Wirtschaft und Energie berichtet den gesetzgebenden K
 
 (3) Das Bundeskartellamt kann die Zustellung verweigern, wenn das Ersuchen den Anforderungen nach Absatz 2 nicht entspricht oder die Durchführung der Zustellung der öffentlichen Ordnung offensichtlich widersprechen würde. Will das Bundeskartellamt die Zustellung verweigern oder werden weitere Informationen benötigt, informiert es die ersuchende Behörde hierüber. Anderenfalls stellt es die entsprechenden Unterlagen unverzüglich zu.
 
-(4) Die Zustellung richtet sich nach den Vorschriften des Verwaltungszustellungsgesetzes. § 5 Absatz 4 des Verwaltungszustellungsgesetzes sowie § 178 Absatz 1 Nummer 2 der Zivilprozessordnung sind auf die Zustellung an Unternehmen und Vereinigungen von Unternehmen entsprechend anzuwenden.
+(4) Die Zustellung richtet sich nach dem Verwaltungszustellungsgesetz. § 61 Absatz 1 Satz 2 in Verbindung mit Satz 3 dieses Gesetzes sind entsprechend anzuwenden.
 
 (5) Das Bundeskartellamt ist befugt, die Zustellung seiner Entscheidungen und sonstiger Unterlagen im Sinne des Absatzes 1 durch die Wettbewerbsbehörde eines anderen Mitgliedstaates in seinem Namen zu bewirken. Das Ersuchen um Zustellung ist in Form eines einheitlichen Titels entsprechend Absatz 2 nebst einer Übersetzung dieses einheitlichen Titels in die Amtssprache oder eine der Amtssprachen des ersuchten Mitgliedstaates unter Beifügung der zuzustellenden Unterlage an die dort zuständige Wettbewerbsbehörde zu richten. Eine Übersetzung der zuzustellenden Unterlage in die Amtssprache oder in eine der Amtssprachen des Mitgliedstaates der ersuchten Behörde ist nur dann erforderlich, wenn das nationale Recht des ersuchten Mitgliedstaates dies vorschreibt. Zum Nachweis der Zustellung genügt das Zeugnis der ersuchten Behörde.
 
@@ -1479,7 +1445,7 @@ Die Sätze 2 und 3 Nummer 1 lassen die Regelungen des Wertpapiererwerbs- und Üb
 <!-- gliederung id="BJNG006105125" ebene="2" -->
 ### Kapitel 3 Bundeskartellamt
 
-<!-- norm id="BJNE006209128" -->
+<!-- norm id="BJNE006210128" -->
 #### § 51 Sitz, Organisation
 
 (1) Das Bundeskartellamt ist eine selbstständige Bundesoberbehörde mit dem Sitz in Bonn. Es gehört zum Geschäftsbereich des Bundesministeriums für Wirtschaft und Energie.
@@ -1490,19 +1456,32 @@ Die Sätze 2 und 3 Nummer 1 lassen die Regelungen des Wertpapiererwerbs- und Üb
 
 (4) Vorsitzende und Beisitzende der Beschlussabteilungen müssen Beamte auf Lebenszeit sein und die Befähigung zum Richteramt oder zum höheren Verwaltungsdienst haben.
 
-(5) Die Mitglieder des Bundeskartellamts dürfen weder ein Unternehmen innehaben oder leiten noch dürfen sie Mitglied des Vorstandes oder des Aufsichtsrates eines Unternehmens, eines Kartells oder einer Wirtschafts- oder Berufsvereinigung sein.
+(5) Die Mitglieder des Bundeskartellamts dürfen weder ein Unternehmen innehaben oder leiten noch dürfen sie Mitglied des Vorstandes oder des Aufsichtsrates eines Unternehmens oder einer Wirtschafts- oder Berufsvereinigung sein.
+
+<!-- norm id="BJNE032200128" -->
+#### § 51a Präsidentin oder Präsident
+
+(1) Das Bundeskartellamt wird von einer Präsidentin oder einem Präsidenten geleitet. Die Präsidentin oder der Präsident wird einmalig für die Dauer von acht Jahren zur Bundesbeamtin auf Zeit oder zum Bundesbeamten auf Zeit ernannt.
+
+(2) Wird eine Bundesbeamtin auf Lebenszeit oder ein Bundesbeamter auf Lebenszeit oder eine Bundesrichterin auf Lebenszeit oder ein Bundesrichter auf Lebenszeit zur Präsidentin oder zum Präsidenten ernannt, ruht das bisherige Beamten- oder Richterverhältnis. Für die Dauer des befristeten Beamtenverhältnisses nach Absatz 1 Satz 2 ruhen die in dem ursprünglichen Beamten- oder Richterverhältnis begründeten Rechte und Pflichten mit Ausnahme der Pflicht zur Amtsverschwiegenheit und des Verbots der Annahme von Belohnungen, Geschenken und sonstigen Vorteilen.
+
+(3) Die Präsidentin oder der Präsident tritt mit Erreichen der Regelaltersgrenze nach § 51 Absatz 1 und 2 Satz 2 des Bundesbeamtengesetzes in den Ruhestand. § 15a des Beamtenversorgungsgesetzes ist anzuwenden.
+
+(4) Ist eine Landesbeamtin auf Lebenszeit oder ein Landesbeamter auf Lebenszeit oder eine Landesrichterin auf Lebenszeit oder ein Landesrichter auf Lebenszeit zur Präsidentin oder zum Präsidenten ernannt worden, ist § 15a Absatz 4 des Beamtenversorgungsgesetzes entsprechend anzuwenden, wenn im Beamtenverhältnis auf Zeit die Regelaltersgrenze nach § 51 Absatz 1 und 2 Satz 2 des Bundesbeamtengesetzes erreicht wird.
+
+(5) Ist die Präsidentin oder der Präsident nicht aus einem Beamten- oder Richterverhältnis auf Lebenszeit heraus ernannt worden, ist § 66 Absatz 1 des Beamtenversorgungsgesetzes mit der Maßgabe anzuwenden, dass ein Anspruch auf Ruhegehalt aus dem Beamtenverhältnis auf Zeit mit Ablauf des Monats der Vollendung der für Bundesbeamtinnen und Bundesbeamte geltenden Regelaltersgrenze nach § 51 Absatz 1 und 2 Satz 2 des Bundesbeamtengesetzes entsteht.
 
 <!-- norm id="BJNE006309118" -->
 #### § 52 Veröffentlichung allgemeiner Weisungen
 
 Soweit das Bundesministerium für Wirtschaft und Energie dem Bundeskartellamt allgemeine Weisungen für den Erlass oder die Unterlassung von Verfügungen nach diesem Gesetz erteilt, sind diese Weisungen im Bundesanzeiger zu veröffentlichen.
 
-<!-- norm id="BJNE006412125" -->
+<!-- norm id="BJNE006413128" -->
 #### § 53 Tätigkeitsbericht und Monitoringberichte
 
-(1) Das Bundeskartellamt veröffentlicht alle zwei Jahre einen Bericht über seine Tätigkeit sowie über die Lage und Entwicklung auf seinem Aufgabengebiet. In den Bericht sind die allgemeinen Weisungen des Bundesministeriums für Wirtschaft und Energie nach § 52 aufzunehmen. Es veröffentlicht ferner fortlaufend seine Verwaltungsgrundsätze.
+(1) Das Bundeskartellamt veröffentlicht alle zwei Jahre einen Bericht über seine Anwendung dieses Gesetzes sowie über die Lage und Entwicklung auf seinem Aufgabengebiet. In den Bericht sind die allgemeinen Weisungen des Bundesministeriums für Wirtschaft und Energie nach § 52 aufzunehmen. Es veröffentlicht ferner fortlaufend seine Verwaltungsgrundsätze.
 
-(2) Die Bundesregierung leitet den Bericht des Bundeskartellamts dem Bundestag unverzüglich mit ihrer Stellungnahme zu.
+(2) Die Bundesregierung leitet den Bericht des Bundeskartellamts dem Bundestag unverzüglich zu.
 
 (3) Das Bundeskartellamt erstellt einen Bericht über seine Monitoringtätigkeit nach § 48 Absatz 3 Satz 1 im Einvernehmen mit der Bundesnetzagentur, soweit Aspekte der Regulierung der Leitungsnetze betroffen sind, und leitet ihn der Bundesnetzagentur zu. Das Bundeskartellamt erstellt als Teil des Monitorings nach § 48 Absatz 3 Satz 1 mindestens alle zwei Jahre einen Bericht über seine Monitoringergebnisse zu den Wettbewerbsverhältnissen im Bereich der Erzeugung elektrischer Energie. Das Bundeskartellamt kann den Bericht unabhängig von dem Monitoringbericht nach Satz 1 veröffentlichen.
 
@@ -1549,24 +1528,34 @@ Soweit das Bundesministerium für Wirtschaft und Energie dem Bundeskartellamt al
 
 (2) Hat ein Beteiligter die örtliche oder sachliche Unzuständigkeit der Kartellbehörde nicht geltend gemacht, so kann eine Beschwerde nicht darauf gestützt werden, dass die Kartellbehörde ihre Zuständigkeit zu Unrecht angenommen hat.
 
-<!-- norm id="BJNE006814128" -->
-##### § 56 Anhörung, Akteneinsicht, mündliche Verhandlung
+<!-- norm id="BJNE032300128" -->
+##### § 56 Anhörung
 
 (1) Die Kartellbehörde hat den Beteiligten Gelegenheit zur Stellungnahme zu geben. Über die Form der Anhörung entscheidet die Kartellbehörde nach pflichtgemäßem Ermessen. Die Kartellbehörde kann die Anhörung auch mündlich durchführen, wenn die besonderen Umstände des Falles dies erfordern.
 
 (2) Vertretern der von dem Verfahren berührten Wirtschaftskreise kann die Kartellbehörde in geeigneten Fällen Gelegenheit zur Stellungnahme geben.
 
-(3) Die Beteiligten können bei der Kartellbehörde die das Verfahren betreffenden Akten einsehen, soweit deren Kenntnis zur Geltendmachung oder Verteidigung ihrer rechtlichen Interessen erforderlich ist. Die Einsicht erfolgt durch Übersendung von Kopien aus der Verfahrensakte, durch Ausdruck der betreffenden Teile der Verfahrensakte oder durch Übersendung entsprechender elektronischer Dokumente an den Beteiligten auf seine Kosten.
+<!-- norm id="BJNE032400128" -->
+##### § 56a Öffentliche mündliche Anhörung
 
-(4) Die Behörde hat die Einsicht in die Unterlagen zu versagen, soweit dies aus wichtigen Gründen, insbesondere zur Sicherstellung der ordnungsgemäßen Erfüllung der Aufgaben der Behörde sowie zur Wahrung des Geheimschutzes oder von Betriebs- oder Geschäftsgeheimnissen oder sonstigen schutzwürdigen Interessen des Betroffenen, geboten ist. In Entwürfe zu Entscheidungen, die Arbeiten zu ihrer Vorbereitung und die Dokumente, die Abstimmungen betreffen, wird Akteneinsicht nicht gewährt.
+(1) Auf Antrag eines Beteiligten oder von Amts wegen kann die Kartellbehörde vorbehaltlich der Absätze 2 und 3 eine öffentliche mündliche Anhörung durchführen. Der Termin für die öffentliche mündliche Anhörung ist den Beteiligten mit angemessener Frist mitzuteilen und öffentlich bekannt zu machen. Über die Art und Weise der Durchführung der öffentlichen mündlichen Anhörung entscheidet die Kartellbehörde nach pflichtgemäßem Ermessen. Die Kartellbehörde hat die Öffentlichkeit auszuschließen, wenn anderenfalls eine Gefährdung der öffentlichen Ordnung, insbesondere des Wohls des Bundes oder eines Landes, oder eine Gefährdung eines wichtigen Betriebs- oder Geschäftsgeheimnisses zu besorgen ist.
 
-(5) Die Kartellbehörde kann Dritten Auskünfte aus den ein Verfahren betreffenden Akten erteilen oder Einsicht in diese gewähren, soweit diese hierfür ein berechtigtes Interesse darlegen. Absatz 4 gilt entsprechend. Soweit die Akteneinsicht oder die Auskunft der Erhebung eines Schadensersatzanspruchs wegen eines Verstoßes nach § 33 Absatz 1 oder der Vorbereitung dieser Erhebung dienen soll, ist sie auf Einsicht in Entscheidungen nach den §§ 32 bis 32d sowie 60 begrenzt.
+(2) Beabsichtigt das Bundeskartellamt, eine Abhilfemaßnahme in den Fällen des § 32f Absatz 3 Satz 1 oder Absatz 4 anzuordnen, hat es so früh wie möglich eine öffentliche mündliche Anhörung nach Absatz 1 Satz 2 bis 4 durchzuführen. Dies gilt nicht, wenn alle Beteiligten auf die Durchführung einer öffentlichen mündlichen Anhörung verzichtet haben. Absatz 1 Satz 1 bleibt unberührt.
 
-(6) Die Kartellbehörde kann von den Beteiligten sowie von Dritten verlangen, mit der Übersendung von Anmeldungen, Stellungnahmen, Unterlagen oder sonstigen Auskünften oder im Anschluss an die Übersendung auf die in Absatz 4 genannten Geheimnisse hinzuweisen und diese in den Unterlagen entsprechend kenntlich zu machen. Erfolgt dies trotz entsprechenden Verlangens nicht, darf die Kartellbehörde von der Zustimmung zur Offenlegung im Rahmen der Gewährung von Akteneinsicht ausgehen.
+(3) In den Fällen des § 42 hat das Bundesministerium für Wirtschaft und Energie eine öffentliche mündliche Anhörung in entsprechender Anwendung nach Absatz 1 Satz 2 bis 4 durchzuführen. Dies gilt nicht, wenn alle Beteiligten auf die Durchführung einer öffentlichen mündlichen Anhörung verzichtet haben. Absatz 1 Satz 1 bleibt unberührt.
 
-(7) Auf Antrag eines Beteiligten oder von Amts wegen kann die Kartellbehörde eine öffentliche mündliche Verhandlung durchführen. Für die Verhandlung oder für einen Teil davon ist die Öffentlichkeit auszuschließen, wenn sie eine Gefährdung der öffentlichen Ordnung, insbesondere des Wohls des Bundes oder eines Landes, oder eine Gefährdung eines wichtigen Betriebs- oder Geschäftsgeheimnisses besorgen lässt. In den Fällen des § 32f Absatz 3 Satz 1 und Absatz 4 hat das Bundeskartellamt nach Einleitung des Verfahrens eine öffentliche mündliche Verhandlung durchzuführen. In den Fällen des § 42 hat das Bundesministerium für Wirtschaft und Energie eine öffentliche mündliche Verhandlung durchzuführen. Mit Einverständnis der Beteiligten kann in den Fällen des § 32f Absatz 3 Satz 1 und Absatz 4 sowie des § 42 ohne mündliche Verhandlung entschieden werden. In der öffentlichen mündlichen Verhandlung hat die Monopolkommission in den Fällen des § 32f Absatz 3 Satz 1 und Absatz 4 sowie des § 42 das Recht, gehört zu werden; in den Fällen des § 42 hat sie das Recht, die Stellungnahme, die sie nach § 42 Absatz 5 erstellt hat, zu erläutern.
+(4) In den Fällen der Absätze 2 und 3 hat die Monopolkommission das Recht, in der öffentlichen mündlichen Anhörung gehört zu werden. Ihr ist die Möglichkeit einzuräumen, die nach § 42 Absatz 5 erstellte Stellungnahme zu erläutern. Absatz 1 Satz 2 ist entsprechend anzuwenden.
 
-(8) Die §§ 45 und 46 des Verwaltungsverfahrensgesetzes sind anzuwenden.
+<!-- norm id="BJNE032500128" -->
+##### § 56b Akteneinsicht
+
+(1) Die Beteiligten können bei der Kartellbehörde die das Verfahren betreffenden Akten einsehen, soweit deren Kenntnis zur Geltendmachung oder Verteidigung ihrer rechtlichen Interessen erforderlich ist. Beigeladenen, die an dem streitigen Rechtsverhältnis nicht derart beteiligt sind, dass die Entscheidung auch ihnen gegenüber nur einheitlich ergehen kann, kann die Kartellbehörde nach pflichtgemäßem Ermessen Einsicht in die das Verfahren betreffenden Akten gewähren. Die Einsicht erfolgt durch Übersendung von Kopien aus der Verfahrensakte, durch Ausdruck der betreffenden Teile der Verfahrensakte oder durch Übersendung entsprechender elektronischer Dokumente an den Beteiligten auf seine Kosten.
+
+(2) Die Behörde hat die Einsicht in die Unterlagen zu versagen, soweit dies aus wichtigen Gründen, insbesondere zur Sicherstellung der ordnungsgemäßen Erfüllung der Aufgaben der Behörde sowie zur Wahrung des Geheimschutzes oder von Betriebs- oder Geschäftsgeheimnissen oder sonstigen schutzwürdigen Interessen des Betroffenen, geboten ist. In Entwürfe zu Entscheidungen, die Arbeiten zu ihrer Vorbereitung und die Dokumente, die Abstimmungen betreffen, wird Akteneinsicht nicht gewährt.
+
+(3) Die Kartellbehörde kann Dritten Auskünfte aus den ein Verfahren betreffende Akten oder aus sonstigen Unterlagen in Kartellverwaltungssachen erteilen oder Einsicht in diese gewähren, soweit die Dritten hierfür ein berechtigtes Interesse darlegen. Absatz 2 gilt entsprechend. Soweit die Akteneinsicht oder die Auskunft der Erhebung eines Schadensersatzanspruchs wegen eines Verstoßes nach § 33 Absatz 1 oder der Vorbereitung dieser Erhebung dienen soll, ist sie auf Einsicht in Entscheidungen nach den §§ 32 bis 32d sowie 60 begrenzt.
+
+(4) Die Kartellbehörde kann von den Beteiligten sowie von Dritten verlangen, mit der Übersendung von Anmeldungen, Stellungnahmen, Unterlagen oder sonstigen Auskünften oder im Anschluss an die Übersendung auf die in Absatz 2 genannten Geheimnisse hinzuweisen und diese in den Unterlagen entsprechend kenntlich zu machen. Erfolgt dies trotz entsprechenden Verlangens nicht, darf die Kartellbehörde von der Zustimmung zur Offenlegung im Rahmen der Gewährung von Akteneinsicht ausgehen.
 
 <!-- norm id="BJNE006904125" -->
 ##### § 57 Ermittlungen, Beweiserhebung
@@ -1594,7 +1583,7 @@ Soweit das Bundesministerium für Wirtschaft und Energie dem Bundeskartellamt al
 
 (4) Gegen die richterliche Entscheidung ist die Beschwerde zulässig. Die §§ 306 bis 310 und 311a der Strafprozessordnung gelten entsprechend.
 
-<!-- norm id="BJNE007112125" -->
+<!-- norm id="BJNE007113128" -->
 ##### § 59 Auskunftsverlangen
 
 (1) Soweit es zur Erfüllung der in diesem Gesetz der Kartellbehörde übertragenen Aufgaben erforderlich ist, kann die Kartellbehörde bis zum Eintritt der Bestandskraft ihrer Entscheidung von Unternehmen und Unternehmensvereinigungen die Erteilung von Auskünften sowie die Herausgabe von Unterlagen verlangen. Die Unternehmen und Unternehmensvereinigungen sind verpflichtet, diese innerhalb einer angemessenen Frist zu erteilen oder herauszugeben. Die Verpflichtung erstreckt sich auf alle Informationen und Unterlagen, die dem Unternehmen oder der Unternehmensvereinigung zugänglich sind. Dies umfasst auch allgemeine Marktstudien, die der Einschätzung oder Analyse der Wettbewerbsbedingungen oder der Marktlage dienen und sich im Besitz des Unternehmens oder der Unternehmensvereinigung befinden. Die Verpflichtung gilt auch für die näheren Umstände des Postverkehrs. Das Postgeheimnis nach Artikel 10 des Grundgesetzes wird insoweit eingeschränkt. Die Kartellbehörde kann vorgeben, in welcher Form die Auskünfte zu erteilen sind; insbesondere kann sie vorgeben, dass eine Internetplattform zur Eingabe der Informationen verwendet werden muss. Vertreter des Unternehmens oder der Unternehmensvereinigung können von der Kartellbehörde zu einer Befragung bestellt werden. Gegenüber juristischen Personen sowie Personenvereinigungen, die keine Unternehmen oder Unternehmensvereinigungen sind, gelten die Sätze 1 bis 8 entsprechend.
@@ -1603,9 +1592,9 @@ Soweit das Bundesministerium für Wirtschaft und Energie dem Bundeskartellamt al
 
 (3) Das Auskunftsverlangen muss verhältnismäßig sein. Es darf den Adressaten nicht zum Geständnis einer Straftat, einer Ordnungswidrigkeit oder einer Zuwiderhandlung gegen eine Vorschrift dieses Gesetzes oder gegen Artikel 101 oder 102 des Vertrages über die Arbeitsweise der Europäischen Union zwingen. Soweit natürliche Personen aufgrund von Auskunftsverlangen nach den Absätzen 1 und 2 zur Mitwirkung in Form der Erteilung von Auskünften oder der Herausgabe von Unterlagen verpflichtet sind, müssen sie, falls die Informationserlangung auf andere Weise wesentlich erschwert oder nicht zu erwarten ist, auch Tatsachen offenbaren, die geeignet sind, eine Verfolgung wegen einer Straftat oder einer Ordnungswidrigkeit herbeizuführen. Jedoch darf eine Auskunft, die die natürliche Person infolge ihrer Verpflichtung nach Absatz 1 und 2 erteilt, in einem Strafverfahren oder in einem Verfahren nach diesem Gesetz oder dem Gesetz über Ordnungswidrigkeiten nur mit Zustimmung der betreffenden natürlichen Person gegen diese oder einen in § 52 Absatz 1 der Strafprozessordnung bezeichneten Angehörigen verwendet werden.
 
-(4) Absatz 1 Satz 1 bis 6 und Absatz 3 Satz 1 gelten entsprechend für Auskunftsverlangen, die an natürliche Personen gerichtet werden. Insoweit ist § 55 der Strafprozessordnung entsprechend anzuwenden, es sei denn, dass die Auskunft nur die Gefahr der Verfolgung im kartellbehördlichen Bußgeldverfahren begründet und die Kartellbehörde der natürlichen Person im Rahmen ihres pflichtgemäßen Ermessens eine Nichtverfolgungszusage erteilt hat.
+(4) Absatz 1 Satz 1 bis 8 und Absatz 3 Satz 1 gelten entsprechend für Auskunftsverlangen, die an natürliche Personen gerichtet werden. Insoweit ist § 55 der Strafprozessordnung entsprechend anzuwenden, es sei denn, dass die Auskunft nur die Gefahr der Verfolgung im kartellbehördlichen Bußgeldverfahren begründet und die Kartellbehörde der natürlichen Person im Rahmen ihres pflichtgemäßen Ermessens eine Nichtverfolgungszusage erteilt hat.
 
-(5) Das Bundesministerium für Wirtschaft und Energie oder die oberste Landesbehörde fordert die Auskunft durch schriftliche Einzelverfügung, das Bundeskartellamt fordert sie durch Beschluss an. Darin sind die Rechtsgrundlage, der Gegenstand und der Zweck des Auskunftsverlangens anzugeben und eine angemessene Frist zur Erteilung der Auskunft ist zu bestimmen.
+(5) Das Bundesministerium für Wirtschaft und Energie oder die oberste Landesbehörde fordert die Auskunft durch schriftliche Einzelverfügung, das Bundeskartellamt fordert sie durch Beschluss an. Darin sind die Rechtsgrundlage, der Gegenstand und der Zweck des Auskunftsverlangens anzugeben und eine angemessene Frist zur Erteilung der Auskunft ist zu bestimmen. Abweichend von § 61 Absatz 1 können Verfügungen und Beschlüsse nach Satz 1 auch durch elektronische Übermittlung bekannt gegeben werden, sofern ein Unternehmen oder eine Vereinigung von Unternehmen hierfür einen Zugang eröffnet. Als Zugänge im Sinne des Satzes 3 gelten insbesondere die Angaben zur elektronischen Kontaktaufnahme und Kommunikation nach § 5 Absatz 1 Nummer 2 des Digitale-Dienste-Gesetzes.
 
 <!-- norm id="BJNE030000125" -->
 ##### § 59a Prüfung von geschäftlichen Unterlagen
@@ -1650,40 +1639,43 @@ Die Kartellbehörde kann bis zur endgültigen Entscheidung über
 
 einstweilige Anordnungen zur Regelung eines einstweiligen Zustandes treffen.
 
-<!-- norm id="BJNE007307125" -->
+<!-- norm id="BJNE007308128" -->
 ##### § 61 Verfahrensabschluss, Begründung der Verfügung, Zustellung
 
-(1) Verfügungen der Kartellbehörde sind zu begründen und mit einer Belehrung über das zulässige Rechtsmittel den Beteiligten nach den Vorschriften des Verwaltungszustellungsgesetzes zuzustellen. § 5 Absatz 4 des Verwaltungszustellungsgesetzes und § 178 Absatz 1 Nummer 2 der Zivilprozessordnung sind auf Unternehmen und Vereinigungen von Unternehmen sowie auf Auftraggeber im Sinne des § 98 entsprechend anzuwenden. Verfügungen, die gegenüber einem Unternehmen mit Sitz außerhalb des Geltungsbereichs dieses Gesetzes ergehen, stellt die Kartellbehörde der im Inland ansässigen Person zu, die das Unternehmen dem Bundeskartellamt als zustellungsbevollmächtigt benannt hat. Hat das Unternehmen keine zustellungsbevollmächtigte Person benannt und ist bei Unternehmen oder Vereinigungen von Unternehmen mit Sitz innerhalb der Europäischen Union keine Zustellung nach § 50b möglich oder verspricht diese keinen Erfolg, so stellt die Kartellbehörde die Verfügungen durch Bekanntmachung im Bundesanzeiger zu.
+(1) Verfügungen der Kartellbehörde sind zu begründen und mit einer Belehrung über den zulässigen Rechtsbehelf den Beteiligten nach dem Verwaltungszustellungsgesetz zuzustellen; Entscheidungen gemäß § 51 Absatz 3 enthalten das Datum der Abstimmung und die Namenswiedergabe der an der Abstimmung beteiligten Personen. § 5 Absatz 4 des Verwaltungszustellungsgesetzes und § 178 Absatz 1 Nummer 2 der Zivilprozessordnung sind auf Unternehmen und Vereinigungen von Unternehmen sowie auf Auftraggeber im Sinne des § 98 entsprechend anzuwenden. Wird gemäß Satz 1 oder Satz 2 elektronisch gegen Empfangsbekenntnis zugestellt, findet § 173 Absatz 3 der Zivilprozessordnung entsprechende Anwendung. Verfügungen, die gegenüber einem Unternehmen mit Sitz außerhalb des Geltungsbereichs dieses Gesetzes ergehen, stellt die Kartellbehörde der im Inland ansässigen Person zu, die das Unternehmen dem Bundeskartellamt als zustellungsbevollmächtigt benannt hat. Hat das Unternehmen keine zustellungsbevollmächtigte Person benannt und ist bei Unternehmen oder Vereinigungen von Unternehmen mit Sitz innerhalb der Europäischen Union keine Zustellung nach § 50b möglich oder verspricht diese keinen Erfolg, so stellt die Kartellbehörde die Verfügungen durch Bekanntmachung im Bundesanzeiger zu.
 
 (2) Soweit ein Verfahren nicht mit einer Verfügung abgeschlossen wird, die den Beteiligten nach Absatz 1 zugestellt wird, ist seine Beendigung den Beteiligten schriftlich oder elektronisch mitzuteilen.
 
-(3) Verfügungen der Kartellbehörde nach § 30 Absatz 3, § 31b Absatz 3, den §§ 32 bis 32b und 32d sind im Bundesanzeiger bekannt zu machen. Entscheidungen nach § 32c Absatz 1 können von der Kartellbehörde veröffentlicht werden.
+(3) Verfügungen der Kartellbehörde nach § 19a Absatz 1 und 2, § 30 Absatz 3, § 31b Absatz 3, den §§ 32 bis 32b, § 32d, § 32f und § 34 sind im Bundesanzeiger bekannt zu machen. Das Bundeskartellamt soll jede Entscheidung nach § 19a Absatz 1 und 2, § 30 Absatz 3, § 31b Absatz 3, den §§ 32 bis 32f, § 34 und § 60 nach Bekanntgabe im Volltext auf seiner Internetseite veröffentlichen, soweit nicht wichtige Gründe im Sinne des § 56b Absatz 2 Satz 1 dem entgegenstehen.
 
-<!-- norm id="BJNE007407125" -->
+<!-- norm id="BJNE007408128" -->
 ##### § 62 Gebührenpflichtige Handlungen
 
 (1) Im Verfahren vor der Kartellbehörde werden Kosten (Gebühren und Auslagen) zur Deckung des Verwaltungsaufwandes erhoben. Als individuell zurechenbare öffentliche Leistungen sind gebührenpflichtig (gebührenpflichtige Handlungen):
 
-- 1\. Anmeldungen nach § 31a Absatz 1 und § 39 Absatz 1; bei von der Europäischen Kommission an das Bundeskartellamt verwiesenen Zusammenschlüssen steht der Verweisungsantrag an die Europäische Kommission oder die Anmeldung bei der Europäischen Kommission der Anmeldung nach § 39 Absatz 1 gleich;
+- 1\. Anmeldungen nach § 31a Absatz 1 sowie Anmeldungen und Anzeigen nach § 39 Absatz 1; bei von der Europäischen Kommission an das Bundeskartellamt verwiesenen Zusammenschlüssen steht der Verweisungsantrag an die Europäische Kommission oder die Anmeldung bei der Europäischen Kommission der Anmeldung nach § 39 Absatz 1 gleich;
 - 2\. Amtshandlungen aufgrund der §§ 19a, 26, 30 Absatz 3, des § 31b Absatz 1 und 3, der §§ 32 bis 32d, 34 – jeweils auch in Verbindung mit den §§ 50 bis 50f – und der §§ 36, 39, 40, 41, 42 und 60;
 - 3\. Einstellungen des Entflechtungsverfahrens nach § 41 Absatz 3;
 - 4\. Erteilung von beglaubigten Abschriften aus den Akten der Kartellbehörde;
-- 5\. Gewährung von Einsicht in kartellbehördliche Akten oder die Erteilung von Auskünften daraus nach § 56 Absatz 5 oder nach § 406e oder 475 der Strafprozessordnung.
+- 5\. Gewährung von Einsicht in kartellbehördliche Akten oder die Erteilung von Auskünften daraus nach § 56b Absatz 3 oder nach § 406e oder 475 der Strafprozessordnung.
 
-Daneben werden als Auslagen die Kosten der Veröffentlichungen, der öffentlichen Bekanntmachungen und von weiteren Ausfertigungen, Kopien und Auszügen sowie die in entsprechender Anwendung des Justizvergütungs- und -entschädigungsgesetzes zu zahlenden Beträge erhoben. Auf die Gebühr für die Freigabe oder Untersagung eines Zusammenschlusses nach § 36 Absatz 1 sind die Gebühren für die Anmeldung eines Zusammenschlusses nach § 39 Absatz 1 anzurechnen.
+Daneben werden als Auslagen die Kosten der Veröffentlichungen, der öffentlichen Bekanntmachungen und von weiteren Ausfertigungen, Kopien und Auszügen sowie die in entsprechender Anwendung des Justizvergütungs- und -entschädigungsgesetzes zu zahlenden Beträge erhoben. Auf die Gebühr für die Freigabe oder Untersagung eines Zusammenschlusses nach § 36 Absatz 1 sind die Gebühren für die Anmeldung eines Zusammenschlusses nach § 39 Absatz 1 anzurechnen. Auf die Gebühren für die Anmeldung eines Zusammenschlusses nach § 39 Absatz 1 Satz 1 sind die Gebühren für die Anzeige nach § 39 Absatz 1 Satz 2 anzurechnen.
 
 (2) Die Höhe der Gebühren bestimmt sich nach dem personellen und sachlichen Aufwand der Kartellbehörde unter Berücksichtigung der wirtschaftlichen Bedeutung, die der Gegenstand der gebührenpflichtigen Handlung hat. Die Gebührensätze dürfen jedoch nicht übersteigen:
 
-- 1\. 50 000 Euro in den Fällen der §§ 36, 39, 40, 41 Absatz 3 und 4 und des § 42;
-- 2\. 25 000 Euro in den Fällen der §§ 19a, 31b Absatz 3, der §§ 32 und 32b Absatz 1 sowie des § 32c Absatz 1 und der §§ 32d, 34 und 41 Absatz 2 Satz 1 und 2;
-- 3\. 5 000 Euro in den Fällen der Gewährung von Einsicht in kartellbehördliche Akten oder der Erteilung von Auskünften daraus nach § 56 Absatz 5 oder nach § 406e oder 475 der Strafprozessordnung;
-- 4\. 5 000 Euro in den Fällen des § 26 Absatz 1 und 2, des § 30 Absatz 3, des § 31a Absatz 1 und des § 31b Absatz 1;
-- 5\. 17,50 Euro für die Erteilung beglaubigter Abschriften nach Absatz 1 Satz 2 Nummer 4 sowie
-- 6\. folgende Beträge:
-  - a) in den Fällen des § 40 Absatz 3a auch in Verbindung mit § 41 Absatz 2 Satz 3 und § 42 Absatz 2 Satz 2 den Betrag für die Freigabe, Befreiung oder Erlaubnis,
-  - b) 250 Euro für Verfügungen in Bezug auf Vereinbarungen oder Beschlüsse der in § 28 Absatz 1 bezeichneten Art,
-  - c) im Fall des § 26 Absatz 4 den Betrag für die Entscheidung nach § 26 Absatz 1,
-  - d) in den Fällen der §§ 32a und 60 ein Fünftel der Gebühr in der Hauptsache.
+- 1\. 750 000 Euro in den Fällen des § 19a;
+- 2\. 250 000 Euro in den Fällen des § 32;
+- 3\. 100 000 Euro in den Fällen des § 31b Absatz 3, des § 32b Absatz 1 sowie der §§ 36, 39 Absatz 1 Satz 1, der §§ 40, 41 Absatz 3 und 4 und des § 42;
+- 4\. 30 000 Euro in den Fällen des § 32c Absatz 1 sowie der §§ 32d, 34 und 41 Absatz 2 Satz 1 und 2;
+- 5\. 20 000 Euro in den Fällen des § 32c Absatz 2;
+- 6\. 10 000 Euro in den Fällen der Gewährung von Einsicht in kartellbehördliche Akten oder der Erteilung von Auskünften daraus nach § 56b Absatz 3 oder nach den §§ 406e oder 475 der Strafprozessordnung;
+- 7\. 5 000 Euro in den Fällen des § 26 Absatz 1 und 2, des § 30 Absatz 3, des § 31a Absatz 1 und des § 31b Absatz 1;
+- 8\. 2 500 Euro in den Fällen des § 39 Absatz 1 Satz 2;
+- 9\. 17,50 Euro für die Erteilung beglaubigter Abschriften nach Absatz 1 Satz 2 Nummer 4 sowie
+- 10\. folgende Beträge:
+  - a) im Fall des § 26 Absatz 4 den Betrag für die Entscheidung nach § 26 Absatz 1,
+  - b) in den Fällen der §§ 32a und 60 ein Fünftel der Gebühr in der Hauptsache,
+  - c) in den Fällen des § 40 Absatz 3a auch in Verbindung mit § 41 Absatz 2 Satz 3 und § 42 Absatz 2 Satz 2 den Betrag für die Freigabe, Befreiung oder Erlaubnis.
 
 Ist der personelle oder sachliche Aufwand der Kartellbehörde unter Berücksichtigung des wirtschaftlichen Wertes der gebührenpflichtigen Handlung im Einzelfall außergewöhnlich hoch, kann die Gebühr bis auf das Doppelte erhöht werden. Aus Gründen der Billigkeit kann die unter Berücksichtigung der Sätze 1 bis 3 ermittelte Gebühr bis auf ein Zehntel ermäßigt werden.
 
@@ -1691,11 +1683,11 @@ Ist der personelle oder sachliche Aufwand der Kartellbehörde unter Berücksicht
 
 (4) Gebühren dürfen nicht erhoben werden
 
-- 1\. für mündliche und schriftliche Auskünfte und Anregungen;
+- 1\. für Auskünfte und Anregungen;
 - 2\. wenn sie bei richtiger Behandlung der Sache nicht entstanden wären;
 - 3\. in den Fällen des § 42, wenn die vorangegangene Verfügung des Bundeskartellamts nach § 36 Absatz 1 oder § 41 Absatz 3 aufgehoben worden ist.
 
-Nummer 1 findet keine Anwendung, soweit Auskünfte aus einer kartellbehördlichen Akte nach § 56 Absatz 5 oder nach § 406e oder 475 der Strafprozessordnung erteilt werden.
+Nummer 1 findet keine Anwendung, soweit Auskünfte aus einer kartellbehördlichen Akte nach § 56b Absatz 3 oder nach § 406e oder 475 der Strafprozessordnung erteilt werden.
 
 (5) Wird ein Antrag zurückgenommen, bevor darüber entschieden ist, so ist die Hälfte der Gebühr zu entrichten. Das gilt auch, wenn die Anmeldung eines Zusammenschlusses zurückgenommen wird, bevor ein Hauptprüfverfahren eingeleitet wurde.
 
@@ -1705,7 +1697,7 @@ Nummer 1 findet keine Anwendung, soweit Auskünfte aus einer kartellbehördliche
 - 2\. in den Fällen des Absatzes 1 Satz 2 Nummer 2, wer durch einen Antrag oder eine Anmeldung die Tätigkeit der Kartellbehörde veranlasst hat, oder derjenige, gegen den eine Verfügung der Kartellbehörde ergangen ist;
 - 3\. in den Fällen des Absatzes 1 Satz 2 Nummer 3, wer nach § 39 Absatz 2 zur Anmeldung verpflichtet war;
 - 4\. in den Fällen des Absatzes 1 Satz 2 Nummer 4, wer die Herstellung der Abschriften veranlasst hat;
-- 5\. in den Fällen des Absatzes 1 Satz 2 Nummer 5, wer die Gewährung von Einsicht in kartellbehördliche Akten oder die Erteilung von Auskünften daraus nach § 56 Absatz 5 oder nach § 406e oder 475 der Strafprozessordnung beantragt hat.
+- 5\. in den Fällen des Absatzes 1 Satz 2 Nummer 5, wer die Gewährung von Einsicht in kartellbehördliche Akten oder die Erteilung von Auskünften daraus nach § 56b Absatz 3 oder nach § 406e oder 475 der Strafprozessordnung beantragt hat.
 
 Kostenschuldner ist auch, wer die Zahlung der Kosten durch eine vor der Kartellbehörde abgegebene oder ihr mitgeteilte Erklärung übernommen hat oder wer für die Kostenschuld eines anderen kraft Gesetzes haftet. Mehrere Kostenschuldner haften als Gesamtschuldner.
 
@@ -1718,18 +1710,23 @@ Kostenschuldner ist auch, wer die Zahlung der Kosten durch eine vor der Kartellb
 <!-- gliederung id="BJNG007505125" ebene="3" -->
 #### Abschnitt 2 Gemeinsame Bestimmungen für Rechtsbehelfsverfahren
 
-<!-- norm id="BJNE007511125" -->
+<!-- norm id="BJNE007512128" -->
 ##### § 63 Beteiligte am Rechtsbehelfsverfahren, Beteiligtenfähigkeit
 
-(1) An dem Rechtsbehelfsverfahren sind beteiligt:
+(1) An dem Beschwerdeverfahren sind beteiligt:
 
-- 1\. der Rechtsbehelfsführer,
-- 2\. die Kartellbehörde, deren Verfügung angefochten wird,
-- 3\. Personen und Personenvereinigungen, deren Interessen durch die Entscheidung erheblich berührt werden und die die Kartellbehörde auf ihren Antrag zu dem Verfahren beigeladen hat.
+- 1\. der Beschwerdeführer,
+- 2\. die Kartellbehörde,
+- 3\. die weiteren nach § 54 Absatz 2 an dem Verfahren vor der Kartellbehörde Beteiligten,
+- 4\. die vom Beschwerdegericht zu dem Beschwerdeverfahren Beigeladenen; § 65 der Verwaltungsgerichtsordnung ist entsprechend anzuwenden.
 
-(2) Richtet sich der Rechtsbehelf gegen eine Verfügung einer obersten Landesbehörde oder einen Beschluss des Beschwerdegerichts, der eine solche Verfügung betrifft, ist auch das Bundeskartellamt an dem Verfahren beteiligt.
+(2) Richtet sich die Beschwerde gegen Verfügungen oder andere behördliche Verfahrenshandlungen, über die die Kartellbehörde in selbstständigen Nebenverfahren entscheidet, bestimmt sich die Beteiligung an dem Beschwerdeverfahren ausschließlich nach Absatz 1 Nummer 1, 2 und 4.
 
-(3) Fähig, am Rechtsbehelfsverfahren beteiligt zu sein, sind außer natürlichen und juristischen Personen auch nichtrechtsfähige Personenvereinigungen.
+(3) An dem Rechtsbeschwerdeverfahren sind die Beteiligten des vorinstanzlichen Beschwerdeverfahrens beteiligt.
+
+(4) Richtet sich der Rechtsbehelf gegen eine Verfügung einer obersten Landesbehörde oder einen Beschluss des Beschwerdegerichts, der eine solche Verfügung betrifft, ist auch das Bundeskartellamt an dem Verfahren beteiligt.
+
+(5) Fähig am Rechtsbehelfsverfahren beteiligt zu sein, sind außer natürlichen und juristischen Personen auch nichtrechtsfähige Personenvereinigungen.
 
 <!-- norm id="BJNE007608125" -->
 ##### § 64 Anwaltszwang
@@ -1799,19 +1796,19 @@ Gegen eine der Endentscheidung vorausgehende Entscheidung findet die Rüge nicht
 
 (6) § 149 Absatz 1 Satz 2 der Verwaltungsgerichtsordnung ist entsprechend anzuwenden.
 
-<!-- norm id="BJNE008204125" -->
+<!-- norm id="BJNE008205128" -->
 ##### § 70 Akteneinsicht
 
-(1) Die in § 63 Absatz 1 Nummer 1 und 2 und Absatz 2 bezeichneten Beteiligten können die Akten des Gerichts einsehen und sich durch die Geschäftsstelle auf ihre Kosten Ausfertigungen, Auszüge und Abschriften erstellen lassen. § 299 Absatz 3 der Zivilprozessordnung gilt entsprechend.
+(1) Die in § 63 Absatz 1 Nummer 1 und 2 und Absatz 2 bezeichneten Beteiligten können die Akten des Gerichts einsehen und sich durch die Geschäftsstelle auf ihre Kosten Ausfertigungen, Auszüge und Abschriften erstellen lassen. § 299 Absatz 5 der Zivilprozessordnung gilt entsprechend.
 
-(2) Einsicht in Vorakten, Beiakten, Gutachten und Auskünfte ist nur mit Zustimmung der Stellen zulässig, denen die Akten gehören oder die die Äußerung eingeholt haben. Die Kartellbehörde hat die Zustimmung zur Einsicht in die ihr gehörenden Unterlagen zu versagen, soweit dies aus wichtigen Gründen, insbesondere zur Wahrung von Betriebs- oder Geschäftsgeheimnissen, geboten ist. Wird die Einsicht abgelehnt oder ist sie unzulässig, dürfen diese Unterlagen der Entscheidung nur insoweit zugrunde gelegt werden, als ihr Inhalt vorgetragen worden ist. Das Gericht kann die Offenlegung von Tatsachen oder Beweismitteln, deren Geheimhaltung aus wichtigen Gründen, insbesondere zur Wahrung von Betriebs- oder Geschäftsgeheimnissen, verlangt wird, nach Anhörung des von der Offenlegung Betroffenen durch Beschluss anordnen, soweit es für die Entscheidung auf diese Tatsachen oder Beweismittel ankommt, andere Möglichkeiten der Sachaufklärung nicht bestehen und nach Abwägung aller Umstände des Einzelfalles die Bedeutung der Sache für die Sicherung des Wettbewerbs das Interesse des Betroffenen an der Geheimhaltung überwiegt. Der Beschluss ist zu begründen. In dem Verfahren nach Satz 4 muss sich der Betroffene nicht anwaltlich vertreten lassen.
+(2) Einsicht in Vorakten, Beiakten, Gutachten und Auskünfte ist nur mit Zustimmung der Stellen zulässig, denen die Akten gehören oder die die Äußerung eingeholt haben. Die Kartellbehörde hat die Zustimmung zur Einsicht in die ihr gehörenden Unterlagen zu versagen, soweit dies aus wichtigen Gründen, insbesondere zur Wahrung von Betriebs- oder Geschäftsgeheimnissen, geboten ist. Sie kann die Einsicht außerdem ablehnen, soweit die Kenntnis der betreffenden Unterlagen für die Geltendmachung oder Verteidigung der rechtlichen Interessen nicht erforderlich ist. Wird die Einsicht versagt, abgelehnt oder ist sie unzulässig, dürfen diese Unterlagen der Entscheidung nur insoweit zugrunde gelegt werden, als ihr Inhalt vorgetragen worden ist. Das Gericht kann die Offenlegung von Tatsachen oder Beweismitteln, deren Geheimhaltung aus wichtigen Gründen, insbesondere zur Wahrung von Betriebs- oder Geschäftsgeheimnissen, verlangt wird, nach Anhörung des von der Offenlegung Betroffenen durch Beschluss anordnen, soweit es für die Entscheidung auf diese Tatsachen oder Beweismittel ankommt, andere Möglichkeiten der Sachaufklärung nicht bestehen und nach Abwägung aller Umstände des Einzelfalles die Bedeutung der Sache für die Sicherung des Wettbewerbs das Interesse des Betroffenen an der Geheimhaltung überwiegt. Über die Ablehnung der Einsicht nach Satz 3 entscheidet auf Antrag eines Beteiligten das Gericht durch Beschluss. Die Beschlüsse nach den Sätzen 5 und 6 sind zu begründen. In dem Verfahren nach Satz 6 muss sich der Betroffene nicht anwaltlich vertreten lassen.
 
-(3) Den in § 63 Absatz 1 Nummer 3 bezeichneten Beteiligten kann das Gericht nach Anhörung des Verfügungsberechtigten Akteneinsicht in gleichem Umfang gewähren.
+(3) Den in § 63 Absatz 1 Nummer 3 und 4 bezeichneten Beteiligten kann das Gericht nach Anhörung des Verfügungsberechtigten Akteneinsicht in gleichem Umfang gewähren.
 
-<!-- norm id="BJNE008305125" -->
+<!-- norm id="BJNE008306128" -->
 ##### § 71 Kostentragung und -festsetzung
 
-Das Gericht kann anordnen, dass die Kosten, die zur zweckentsprechenden Erledigung der Angelegenheit notwendig waren, von einem Beteiligten ganz oder teilweise zu erstatten sind, wenn dies der Billigkeit entspricht. Hat ein Beteiligter Kosten durch ein unbegründetes Rechtsmittel oder durch grobes Verschulden veranlasst, so sind ihm die Kosten aufzuerlegen. Im Übrigen gelten die Vorschriften der Zivilprozessordnung über das Kostenfestsetzungsverfahren und die Zwangsvollstreckung aus Kostenfestsetzungsbeschlüssen entsprechend.
+Das Gericht kann anordnen, dass die Kosten, die zur zweckentsprechenden Erledigung der Angelegenheit notwendig waren, von einem Beteiligten ganz oder teilweise zu erstatten sind, wenn dies der Billigkeit entspricht. Hat ein Beteiligter Kosten durch ein unbegründetes Rechtsmittel oder durch grobes Verschulden veranlasst, so sind ihm die Kosten aufzuerlegen. Bei Beschwerden wegen der Erteilung oder Versagung von Auskünften aus den ein Verfahren betreffende Akten oder aus sonstigen Unterlagen in Kartellverwaltungssachen oder von Einsicht in diese nach § 56b Absatz 3 beträgt der nach § 3 der Zivilprozessordnung zu bestimmende Wert höchstens 10 000 Euro. Im Übrigen gelten die Vorschriften der Zivilprozessordnung über das Kostenfestsetzungsverfahren und die Zwangsvollstreckung aus Kostenfestsetzungsbeschlüssen entsprechend.
 
 <!-- norm id="BJNE008405125" -->
 ##### § 72 Geltung von Vorschriften des Gerichtsverfassungsgesetzes und der Zivilprozessordnung
@@ -1824,28 +1821,29 @@ Soweit nichts anderes bestimmt ist, gelten entsprechend
 <!-- gliederung id="BJNG008605125" ebene="3" -->
 #### Abschnitt 3 Beschwerde
 
-<!-- norm id="BJNE008507125" -->
+<!-- norm id="BJNE008508128" -->
 ##### § 73 Zulässigkeit, Zuständigkeit
 
-(1) Gegen Verfügungen der Kartellbehörde ist die Beschwerde zulässig. Sie kann auch auf neue Tatsachen und Beweismittel gestützt werden.
+(1) Gegen Verfügungen der Kartellbehörde ist die Beschwerde zulässig. Sie kann auch auf neue Tatsachen und Beweismittel gestützt werden. § 44a der Verwaltungsgerichtsordnung gilt entsprechend.
 
-(2) Die Beschwerde steht den am Verfahren vor der Kartellbehörde Beteiligten im Sinne des § 54 Absatz 2 und 3 zu. Gegen eine Verfügung, durch die eine Erlaubnis nach § 42 erteilt wird, steht die Beschwerde einem Dritten nur zu, wenn er geltend macht, durch die Verfügung in seinen Rechten verletzt zu sein.
+(2) Die Beschwerde steht den am Verfahren vor der Kartellbehörde Beteiligten im Sinne des § 54 Absatz 2 und 3 zu.
 
 (3) Die Beschwerde ist auch gegen die Unterlassung einer beantragten Verfügung der Kartellbehörde zulässig, auf deren Vornahme der Antragsteller ein Recht zu haben behauptet. Als Unterlassung gilt es auch, wenn die Kartellbehörde den Antrag auf Vornahme der Verfügung ohne zureichenden Grund in angemessener Frist nicht beschieden hat. Die Unterlassung ist dann einer Ablehnung gleichzuachten.
 
-(4) Über die Beschwerde entscheidet das für den Sitz der Kartellbehörde zuständige Oberlandesgericht, in den Fällen der §§ 35 bis 42 das für den Sitz des Bundeskartellamts zuständige Oberlandesgericht, und zwar auch dann, wenn sich die Beschwerde gegen eine Verfügung des Bundesministeriums für Wirtschaft und Energie richtet. § 36 der Zivilprozessordnung gilt entsprechend. Für Streitigkeiten über Entscheidungen des Bundeskartellamts, die die freiwillige Vereinigung von Krankenkassen nach § 158 des Fünften Buches Sozialgesetzbuch betreffen, gilt § 202 Satz 3 des Sozialgerichtsgesetzes.
+(4) Über die Beschwerde entscheidet das für den Sitz der Kartellbehörde zuständige Oberlandesgericht, in den Fällen der §§ 35 bis 41 das für den Sitz des Bundeskartellamts zuständige Oberlandesgericht. § 36 der Zivilprozessordnung gilt entsprechend.
 
-(5) Der Bundesgerichtshof entscheidet als Beschwerdegericht im ersten und letzten Rechtszug über sämtliche Streitigkeiten gegen Verfügungen des Bundeskartellamts
+(5) Der Bundesgerichtshof entscheidet als Beschwerdegericht im ersten und letzten Rechtszug über sämtliche Streitigkeiten gegen Verfügungen
 
-- 1\. nach § 19a, auch in Verbindung mit §§ 19, 20 und Artikel 102 des Vertrages über die Arbeitsweise der Europäischen Union sowie § 32 Absatz 1, 2 und 3,
-- 2\. nach den §§ 32a und 32b, soweit diese Vorschriften auf Sachverhalte im Sinne des § 19a angewendet werden,
+- 1\. des Bundeskartellamtes nach § 19a, auch in Verbindung mit den §§ 19, 20 und Artikel 102 des Vertrages über die Arbeitsweise der Europäischen Union sowie § 32 Absatz 1, 2 und 3,
+- 2\. des Bundeskartellamtes nach den §§ 32a und 32b, soweit diese Vorschriften auf Sachverhalte im Sinne des § 19a angewendet werden,
+- 3\. der Bundesministerin oder des Bundesministers für Wirtschaft und Energie, durch die oder den eine Erlaubnis nach § 42 erteilt wird.
 
-jeweils einschließlich aller selbständig anfechtbaren Verfahrenshandlungen.
+Satz 1 gilt entsprechend für alle selbstständig anfechtbaren Verfahrenshandlungen im Zusammenhang mit den in Satz 1 genannten Verfügungen.
 
-<!-- norm id="BJNE008607125" -->
+<!-- norm id="BJNE008608128" -->
 ##### § 74 Frist und Form
 
-(1) Die Beschwerde ist binnen einer Frist von einem Monat bei der Kartellbehörde, deren Verfügung angefochten wird, schriftlich einzureichen. Die Frist beginnt mit der Zustellung der Verfügung der Kartellbehörde. Wird in den Fällen des § 36 Absatz 1 Antrag auf Erteilung einer Erlaubnis nach § 42 gestellt, so beginnt die Frist für die Beschwerde gegen die Verfügung des Bundeskartellamts mit der Zustellung der Verfügung des Bundesministeriums für Wirtschaft und Energie. Es genügt, wenn die Beschwerde innerhalb der Frist bei dem Beschwerdegericht eingeht.
+(1) Die Beschwerde ist binnen einer Frist von einem Monat bei dem Beschwerdegericht schriftlich einzureichen. Die Frist beginnt mit der Zustellung der Verfügung der Kartellbehörde. Wird in den Fällen des § 36 Absatz 1 Antrag auf Erteilung einer Erlaubnis nach § 42 gestellt, so beginnt die Frist für die Beschwerde gegen die Verfügung des Bundeskartellamts mit der Zustellung der Verfügung des Bundesministeriums für Wirtschaft und Energie.
 
 (2) Ergeht entsprechend § 73 Absatz 3 Satz 2 auf einen Antrag keine Verfügung, so ist die Beschwerde an keine Frist gebunden.
 
@@ -1886,46 +1884,18 @@ jeweils einschließlich aller selbständig anfechtbaren Verfahrenshandlungen.
 
 (6) Der Beschluss ist zu begründen und mit einer Rechtsmittelbelehrung den Beteiligten zuzustellen.
 
-<!-- gliederung id="BJNG008905125" ebene="3" -->
-#### Abschnitt 4 Rechtsbeschwerde und Nichtzulassungsbeschwerde
+<!-- gliederung id="BJNG008906128" ebene="3" -->
+#### Abschnitt 4 Rechtsbeschwerde
 
-<!-- norm id="BJNE008904125" -->
-##### § 77 Zulassung, absolute Rechtsbeschwerdegründe
+<!-- norm id="BJNE008905128" -->
+##### § 77 Rechtsbeschwerde
 
-(1) Gegen Beschlüsse der Oberlandesgerichte findet die Rechtsbeschwerde an den Bundesgerichtshof statt, wenn das Oberlandesgericht die Rechtsbeschwerde zugelassen hat. Für Beschlüsse des Landessozialgerichts in Streitigkeiten, die die freiwillige Vereinigung von Krankenkassen nach § 158 des Fünften Buches Sozialgesetzbuch betreffen, gilt § 202 Satz 3 des Sozialgerichtsgesetzes.
+Gegen Beschlüsse der Oberlandesgerichte findet die Rechtsbeschwerde an den Bundesgerichtshof statt. Einer Zulassung bedarf es nicht.
 
-(2) Die Rechtsbeschwerde ist zuzulassen, wenn
+<!-- norm id="BJNE009005128" -->
+##### § 78 (weggefallen)
 
-- 1\. eine Rechtsfrage von grundsätzlicher Bedeutung zu entscheiden ist oder
-- 2\. die Fortbildung des Rechts oder die Sicherung einer einheitlichen Rechtsprechung eine Entscheidung des Bundesgerichtshofs erfordert.
-
-(3) Über die Zulassung oder Nichtzulassung der Rechtsbeschwerde ist in der Entscheidung des Oberlandesgerichts zu befinden. Die Nichtzulassung ist zu begründen.
-
-(4) Einer Zulassung zur Einlegung der Rechtsbeschwerde gegen Entscheidungen des Beschwerdegerichts bedarf es nicht, wenn einer der folgenden Mängel des Verfahrens vorliegt und gerügt wird:
-
-- 1\. wenn das beschließende Gericht nicht vorschriftsmäßig besetzt war,
-- 2\. wenn bei der Entscheidung ein Richter mitgewirkt hat, der von der Ausübung des Richteramtes kraft Gesetzes ausgeschlossen oder wegen Besorgnis der Befangenheit mit Erfolg abgelehnt war,
-- 3\. wenn einem Beteiligten das rechtliche Gehör versagt war,
-- 4\. wenn ein Beteiligter im Verfahren nicht nach Vorschrift des Gesetzes vertreten war, sofern er nicht der Führung des Verfahrens ausdrücklich oder stillschweigend zugestimmt hat,
-- 5\. wenn die Entscheidung aufgrund einer mündlichen Verhandlung ergangen ist, bei der die Vorschriften über die Öffentlichkeit des Verfahrens verletzt worden sind, oder
-- 6\. wenn die Entscheidung nicht mit Gründen versehen ist.
-
-<!-- norm id="BJNE009004125" -->
-##### § 78 Nichtzulassungsbeschwerde
-
-(1) Die Nichtzulassung der Rechtsbeschwerde kann von den am Beschwerdeverfahren Beteiligten durch Nichtzulassungsbeschwerde angefochten werden.
-
-(2) Über die Nichtzulassungsbeschwerde entscheidet der Bundesgerichtshof durch Beschluss, der zu begründen ist. Der Beschluss kann ohne mündliche Verhandlung ergehen.
-
-(3) Die Nichtzulassungsbeschwerde ist binnen einer Frist von einem Monat schriftlich bei dem Oberlandesgericht einzulegen. Die Frist beginnt mit der Zustellung der angefochtenen Entscheidung.
-
-(4) Die Nichtzulassungsbeschwerde ist innerhalb von zwei Monaten nach Zustellung der Entscheidung des Beschwerdegerichts zu begründen. Die Frist kann auf Antrag von dem oder der Vorsitzenden verlängert werden. In der Begründung der Nichtzulassungsbeschwerde müssen die Zulassungsgründe des § 77 Absatz 2 dargelegt werden.
-
-(5) Die Nichtzulassungsbeschwerdeschrift und -begründung müssen durch einen Rechtsanwalt unterzeichnet sein; dies gilt nicht für Nichtzulassungsbeschwerden der Kartellbehörden.
-
-(6) Wird die Rechtsbeschwerde nicht zugelassen, so wird die Entscheidung des Oberlandesgerichts mit der Zustellung des Beschlusses des Bundesgerichtshofs rechtskräftig. Wird die Rechtsbeschwerde zugelassen, so wird das Verfahren als Rechtsbeschwerdeverfahren fortgesetzt. In diesem Fall gilt die form- und fristgerechte Einlegung der Nichtzulassungsbeschwerde als Einlegung der Rechtsbeschwerde. Mit der Zustellung der Entscheidung beginnt die Frist für die Begründung der Rechtsbeschwerde.
-
-<!-- norm id="BJNE009104125" -->
+<!-- norm id="BJNE009105128" -->
 ##### § 79 Rechtsbeschwerdeberechtigte, Form und Frist
 
 (1) Die Rechtsbeschwerde steht den am Beschwerdeverfahren Beteiligten zu.
@@ -1934,7 +1904,7 @@ jeweils einschließlich aller selbständig anfechtbaren Verfahrenshandlungen.
 
 (3) Die Rechtsbeschwerde ist binnen einer Frist von einem Monat schriftlich bei dem Oberlandesgericht einzulegen. Die Frist beginnt mit der Zustellung der angefochtenen Entscheidung.
 
-(4) Die Rechtsbeschwerde ist innerhalb von zwei Monaten nach Zustellung der Entscheidung des Beschwerdegerichts zu begründen. Die Frist kann auf Antrag von dem oder der Vorsitzenden verlängert werden. Die Begründung muss die Erklärung enthalten, inwieweit die Entscheidung des Beschwerdegerichts angefochten und ihre Abänderung oder Aufhebung beantragt wird. Ist die Rechtsbeschwerde aufgrund einer Nichtzulassungsbeschwerde zugelassen worden, kann zur Begründung der Rechtsbeschwerde auf die Begründung der Nichtzulassungsbeschwerde Bezug genommen werden.
+(4) Die Rechtsbeschwerde ist innerhalb von zwei Monaten nach Zustellung der Entscheidung des Beschwerdegerichts zu begründen. Die Frist kann auf Antrag von dem oder der Vorsitzenden verlängert werden. Die Begründung muss die Erklärung enthalten, inwieweit die Entscheidung des Beschwerdegerichts angefochten und ihre Abänderung oder Aufhebung beantragt wird.
 
 (5) Die Rechtsbeschwerdeschrift und -begründung müssen durch einen Rechtsanwalt unterzeichnet sein; dies gilt nicht für Rechtsbeschwerden der Kartellbehörden.
 
@@ -1968,7 +1938,7 @@ Der Bundesgerichtshof verweist den Rechtsstreit zurück, wenn der im Rechtsbesch
 <!-- gliederung id="BJNG019500125" ebene="3" -->
 #### Abschnitt 1 Bußgeldvorschriften
 
-<!-- norm id="BJNE009418128" -->
+<!-- norm id="BJNE009419128" -->
 ##### § 81 Bußgeldtatbestände
 
 (1) Ordnungswidrig handelt, wer gegen den Vertrag über die Arbeitsweise der Europäischen Union in der Fassung der Bekanntmachung vom 9. Mai 2008 (ABl. C 115 vom 9.5.2008, S. 47) verstößt, indem er vorsätzlich oder fahrlässig
@@ -1984,8 +1954,8 @@ Der Bundesgerichtshof verweist den Rechtsstreit zurück, wenn der im Rechtsbesch
   - b) § 39 Absatz 5 oder
   - c) § 47d Absatz 1 Satz 2 in Verbindung mit einer Rechtsverordnung nach § 47f Nummer 1 oder
   - d) § 47d Absatz 1 Satz 5 erster Halbsatz in Verbindung mit einer Rechtsverordnung nach § 47f Nummer 2 zuwiderhandelt,
-- 3\. entgegen § 39 Absatz 1 einen Zusammenschluss nicht richtig oder nicht vollständig anmeldet,
-- 4\. entgegen § 39 Absatz 6 eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet,
+- 3\. entgegen § 39 Absatz 1 einen Zusammenschluss nicht richtig oder nicht vollständig anmeldet oder anzeigt,
+- 4\. entgegen § 39 Absatz 6 den Zusammenschluss nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig bekanntgegeben hat,
 - 5\. einer vollziehbaren Auflage nach § 40 Absatz 3 Satz 1 oder § 42 Absatz 2 Satz 1 zuwiderhandelt,
 - 5a\. einer Rechtsverordnung nach § 47f Nummer 3 Buchstabe a, b oder c oder einer vollziehbaren Anordnung aufgrund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 - 5b\. entgegen § 47k Absatz 2 Satz 1, auch in Verbindung mit Satz 2, jeweils in Verbindung mit einer Rechtsverordnung nach § 47k Absatz 8 Satz 1 Nummer 1 oder Nummer 2, eine dort genannte Änderung oder Mengenangabe nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig übermittelt,
@@ -2000,7 +1970,7 @@ Der Bundesgerichtshof verweist den Rechtsstreit zurück, wenn der im Rechtsbesch
 
 - 1\. entgegen § 21 Absatz 1 zu einer Liefersperre oder Bezugssperre auffordert,
 - 2\. entgegen § 21 Absatz 2 einen Nachteil androht oder zufügt oder einen Vorteil verspricht oder gewährt oder
-- 3\. entgegen § 24 Absatz 4 Satz 3 oder § 39 Absatz 3 Satz 5 eine Angabe macht oder benutzt.
+- 3\. entgegen § 39 Absatz 9 eine Angabe macht oder benutzt.
 
 <!-- norm id="BJNE028901125" -->
 ##### § 81a Geldbußen gegen Unternehmen
@@ -2084,12 +2054,15 @@ Bei der Berücksichtigung des Ausmaßes, der Größenordnung und der Bedeutung i
 
 Im Bußgeldbescheid festgesetzte Geldbußen gegen juristische Personen und Personenvereinigungen sind zu verzinsen; die Verzinsung beginnt vier Wochen nach Zustellung des Bußgeldbescheides. § 288 Absatz 1 Satz 2 und § 289 Satz 1 des Bürgerlichen Gesetzbuchs sind entsprechend anzuwenden. Die Verjährungsfrist beträgt drei Jahre und beginnt mit dem Ablauf des Kalenderjahres, in dem die festgesetzte Geldbuße vollständig gezahlt oder beigetrieben wurde.
 
-<!-- norm id="BJNE030600125" -->
+<!-- norm id="BJNE030601128" -->
 ##### § 81g Verjährung der Geldbuße
 
 (1) Die Verjährung der Verfolgung von Ordnungswidrigkeiten nach § 81 bestimmt sich nach den Vorschriften des Gesetzes über Ordnungswidrigkeiten auch dann, wenn die Tat durch Verbreiten von Druckschriften begangen wird. Die Verfolgung der Ordnungswidrigkeiten nach § 81 Absatz 1, 2 Nummer 1 und Absatz 3 verjährt in fünf Jahren.
 
-(2) Eine Unterbrechung der Verjährung nach § 33 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten wird auch durch den Erlass des ersten an den Betroffenen gerichteten Auskunftsverlangens nach § 82b Absatz 1 in Verbindung mit § 59 bewirkt, sofern es binnen zwei Wochen zugestellt wird, ansonsten durch dessen Zustellung.
+(2) Eine Unterbrechung der Verjährung wird auch bewirkt nach
+
+- 1\. § 33 Absatz 1 Satz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten durch den Erlass des ersten an den Betroffenen gerichteten Auskunftsverlangens nach § 82b Absatz 1 in Verbindung mit § 59, sofern es binnen zwei Wochen zugestellt wird, ansonsten durch dessen Zustellung, und
+- 2\. § 33 Absatz 1 Satz 1 Nummer 10 des Gesetzes über Ordnungswidrigkeiten durch den Eingang der Akten bei dem nach § 83 zuständigen Gericht gemäß § 82a Absatz 1 Nummer 1 Buchstabe a.
 
 (3) Die Verjährung ruht, solange die Europäische Kommission oder die Wettbewerbsbehörde eines anderen Mitgliedstaates der Europäischen Union aufgrund einer Beschwerde oder von Amts wegen mit einem Verfahren wegen eines Verstoßes gegen Artikel 101 oder 102 des Vertrages über die Arbeitsweise der Europäischen Union gegen dieselbe Vereinbarung, denselben Beschluss oder dieselbe Verhaltensweise wie die Kartellbehörde befasst ist. Das Ruhen der Verjährung beginnt mit den § 33 Absatz 1 des Gesetzes über Ordnungswidrigkeiten sowie Absatz 2 entsprechenden Handlungen dieser Wettbewerbsbehörden. Das Ruhen der Verjährung dauert fort bis zu dem Tag, an dem die andere Wettbewerbsbehörde ihr Verfahren vollständig beendet, indem sie eine abschließende Entscheidung erlässt oder zu dem Schluss gelangt, dass zu weiteren Maßnahmen ihrerseits kein Anlass besteht. Das Ruhen der Verjährung wirkt gegenüber allen Unternehmen oder Unternehmensvereinigungen, die an der Zuwiderhandlung beteiligt waren.
 
@@ -2193,7 +2166,7 @@ Im Bußgeldbescheid festgesetzte Geldbußen gegen juristische Personen und Perso
 <!-- gliederung id="BJNG019700125" ebene="3" -->
 #### Abschnitt 3 Bußgeldverfahren
 
-<!-- norm id="BJNE009507128" -->
+<!-- norm id="BJNE009508128" -->
 ##### § 82 Zuständigkeiten in Kartellbußgeldsachen
 
 (1) Verwaltungsbehörden im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten sind
@@ -2202,7 +2175,7 @@ Im Bußgeldbescheid festgesetzte Geldbußen gegen juristische Personen und Perso
 - 2\. das Bundeskartellamt als Markttransparenzstelle für Kraftstoffe bei Ordnungswidrigkeiten nach § 81 Absatz 2 Nummer 5b, 6, soweit ein Verstoß gegen § 47k Absatz 7 in Verbindung mit § 59 Absatz 2 oder Absatz 4 vorliegt, und Nummer 8, soweit ein Verstoß gegen § 47k Absatz 7 in Verbindung mit § 59a Absatz 2 vorliegt, und
 - 3\. in den übrigen Fällen von § 81 das Bundeskartellamt und die nach Landesrecht zuständige oberste Landesbehörde jeweils für ihren Geschäftsbereich.
 
-(1a) Abweichend von Absatz 1 Nummer 2 ist Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten in den Fällen des § 81 Absatz 2 Nummer 5b dieses Gesetzes, soweit die Ordnungswidrigkeit im Zusammenhang mit einer Ordnungswidrigkeit nach § 3 Absatz 1 des Kraftstoffpreisanpassungsgesetzes steht, die Landesbehörde, die für die Verfolgung und Ahndung einer Ordnungswidrigkeit nach § 3 Absatz 1 des Kraftstoffpreisanpassungsgesetzes zuständig ist.
+(1a) Abweichend von Absatz 1 Nummer 2 ist Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten in den Fällen des § 81 Absatz 2 Nummer 5b dieses Gesetzes, soweit die Ordnungswidrigkeit im Zusammenhang mit einer Ordnungswidrigkeit nach § 3 Absatz 1 des Kraftstoffpreisanpassungsgesetzes steht, die Behörde, die nach Landesrecht für die Verfolgung und Ahndung einer Ordnungswidrigkeit nach § 3 Absatz 1 des Kraftstoffpreisanpassungsgesetzes zuständig ist.
 
 (2) Die Kartellbehörde ist für Verfahren wegen der Festsetzung einer Geldbuße gegen eine juristische Person oder Personenvereinigung nach § 30 des Gesetzes über Ordnungswidrigkeiten in Fällen ausschließlich zuständig, denen
 
@@ -2211,12 +2184,22 @@ Im Bußgeldbescheid festgesetzte Geldbußen gegen juristische Personen und Perso
 
 zugrunde liegt. Dies gilt nicht, wenn die Behörde das § 30 des Gesetzes über Ordnungswidrigkeiten betreffende Verfahren an die Staatsanwaltschaft abgibt. In den Fällen des Satzes 1 sollen sich die Staatsanwaltschaft und die Kartellbehörde gegenseitig frühzeitig über geplante Ermittlungsschritte mit Außenwirkung, insbesondere über Durchsuchungen, unterrichten.
 
-<!-- norm id="BJNE018904125" -->
+<!-- norm id="BJNE018905128" -->
 ##### § 82a Befugnisse und Zuständigkeiten im Verfahren nach Einspruchseinlegung
 
-(1) Im Verfahren nach Einspruch gegen eine Bußgeldentscheidung ist § 69 Absatz 4 und 5 Satz 1 zweiter Halbsatz des Gesetzes über Ordnungswidrigkeiten nicht anzuwenden. Die Staatsanwaltschaft hat die Akten an das nach § 83 zuständige Gericht zu übersenden. Im gerichtlichen Bußgeldverfahren verfügt die Kartellbehörde über dieselben Rechte wie die Staatsanwaltschaft; im Verfahren vor dem Bundesgerichtshof vertritt allein der Generalbundesanwalt das öffentliche Interesse. § 76 des Gesetzes über Ordnungswidrigkeiten ist nicht anzuwenden.
+(1) In dem Verfahren nach Einspruch gegen eine Bußgeldentscheidung
 
-(2) Sofern das Bundeskartellamt als Verwaltungsbehörde des Vorverfahrens tätig war, erfolgt die Vollstreckung der Geldbuße und des Geldbetrages, dessen Einziehung nach § 29a des Gesetzes über Ordnungswidrigkeiten angeordnet wurde, durch das Bundeskartellamt als Vollstreckungsbehörde aufgrund einer von dem Urkundsbeamten der Geschäftsstelle des Gerichts zu erteilenden, mit der Bescheinigung der Vollstreckbarkeit versehenen beglaubigten Abschrift der Urteilsformel entsprechend den Vorschriften über die Vollstreckung von Bußgeldbescheiden. Die Geldbußen und die Geldbeträge, deren Einziehung nach § 29a des Gesetzes über Ordnungswidrigkeiten angeordnet wurde, fließen der Bundeskasse zu, die auch die der Staatskasse auferlegten Kosten trägt.
+- 1\. ist § 69 des Gesetzes über Ordnungswidrigkeiten mit den Maßgaben entsprechend anzuwenden, dass
+  - a) die Kartellbehörde als Verwaltungsbehörde die Akten nach § 69 Absatz 3 Satz 1 des Gesetzes über Ordnungswidrigkeiten unmittelbar an das nach § 83 zuständige Gericht übersendet und die Staatsanwaltschaft durch Übersendung einer Aktenkopie über das Verfahren informiert,
+  - b) § 69 Absatz 4 des Gesetzes über Ordnungswidrigkeiten nicht anzuwenden ist und die Kartellbehörde die Aufgaben der Verfolgungsbehörde im gerichtlichen Bußgeldverfahren wahrnimmt,
+  - c) § 69 Absatz 5 Satz 1 zweiter Halbsatz des Gesetzes über Ordnungswidrigkeiten nicht anzuwenden ist und die gemäß § 69 Absatz 5 des Gesetzes über Ordnungswidrigkeiten im Übrigen dem Richter am Amtsgericht zustehenden Befugnisse dem nach § 83 zuständigen Gericht zustehen,
+- 2\. verfügt die Kartellbehörde über dieselben Rechte wie die Staatsanwaltschaft einschließlich aller dieser nach dem Gesetz über Ordnungswidrigkeiten und der Strafprozessordnung zustehenden Rechte,
+- 3\. bedarf es auch über die in § 75 Absatz 2 des Gesetzes über Ordnungswidrigkeiten genannten Fälle hinaus nicht der Zustimmung der Staatsanwaltschaft zu Verfahrenshandlungen und
+- 4\. ist § 76 des Gesetzes über Ordnungswidrigkeiten nicht anzuwenden.
+
+(2) In dem Rechtsbeschwerdeverfahren nach § 84 übersendet die Kartellbehörde die Akten unmittelbar an den Generalbundesanwalt beim Bundesgerichtshof. § 347 Absatz 1 Satz 3 der Strafprozessordnung ist für die Kartellbehörde entsprechend anzuwenden. Die Kartellbehörde informiert die Staatsanwaltschaft durch Übersendung einer Aktenkopie über das Verfahren. Im Verfahren vor dem Bundesgerichtshof vertritt allein der Generalbundesanwalt das öffentliche Interesse.
+
+(3) Sofern das Bundeskartellamt als Verwaltungsbehörde des Vorverfahrens tätig war, erfolgt die Vollstreckung der Geldbuße und des Geldbetrages, dessen Einziehung nach § 29a des Gesetzes über Ordnungswidrigkeiten angeordnet wurde, durch das Bundeskartellamt als Vollstreckungsbehörde aufgrund einer von dem Urkundsbeamten der Geschäftsstelle des Gerichts zu erteilenden, mit der Bescheinigung der Vollstreckbarkeit versehenen beglaubigten Abschrift der Urteilsformel entsprechend den Vorschriften über die Vollstreckung von Bußgeldbescheiden. Die Geldbußen und Geldbeträge, deren Einziehung nach § 29a des Gesetzes über Ordnungswidrigkeiten angeordnet wurde, fließen der Bundeskasse zu, die auch die der Staatskasse auferlegten Kosten trägt.
 
 <!-- norm id="BJNE031400125" -->
 ##### § 82b Besondere Ermittlungsbefugnisse
@@ -2227,10 +2210,15 @@ zugrunde liegt. Dies gilt nicht, wenn die Behörde das § 30 des Gesetzes über 
 
 (3) Schriftliche oder protokollierte Auskünfte, die aufgrund von Auskunftsverlangen nach Absatz 1 in Verbindung mit § 59 erteilt wurden, sowie Protokolle nach Absatz 1 in Verbindung mit § 59b Absatz 3 Satz 1 Nummer 3 können als Urkunden in das gerichtliche Verfahren eingebracht werden. § 250 der Strafprozessordnung ist insoweit nicht anzuwenden.
 
-<!-- norm id="BJNE009605125" -->
+<!-- norm id="BJNE032600128" -->
+##### § 82c Zustellung in Bußgeldverfahren
+
+§ 51 des Gesetzes über Ordnungswidrigkeiten findet mit der Maßgabe Anwendung, dass im Zustellungsverfahren nach dem Verwaltungszustellungsgesetz § 173 Absatz 3 der Zivilprozessordnung und § 61 Absatz 1 Satz 2 in Verbindung mit Satz 3 entsprechend anzuwenden sind.
+
+<!-- norm id="BJNE009606128" -->
 ##### § 83 Zuständigkeit des Oberlandesgerichts im gerichtlichen Verfahren
 
-(1) Im gerichtlichen Verfahren wegen einer Ordnungswidrigkeit nach § 81 entscheidet das Oberlandesgericht, in dessen Bezirk die zuständige Kartellbehörde ihren Sitz hat; es entscheidet auch über einen Antrag auf gerichtliche Entscheidung (§ 62 des Gesetzes über Ordnungswidrigkeiten) in den Fällen des § 52 Absatz 2 Satz 3 und des § 69 Absatz 1 Satz 2 des Gesetzes über Ordnungswidrigkeiten sowie gegen Maßnahmen, die die Kartellbehörde während des gerichtlichen Bußgeldverfahrens getroffen hat. § 140 Absatz 1 Nummer 1 der Strafprozessordnung in Verbindung mit § 46 Absatz 1 des Gesetzes über Ordnungswidrigkeiten findet keine Anwendung.
+(1) Im gerichtlichen Verfahren wegen einer Ordnungswidrigkeit nach § 81 entscheidet das Oberlandesgericht, in dessen Bezirk die zuständige Verwaltungsbehörde ihren Sitz hat; es entscheidet auch über einen Antrag auf gerichtliche Entscheidung (§ 62 des Gesetzes über Ordnungswidrigkeiten) in den Fällen des § 52 Absatz 2 Satz 3 und des § 69 Absatz 1 Satz 2 des Gesetzes über Ordnungswidrigkeiten sowie gegen Maßnahmen, die die Kartellbehörde während des gerichtlichen Bußgeldverfahrens getroffen hat. § 140 Absatz 1 Nummer 1 der Strafprozessordnung in Verbindung mit § 46 Absatz 1 des Gesetzes über Ordnungswidrigkeiten findet keine Anwendung.
 
 (2) Das Oberlandesgericht entscheidet in der Besetzung von drei Mitgliedern mit Einschluss des vorsitzenden Mitglieds.
 
@@ -2252,10 +2240,12 @@ Die bei der Vollstreckung notwendig werdenden gerichtlichen Entscheidungen (§ 1
 <!-- gliederung id="BJNG011603118" ebene="2" -->
 ### Kapitel 3 Vollstreckung
 
-<!-- norm id="BJNE019003125" -->
+<!-- norm id="BJNE019004128" -->
 #### § 86a Vollstreckung
 
-Die Kartellbehörde kann ihre Anordnungen nach den für die Vollstreckung von Verwaltungsmaßnahmen geltenden Vorschriften durchsetzen. Die Höhe des Zwangsgeldes gegen Unternehmen oder Unternehmensvereinigungen kann für jeden Tag des Verzugs ab dem in der Androhung bestimmten Zeitpunkt bis zu 5 Prozent des im vorausgegangenen Geschäftsjahr erzielten durchschnittlichen weltweiten Tagesgesamtumsatzes des Unternehmens oder der Unternehmensvereinigung betragen.
+(1) Die Kartellbehörde kann ihre Anordnungen nach den für die Vollstreckung von Verwaltungsmaßnahmen geltenden Vorschriften durchsetzen. Die Höhe des Zwangsgeldes gegen Unternehmen oder Unternehmensvereinigungen kann für jeden Tag des Verzugs ab dem in der Anordnung bestimmten Zeitpunkt bis zu 5 Prozent des im vorausgegangenen Geschäftsjahr erzielten durchschnittlichen weltweiten Tagesgesamtumsatzes des Unternehmens oder der Unternehmensvereinigung betragen.
+
+(2) Im Zustellungsverfahren nach den Vorschriften des Verwaltungszustellungsgesetzes ist § 173 Absatz 3 der Zivilprozessordnung und § 61 Absatz 1 Satz 2 in Verbindung mit Satz 3 entsprechend anzuwenden.
 
 <!-- gliederung id="BJNG010005118" ebene="2" -->
 ### Kapitel 4 Bürgerliche Rechtsstreitigkeiten
@@ -2270,14 +2260,14 @@ Für bürgerliche Rechtsstreitigkeiten, die die Anwendung von Vorschriften des T
 
 Mit der Klage nach § 87 kann die Klage wegen eines anderen Anspruchs verbunden werden, wenn dieser im rechtlichen oder unmittelbaren wirtschaftlichen Zusammenhang mit dem Anspruch steht, der bei dem nach § 87 zuständigen Gericht geltend zu machen ist; dies gilt auch dann, wenn für die Klage wegen des anderen Anspruchs eine ausschließliche Zuständigkeit gegeben ist.
 
-<!-- norm id="BJNE010304125" -->
+<!-- norm id="BJNE010305128" -->
 #### § 89 Zuständigkeit eines Landgerichts für mehrere Gerichtsbezirke
 
 (1) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung bürgerliche Rechtsstreitigkeiten, für die nach § 87 ausschließlich die Landgerichte zuständig sind, einem Landgericht für die Bezirke mehrerer Landgerichte zuzuweisen, wenn eine solche Zusammenfassung der Rechtspflege in Kartellsachen oder der kohärenten Durchsetzung der Verordnung (EU) 2022/1925, insbesondere der Sicherung einer einheitlichen Rechtsprechung, dienlich ist. Die Landesregierungen können die Ermächtigung auf die Landesjustizverwaltungen übertragen.
 
 (2) Durch Staatsverträge zwischen Ländern kann die Zuständigkeit eines Landgerichts für einzelne Bezirke oder das gesamte Gebiet mehrerer Länder begründet werden.
 
-(3) Die Parteien können sich vor den nach den Absätzen 1 und 2 bestimmten Gerichten auch anwaltlich durch Personen vertreten lassen, die bei dem Gericht zugelassen sind, vor das der Rechtsstreit ohne die Regelung nach den Absätzen 1 und 2 gehören würde.
+(3) (weggefallen)
 
 <!-- norm id="BJNE019103118" -->
 #### § 89a Streitwertanpassung, Kostenerstattung
@@ -2390,7 +2380,7 @@ Davon ausgenommen sind nationale Rechtsvorschriften, mit denen natürlichen Pers
 <!-- gliederung id="BJNG011403118" ebene="2" -->
 ### Kapitel 5 Gemeinsame Bestimmungen
 
-<!-- norm id="BJNE010408125" -->
+<!-- norm id="BJNE010409128" -->
 #### § 90 Benachrichtigung und Beteiligung der Kartellbehörden
 
 (1) Die deutschen Gerichte unterrichten das Bundeskartellamt über alle Rechtsstreitigkeiten, deren Entscheidung ganz oder teilweise von der Anwendung der Vorschriften dieses Gesetzes, von einer Entscheidung, die nach diesen Vorschriften zu treffen ist, oder von der Anwendung von Artikel 101 oder 102 des Vertrages über die Arbeitsweise der Europäischen Union oder von Artikel 53 oder 54 des Abkommens über den europäischen Wirtschaftsraum oder von der Anwendung der Verordnung (EU) 2022/1925 abhängt. Dies gilt auch in den Fällen einer entsprechenden Anwendung der genannten Vorschriften. Satz 1 gilt nicht für Rechtsstreitigkeiten über Entscheidungen nach § 42. Das Gericht hat dem Bundeskartellamt auf Verlangen Abschriften von allen Schriftsätzen, Protokollen, Verfügungen und Entscheidungen zu übersenden.
@@ -2401,7 +2391,7 @@ Davon ausgenommen sind nationale Rechtsvorschriften, mit denen natürlichen Pers
 
 (4) Die Absätze 1 und 2 gelten entsprechend für Rechtsstreitigkeiten, die die Durchsetzung eines nach § 30 gebundenen Preises gegenüber einem gebundenen Abnehmer oder einem anderen Unternehmen zum Gegenstand haben.
 
-(5) Das Bundeskartellamt kann auf Antrag eines Gerichts, das über einen Schadensersatzanspruch nach § 33a Absatz 1 Satz 1 zu entscheiden hat, eine Stellungnahme zur Höhe des Schadens abgeben, der durch den Verstoß entstanden ist. Die Rechte des Präsidenten des Bundeskartellamts nach Absatz 2 bleiben unberührt.
+(5) Das Bundeskartellamt kann auf Ersuchen eines Gerichts, das über einen Schadensersatzanspruch nach § 33a Absatz 1 zu entscheiden hat, eine Stellungnahme zur Höhe des Schadens abgeben, der durch den Verstoß entstanden ist. Die Rechte des Präsidenten des Bundeskartellamts nach Absatz 2 bleiben unberührt.
 
 (6) Absatz 1 Satz 4 und Absatz 2 gelten entsprechend für Streitigkeiten vor Gericht, die erhebliche, dauerhafte oder wiederholte Verstöße gegen verbraucherrechtliche Vorschriften zum Gegenstand haben, die nach ihrer Art oder ihrem Umfang die Interessen einer Vielzahl von Verbraucherinnen und Verbrauchern beeinträchtigen. Dies gilt nicht, wenn die Durchsetzung der Vorschriften nach Satz 1 in die Zuständigkeit anderer Bundesbehörden fällt.
 
@@ -2432,17 +2422,17 @@ Bei den Oberlandesgerichten wird ein Kartellsenat gebildet. Er entscheidet über
 
 (2) Durch Staatsverträge zwischen Ländern kann die Zuständigkeit eines Oberlandesgerichts oder Obersten Landesgerichts für einzelne Bezirke oder das gesamte Gebiet mehrerer Länder begründet werden.
 
-<!-- norm id="BJNE010705125" -->
+<!-- norm id="BJNE010706128" -->
 #### § 93 Zuständigkeit für Berufung und Beschwerde
 
-§ 92 Absatz 1 und 2 gilt entsprechend für die Entscheidung über die Berufung gegen Endurteile und die Beschwerde gegen sonstige Entscheidungen in bürgerlichen Rechtsstreitigkeiten nach § 87.
+§ 92 Absatz 1 und 2 gilt entsprechend für die Entscheidung über die Berufung gegen Endurteile und die Beschwerde gegen sonstige Entscheidungen in bürgerlichen Rechtsstreitigkeiten nach § 87 sowie für Verbandsklagen nach dem Verbraucherrechtedurchsetzungsgesetz, die Ansprüche und Rechtsverhältnisse in den in § 87 aufgeführten bürgerlichen Rechtsstreitigkeiten betreffen.
 
-<!-- norm id="BJNE010808360" -->
+<!-- norm id="BJNE010809128" -->
 #### § 94 Kartellsenat beim Bundesgerichtshof
 
 (1) Beim Bundesgerichtshof wird ein Kartellsenat gebildet; er entscheidet im ersten und letzten Rechtszug über die in § 73 Absatz 5 genannten Verfügungen des Bundeskartellamts und über folgende Rechtsmittel:
 
-- 1\. in Verwaltungssachen über die Rechtsbeschwerde gegen Entscheidungen der Oberlandesgerichte (§§ 77, 79, 80) und über die Nichtzulassungsbeschwerde (§ 78);
+- 1\. in Verwaltungssachen über die Rechtsbeschwerde gegen Entscheidungen der Oberlandesgerichte (§§ 77, 79, 80);
 - 2\. in Bußgeldverfahren über die Rechtsbeschwerde gegen Entscheidungen der Oberlandesgerichte (§ 84);
 - 3\. in bürgerlichen Rechtsstreitigkeiten nach § 87
   - a) über die Revision einschließlich der Nichtzulassungsbeschwerde gegen Endurteile der Oberlandesgerichte,
@@ -2751,7 +2741,7 @@ Wesentliche Sicherheitsinteressen im Sinne des Artikels 346 Absatz 1 des Vertrag
 >
 > (+++ § 107: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
-<!-- norm id="BJNE015605128" -->
+<!-- norm id="BJNE015606128" -->
 ##### § 108 Anwendbarkeit bei öffentlich-öffentlicher Zusammenarbeit
 
 (1) Dieser Teil ist nicht anzuwenden auf die Vergabe von öffentlichen Aufträgen, die von einem öffentlichen Auftraggeber im Sinne des § 99 Nummer 1 bis 3 an eine juristische Person des öffentlichen oder privaten Rechts vergeben werden, wenn
@@ -2784,7 +2774,9 @@ Absatz 2 Satz 2 und Absatz 3 gelten entsprechend. An der gemeinsamen Kontrolle n
 - 2\. die Durchführung der Zusammenarbeit nach Nummer 1 ausschließlich durch Überlegungen im Zusammenhang mit dem öffentlichen Interesse bestimmt wird,
 - 3\. die öffentlichen Auftraggeber auf dem Markt weniger als 20 Prozent der Tätigkeiten erbringen, die durch die Zusammenarbeit nach Nummer 1 erfasst sind und
 - 4\. kein privater Dritter unmittelbar aufgrund der Zusammenarbeit einen Vorteil gegenüber seinen Wettbewerbern erhält.
-- 5\. Absatz 4 Satz 3 gilt entsprechend.
+- 5\. (weggefallen)
+
+Absatz 4 Satz 3 gilt entsprechend.
 
 (7) Eine Betrauung nach Absatz 1 Nummer 2 oder Absatz 4 Nummer 2 liegt vor, wenn eine dem Zuständigkeitsbereich des öffentlichen Auftraggebers unterfallende Aufgabe erkennbar, inhaltlich festgelegt und rechtsverbindlich an die juristische Person des öffentlichen oder privaten Rechts übertragen wurde. Die Betrauung kann auch solche Tätigkeiten umfassen, die der öffentliche Auftraggeber oder eine andere von ihm kontrollierte juristische Person zur Erfüllung einer Zusammenarbeit nach Absatz 6 erbringt.
 
@@ -2908,14 +2900,24 @@ Die Rechtsverordnungen sind dem Bundestag zuzuleiten. Die Zuleitung erfolgt vor 
 >
 > (+++ § 113: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
-<!-- norm id="BJNE016209128" -->
-##### § 114 Monitoring; Vergabestatistik; Datenservice Öffentlicher Einkauf
+<!-- norm id="BJNE016210128" -->
+##### § 114 Monitoring, Vergabestatistik, Datenservice Öffentlicher Einkauf, Vergabescreening
 
 (1) Die obersten Bundesbehörden und die Länder erstatten in ihrem jeweiligen Zuständigkeitsbereich dem Bundesministerium für Wirtschaft und Energie über die Anwendung der Vorschriften dieses Teils und der aufgrund des § 113 erlassenen Rechtsverordnungen bis zum 15. Februar 2017 und danach auf Anforderung schriftlich Bericht. Zu berichten ist regelmäßig über die jeweils letzten drei Kalenderjahre, die der Anforderung vorausgegangen sind.
 
 (2) Das Statistische Bundesamt erstellt im Auftrag des Bundesministeriums für Wirtschaft und Energie eine Vergabestatistik. Zu diesem Zweck übermitteln Auftraggeber im Sinne des § 98 an das Statistische Bundesamt Daten zu öffentlichen Aufträgen im Sinne des § 103 Absatz 1 unabhängig von deren geschätzten Auftragswert und zu Konzessionen im Sinne des § 105. Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, im Einvernehmen mit dem Bundesministerium des Innern durch Rechtsverordnung mit Zustimmung des Bundesrates die Einzelheiten der Vergabestatistik sowie der Datenübermittlung durch die meldende Stelle einschließlich des technischen Ablaufs, des Umfangs der zu übermittelnden Daten, der Wertgrenzen für die Erhebung sowie den Zeitpunkt des Inkrafttretens und der Anwendung der entsprechenden Verpflichtungen zu regeln.
 
 (3) Der Datenservice Öffentlicher Einkauf ist beim Beschaffungsamt des BMI eingerichtet und wird dort betrieben.
+
+(4) Auftraggeber im Sinne des § 98 sind verpflichtet, spätestens 30 Tage nach der Vergabe eines öffentlichen Auftrags oder dem Abschluss einer Rahmenvereinbarung und spätestens 48 Tage nach der Vergabe einer Konzession unter Nennung der Verfahrenskennung des betreffenden Vergabeverfahrens folgende Daten sämtlicher Bewerber und Bieter an den Datenservice Öffentlicher Einkauf nach Absatz 3 in elektronischer Form zu übermitteln:
+
+- 1\. Name und Adresse,
+- 2\. bundeseinheitliche Wirtschaftsnummer oder, soweit diese nicht vorhanden ist, die Umsatzsteuer-Identifikationsnummer und
+- 3\. Preis oder Kosten des Angebots, wenn ein solches erfolgt ist; hat der Bieter mehrere Angebote abgegeben, ist das zuletzt abgegebene Angebot maßgeblich.
+
+Satz 1 gilt nicht, soweit die Übermittlung mit unverhältnismäßigem Aufwand verbunden ist oder wenn das öffentliche Interesse dem entgegensteht. Der Datenservice Öffentlicher Einkauf ist zur Erhebung der nach Satz 1 erhobenen Daten, zur Speicherung sowie zu deren Übermittlung nach Maßgabe des § 32h befugt. Nach erfolgreichem Abruf der Daten durch das Bundeskartellamt nach § 32h sind die Daten unterlegener Bewerber und Bieter nach Satz 1 spätestens nach Ablauf von sechs Kalendermonaten nach der Übermittlung zu löschen. Die Daten nach Satz 1 dürfen vom Datenservice Öffentlicher Einkauf nicht veröffentlicht werden; die Veröffentlichung von Vergabebekanntmachungen bleibt davon unberührt.
+
+(5) Auftraggeber im Sinne des § 98 und Vergabekammern können der zuständigen Kartellbehörde bei Verdacht des Verstoßes gegen § 1 dieses Gesetzes oder Artikel 101 des Vertrages über die Arbeitsweise der Europäischen Union die relevanten Teile der Dokumentation des betreffenden Vergabe- und Nachprüfungsverfahrens, einschließlich personenbezogener Daten sowie Betriebs- und Geschäftsgeheimnissen, übermitteln.
 
 > **Fußnote**
 >
@@ -3876,7 +3878,7 @@ Verfahrensbeteiligte sind der Antragsteller, der Auftraggeber und die Unternehme
 >
 > (+++ § 168: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
-<!-- norm id="BJNE026202128" -->
+<!-- norm id="BJNE026203128" -->
 ##### § 169 Aussetzung des Vergabeverfahrens
 
 (1) Informiert der Vorsitzende oder der hauptamtliche Beisitzer den Auftraggeber schriftlich oder elektronisch über den Antrag auf Nachprüfung, darf dieser vor Bekanntgabe der Entscheidung der Vergabekammer und dem Ablauf der Beschwerdefrist nach § 172 Absatz 1 den Zuschlag nicht erteilen. Im Falle des Obsiegens des Auftraggebers vor der Vergabekammer endet das Zuschlagsverbot bereits mit der Bekanntgabe der Entscheidung der Vergabekammer über den Antrag auf Nachprüfung.
@@ -3890,7 +3892,7 @@ Verfahrensbeteiligte sind der Antragsteller, der Auftraggeber und die Unternehme
 
 Die Vergabekammer berücksichtigt dabei auch die allgemeinen Aussichten des Antragstellers im Vergabeverfahren, den Auftrag oder die Konzession zu erhalten. Die Erfolgsaussichten des Nachprüfungsantrags müssen nicht in jedem Fall Gegenstand der Abwägung sein. Das Beschwerdegericht kann auf Antrag das Verbot des Zuschlags nach Absatz 1 wiederherstellen; § 168 Absatz 2 Satz 1 bleibt unberührt. Wenn die Vergabekammer den Zuschlag nicht gestattet, kann das Beschwerdegericht auf Antrag des Auftraggebers unter den Voraussetzungen der Sätze 1 bis 4 den sofortigen Zuschlag gestatten. Für das Verfahren vor dem Beschwerdegericht gilt § 176 Absatz 2 Satz 1 und 2 und Absatz 3 entsprechend. Eine sofortige Beschwerde nach § 171 Absatz 1 ist gegen Entscheidungen der Vergabekammer nach diesem Absatz nicht zulässig.
 
-(3) Sind Rechte des Antragstellers aus § 97 Absatz 6 im Vergabeverfahren auf andere Weise als durch den drohenden Zuschlag gefährdet, kann die Kammer auf besonderen Antrag mit weiteren vorläufigen Maßnahmen in das Vergabeverfahren eingreifen. Sie legt dabei den Beurteilungsmaßstab des Absatzes 2 Satz 1 zugrunde. Diese Entscheidung ist nicht selbständig anfechtbar. Die Vergabekammer kann die von ihr getroffenen weiteren vorläufigen Maßnahmen nach den Verwaltungsvollstreckungsgesetzen des Bundes und der Länder durchsetzen; die Maßnahmen sind sofort vollziehbar. § 86a Satz 2 gilt entsprechend.
+(3) Sind Rechte des Antragstellers aus § 97 Absatz 6 im Vergabeverfahren auf andere Weise als durch den drohenden Zuschlag gefährdet, kann die Kammer auf besonderen Antrag mit weiteren vorläufigen Maßnahmen in das Vergabeverfahren eingreifen. Sie legt dabei den Beurteilungsmaßstab des Absatzes 2 Satz 1 zugrunde. Diese Entscheidung ist nicht selbständig anfechtbar. Die Vergabekammer kann die von ihr getroffenen weiteren vorläufigen Maßnahmen nach den Verwaltungsvollstreckungsgesetzen des Bundes und der Länder durchsetzen; die Maßnahmen sind sofort vollziehbar. § 86a Absatz 1 Satz 2 gilt entsprechend.
 
 (4) Macht der Auftraggeber das Vorliegen der Voraussetzungen nach § 117 Nummer 1 bis 3 oder § 150 Nummer 1 oder 6 geltend, entfällt das Verbot des Zuschlags nach Absatz 1 fünf Werktage nach Zustellung eines entsprechenden Schriftsatzes an den Antragsteller; die Zustellung ist durch den Vorsitzenden oder den hauptamtlichen Beisitzer unverzüglich nach Eingang des Schriftsatzes zu veranlassen. Auf Antrag kann das Beschwerdegericht das Verbot des Zuschlags wiederherstellen. § 176 Absatz 1 Satz 1, Absatz 2 Satz 1 sowie Absatz 3 und 4 ist entsprechend anzuwenden.
 
@@ -4052,12 +4054,12 @@ Hat der Auftraggeber gegen eine den Schutz von Unternehmen bezweckende Vorschrif
 >
 > (+++ § 181: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
-<!-- norm id="BJNE027500118" -->
+<!-- norm id="BJNE027501128" -->
 ##### § 182 Kosten des Verfahrens vor der Vergabekammer
 
 (1) Für Amtshandlungen der Vergabekammern werden Kosten (Gebühren und Auslagen) zur Deckung des Verwaltungsaufwandes erhoben. Das Verwaltungskostengesetz vom 23. Juni 1970 (BGBl. I S. 821) in der am 14. August 2013 geltenden Fassung ist anzuwenden.
 
-(2) Die Gebühr beträgt mindestens 2 500 Euro; dieser Betrag kann aus Gründen der Billigkeit bis auf ein Zehntel ermäßigt werden. Die Gebühr soll den Betrag von 50 000 Euro nicht überschreiten; sie kann im Einzelfall, wenn der Aufwand oder die wirtschaftliche Bedeutung außergewöhnlich hoch ist, bis zu einem Betrag von 100 000 Euro erhöht werden.
+(2) Die Gebühr beträgt mindestens 4 000 Euro; dieser Betrag kann aus Gründen der Billigkeit bis auf ein Zehntel ermäßigt werden. Die Gebühr soll den Betrag von 70 000 Euro nicht überschreiten; sie kann im Einzelfall, wenn der Aufwand oder die wirtschaftliche Bedeutung außergewöhnlich hoch ist, bis zu einem Betrag von 140 000 Euro erhöht werden.
 
 (3) Soweit ein Beteiligter im Verfahren unterliegt, hat er die Kosten zu tragen. Mehrere Kostenschuldner haften als Gesamtschuldner. Kosten, die durch Verschulden eines Beteiligten entstanden sind, können diesem auferlegt werden. Hat sich der Antrag vor Entscheidung der Vergabekammer durch Rücknahme oder anderweitig erledigt, ist die Hälfte der Gebühr zu entrichten. Die Entscheidung, wer die Kosten zu tragen hat, erfolgt nach billigem Ermessen. Aus Gründen der Billigkeit kann von der Erhebung von Gebühren ganz oder teilweise abgesehen werden.
 
@@ -4134,10 +4136,10 @@ Im Fall eines Zusammenschlusses nach Satz 1 Nummer 2 bleibt der Teil des Zusamme
 
 (5) Diese Vorschrift ist nur anzuwenden auf Zusammenschlüsse, die bis zum 31. Dezember 2030 vollzogen werden.
 
-<!-- norm id="BJNE027909128" -->
+<!-- norm id="BJNE027910128" -->
 ### § 187 Übergangs- und Schlussbestimmungen
 
-(1) § 29 ist nach dem 31. Dezember 2027 nicht mehr anzuwenden.
+(1) § 29 ist nach dem 31. Dezember 2032 nicht mehr anzuwenden.
 
 (2) Vergabeverfahren, die vor dem 1. Juli 2026 begonnen haben, einschließlich der sich an diese anschließenden Nachprüfungsverfahren sowie am 1. Juli 2026 anhängige Nachprüfungsverfahren werden nach dem Recht zu Ende geführt, das zum Zeitpunkt der Einleitung des Verfahrens galt.
 
@@ -4147,7 +4149,7 @@ Im Fall eines Zusammenschlusses nach Satz 1 Nummer 2 bleibt der Teil des Zusamme
 
 (5) § 81a findet Anwendung, wenn das Erlöschen der nach § 30 des Gesetzes über Ordnungswidrigkeiten verantwortlichen juristischen Person oder Personenvereinigung oder die Verschiebung von Vermögen nach dem 9. Juni 2017 erfolgt. War die Tat zu diesem Zeitpunkt noch nicht beendet, gehen die Regelungen des § 81 Absatz 3a bis 3e vor.
 
-(6) § 30 Absatz 2b findet nur Anwendung auf Vereinbarungen, die nach dem 9. Juni 2017 und vor dem 31. Dezember 2027 wirksam geworden sind.
+(6) § 30 Absatz 2b Satz 1 und 2 findet nur Anwendung auf Vereinbarungen, die nach dem 9. Juni 2017 wirksam geworden sind. § 30 Absatz 2b Satz 3 und 4 findet nur Anwendung auf Vereinbarungen, die nach dem 1. Januar 2027 wirksam geworden sind.
 
 (7) Für einen Zusammenschluss, für den die Anmeldung nach § 39 zwischen dem 1. März 2020 und dem Ablauf des 31. Mai 2020 beim Bundeskartellamt eingegangen ist, beträgt die Frist nach § 40 Absatz 1 Satz 1 zwei Monate und die Frist nach § 40 Absatz 2 Satz 2 sechs Monate. Satz 1 gilt auch im Fall des § 40 Absatz 5. Die Sätze 1 und 2 gelten nicht, wenn am 29. Mai 2020
 
@@ -4178,3 +4180,15 @@ soweit sich die in dem Abkommen von der Bundesrepublik Deutschland übernommenen
 (12) Das Bundeskartellamt kann eine Verfügung nach § 32f Absatz 2 auch auf der Grundlage einer Sektoruntersuchung nach § 32e erlassen, die am 7. November 2023 bereits abgeschlossen war, wenn die Veröffentlichung des Abschlussberichts nach § 32e Absatz 4 zu diesem Zeitpunkt weniger als ein Jahr zurücklag. In den Fällen des Satzes 1 ist § 32f Absatz 7 mit der Maßgabe anzuwenden, dass die Frist am 7. November 2023 zu laufen beginnt.
 
 (13) Verfahren nach § 32f Absatz 3, die vor dem 1. April 2026 eingeleitet wurden, werden nach dem Recht zu Ende geführt, das zum Zeitpunkt des Erlasses der Verfügung nach § 32f Absatz 3 gilt.
+
+(14) Die §§ 24 bis 27 in der am 23. Dezember 2026 geltenden Fassung dieses Gesetzes sind auf vor dem 24. Dezember 2026 anerkannte Wettbewerbsregeln auch nach dem 23. Dezember 2026 anzuwenden.
+
+(15) Abweichend von § 39 Absatz 1 Satz 3 sind bis zum Ablauf des 30. Juni 2027 auch schriftliche Anmeldungen nach § 39 zulässig.
+
+(16) Die durch form- und fristgerechte Einlegung der Nichtzulassungsbeschwerde am 23. Dezember 2026 anhängigen Nichtzulassungsbeschwerdeverfahren werden ab dem 24. Dezember 2026 als Rechtsbeschwerdeverfahren fortgesetzt. In den Fällen des Satzes 1 weist der oder die Vorsitzende des Rechtsbeschwerdegerichts die Parteien auf die Fortsetzung des Nichtzulassungsbeschwerdeverfahrens als Rechtsbeschwerdeverfahren hin. § 79 Absatz 4 Satz 1 ist mit der Maßgabe anzuwenden, dass die Frist zur Begründung der Rechtsbeschwerde anstatt mit der Zustellung der Entscheidung des Beschwerdegerichts mit der Zustellung des Hinweises nach Satz 2 zu laufen beginnt.
+
+(17) § 114 Absatz 4 ist ab dem 1. September 2027 anzuwenden. § 114 Absatz 4 Satz 1 gilt bis zum Ablauf des 31. März 2028 nicht für Auftraggeber im Sinne des § 98, die über kein Vergabemanagementsystem verfügen.
+
+(18) Für die Kraftstoffsorte Super Plus gilt die Pflicht zur Datenübermittlung nach § 47k Absatz 2 Satz 1 erst ab dem 24. Juni 2027.
+
+(19) Im Zusammenhang mit der Vergabe öffentlicher Aufträge und Konzessionen, für die im Zeitraum ab dem 24. Dezember 2026 und bis zum Ablauf des 31. Dezember 2035 der Zuschlag erteilt wird, und auf die der Vierte Teil dieses Gesetzes aufgrund des § 107 Absatz 2 nicht anzuwenden ist, stehen Unternehmen sowie Verbänden nach § 33 Absatz 4 gegen öffentliche Auftraggeber im Sinne des § 99 keine Beseitigungs- oder Unterlassungsansprüche zu, soweit sie sich auf einen Verstoß gegen § 19 oder § 20 stützen.

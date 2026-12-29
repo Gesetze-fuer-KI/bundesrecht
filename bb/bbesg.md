@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 12 Abs. 18 G v. 22.10.2026 I Nr. 318
 ausfertigung: '1975-05-23'
 quelle: https://www.gesetze-im-internet.de/bbesg/
 doknr: BJNR011740975
-builddate: '20261027220021'
+builddate: '20261228215517'
 ---
 
 # Bundesbesoldungsgesetz (BBesG)

@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 3 G v. 9.1.2026 I Nr. 7
 ausfertigung: '1990-12-20'
 quelle: https://www.gesetze-im-internet.de/bverfschg/
 doknr: BJNR029700990
-builddate: '20260506174544'
+builddate: '20261228215524'
 ---
 
 # Gesetz über die Zusammenarbeit des Bundes und der Länder in Angelegenheiten des Verfassungsschutzes und über das Bundesamt für Verfassungsschutz (BVerfSchG)

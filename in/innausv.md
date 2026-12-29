@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 6 G v. 21.2.2025 I Nr. 51
 ausfertigung: '2020-01-20'
 quelle: https://www.gesetze-im-internet.de/innausv/
 doknr: BJNR010610020
-builddate: '20260506174906'
+builddate: '20261228215516'
 ---
 
 # Verordnung zu den Innovationsausschreibungen (InnAusV)
@@ -22,7 +22,7 @@ Quelle: <https://www.gesetze-im-internet.de/innausv/>
 > (+++ Zur Anwendung der V in der am 28.7.2022 geltenden Fassung vgl. § 19 Abs. 1 +++)  
 > (+++ § 9 in der am 24.2.2025 geltenden Fassung: Zur Anwendung vgl. § 19 Abs. 2 Satz 1 +++)  
 > Die V wurde als Art. 1 der V v. 20.1.2020 I 106 vom Bundesministerium für Wirtschaft und Energie und der Bundesregierung unter Berücksichtigung des Beschlusses des Deutschen Bundestages vom 12.12.2019 erlassen. Sie tritt gem. Art. 5 dieser V am 30.1.2020 in Kraft.  
-> Sie tritt gem. § 20 idF d. Art. 15 Nr. 12 G v. 21.12.2020 I 3138 am 31.12.2028 außer Kraft.
+> Sie tritt gem. § 20 idF d. Art. 15 Nr. 12 G v. 21.12.2020 I 3138 am 31.12.2028 außer Kraft, jetzt gem. § 20 idF d. Art. 6 G v. 21.12.2026 I Nr. 426 am 1.1.2027 außer Kraft .
 
 <!-- norm id="BJNE000101119" -->
 ## § 1 Anwendungsbereich

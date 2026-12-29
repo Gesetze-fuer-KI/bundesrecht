@@ -3,16 +3,16 @@ abkuerzung: AufenthG
 jurabk: AufenthG 2004
 titel: Gesetz über den Aufenthalt, die Erwerbstätigkeit und die Integration von Ausländern im Bundesgebiet
 kurztitel: Aufenthaltsgesetz
-stand: zuletzt geändert durch Art. 5 G v. 22.10.2026 I Nr. 318
+stand: zuletzt geändert durch Art. 14 G v. 22.12.2026 I Nr. 429
 ausfertigung: '2004-07-30'
 quelle: https://www.gesetze-im-internet.de/aufenthg_2004/
 doknr: BJNR195010004
-builddate: '20261027220042'
+builddate: '20261228215549'
 ---
 
 # Gesetz über den Aufenthalt, die Erwerbstätigkeit und die Integration von Ausländern im Bundesgebiet (AufenthG)
 
-Stand: zuletzt geändert durch Art. 5 G v. 22.10.2026 I Nr. 318
+Stand: zuletzt geändert durch Art. 14 G v. 22.12.2026 I Nr. 429
 
 Quelle: <https://www.gesetze-im-internet.de/aufenthg_2004/>
 

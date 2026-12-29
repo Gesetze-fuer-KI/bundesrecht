@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 13 G v. 22.10.2026 I Nr. 321
 ausfertigung: '1960-01-21'
 quelle: https://www.gesetze-im-internet.de/vwgo/
 doknr: BJNR000170960
-builddate: '20261109215502'
+builddate: '20261228215502'
 ---
 
 # Verwaltungsgerichtsordnung (VwGO)

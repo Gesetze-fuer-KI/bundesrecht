@@ -3,16 +3,16 @@ abkuerzung: SatDSiG
 jurabk: SatDSiG
 titel: Gesetz zum Schutz vor Gefährdung der Sicherheit der Bundesrepublik Deutschland durch das Verbreiten von hochwertigen Erdfernerkundungsdaten
 kurztitel: Satellitendatensicherheitsgesetz
-stand: Zuletzt geändert durch Art. 5 G v. 19.4.2021 I 771
+stand: Zuletzt geändert durch Art. 22 Abs. 15 G v. 22.12.2026 I Nr. 429
 ausfertigung: '2007-11-23'
 quelle: https://www.gesetze-im-internet.de/satdsig/
 doknr: BJNR259000007
-builddate: '20211231214743'
+builddate: '20261228215559'
 ---
 
 # Gesetz zum Schutz vor Gefährdung der Sicherheit der Bundesrepublik Deutschland durch das Verbreiten von hochwertigen Erdfernerkundungsdaten (SatDSiG)
 
-Stand: Zuletzt geändert durch Art. 5 G v. 19.4.2021 I 771
+Stand: Zuletzt geändert durch Art. 22 Abs. 15 G v. 22.12.2026 I Nr. 429
 
 Quelle: <https://www.gesetze-im-internet.de/satdsig/>
 

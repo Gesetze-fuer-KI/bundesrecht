@@ -5,7 +5,7 @@ titel: Verordnung über die Ausdehnung des grenznahen Raums und die der Grenzauf
 ausfertigung: '2014-08-14'
 quelle: https://www.gesetze-im-internet.de/grenzav_2014/
 doknr: BJNR144200014
-builddate: '20261223215529'
+builddate: '20261228215540'
 ---
 
 # Verordnung über die Ausdehnung des grenznahen Raums und die der Grenzaufsicht unterworfenen Gebiete (GrenzAV 2014)

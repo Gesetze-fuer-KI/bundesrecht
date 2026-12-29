@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 46 G v. 2.12.2024 I Nr. 387
 ausfertigung: '1995-10-11'
 quelle: https://www.gesetze-im-internet.de/ststatg_1995/
 doknr: BJNR140900995
-builddate: '20261222215558'
+builddate: '20261228215540'
 ---
 
 # Gesetz über Steuerstatistiken (StStatG)
@@ -182,7 +182,7 @@ Die Finanzamt- und Steuernummern, die Registernummer, die Postleitzahl und der O
 
 (2) Für die Statistik nach § 1 Absatz 1 Nummer 2 und die Aufgaben nach § 1 Absatz 2 übermitteln die Finanzbehörden der Länder den statistischen Ämtern der Länder die elektronischen Lohnsteuerbescheinigungen und den amtlichen Gemeindeschlüssel. Dieser wird nach dem Wohnsitz im Sinn des § 7 Absatz 2 des Zerlegungsgesetzes ermittelt. Die elektronischen Lohnsteuerbescheinigungen sind zu löschen, sobald sie für die in Satz 1 genannten Zwecke nicht mehr benötigt werden.
 
-<!-- norm id="BJNE000707123" -->
+<!-- norm id="BJNE000708123" -->
 ## § 7 Einzelangaben
 
 (1) Das Statistische Bundesamt und die statistischen Ämter der Länder haben die Ergebnisse der statistischen Erhebungen unverzüglich zu ermitteln und auf Anforderung zeitgleich dem Bundesministerium der Finanzen und den obersten Finanzbehörden der Länder vollständig zu übermitteln.

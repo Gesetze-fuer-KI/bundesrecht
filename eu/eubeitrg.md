@@ -7,7 +7,7 @@ stand: Geändert durch Art. 21 G v. 26.6.2013 I 1809
 ausfertigung: '2011-12-07'
 quelle: https://www.gesetze-im-internet.de/eubeitrg/
 doknr: BJNR259210011
-builddate: '20261222215606'
+builddate: '20261228215600'
 ---
 
 # Gesetz über die Durchführung der Amtshilfe bei der Beitreibung von Forderungen in Bezug auf bestimmte Steuern, Abgaben und sonstige Maßnahmen zwischen den Mitgliedstaaten der Europäischen Union (EUBeitrG)
@@ -106,7 +106,7 @@ Die örtliche Zuständigkeit richtet sich nach dem Dritten Abschnitt des Ersten 
 <!-- gliederung id="BJNG000200000" ebene="1" -->
 ## Abschnitt 2 Erteilen von Auskünften
 
-<!-- norm id="BJNE000600000" -->
+<!-- norm id="BJNE000601123" -->
 ### § 5 Erteilen von Auskünften an andere Mitgliedstaaten auf Ersuchen
 
 (1) Auf Ersuchen teilt das Verbindungsbüro dem Mitgliedstaat alle Auskünfte mit, die bei der Beitreibung einer Forderung gemäß § 1 voraussichtlich erheblich sein werden. Zur Beschaffung dieser Auskünfte veranlasst die Vollstreckungsbehörde alle dafür erforderlichen behördlichen Ermittlungen, die nach der Abgabenordnung in vergleichbaren Fällen vorgesehen sind.

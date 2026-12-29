@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 3 G v. 22.12.2025 I Nr. 363
 ausfertigung: '2019-12-14'
 quelle: https://www.gesetze-im-internet.de/fzulg/
 doknr: BJNR276310019
-builddate: '20261222215607'
+builddate: '20261228215601'
 ---
 
 # Gesetz zur steuerlichen Förderung von Forschung und Entwicklung (FZulG)
@@ -83,14 +83,14 @@ Bei der Ermittlung der Wertminderung nach Satz 3 sind Wertminderungen nach § 6 
 
 (7) Für Kooperationsvorhaben im Sinne des § 2 Absatz 4 Nummer 2 und 3 gilt für jeden am Vorhaben beteiligten Anspruchsberechtigten die Bemessungsgrundlage im Sinne des Absatzes 5, soweit nicht die Voraussetzungen des Absatzes 6 vorliegen.
 
-<!-- norm id="BJNE000501123" -->
+<!-- norm id="BJNE000502123" -->
 ## § 4 Höhe der Forschungszulage
 
 (1) Die Forschungszulage beträgt 25 Prozent der Bemessungsgrundlage nach § 3 Absatz 5. Anspruchsberechtigte, die als kleines und mittleres Unternehmen im Sinne der KMU-Definition des Anhang I der Allgemeinen Gruppenfreistellungsverordnung gelten, können zusätzlich eine Erhöhung der Forschungszulage um zehn Prozentpunkte beantragen.
 
 (2) Der Anspruch auf Forschungszulage entsteht mit Ablauf des Wirtschaftsjahres, in dem die förderfähigen Aufwendungen im Sinne des § 3 Absatz 1 und 2 vom Arbeitnehmer bezogen worden sind oder die nach § 3 Absatz 3 bis 4 förderfähigen Aufwendungen beim Anspruchsberechtigten entstanden sind.
 
-(3) Die Summe der für ein Forschungs- und Entwicklungsvorhaben gewährten staatlichen Beihilfen darf einschließlich der Forschungszulagen nach diesem Gesetz pro Unternehmen und Forschungs- und Entwicklungsvorhaben den Betrag von 15 000 000 Euro nicht überschreiten.
+(3) Die Summe der für ein Forschungs- und Entwicklungsvorhaben gewährten staatlichen Beihilfen darf einschließlich der Forschungszulagen nach diesem Gesetz pro Unternehmen und Forschungs- und Entwicklungsvorhaben den Betrag von 25 000 000 Euro nicht überschreiten.
 
 <!-- norm id="BJNE000602123" -->
 ## § 5 Antrag auf Forschungszulage
@@ -159,10 +159,16 @@ Die Forschungszulage kann nur für Forschungs- und Entwicklungsvorhaben im Sinne
 
 Ist der Forschungszulagenbescheid nach § 10 aufgehoben oder zuungunsten des Anspruchsberechtigten geändert worden, ist der Rückzahlungsanspruch nach Maßgabe der §§ 238 und 239 der Abgabenordnung vom Tag der Anrechnung der Forschungszulage an zu verzinsen. Der Zinslauf endet mit Ablauf des Tages, an dem der geänderte Forschungszulagenbescheid wirksam geworden ist. Maßgebend für die Zinsberechnung ist die Differenz zwischen der neu festgesetzten Forschungszulage und der vorher festgesetzten Forschungszulage. Zinsschuldner ist, bei wem die Forschungszulage nach § 10 Absatz 1 und/oder Absatz 2 auf die Einkommen- oder Körperschaftsteuer angerechnet wurde. Die Festsetzungsfrist beginnt mit Ablauf des Kalenderjahres, in dem der Forschungszulagenbescheid aufgehoben oder geändert worden ist.
 
-<!-- norm id="BJNE001300000" -->
+<!-- norm id="BJNE001301123" -->
 ## § 12 Anwendung der Abgabenordnung
 
-Die für Steuervergütungen geltenden Vorschriften der Abgabenordnung sind mit Ausnahme des § 163 der Abgabenordnung entsprechend anzuwenden. In öffentlich-rechtlichen Streitigkeiten über die aufgrund dieses Gesetzes ergehenden Verwaltungsakte der Finanzbehörden ist der Finanzrechtsweg gegeben.
+(1) Die für Steuervergütungen geltenden Vorschriften der Abgabenordnung sind mit Ausnahme des § 163 der Abgabenordnung entsprechend anzuwenden.
+
+(2) Wird der Antrag auf Erteilung einer Bescheinigung nach § 6 Absatz 1 spätestens vier Jahre nach Ablauf des Kalenderjahres gestellt, in dem das nach § 5 Absatz 1 Satz 1 maßgebliche Wirtschaftsjahr endet, so läuft die Festsetzungsfrist für die Forschungszulage nicht vor Ablauf von zwei Jahren nach Ablauf des Kalenderjahres ab, in dem unanfechtbar über den Antrag entschieden worden ist. Eine weitergehende Ablaufhemmung nach anderen Vorschriften bleibt unberührt.
+
+(3) Abweichend von § 170 Absatz 3 der Abgabenordnung beginnt die Frist für die Aufhebung, Änderung oder Berichtigung des Forschungszulagenbescheids nicht vor Ablauf des zweiten Kalenderjahres, das auf das Kalenderjahr folgt, in dem die Forschungszulage beantragt worden ist.
+
+(4) In öffentlich-rechtlichen Streitigkeiten über die aufgrund dieses Gesetzes ergehenden Verwaltungsakte der Finanzbehörden ist der Finanzrechtsweg gegeben.
 
 <!-- norm id="BJNE001400000" -->
 ## § 13 Verfolgung von Straftaten
@@ -189,7 +195,7 @@ Für die Forschungszulage gelten die Strafvorschriften des § 370 Absatz 1 bis 4
 
 Das Bundesministerium der Finanzen kann den Wortlaut dieses Gesetzes in der jeweils geltenden Fassung bekannt machen.
 
-<!-- norm id="BJNE001701123" -->
+<!-- norm id="BJNE001702123" -->
 ## § 16 Anwendungsregelung
 
 (1) Das Gesetz ist auf der Grundlage und im Rahmen der Vorgaben der AGVO anwendbar.
@@ -202,6 +208,8 @@ Das Bundesministerium der Finanzen kann den Wortlaut dieses Gesetzes in der jewe
 - 2\. den Tag des Wegfalls der Freistellungsvoraussetzungen
 
 im Bundesgesetzblatt bekannt zu machen.
+
+(4) § 12 Absatz 2 und 3 in der Fassung des Artikels 12 des Gesetzes vom 21. Dezember 2026 (BGBl. 2026 I Nr. 408) gilt für alle am 31. Dezember 2026 noch nicht abgelaufenen Festsetzungsfristen.
 
 <!-- norm id="BJNE002000123" -->
 ## § 16a Anonymisierung und Datenverarbeitung

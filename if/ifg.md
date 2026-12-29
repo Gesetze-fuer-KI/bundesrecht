@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 44 V v. 19.6.2020 I 1328
 ausfertigung: '2005-09-05'
 quelle: https://www.gesetze-im-internet.de/ifg/
 doknr: BJNR272200005
-builddate: '20200911213503'
+builddate: '20261228215600'
 ---
 
 # Gesetz zur Regelung des Zugangs zu Informationen des Bundes (IFG)

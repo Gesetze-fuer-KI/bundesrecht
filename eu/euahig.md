@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 3 G v. 22.12.2025 I Nr. 353
 ausfertigung: '2013-06-26'
 quelle: https://www.gesetze-im-internet.de/euahig/
 doknr: BJNR180910013
-builddate: '20261222215601'
+builddate: '20261228215544'
 ---
 
 # Gesetz über die Durchführung der gegenseitigen Amtshilfe in Steuersachen zwischen den Mitgliedstaaten der Europäischen Union (EUAHiG)
@@ -136,7 +136,7 @@ Dies gilt auch, wenn der Vorbescheid im Zuge einer Außenprüfung erteilt oder g
 
 (6) Die Gemeinden und Gemeindeverbände können Amtshilfe nach Maßgabe dieses Gesetzes in Anspruch nehmen. Sie gelten insoweit als Finanzbehörden im Sinne dieses Gesetzes.
 
-<!-- norm id="BJNE002301123" -->
+<!-- norm id="BJNE002302123" -->
 ### § 3a Automatisierter Abruf von Kontoinformationen
 
 (1) Das zentrale Verbindungsbüro nach § 3 Absatz 2 darf das Bundeszentralamt für Steuern ersuchen, bei den Kreditinstituten die in § 93b Absatz 1 und 1a der Abgabenordnung bezeichneten Daten abzurufen (§ 93 Absatz 7 Satz 1 Nummer 4c der Abgabenordnung), wenn der Abruf erforderlich ist zur Anwendung und Durchsetzung
@@ -227,7 +227,7 @@ Bezieht sich ein Ersuchen nach den §§ 4 und 6 auf eine Gruppe von Steuerpflich
 <!-- gliederung id="BJNG000300000" ebene="1" -->
 ## Abschnitt 3 Weitere Übermittlung von Informationen
 
-<!-- norm id="BJNE000807123" -->
+<!-- norm id="BJNE000808123" -->
 ### § 7 Automatische Übermittlung von Informationen
 
 (1) Das zentrale Verbindungsbüro übermittelt an andere Mitgliedstaaten systematisch auf elektronischem Weg, ohne vorheriges Ersuchen, alle verfügbaren Informationen zu in anderen Mitgliedstaaten ansässigen Personen über
@@ -342,7 +342,7 @@ Das zentrale Verbindungsbüro leitet Informationen, die andere Mitgliedstaaten s
 <!-- gliederung id="BJNG000400000" ebene="1" -->
 ## Abschnitt 4 Sonstige Formen der Verwaltungszusammenarbeit
 
-<!-- norm id="BJNE001103123" -->
+<!-- norm id="BJNE001104123" -->
 ### § 10 Anwesenheit von Bediensteten anderer Mitgliedstaaten im Inland
 
 (1) Auf Ersuchen der zuständigen Behörde eines anderen Mitgliedstaats kann das zentrale Verbindungsbüro gestatten, dass unter den von ihm festgelegten Voraussetzungen befugte Bedienstete des anderen Mitgliedstaats für Zwecke des Informationsaustauschs
@@ -507,7 +507,7 @@ In Fällen des Satzes 3 Nummer 2 können die erhaltenen Informationen und Schrif
 
 (4) Pflichten nach anderen Gesetzen, insbesondere die Meldeverpflichtung nach den Artikeln 33 und 34 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) in ihrer jeweils geltenden Fassung, bleiben unberührt.
 
-<!-- norm id="BJNE002106123" -->
+<!-- norm id="BJNE002107123" -->
 ### § 20 Statistiken und Bewertungen
 
 (1) Die zuständige Behörde überwacht und bewertet die Wirksamkeit der Zusammenarbeit der Verwaltungsbehörden in Deutschland im Einklang mit der Amtshilferichtlinie, einschließlich in Bezug auf die Bekämpfung von Steuerhinterziehung und -vermeidung.

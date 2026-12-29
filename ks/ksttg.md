@@ -6,7 +6,7 @@ kurztitel: Kryptowerte-Steuertransparenz-Gesetz
 ausfertigung: '2025-12-22'
 quelle: https://www.gesetze-im-internet.de/ksttg/
 doknr: BJNR1600B0025
-builddate: '20261222215559'
+builddate: '20261228215541'
 ---
 
 # Gesetz über die Meldepflicht von Anbietern und den automatischen Austausch von Informationen in Steuersachen bei Kryptowerte-Dienstleistungen (KStTG)
@@ -109,7 +109,7 @@ Quelle: <https://www.gesetze-im-internet.de/ksttg/>
 
 (25) Zweigniederlassung im Sinne dieses Gesetzes ist eine Einheit, ein Geschäft oder ein Büro eines Anbieters in einem Staat, die oder das nach den Regeln dieses Staates als Zweigniederlassung gilt oder anderweitig nach dem Recht dieses Staates als getrennt von anderen Einheiten, Geschäften oder Büros des Anbieters behandelt wird. Alle sich im selben Staat befindenden Einheiten, Geschäfte oder Büros eines Anbieters gelten als eine einzige Zweigniederlassung.
 
-<!-- norm id="BJNE000300000" -->
+<!-- norm id="BJNE000301123" -->
 ### § 2 Anwendungsbereich
 
 (1) Den Pflichten dieses Gesetzes unterliegen, wenn es sich um Anbieter handelt,
@@ -378,7 +378,7 @@ Für das Bußgeldverfahren gelten die §§ 389, 390 und 410 Absatz 1 Nummer 3 un
 
 Gegen Maßnahmen der Finanzbehörden nach diesem Gesetz ist vorbehaltlich des § 19 der Finanzrechtsweg gegeben.
 
-<!-- norm id="BJNE002200000" -->
+<!-- norm id="BJNE002201123" -->
 ### § 21 Anwendungsbestimmung
 
 Die Pflichten nach den Abschnitten 2 bis 5 sind erstmals für das Kalenderjahr 2026 zu erfüllen.

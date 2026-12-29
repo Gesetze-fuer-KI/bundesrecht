@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 3 G v. 22.12.2025 I Nr. 352
 ausfertigung: '2015-12-21'
 quelle: https://www.gesetze-im-internet.de/fkaustg/
 doknr: BJNR253110015
-builddate: '20261222215603'
+builddate: '20261228215559'
 ---
 
 # Gesetz zum automatischen Austausch von Informationen über Finanzkonten in Steuersachen (FKAustG)
@@ -139,7 +139,7 @@ Zuständige Behörde im Sinne dieses Gesetzes ist das Bundesministerium der Fina
 
 Die §§ 8 bis 26 legen die allgemeinen Melde- und Sorgfaltspflichten, die besonderen Sorgfaltsvorschriften und ergänzenden Melde- und Sorgfaltsvorschriften fest, die von meldenden Finanzinstituten zu beachten sind, damit das Bundeszentralamt für Steuern die Daten im Sinne des § 2 im Wege des automatischen Informationsaustauschs an die jeweils zuständige Behörde des anderen Staates im Sinne des § 1 Absatz 1 übermitteln kann.
 
-<!-- norm id="BJNE000902123" -->
+<!-- norm id="BJNE003200123" -->
 ### § 8 Allgemeine Meldepflichten
 
 (1) Vorbehaltlich der Absätze 2 bis 5 muss jedes meldende Finanzinstitut für jedes meldepflichtige Konto dieses meldenden Finanzinstituts dem Bundeszentralamt für Steuern folgende von ihnen nach diesem Gesetz erhobene Informationen gemäß § 5 Absatz 1 melden:

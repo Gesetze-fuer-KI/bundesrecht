@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 6 G v. 22.12.2025 I Nr. 353
 ausfertigung: '1972-09-08'
 quelle: https://www.gesetze-im-internet.de/astg/
 doknr: BJNR117130972
-builddate: '20261222215552'
+builddate: '20261228215533'
 ---
 
 # Gesetz über die Besteuerung bei Auslandsbeziehungen (AStG)
@@ -297,14 +297,14 @@ Für die Anwendung des § 7 Absatz 1 sind Einkünfte eines maßgebenden Wirtscha
 >
 > (+++ § 9: Zur Anwendung vgl. § 21 +++)
 
-<!-- norm id="BJNE001715123" -->
+<!-- norm id="BJNE001716123" -->
 ### § 10 Hinzurechnungsbetrag
 
 (1) Die nach § 7 Absatz 1 steuerpflichtigen Einkünfte sind bei dem Steuerpflichtigen als Hinzurechnungsbetrag anzusetzen. Ergibt sich ein negativer Betrag, so entfällt die Hinzurechnung.
 
 (2) Der Hinzurechnungsbetrag gehört zu den Einkünften im Sinne des § 20 Absatz 1 Nummer 1 des Einkommensteuergesetzes und gilt in dem Veranlagungszeitraum als zugeflossen, in dem das maßgebende Wirtschaftsjahr der ausländischen Gesellschaft endet. Gehören Anteile an der ausländischen Gesellschaft zu einem Betriebsvermögen, so gehört der Hinzurechnungsbetrag zu den Einkünften aus Gewerbebetrieb, aus Land- und Forstwirtschaft oder aus selbständiger Arbeit und erhöht den nach dem Einkommen- oder Körperschaftsteuergesetz ermittelten Gewinn des Betriebs für das Wirtschaftsjahr, in dem das Wirtschaftsjahr der ausländischen Gesellschaft endet. Sind dem Steuerpflichtigen die Anteile an der ausländischen Gesellschaft mittelbar zuzurechnen, gilt Satz 2 nur, soweit die Anteile an der unmittelbar gehaltenen vermittelnden Beteiligung zu einem Betriebsvermögen gehören. Auf den Hinzurechnungsbetrag sind § 3 Nummer 40 Satz 1 Buchstabe d, § 32d des Einkommensteuergesetzes, § 8b Absatz 1 des Körperschaftsteuergesetzes und § 9 Nummer 7 des Gewerbesteuergesetzes nicht anzuwenden.
 
-(3) Die dem Hinzurechnungsbetrag zugrunde liegenden Einkünfte sind in entsprechender Anwendung der Vorschriften des deutschen Steuerrechts zu ermitteln. Alle Einkünfte, für die die ausländische Gesellschaft Zwischengesellschaft ist, sind als Einkünfte aus Gewerbebetrieb zu behandeln; ihre Ermittlung hat gemäß § 4 Absatz 1 des Einkommensteuergesetzes zu erfolgen. § 10 Nummer 2 des Körperschaftsteuergesetzes ist auf eine von der ausländischen Gesellschaft zu entrichtende Vermögensteuer nicht anzuwenden. Steuerliche Vergünstigungen, die an die unbeschränkte Steuerpflicht oder an das Bestehen eines inländischen Betriebs oder einer inländischen Betriebsstätte anknüpfen, und die Vorschriften des Umwandlungssteuergesetzes bleiben unberücksichtigt. Verluste, die bei Einkünften entstanden sind, für die die ausländische Gesellschaft Zwischengesellschaft ist, können in entsprechender Anwendung des § 10d des Einkommensteuergesetzes, soweit sie die nach § 9 außer Ansatz zu lassenden Einkünfte übersteigen, abgezogen werden. Ein Verlustrücktrag ist nicht zulässig.
+(3) Die dem Hinzurechnungsbetrag zugrunde liegenden Einkünfte sind in entsprechender Anwendung der Vorschriften des deutschen Steuerrechts zu ermitteln. Alle Einkünfte, für die die ausländische Gesellschaft Zwischengesellschaft ist, sind als Einkünfte aus Gewerbebetrieb zu behandeln; ihre Ermittlung hat gemäß § 4 Absatz 1 des Einkommensteuergesetzes zu erfolgen. § 10 Nummer 2 des Körperschaftsteuergesetzes ist auf eine von der ausländischen Gesellschaft zu entrichtende Vermögensteuer nicht anzuwenden. Steuerliche Vergünstigungen, die an die unbeschränkte Steuerpflicht oder an das Bestehen eines inländischen Betriebs oder einer inländischen Betriebsstätte anknüpfen, und die Vorschriften des Umwandlungssteuergesetzes bleiben unberücksichtigt. Verluste, die bei Einkünften entstanden sind, für die die ausländische Gesellschaft Zwischengesellschaft ist, können in entsprechender Anwendung des § 10d des Einkommensteuergesetzes, soweit sie die nach § 9 dieses Gesetzes außer Ansatz zu lassenden Einkünfte übersteigen, abgezogen werden; die §§ 8c und 8d des Körperschaftsteuergesetzes gelten sinngemäß. Ein Verlustrücktrag ist nicht zulässig.
 
 (4) Bei der Ermittlung der Einkünfte, für die die ausländische Gesellschaft Zwischengesellschaft ist, dürfen nur solche Betriebsausgaben abgezogen werden, die mit diesen Einkünften in wirtschaftlichem Zusammenhang stehen.
 
@@ -470,7 +470,7 @@ ist bei der Ermittlung der Summe der Einkünfte ein Kürzungsbetrag nach Absatz 
 >
 > (+++ § 20: Zur Anwendung vgl. § 21 +++)
 
-<!-- norm id="BJNE003701123" -->
+<!-- norm id="BJNE003702123" -->
 ### § 21 Anwendungsvorschriften
 
 (1) Diese Fassung des Gesetzes gilt, sofern in den folgenden Absätzen nichts anderes bestimmt ist,
@@ -514,6 +514,8 @@ für den Zwischeneinkünfte hinzuzurechnen sind, die in einem Wirtschaftsjahr de
 (8) § 13 Absatz 1 und 3 in der am 24. Dezember 2025 geltenden Fassung ist erstmals anzuwenden für die Einkommen- und Körperschaftsteuer für den Veranlagungszeitraum und für die Gewerbesteuer für den Erhebungszeitraum, für den Zwischeneinkünfte hinzuzurechnen sind, die in einem Wirtschaftsjahr der Zwischengesellschaft oder der Betriebsstätte entstanden sind, das nach dem 31. Dezember 2021 beginnt.
 
 (9) Die §§ 9 und 13 Absatz 1 Satz 3 in der am 24. Dezember 2025 geltenden Fassung sind erstmals anzuwenden für die Einkommen- und Körperschaftsteuer für den Veranlagungszeitraum und für die Gewerbesteuer für den Erhebungszeitraum, für den Zwischeneinkünfte beziehungsweise Einkünfte mit Kapitalanlagecharakter hinzuzurechnen sind, die in einem Wirtschaftsjahr der Zwischengesellschaft oder der Betriebsstätte entstanden sind, das nach dem 31. Dezember 2025 beginnt. § 18 Absatz 1 Satz 4 in der am 24. Dezember 2025 geltenden Fassung ist für Verwaltungsakte, die nach dem 23. Dezember 2025 erlassen werden, anzuwenden. § 18 Absatz 2 in der am 24. Dezember 2025 geltenden Fassung ist für Verwaltungsakte anzuwenden, die nach dem 23. Dezember 2025 erlassen werden und die Hinzurechnung von Zwischeneinkünften betreffen, die in einem Wirtschaftsjahr der Zwischengesellschaft oder der Betriebsstätte entstanden sind, das nach dem 31. Dezember 2021 beginnt.
+
+(10) § 10 Absatz 3 Satz 5 in der am 23. Dezember 2026 geltenden Fassung ist erstmals anzuwenden für die Einkommen- und Körperschaftsteuer für den Veranlagungszeitraum und für die Gewerbesteuer für den Erhebungszeitraum, für den Zwischeneinkünfte hinzuzurechnen sind, die in einem Wirtschaftsjahr der Zwischengesellschaft oder der Betriebsstätte entstanden sind, das nach dem 31. Dezember 2026 beginnt.
 
 <!-- norm id="BJNE002901301" -->
 ### § 22 Neufassung des Gesetzes

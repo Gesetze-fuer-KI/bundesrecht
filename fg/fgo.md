@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 24 G v. 21.12.2026 I Nr. 408
 ausfertigung: '1965-10-06'
 quelle: https://www.gesetze-im-internet.de/fgo/
 doknr: BJNR014770965
-builddate: '20261222215535'
+builddate: '20261228215519'
 ---
 
 # Finanzgerichtsordnung (FGO)
@@ -416,7 +416,7 @@ Mehrere Klagebegehren können vom Kläger in einer Klage zusammen verfolgt werde
 
 (3) Absatz 2 gilt sinngemäß bei einer Klage, die sich gegen die Feststellung von Besteuerungsgrundlagen oder gegen die Festsetzung eines Steuermessbetrags richtet, wenn sie bei der Stelle angebracht wird, die zur Erteilung des Steuerbescheids zuständig ist.
 
-<!-- norm id="BJNE006704131" -->
+<!-- norm id="BJNE006705123" -->
 #### § 48
 
 (1) Gegen alle Verwaltungsakte, die nach der Abgabenordnung und den Steuergesetzen mit der gesonderten und einheitlichen Feststellung zusammenhängen, können Klage erheben:
