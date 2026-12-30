@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 9a G v. 14.12.2026 I Nr. 383
 ausfertigung: '2016-11-21'
 quelle: https://www.gesetze-im-internet.de/npsg/
 doknr: BJNR261510016
-builddate: '20261217215529'
+builddate: '20261229215642'
 ---
 
 # Neue-psychoaktive-Stoffe-Gesetz (NpSG)

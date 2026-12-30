@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 26 Abs. 7 G v. 20.11.2019 I 1724
 ausfertigung: '2004-03-31'
 quelle: https://www.gesetze-im-internet.de/zisag/
 doknr: BJNR048200004
-builddate: '20260506175133'
+builddate: '20261229215542'
 ---
 
 # Gesetz zur Ausführung des Beschlusses 2009/917/JI des Rates vom 30. November 2009 über den Einsatz der Informationstechnologie im Zollbereich sowie zur Verordnung (EG) Nr. 515/97 des Rates vom 13. März 1997 über die gegenseitige Amtshilfe zwischen Verwaltungsbehörden der Mitgliedstaaten und die Zusammenarbeit dieser Behörden mit der Kommission im Hinblick auf die ordnungsgemäße Anwendung der Zoll- und der Agrarregelung (ZISAG)

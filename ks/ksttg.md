@@ -6,7 +6,7 @@ kurztitel: Kryptowerte-Steuertransparenz-Gesetz
 ausfertigung: '2025-12-22'
 quelle: https://www.gesetze-im-internet.de/ksttg/
 doknr: BJNR1600B0025
-builddate: '20261228215541'
+builddate: '20261229215615'
 ---
 
 # Gesetz über die Meldepflicht von Anbietern und den automatischen Austausch von Informationen in Steuersachen bei Kryptowerte-Dienstleistungen (KStTG)
@@ -120,6 +120,8 @@ Quelle: <https://www.gesetze-im-internet.de/ksttg/>
   - b) ihren Satzungs- oder Vertragssitz im Inland haben und entweder im Inland Träger von Rechten und Pflichten sind oder verpflichtet sind, gegenüber einer inländischen Finanzbehörde Steuererklärungen oder andere Steuerinformationen abzugeben,
   - c) ihren Verwaltungssitz im Inland haben oder
   - d) ihre reguläre Geschäftstätigkeit im Inland ausüben.
+
+Anbieter, die den Pflichten dieses Gesetzes allein wegen ihrer durch eine Zweigniederlassung im Inland ausgeübten regulären Geschäftstätigkeit unterliegen, müssen diese Pflichten für die Meldezeiträume 2026 und 2027 nur in Bezug auf zu meldende Transaktionen erfüllen, die über die inländische Zweigniederlassung durchgeführt werden. Satz 2 gilt nur, wenn der Anbieter die Voraussetzungen des Satzes 1 Nummer 2 Buchstabe a, b oder c in einem Steuerhoheitsgebiet erfüllt, das den Melderahmen für Kryptowerte bisher nicht umgesetzt, aber die Umsetzung zugesagt hat.
 
 (2) Ein Kryptowerte-Betreiber, der die Voraussetzungen des Absatzes 1 Nummer 2 Buchstabe b, c oder d erfüllt, unterliegt nicht den Pflichten dieses Gesetzes, wenn er solche Pflichten in einem anderen Mitgliedstaat der Europäischen Union oder einem qualifizierten Drittstaat erfüllt, weil er dort steuerlich ansässig ist.
 
@@ -381,4 +383,6 @@ Gegen Maßnahmen der Finanzbehörden nach diesem Gesetz ist vorbehaltlich des §
 <!-- norm id="BJNE002201123" -->
 ### § 21 Anwendungsbestimmung
 
-Die Pflichten nach den Abschnitten 2 bis 5 sind erstmals für das Kalenderjahr 2026 zu erfüllen.
+(1) Die Pflichten nach den Abschnitten 2 bis 5 sind erstmals für das Kalenderjahr 2026 zu erfüllen.
+
+(2) § 2 Absatz 1 Satz 2 ist auf die Meldezeiträume 2026 und 2027 anzuwenden.

@@ -3,16 +3,16 @@ abkuerzung: SchwarzArbG
 jurabk: SchwarzArbG 2004
 titel: Gesetz zur Bekämpfung der Schwarzarbeit und illegalen Beschäftigung
 kurztitel: Schwarzarbeitsbekämpfungsgesetz
-stand: Zuletzt geändert durch Art. 8 Abs. 1 G v. 12.5.2026 I Nr. 137
+stand: Zuletzt geändert durch Art. 9 G v. 21.12.2026 I Nr. 432
 ausfertigung: '2004-07-23'
 quelle: https://www.gesetze-im-internet.de/schwarzarbg_2004/
 doknr: BJNR184210004
-builddate: '20260630215552'
+builddate: '20261229215620'
 ---
 
 # Gesetz zur Bekämpfung der Schwarzarbeit und illegalen Beschäftigung (SchwarzArbG)
 
-Stand: Zuletzt geändert durch Art. 8 Abs. 1 G v. 12.5.2026 I Nr. 137
+Stand: Zuletzt geändert durch Art. 9 G v. 21.12.2026 I Nr. 432
 
 Quelle: <https://www.gesetze-im-internet.de/schwarzarbg_2004/>
 

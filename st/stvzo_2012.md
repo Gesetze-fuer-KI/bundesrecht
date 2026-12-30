@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 1 V v. 10.6.2024 I Nr. 191
 ausfertigung: '2012-04-26'
 quelle: https://www.gesetze-im-internet.de/stvzo_2012/
 doknr: BJNR067910012
-builddate: '20250926220003'
+builddate: '20261229215544'
 ---
 
 # Straßenverkehrs-Zulassungs-Ordnung (StVZO)

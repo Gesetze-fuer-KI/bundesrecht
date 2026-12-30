@@ -2,16 +2,16 @@
 abkuerzung: BTÄO
 jurabk: BTÄO
 titel: Bundes-Tierärzteordnung
-stand: zuletzt geändert durch Art. 6 G v. 15.8.2019 I 1307
+stand: zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 433
 ausfertigung: '1965-05-17'
 quelle: https://www.gesetze-im-internet.de/bt_o/
 doknr: BJNR004160965
-builddate: '20260506174748'
+builddate: '20261229215505'
 ---
 
 # Bundes-Tierärzteordnung (BTÄO)
 
-Stand: zuletzt geändert durch Art. 6 G v. 15.8.2019 I 1307
+Stand: zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 433
 
 Quelle: <https://www.gesetze-im-internet.de/bt_o/>
 
@@ -23,6 +23,7 @@ Quelle: <https://www.gesetze-im-internet.de/bt_o/>
 > Umsetzung der
 > EGRL 36/2005 (CELEX Nr: 32005L0036) vgl. V v. 11.12.2007 I 2882
 > u. G v. 23.8.2011 I 1750 +++)
+> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 21.12.2026 I Nr. 433 +++)
 > ```
 
 <!-- norm id="BJNE000100326" -->
@@ -48,7 +49,7 @@ Quelle: <https://www.gesetze-im-internet.de/bt_o/>
 
 Die Berufsbezeichnung "Tierarzt" oder "Tierärztin" darf nur führen, wer als Tierarzt approbiert oder nach § 2 Abs. 2, 3 oder 4 zur vorübergehenden Ausübung des tierärztlichen Berufs befugt ist.
 
-<!-- norm id="BJNE000414123" -->
+<!-- norm id="BJNE000415129" -->
 ## § 4
 
 (1) Die Approbation als Tierarzt ist auf Antrag zu erteilen, wenn der Antragsteller
@@ -62,7 +63,7 @@ Die Berufsbezeichnung "Tierarzt" oder "Tierärztin" darf nur führen, wer als Ti
 (1a) Eine in einem der übrigen Mitgliedstaaten der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in einem Vertragsstaat, dem Deutschland und die Europäische Gemeinschaft oder Deutschland und die Europäische Union vertraglich einen entsprechenden Rechtsanspruch eingeräumt haben, abgeschlossene tierärztliche Ausbildung gilt als Ausbildung im Sinne des Absatzes 1 Nr. 4, wenn sie nachgewiesen wird durch Vorlage
 
 - 1\. eines in der Anlage zu diesem Gesetz aufgeführten Ausbildungsnachweises des jeweiligen Mitgliedstaats, der sich auf eine nach dem in der Anlage aufgeführten jeweiligen Stichtag begonnene Ausbildung bezieht, oder
-- 2\. eines Ausbildungsnachweises, der sich auf eine vor dem in der Anlage zu diesem Gesetz aufgeführten jeweiligen Stichtag begonnene Ausbildung bezieht und dem eine Bescheinigung der zuständigen Behörde des jeweiligen Staates darüber beigefügt wird, dass die Ausbildung den Anforderungen des Artikels 38 der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. EU Nr. L 255 S. 22, 2007 Nr. L 271 S. 18) in der jeweils geltenden Fassung entspricht.
+- 2\. eines Ausbildungsnachweises, der sich auf eine vor dem in der Anlage zu diesem Gesetz aufgeführten jeweiligen Stichtag begonnene Ausbildung bezieht und dem eine Bescheinigung der zuständigen Behörde des jeweiligen Staates darüber beigefügt wird, dass die Ausbildung den Anforderungen des Artikels 38 der Richtlinie 2005/36/EG in der Fassung vom 30. Juli 2025 entspricht.
 
 Gleichwertig den in Satz 1 Nr. 1 genannten Ausbildungsnachweisen sind von einem der übrigen Mitgliedstaaten der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder einem Vertragsstaat, dem Deutschland und die Europäische Gemeinschaft oder Deutschland und die Europäische Union vertraglich einen entsprechenden Rechtsanspruch eingeräumt haben, ausgestellte Ausbildungsnachweise des Tierarztes, die den in der Anlage zu Satz 1 für den jeweiligen Staat aufgeführten Bezeichnungen nicht entsprechen, aber mit einer Bescheinigung der zuständigen Behörde oder Stelle dieses Staates darüber vorgelegt werden, dass sie eine Ausbildung abschließen, die den Mindestanforderungen des Artikels 38 der Richtlinie 2005/36/EG entspricht, und dass sie den für diesen Staat in der Anlage zu Satz 1 Nr. 1 aufgeführten Nachweisen gleichstehen. Ausbildungsnachweise, die der Antragsteller außerhalb der Europäischen Union erworben hat, sind, sofern sie bereits in einem Mitgliedstaat nach Artikel 2 Abs. 2 der Richtlinie 2005/36/EG anerkannt worden sind und eine Bescheinigung der zuständigen Behörde dieses Mitgliedstaats beigefügt ist, dass sein Inhaber den tierärztlichen Beruf mindestens drei Jahre lang ununterbrochen in diesem Mitgliedstaat ausgeübt hat, den in Satz 1 Nr. 1 genannten Ausbildungsnachweisen gleichwertig, es sei denn, die Ausbildung weist wesentliche Unterschiede im Sinne des Absatzes 1b auf, die nicht ganz oder teilweise durch Kenntnisse und Fähigkeiten ausgeglichen werden, die im Rahmen einer tierärztlichen Berufspraxis erworben worden sind. Zu den Kenntnissen und Fähigkeiten im Sinne des Satzes 3 gehören auch berufsbezogene Kenntnisse und Fähigkeiten, die im Rahmen einer
 
@@ -74,7 +75,7 @@ erworben worden sind und im Falle der Fortbildung nach Nummer 2 nur, wenn die Fo
 - 1\. sich auf die festgestellten wesentlichen Unterschiede bezieht und
 - 2\. hinsichtlich des Verfahrens den Anforderungen genügt, die für das Ablegen der Tierärztlichen Prüfung gelten.
 
-Satz 6 Nummer 2 gilt nicht, soweit eine Rechtsverordnung nach § 5 Absatz 1 etwas anderes bestimmt. Über die Feststellung der wesentlichen Unterschiede ist Antragstellern spätestens vier Monate nach Eingang der für die Beurteilung der wesentlichen Unterschiede erforderlichen Unterlagen ein rechtsmittelfähiger Bescheid zu erteilen. Der Bescheid soll die Fächer benennen, deren Prüfung vorgesehen ist. Zusätzlich ist die Zuordnung der Ausbildung des Antragstellers nach Artikel 11 der Richtlinie 2005/36/EG mitzuteilen und auf die Zuordnung der innerstaatlichen tierärztlichen Ausbildung nach Artikel 11 Buchstabe e der Richtlinie 2005/36/EG hinzuweisen. Die zuständige Behörde stellt sicher, dass die Eignungsprüfung innerhalb von sechs Monaten ab Bekanntgabe des Bescheides abgelegt werden kann. Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates die Anlage zu diesem Gesetz späteren Änderungen von Anhang V Nummer 5.4.2 der Richtlinie 2005/36/EG anzupassen.
+Satz 6 Nummer 2 gilt nicht, soweit eine Rechtsverordnung nach § 5 Absatz 1 etwas anderes bestimmt. Über die Feststellung der wesentlichen Unterschiede ist Antragstellern spätestens vier Monate nach Eingang der für die Beurteilung der wesentlichen Unterschiede erforderlichen Unterlagen ein rechtsmittelfähiger Bescheid zu erteilen. Der Bescheid soll die Fächer benennen, deren Prüfung vorgesehen ist. Zusätzlich ist die Zuordnung der Ausbildung des Antragstellers nach Artikel 11 der Richtlinie 2005/36/EG mitzuteilen und auf die Zuordnung der innerstaatlichen tierärztlichen Ausbildung nach Artikel 11 Buchstabe e der Richtlinie 2005/36/EG hinzuweisen. Die zuständige Behörde stellt sicher, dass die Eignungsprüfung innerhalb von sechs Monaten ab Bekanntgabe des Bescheides abgelegt werden kann. Das Bundesministerium für Landwirtschaft, Ernährung und Heimat wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates die Anlage zu diesem Gesetz späteren Änderungen von Anhang V Nummer 5.4.2 der Richtlinie 2005/36/EG anzupassen.
 
 (1b) Wesentliche Unterschiede im Sinne des Absatzes 1a Satz 3 liegen vor, wenn
 
@@ -84,7 +85,7 @@ Satz 6 Nummer 2 gilt nicht, soweit eine Rechtsverordnung nach § 5 Absatz 1 etwa
 
 Fächer unterscheiden sich wesentlich, wenn deren Kenntnis eine maßgebliche Voraussetzung für die Ausübung des tierärztlichen Berufs ist und die Ausbildung der Antragsteller gegenüber der tierärztlichen Ausbildung im Geltungsbereich dieses Gesetzes bedeutende Abweichungen hinsichtlich des Inhalts aufweist.
 
-(1c) Die zuständigen Behörden des Landes, in dem der tierärztliche Beruf ausgeübt wird oder zuletzt ausgeübt worden ist, unterrichten die zuständigen Behörden des Herkunftsmitgliedstaats und soweit bekannt des Aufnahmemitgliedstaats über das Vorliegen strafrechtlicher Sanktionen, über die Rücknahme, den Widerruf und die Anordnung des Ruhens der Approbation oder Erlaubnis, über die Untersagung der Ausübung der Tätigkeit und über Tatsachen, die eine dieser Sanktionen oder Maßnahmen rechtfertigen würden; dabei sind die Vorschriften zum Schutz personenbezogener Daten einzuhalten. Erhalten die zuständigen Behörden Auskünfte der zuständigen Behörden von Aufnahmemitgliedstaaten, die sich auf die Ausübung des tierärztlichen Berufs auswirken könnten, so prüfen sie die Richtigkeit der Sachverhalte, befinden über Art und Umfang der durchzuführenden Prüfungen und unterrichten den Aufnahmemitgliedstaat über die Konsequenzen, die sie aus den übermittelten Auskünften ziehen. Die Länder benennen die Behörden und Stellen, die für die Ausstellung oder Entgegennahme der in der Richtlinie 2005/36/EG genannten Ausbildungsnachweise und sonstigen Unterlagen oder Informationen zuständig sind, sowie die Behörden und Stellen, die die Anträge annehmen und die Entscheidungen treffen können, die im Zusammenhang mit dieser Richtlinie stehen. Sie sorgen dafür, dass das Bundesministerium für Ernährung und Landwirtschaft unverzüglich unterrichtet wird. Das Bundesministerium für Ernährung und Landwirtschaft übermittelt die Informationen unverzüglich den anderen Mitgliedstaaten und der Europäischen Kommission. Die Länder können zur Wahrnehmung der Aufgaben nach den Sätzen 1 bis 3 gemeinsame Stellen bestimmen. Die Länder übermitteln dem Bundesministerium für Ernährung und Landwirtschaft die Angaben, die dieses für
+(1c) Die zuständigen Behörden des Landes, in dem der tierärztliche Beruf ausgeübt wird oder zuletzt ausgeübt worden ist, unterrichten die zuständigen Behörden des Herkunftsmitgliedstaats und soweit bekannt des Aufnahmemitgliedstaats über das Vorliegen strafrechtlicher Sanktionen, über die Rücknahme, den Widerruf und die Anordnung des Ruhens der Approbation oder Erlaubnis, über die Untersagung der Ausübung der Tätigkeit und über Tatsachen, die eine dieser Sanktionen oder Maßnahmen rechtfertigen würden; dabei sind die Vorschriften zum Schutz personenbezogener Daten einzuhalten. Erhalten die zuständigen Behörden Auskünfte der zuständigen Behörden von Aufnahmemitgliedstaaten, die sich auf die Ausübung des tierärztlichen Berufs auswirken könnten, so prüfen sie die Richtigkeit der Sachverhalte, befinden über Art und Umfang der durchzuführenden Prüfungen und unterrichten den Aufnahmemitgliedstaat über die Konsequenzen, die sie aus den übermittelten Auskünften ziehen. Die Länder benennen die Behörden und Stellen, die für die Ausstellung oder Entgegennahme der in der Richtlinie 2005/36/EG genannten Ausbildungsnachweise und sonstigen Unterlagen oder Informationen zuständig sind, sowie die Behörden und Stellen, die die Anträge annehmen und die Entscheidungen treffen können, die im Zusammenhang mit dieser Richtlinie stehen. Sie sorgen dafür, dass das Bundesministerium für Bundesministerium für Landwirtschaft, Ernährung und Heimat unverzüglich unterrichtet wird. Das Bundesministerium für Landwirtschaft, Ernährung und Heimat übermittelt die Informationen unverzüglich den anderen Mitgliedstaaten und der Europäischen Kommission. Die Länder können zur Wahrnehmung der Aufgaben nach den Sätzen 1 bis 3 gemeinsame Stellen bestimmen. Die Länder übermitteln dem Bundesministerium für Landwirtschaft, Ernährung und Heimat die Angaben, die dieses für
 
 - 1\. den Bericht nach Artikel 60 Absatz 1 Satz 1 der Richtlinie 2005/36/EG und
 - 2\. zur Weiterleitung an die Kommission für deren Bericht nach Artikel 60 Absatz 2 der Richtlinie 2005/36/EG
@@ -141,10 +142,10 @@ In dem Bescheid ist ausdrücklich darauf hinzuweisen, dass die Feststellung der 
 
 Die Nachweise nach Satz 1 Nr. 3 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Die Vorlage der Bescheinigung nach Satz 1 Nummer 5 soll nur verlangt werden, wenn Zweifel an der Richtigkeit des Befähigungs- oder Ausbildungsnachweises nach Satz 1 Nummer 2, insbesondere im Hinblick auf die in der Anlage aufgeführte Bezeichnung des Nachweises oder die aufgeführte ausstellende Stelle, bestehen, die ohne unverhältnismäßigen Aufwand nicht anders als durch die Vorlage dieser Bescheinigung ausgeräumt werden können. Haben die zuständigen Behörden berechtigte Zweifel an der Authentizität der in dem jeweiligen Herkunftsmitgliedstaat ausgestellten Bescheinigungen und Ausbildungsnachweise, können sie von den zuständigen Behörden des Herkunftsmitgliedstaats eine Bestätigung der Authentizität dieser Bescheinigungen und Nachweise sowie eine Bestätigung darüber verlangen, dass der Antragsteller die Mindestanforderungen der Ausbildung erfüllt, die in Artikel 38 der Richtlinie 2005/36/EG verlangt werden.
 
-<!-- norm id="BJNE000510123" -->
+<!-- norm id="BJNE000511129" -->
 ## § 5
 
-(1) Das Bundesministerium für Ernährung und Landwirtschaft regelt mit Zustimmung des Bundesrates in einer Verordnung zur Approbation von Tierärztinnen und Tierärzten unter Berücksichtigung von Artikel 38 der Richtlinie 2005/36/EG die Mindestanforderungen an die Ausbildung sowie das Nähere über die Prüfungen und die Approbation. In der Rechtsverordnung sind
+(1) Das Bundesministerium für Landwirtschaft, Ernährung und Heimat regelt mit Zustimmung des Bundesrates in einer Verordnung zur Approbation von Tierärztinnen und Tierärzten unter Berücksichtigung von Artikel 38 der Richtlinie 2005/36/EG die Mindestanforderungen an die Ausbildung sowie das Nähere über die Prüfungen und die Approbation. In der Rechtsverordnung sind
 
 - 1\. das Verfahren bei der Prüfung der Voraussetzungen des § 4 Absatz 1 Nummer 2 und 3, insbesondere die Vorlage der vom Antragsteller vorzulegenden Nachweise und die Ermittlung durch die zuständigen Behörden entsprechend den Artikeln 8, 50, 51, 56 und 56a der Richtlinie 2005/36/EG zu regeln sowie
 - 2\. die Fristen für
@@ -155,14 +156,14 @@ festzulegen.
 
 In der Rechtsverordnung können ferner Regelungen zur Durchführung der Eignungsprüfung nach § 4 Absatz 1a, der Kenntnisprüfung nach § 4 Absatz 2 sowie zur Erteilung und Verlängerung der Berufserlaubnis nach § 11 vorgesehen werden. Des Weiteren können in der Rechtsverordnung Regelungen getroffen werden, die von § 4 Absatz 1a Satz 6 Nummer 2 oder Absatz 2 Satz 4 Nummer 2 abweichen.
 
-(2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Falle des Erlasses eines Durchführungsrechtsaktes zur Einführung des Europäischen Berufsausweises für den tierärztlichen Beruf nach Artikel 4a Absatz 7 der Richtlinie 2005/36/EG
+(2) Das Bundesministerium für Landwirtschaft, Ernährung und Heimat wird ermächtigt, im Falle des Erlasses eines Durchführungsrechtsaktes zur Einführung des Europäischen Berufsausweises für den tierärztlichen Beruf nach Artikel 4a Absatz 7 der Richtlinie 2005/36/EG
 
 - 1\. die Ausstellung des Europäischen Berufsausweises,
 - 2\. die Übermittlung des Europäischen Berufsausweises an die zuständigen Behörden eines Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder eines Vertragsstaates, dem Deutschland und die Europäische Union vertraglich einen entsprechenden Rechtsanspruch eingeräumt haben,
 - 3\. die Einzelheiten des Verfahrens nach Artikel 4a Absatz 1 bis 6 und den Artikeln 4b bis 4e der Richtlinie 2005/36/EG sowie
 - 4\. die Durchführung der nach Artikel 4a Absatz 7 der Richtlinie 2005/36/EG erlassenen Durchführungsrechtsakte der Europäischen Kommission
 
-durch Rechtsverordnung mit Zustimmung des Bundesrates zu regeln. Das Bundesministerium für Ernährung und Landwirtschaft wird ferner ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates unter den Voraussetzungen des Satzes 1 im Hinblick auf die Ausstellung des Europäischen Berufsausweises im Falle wesentlicher Unterschiede im Sinne des § 4 Absatz 1b eine Eignungsprüfung oder Fortbildungsmaßnahmen zum Ausgleich der wesentlichen Unterschiede vorzuschreiben sowie die Einzelheiten der Eignungsprüfung zu regeln.
+durch Rechtsverordnung mit Zustimmung des Bundesrates zu regeln. Das Bundesministerium für Landwirtschaft, Ernährung und Heimat wird ferner ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates unter den Voraussetzungen des Satzes 1 im Hinblick auf die Ausstellung des Europäischen Berufsausweises im Falle wesentlicher Unterschiede im Sinne des § 4 Absatz 1b eine Eignungsprüfung oder Fortbildungsmaßnahmen zum Ausgleich der wesentlichen Unterschiede vorzuschreiben sowie die Einzelheiten der Eignungsprüfung zu regeln.
 
 (3) Abweichungen von den in den Absätzen 1 und 2 sowie der auf dieser Grundlage erlassenen Rechtsverordnung enthaltenen Regelungen des Verwaltungsverfahrens mit Ausnahme der Fristenregelung in § 4 Absatz 3c durch Landesrecht sind ausgeschlossen.
 
@@ -232,7 +233,7 @@ Auf die Approbation kann durch schriftliche Erklärung gegenüber der zuständig
 
 (4) Personen, denen eine Erlaubnis zur vorübergehenden Ausübung des tierärztlichen Berufs erteilt worden ist, haben im übrigen die Rechte und Pflichten eines Tierarztes
 
-<!-- norm id="BJNE001308124" -->
+<!-- norm id="BJNE001309129" -->
 ## § 11a
 
 (1) Staatsangehörige eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder eines Vertragsstaates, dem Deutschland und die Europäische Gemeinschaft oder Deutschland und die Europäische Union vertraglich einen entsprechenden Rechtsanspruch eingeräumt haben, die zur Ausübung des tierärztlichen Berufs in einem der übrigen Mitgliedstaaten der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder einem Vertragsstaat, dem Deutschland und die Europäische Gemeinschaft oder Deutschland und die Europäische Union vertraglich einen entsprechenden Rechtsanspruch eingeräumt haben, auf Grund einer nach deutschen Rechtsvorschriften abgeschlossenen tierärztlichen Ausbildung oder auf Grund eines in der Anlage zu § 4 Abs. 1a Satz 1 oder in § 4 Abs. 1a Satz 2 oder Satz 3 oder in § 15a genannten tierärztlichen Ausbildungsnachweises berechtigt sind, dürfen als Dienstleistungserbringer im Sinne der Vorschriften des Vertrages über die Arbeitsweise der Europäischen Union vorübergehend und gelegentlich den tierärztlichen Beruf im Geltungsbereich dieses Gesetzes ausüben, wenn sie zur Ausübung des tierärztlichen Berufs rechtmäßig in einem der übrigen Mitgliedstaaten der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in einem Vertragsstaat, dem Deutschland und die Europäische Gemeinschaft oder Deutschland und die Europäische Union vertraglich einen entsprechenden Rechtsanspruch eingeräumt haben, niedergelassen sind. Der vorübergehende und gelegentliche Charakter der Erbringung von Dienstleistungen wird im Einzelfall beurteilt, insbesondere anhand der Dauer, der Häufigkeit, der regelmäßigen Wiederkehr und der Kontinuität der Dienstleistungserbringung. Eine Berechtigung nach Satz 1 besteht nicht, wenn die Voraussetzungen einer Rücknahme, eines Widerrufs oder einer Ruhensanordnung, die sich auf die Tatbestände nach § 4 Abs. 1 Nr. 2 oder Nr. 3 beziehen, vorliegen, eine entsprechende Maßnahme mangels deutscher Berufszulassung jedoch nicht erlassen werden kann.
@@ -265,33 +266,43 @@ die Bescheinigungen dürfen bei ihrer Vorlage nicht älter als zwölf Monate sei
 
 Eine Untersagung nach Nummer 4 erlischt mit Zugang der Meldung nach Absatz 2 Satz 1 bis 4 bei der zuständigen Behörde.
 
-<!-- norm id="BJNE001405124" -->
+(6) Die zuständigen Behörden unterrichten sich gegenseitig über Meldungen nach Absatz 2 Satz 1 bis 4, deren Bestätigungen nach Absatz 2a Satz 1 und Maßnahmen nach Absatz 5.
+
+<!-- norm id="BJNE001406129" -->
 ## § 12
 
 (1) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates die Entgelte für tierärztliche Leistungen einschließlich der Preise und Preisspannen für vom Tierarzt angewandte Arzneimittel in einer Gebührenordnung zu regeln. Dabei ist den berechtigten Interessen der Tierärzte und der zur Zahlung der Entgelte Verpflichteten Rechnung zu tragen. Die Vorschriften der Deutschen Arzneitaxe sind zu berücksichtigen.
 
-(2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates die für das in Artikel 3 des Einigungsvertrages genannte Gebiet am 3. Oktober 1990 vorgeschriebene Höhe der Vergütungen nach der Gebührenordnung für tierärztliche Leistungen in regelmäßigen Abständen an die wirtschaftliche Entwicklung anzupassen. Dabei ist das Verhältnis der für das in Artikel 3 des Einigungsvertrages genannte Gebiet bestimmten Bezugsgröße der Sozialversicherung zu der Bezugsgröße für das Gebiet, in dem das Grundgesetz schon vor dem Beitritt gegolten hat, zu berücksichtigen.
+(2) Das Bundesministerium für Landwirtschaft, Ernährung und Heimat wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates die für das in Artikel 3 des Einigungsvertrages genannte Gebiet am 3. Oktober 1990 vorgeschriebene Höhe der Vergütungen nach der Gebührenordnung für tierärztliche Leistungen in regelmäßigen Abständen an die wirtschaftliche Entwicklung anzupassen. Dabei ist das Verhältnis der für das in Artikel 3 des Einigungsvertrages genannte Gebiet bestimmten Bezugsgröße der Sozialversicherung zu der Bezugsgröße für das Gebiet, in dem das Grundgesetz schon vor dem Beitritt gegolten hat, zu berücksichtigen.
 
 (3) (weggefallen)
 
-<!-- norm id="BJNE001509124" -->
+<!-- norm id="BJNE001510129" -->
 ## § 13
 
 (1) Die Approbation erteilt in den Fällen des § 4 Abs. 1 die zuständige Behörde des Landes, in dem der Antragsteller die Tierärztliche Prüfung oder in den Fällen des § 15 Abs. 6 die Tierärztliche Hauptprüfung abgelegt hat.
 
 (2) Die Entscheidungen nach § 4 Abs. 1 in Verbindung mit § 4 Absatz 1a, 2, 3 oder 6 Satz 4 und nach den §§ 11 und 15a trifft die zuständige Behörde des Landes, in dem der tierärztliche Beruf ausgeübt werden soll. Die Entscheidungen nach den § 4 Absatz 1c Satz 2, §§ 6 bis 8 trifft die zuständige Behörde des Landes, in dem der tierärztliche Beruf ausgeübt wird oder zuletzt ausgeübt worden ist. Sie übermittelt die Informationen nach § 11a Absatz 3 Satz 6. Satz 2 gilt entsprechend für die Entgegennahme der Verzichtserklärung nach § 10.
 
-(3) Die Entscheidungen nach § 9a trifft die zuständige Behörde des Landes, das nach den Absätzen 1 oder 2 für die Erteilung der Approbation zuständig ist. Sie übermittelt dem Bundesministerium für Ernährung und Landwirtschaft ferner die Unterlagen nach § 4 Absatz 1c Satz 4.
+(3) Die Entscheidungen nach § 9a trifft die zuständige Behörde des Landes, das nach den Absätzen 1 oder 2 für die Erteilung der Approbation zuständig ist. Sie übermittelt dem Bundesministerium für Landwirtschaft, Ernährung und Heimat ferner die Unterlagen nach § 4 Absatz 1c Satz 4.
+
+(3a) Soweit die Länder gemeinsame Stellen zur Vorbereitung der Entscheidungen nach den Absätzen 2 und 3, den Übermittlungen nach Absatz 2 Satz 3 und Absatz 3 Satz 2 oder der Entgegennahme der Verzichtserklärung nach § 10 bestimmt haben, können Anträge in diesen Verfahren auch bei der gemeinsamen Stelle gestellt werden; der Eingang bei ihr steht dem Eingang bei der zuständigen Behörde gleich. Die zuständige Behörde und die jeweilige gemeinsame Stelle dürfen einander die zur Wahrnehmung der übertragenen Aufgaben erforderlichen personenbezogenen Daten einschließlich der Daten nach Artikel 9 Absatz 1 und Artikel 10 der Verordnung (EU) 2016/679 übermitteln. Die Daten dürfen nur zu dem Zweck verarbeitet werden, zu dem sie übermittelt wurden, und sind spätestens ein Jahr nach dem bestandskräftigen Abschluss des Verfahrens oder, wird ein solches nicht durchgeführt, nach Erledigung der Aufgabe zu löschen.
 
 (4) Die Meldung nach § 11a Abs. 2 und § 4 Absatz 1c Satz 2 nimmt die zuständige Behörde des Landes entgegen, in dem die Dienstleistung erbracht werden soll oder erbracht worden ist. Die Informationsanforderungen nach § 11a Abs. 3 Satz 3 und die Unterrichtung des Herkunftsmitgliedstaats nach § 11a Absatz 3 Satz 4 erfolgt durch die zuständige Behörde des Landes, in dem die Dienstleistung erbracht wird oder erbracht worden ist. Sind von den Ländern hierfür gemeinsame Stellen eingerichtet worden, so legen die Länder die zuständigen Stellen fest. Die Bescheinigungen nach § 11a Abs. 4 stellt die zuständige Behörde des Landes aus, in dem der Antragsteller den tierärztlichen Beruf ausübt.
 
-(4a) Die zuständigen Behörden unterrichten sich gegenseitig über Meldungen nach § 11a Absatz 2 Satz 1 bis 4, deren Bestätigungen nach § 11a Absatz 2a Satz 1 und Maßnahmen nach § 11a Absatz 5.
+(4a) Zum Zweck der Feststellung, ob ein Verfahren nach diesem Gesetz bei einer anderen zuständigen Behörde bereits anhängig ist oder war, geben die nach den Absätzen 1 bis 3 zuständigen Behörden auf Ersuchen einer anderen nach den Absätzen 1 bis 3 zuständigen Behörde Auskunft darüber, ob ein Antragsteller nach den §§ 4, 11 oder 15c bereits bei der ersuchten Behörde einen Antrag gestellt hat auf
 
-(5) Entscheidungen über die Erteilung oder Versagung einer Approbation nach § 4 Absatz 1a, 2 oder 3 sowie über die Rücknahme einer nach diesen Vorschriften erteilten Approbation nach § 6 Absatz 1 oder § 7 Absatz 1 Satz 2 sind dem Bundesministerium für Ernährung und Landwirtschaft mitzuteilen.
+- 1\. eine Erteilung der Approbation nach § 4,
+- 2\. eine Erlaubnis zur vorübergehenden Ausübung des tierärztlichen Berufs nach § 11 oder
+- 3\. eine Genehmigung zur beschränkten Berufsausübung nach § 15c
+
+15cund zu welchem Zeitpunkt ein entsprechendes Verfahren eingeleitet worden ist. Bei abgeschlossenen Verfahren geben die ersuchten Behörden Auskunft über das Ergebnis. Die Daten nach den Sätzen 1 und 2 dürfen nur zu dem Zweck verwendet werden, zu dem sie übermittelt worden sind. Die nach den Sätzen 1 und 2 übermittelten Daten dürfen höchstens für die Dauer von einem Jahr aufbewahrt werden. Die Frist beginnt mit Ablauf desjenigen Monats, in dem die Daten übermittelt worden sind. Nach Ablauf der Aufbewahrungsfrist sind die Daten unverzüglich zu löschen. Sofern die Speicherung elektronisch erfolgt, hat die Löschung automatisiert zu erfolgen. Fristen zur Aufbewahrung, die sich aus anderen Rechtsvorschriften ergeben, bleiben unberührt.
+
+(5) (weggefallen)
 
 (6) (weggefallen)
 
-(7) Wenn ein Mitgliedstaat der Europäischen Union oder ein anderer Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder ein Vertragsstaat, dem Deutschland und die Europäische Gemeinschaft oder Deutschland und die Europäische Union vertraglich einen entsprechenden Rechtsanspruch eingeräumt haben, zur Erleichterung der Anwendung von Titel III Kapitel III der Richtlinie 2005/36/EG eine Bescheinigung des Herkunftsmitgliedstaats verlangt, dass die in Deutschland ausgestellten Nachweise über die geforderten Ausbildungsvoraussetzungen den in der Richtlinie 2005/36/ EG verlangten Nachweisen entsprechen, erteilt diese Bescheinigung das Bundesministerium für Ernährung und Landwirtschaft.
+(7) Wenn ein Mitgliedstaat der Europäischen Union oder ein anderer Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder ein Vertragsstaat, dem Deutschland und die Europäische Gemeinschaft oder Deutschland und die Europäische Union vertraglich einen entsprechenden Rechtsanspruch eingeräumt haben, zur Erleichterung der Anwendung von Titel III Kapitel III der Richtlinie 2005/36/EG in der Fassung vom 30. Juli 2025 eine Bescheinigung des Herkunftsmitgliedstaats verlangt, dass die in Deutschland ausgestellten Nachweise über die geforderten Ausbildungsvoraussetzungen den in der Richtlinie 2005/36/EG in der Fassung vom 30. Juli 2025 verlangten Nachweisen entsprechen, erteilt das Bundesministerium für Landwirtschaft, Ernährung und Heimat diese Bescheinigung. Das Bundesministerium für Landwirtschaft, Ernährung und Heimat kann die Aufgabe nach Satz 1 auf eine ihm nachgeordnete Bundesoberbehörde übertragen.
 
 (8) Soweit die in Deutschland zuständigen Stellen Informationen nach Anhang VII Nummer 1 Buchstabe d der Richtlinie 2005/36/EG an die zuständigen Behörden des Aufnahmemitgliedstaats zu übermitteln haben, hat dies binnen zwei Monaten zu erfolgen.
 
@@ -362,7 +373,7 @@ ist die Approbation als Tierarzt zu erteilen, wenn die zuständigen Behörden di
 
 (3) Bei den Staatsangehörigen der Mitgliedstaaten, deren Ausbildungsnachweise von der früheren Sowjetunion verliehen wurden und die Aufnahme des Berufs des Tierarztes gestatten oder aus denen hervorgeht, dass die Ausbildung im Falle Estlands vor dem 20. August 1991 aufgenommen wurde, ist die Approbation als Tierarzt zu erteilen, wenn die zuständigen Behörden dieses Mitgliedstaats bescheinigen, dass diese Ausbildungsnachweise hinsichtlich der Aufnahme und Ausübung des Berufs des Tierarztes in ihrem Hoheitsgebiet die gleiche Rechtsgültigkeit haben wie die von ihnen verliehenen Ausbildungsnachweise und eine von der gleichen Behörde ausgestellte Bescheinigung darüber vorgelegt wird, dass der Antragsteller in den fünf Jahren vor Ausstellung der Bescheinigung mindestens drei Jahre ununterbrochen tatsächlich und rechtmäßig den tierärztlichen Beruf in ihrem Hoheitsgebiet ausgeübt hat. Bei den Staatsangehörigen der Mitgliedstaaten, deren Ausbildungsnachweise von Estland vor dem 1. Mai 2004 verliehen wurden und die Aufnahme des Berufs des Tierarztes gestatten oder aus denen hervorgeht, dass die Ausbildung in Estland vor dem 1. Mai 2004 aufgenommen wurde, ist die Approbation als Tierarzt zu erteilen, wenn ihnen eine Bescheinigung darüber beigefügt ist, dass der Antragsteller in den sieben Jahren vor Ausstellung der Bescheinigung mindestens fünf Jahre ununterbrochen tatsächlich und rechtmäßig den tierärztlichen Beruf in Estland ausgeübt hat.
 
-<!-- norm id="BJNE002400124" -->
+<!-- norm id="BJNE002401129" -->
 ## § 15b
 
 (1) Abweichend von § 2 Absatz 1 und 2 genehmigt die zuständige Behörde Antragstellern, die Staatsangehörige eines anderen Mitgliedstaates der Europäischen Union, eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder eines Vertragsstaates sind, dem Deutschland und die Europäische Gemeinschaft oder Deutschland und die Europäische Union vertraglich einen entsprechenden Rechtsanspruch eingeräumt haben, das Ausüben bestimmter tierärztlicher Tätigkeiten, die Teile einer tierärztlichen Berufstätigkeit im Inland umfassen. Die Genehmigung darf nur erteilt werden, wenn
@@ -387,7 +398,7 @@ Eine Genehmigung nach Satz 1 darf nicht erteilt werden, wenn dem Antragsteller e
 
 (6) Für die Anordnung des Ruhens der Genehmigung nach Absatz 1 Satz 1 gilt § 8 entsprechend.
 
-(7) Die Entscheidungen nach Absatz 1 trifft die zuständige Behörde des Landes, in dem die genehmigte Tätigkeit ausgeübt werden soll. Die Entscheidungen nach den Absätzen 5 und 8 in Verbindung mit § 4 Absatz 1c Satz 2 trifft die zuständige Behörde des Landes, in dem die genehmigte Tätigkeit ausgeübt wird oder zuletzt ausgeübt worden ist. Für die Entgegennahme der Verzichtserklärung nach § 10 gilt Satz 2 entsprechend. Die Entscheidungen über die Erteilung oder Versagung einer Genehmigung nach Absatz 1 sollen im Benehmen mit dem Bundesministerium für Ernährung und Landwirtschaft getroffen werden.
+(7) Die Entscheidungen nach Absatz 1 trifft die zuständige Behörde des Landes, in dem die genehmigte Tätigkeit ausgeübt werden soll. Die Entscheidungen nach den Absätzen 5 und 8 in Verbindung mit § 4 Absatz 1c Satz 2 trifft die zuständige Behörde des Landes, in dem die genehmigte Tätigkeit ausgeübt wird oder zuletzt ausgeübt worden ist. Für die Entgegennahme der Verzichtserklärung nach § 10 gilt Satz 2 entsprechend. Die Entscheidungen über die Erteilung oder Versagung einer Genehmigung nach Absatz 1 sollen im Benehmen mit dem Bundesministerium für Landwirtschaft, Ernährung und Heimat getroffen werden.
 
 (8) § 4 Absatz 1c, die §§ 10, 13a und 13b gelten entsprechend.
 

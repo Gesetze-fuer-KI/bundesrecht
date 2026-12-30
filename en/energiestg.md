@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 11 G v. 25.9.2026 I Nr. 275
 ausfertigung: '2006-07-15'
 quelle: https://www.gesetze-im-internet.de/energiestg/
 doknr: BJNR153410006
-builddate: '20261006215508'
+builddate: '20261229215613'
 ---
 
 # Energiesteuergesetz (EnergieStG)

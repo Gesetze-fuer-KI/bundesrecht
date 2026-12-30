@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 19 Abs. 6 G v. 22.12.2025 I Nr. 369
 ausfertigung: '2014-11-26'
 quelle: https://www.gesetze-im-internet.de/milomeldv/
 doknr: BJNR182500014
-builddate: '20260506174614'
+builddate: '20261229215620'
 ---
 
 # Verordnung über Meldepflichten nach dem Mindestlohngesetz, dem Arbeitnehmer-Entsendegesetz und dem Arbeitnehmerüberlassungsgesetz (MiLoMeldV)

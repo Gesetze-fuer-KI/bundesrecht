@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 3 G v. 22.12.2025 I Nr. 352
 ausfertigung: '2015-12-21'
 quelle: https://www.gesetze-im-internet.de/fkaustg/
 doknr: BJNR253110015
-builddate: '20261228215559'
+builddate: '20261229215640'
 ---
 
 # Gesetz zum automatischen Austausch von Informationen über Finanzkonten in Steuersachen (FKAustG)
@@ -170,7 +170,7 @@ Zur Beschaffung der in Satz 2 genannten Informationen bis zu dem in Satz 2 Numme
 - 1\. Kontakt mit dem Kontoinhaber aufzunehmen sowie
 - 2\. elektronisch durchsuchbare Informationen eines verbundenen Rechtsträgers des meldenden Finanzinstituts zu überprüfen.
 
-Hätte das meldende Finanzinstitut seiner Verpflichtung nach den Sätzen 2 und 3 bereits bis zum 6. Dezember 2024 nachkommen müssen und ist dies unterblieben, so hat es die Verpflichtung nach den Sätzen 2 und 3 bis zum 31. Dezember 2025 und danach im Falle der Nichterlangung der nach Satz 2 zu beschaffenden Informationen bis zum Ende eines jeden Folgejahres nachzuholen.
+Hätte das meldende Finanzinstitut seiner Verpflichtung nach den Sätzen 2 und 3 bereits bis zum 6. Dezember 2024 nachkommen müssen und ist dies unterblieben, so hat es die Verpflichtung nach den Sätzen 2 und 3 bis zum 31. Dezember 2025 nachzuholen.
 
 (3) Die Steueridentifikationsnummer ist nicht zu melden, wenn vom betreffenden Staat keine Steueridentifikationsnummer ausgegeben wird.
 

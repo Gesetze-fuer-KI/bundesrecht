@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 7 G v. 8.12.2026 I Nr. 372
 ausfertigung: '2021-06-23'
 quelle: https://www.gesetze-im-internet.de/ttdsg/
 doknr: BJNR198210021
-builddate: '20261228215553'
+builddate: '20261229215634'
 ---
 
 # Gesetz über den Datenschutz und den Schutz der Privatsphäre in der Telekommunikation und bei digitalen Diensten (TDDDG)

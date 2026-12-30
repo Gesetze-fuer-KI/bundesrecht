@@ -3,16 +3,16 @@ abkuerzung: MOG
 jurabk: MOG
 titel: Gesetz zur Durchführung der gemeinsamen Marktorganisationen und der Direktzahlungen
 kurztitel: Marktorganisationsgesetz
-stand: zuletzt geändert durch Art. 2 G v. 23.10.2024 I Nr. 327
+stand: zuletzt geändert durch Art. 23 Abs. 62 G v. 21.12.2026 I Nr. 432
 ausfertigung: '1972-08-31'
 quelle: https://www.gesetze-im-internet.de/mog/
 doknr: BJNR016170972
-builddate: '20250204223003'
+builddate: '20261229215532'
 ---
 
 # Gesetz zur Durchführung der gemeinsamen Marktorganisationen und der Direktzahlungen (MOG)
 
-Stand: zuletzt geändert durch Art. 2 G v. 23.10.2024 I Nr. 327
+Stand: zuletzt geändert durch Art. 23 Abs. 62 G v. 21.12.2026 I Nr. 432
 
 Quelle: <https://www.gesetze-im-internet.de/mog/>
 

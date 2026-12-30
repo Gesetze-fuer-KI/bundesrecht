@@ -7,7 +7,7 @@ stand: zuletzt geändert durch Art. 3 G v. 3.2.2026 I Nr. 29
 ausfertigung: '2005-09-01'
 quelle: https://www.gesetze-im-internet.de/lfgb/
 doknr: BJNR261810005
-builddate: '20261207215508'
+builddate: '20261229215643'
 ---
 
 # Lebensmittel-, Bedarfsgegenstände- und Futtermittelgesetzbuch (LFGB)
@@ -960,10 +960,10 @@ Die Artikel 25 bis 27 der Verordnung (EU) Nr. 1223/2009 des Europäischen Parlam
 
 (4) Soweit im Einzelfall eine notwendige Anordnung oder eine sonstige notwendige Maßnahme nicht aufgrund der Absätze 1 und 2 getroffen werden kann, bleiben weitergehende Regelungen der Länder, einschließlich der Regelungen auf dem Gebiet des Polizeirechts, aufgrund derer eine solche Anordnung getroffen werden kann, anwendbar.
 
-<!-- norm id="BJNE004112116" -->
+<!-- norm id="BJNE004113130" -->
 ### § 40 Information der Öffentlichkeit
 
-(1) Die zuständige Behörde soll die Öffentlichkeit unter Nennung der Bezeichnung des Lebensmittels oder Futtermittels und des Lebensmittel- oder Futtermittelunternehmens, unter dessen Namen oder Firma das Lebensmittel oder Futtermittel hergestellt oder behandelt wurde oder in den Verkehr gelangt ist, und, wenn dies zur Gefahrenabwehr geeigneter ist, auch unter Nennung des Inverkehrbringers, nach Maßgabe des Artikels 10 der Verordnung (EG) Nr. 178/2002 informieren. Eine Information der Öffentlichkeit in der in Satz 1 genannten Art und Weise soll vorbehaltlich des Absatzes 1a auch erfolgen, wenn
+(1) Die zuständige Behörde soll die Öffentlichkeit unter Nennung der Bezeichnung des Lebensmittels oder Futtermittels und des Lebensmittel- oder Futtermittelunternehmens, unter dessen Namen oder Firma das Lebensmittel oder Futtermittel hergestellt oder behandelt wurde oder in den Verkehr gelangt ist, und, wenn dies zur Gefahrenabwehr geeigneter ist, auch unter Nennung des Inverkehrbringers, nach Maßgabe des Artikels 10 der Verordnung (EG) Nr. 178/2002 informieren. Eine Information der Öffentlichkeit in der in Satz 1 genannten Art und Weise soll auch erfolgen, wenn
 
 - 1\. der hinreichende Verdacht besteht, dass ein Mittel zum Tätowieren, ein kosmetisches Mittel oder ein Bedarfsgegenstand ein Risiko für die menschliche Gesundheit mit sich bringen kann,
 - 2\. der hinreichende Verdacht besteht, dass gegen Vorschriften im Anwendungsbereich dieses Gesetzes, die dem Schutz der Endverbraucher vor Gesundheitsgefährdungen dienen, verstoßen wurde,
@@ -974,14 +974,6 @@ Die Artikel 25 bis 27 der Verordnung (EU) Nr. 1223/2009 des Europäischen Parlam
 
 In den Fällen des Satzes 2 Nummer 3 bis 5 ist eine Information der Öffentlichkeit zulässig nach Abwägung der Belange der Betroffenen mit den Interessen der Öffentlichkeit an der Veröffentlichung.
 
-(1a) Die zuständige Behörde informiert die Öffentlichkeit unverzüglich unter Nennung der Bezeichnung des Lebensmittels oder Futtermittels sowie unter Nennung des Lebensmittel- oder Futtermittelunternehmens, unter dessen Namen oder Firma das Lebensmittel oder Futtermittel hergestellt oder behandelt oder in den Verkehr gelangt ist, wenn der durch Tatsachen, im Falle von Proben nach § 38 Absatz 2a Satz 2 auf der Grundlage von mindestens zwei Untersuchungen durch eine Stelle nach Artikel 37 Absatz 4 Buchstabe e der Verordnung (EU) 2017/625, hinreichend begründete Verdacht besteht, dass
-
-- 1\. in Vorschriften im Anwendungsbereich dieses Gesetzes festgelegte zulässige Grenzwerte, Höchstgehalte oder Höchstmengen überschritten wurden oder
-- 2\. ein nach Vorschriften im Anwendungsbereich dieses Gesetzes nicht zugelassener oder verbotener Stoff in dem Lebensmittel oder Futtermittel vorhanden ist oder
-- 3\. gegen sonstige Vorschriften im Anwendungsbereich dieses Gesetzes, die dem Schutz der Endverbraucher vor Gesundheitsgefährdungen oder vor Täuschung oder der Einhaltung hygienischer Anforderungen dienen, in nicht nur unerheblichem Ausmaß oder wiederholt verstoßen worden ist und die Verhängung eines Bußgeldes von mindestens dreihundertfünfzig Euro zu erwarten ist oder eine Sanktionierung wegen einer Straftat zu erwarten ist und deswegen gemäß § 41 des Gesetzes über Ordnungswidrigkeiten eine Abgabe an die Staatsanwaltschaft erfolgt ist.
-
-Verstöße gegen bauliche Anforderungen, die keine Gefahr einer nachteiligen Beeinflussung von Lebensmitteln bewirken, sowie Aufzeichnungs- oder Mitteilungspflichten, die keine Gefahr einer nachteiligen Beeinflussung von Lebensmitteln bewirken, bleiben nach Satz 1 Nummer 3 außer Betracht. Bei Verstößen gegen hygienische Anforderungen kann abweichend von Satz 1 in der Information der Name des Lebensmittel- oder Futtermittelunternehmers sowie der Betrieb, in dem der Verstoß festgestellt wurde, genannt werden. Während eines laufenden strafrechtlichen Ermittlungsverfahrens dürfen Informationen nach Satz 1 nur im Benehmen mit der zuständigen Staatsanwaltschaft herausgegeben werden, wenn hierdurch nicht der mit dem Verfahren verfolgte Untersuchungszweck gefährdet wird.
-
 (2) Eine Information der Öffentlichkeit nach Absatz 1 durch die Behörde ist nur zulässig, wenn andere ebenso wirksame Maßnahmen, insbesondere eine Information der Öffentlichkeit durch den Lebensmittel- oder Futtermittelunternehmer oder den Wirtschaftsbeteiligten, nicht oder nicht rechtzeitig getroffen werden oder die Endverbraucher nicht erreichen. Unbeschadet des Satzes 1 kann die Behörde ihrerseits die Öffentlichkeit auf
 
 - 1\. eine Information der Öffentlichkeit oder
@@ -989,11 +981,9 @@ Verstöße gegen bauliche Anforderungen, die keine Gefahr einer nachteiligen Bee
 
 durch den Lebensmittel- oder Futtermittelunternehmer oder den sonstigen Wirtschaftsbeteiligten hinweisen. Die Behörde kann unter den Voraussetzungen des Satzes 1 auch auf eine Information der Öffentlichkeit einer anderen Behörde hinweisen, soweit berechtigte Interessen der Endverbraucher in ihrem eigenen Zuständigkeitsbereich berührt sind.
 
-(3) Bevor die Behörde die Öffentlichkeit nach den Absätzen 1 und 1a informiert, hat sie den Hersteller oder den Inverkehrbringer anzuhören, sofern hierdurch die Erreichung des mit der Maßnahme verfolgten Zwecks nicht gefährdet wird. Satz 1 gilt nicht in einem Fall des Absatzes 2 Satz 2 oder 3.
+(3) Bevor die Behörde die Öffentlichkeit nach Absatz 1 informiert, hat sie den Hersteller oder den Inverkehrbringer anzuhören, sofern hierdurch die Erreichung des mit der Maßnahme verfolgten Zwecks nicht gefährdet wird. Satz 1 gilt nicht in einem Fall des Absatzes 2 Satz 2 oder 3.
 
 (4) Stellen sich die von der Behörde an die Öffentlichkeit gegebenen Informationen im Nachhinein als falsch oder die zu Grunde liegenden Umstände als unrichtig wiedergegeben heraus, so ist dies unverzüglich öffentlich bekannt zu machen, sofern der betroffene Wirtschaftsbeteiligte dies beantragt oder dies zur Wahrung erheblicher Belange des Gemeinwohls erforderlich ist. Sobald der der Veröffentlichung zu Grunde liegende Mangel beseitigt worden ist, ist in der Information der Öffentlichkeit unverzüglich hierauf hinzuweisen. Die Bekanntmachungen nach Satz 1 und Satz 2 sollen in derselben Weise erfolgen, in der die Information der Öffentlichkeit ergangen ist.
-
-(4a) Die Information nach Absatz 1a ist einschließlich zusätzlicher Informationen nach Absatz 4 sechs Monate nach der Veröffentlichung zu entfernen.
 
 (5) Abweichend von Absatz 1 ist das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit zuständige Behörde, soweit ein nicht im Inland hergestelltes Erzeugnis erkennbar nicht im Inland in den Verkehr gebracht worden ist und
 
@@ -1099,7 +1089,7 @@ zur Verfügung. Die Angaben nach Satz 2 sind um die Proben, Isolate und Nachweis
 
 (6) Die Absätze 2, 3 Satz 2 und Absatz 4 gelten nicht für Proben von Futtermitteln.
 
-<!-- norm id="BJNE004513116" -->
+<!-- norm id="BJNE004514130" -->
 ### § 44 Duldungs-, Mitwirkungs- und Übermittlungspflichten
 
 (1) Die Inhaberinnen oder Inhaber der in § 42 Absatz 2 bezeichneten Grundstücke, Räume, Einrichtungen und Geräte und die von ihnen bestellten Vertreter sind verpflichtet, die Maßnahmen nach den §§ 42 bis 43a sowie der Delegierten Verordnung (EU) 2019/2090 zu dulden und die in der Überwachung tätigen Personen bei der Erfüllung ihrer Aufgabe zu unterstützen, insbesondere ihnen auf Verlangen
@@ -1120,48 +1110,22 @@ zu übermitteln. Die in
 - 1\. Satz 1 oder
 - 2\. Artikel 18 Absatz 3 Satz 2 der Verordnung (EG) Nr. 178/2002, auch in Verbindung mit Artikel 5 Absatz 1 der Verordnung (EG) Nr. 767/2009,
 
-genannten Informationen sind so vorzuhalten, dass sie der zuständigen Behörde spätestens 24 Stunden nach Aufforderung in einem strukturierten, gängigen und maschinenlesbaren Format elektronisch übermittelt werden können. Die zuständige Behörde kann im Einzelfall Ausnahmen von den Anforderungen des Satzes 2 zulassen, soweit dies zur Vermeidung unbilliger Härten für den Lebensmittel- oder Futtermittelunternehmer geboten erscheint und es mit den in § 1 Absatz 1 Nummer 1 genannten Zwecken vereinbar ist.
+genannten Informationen sind so vorzuhalten, dass sie der zuständigen Behörde spätestens 24 Stunden nach Aufforderung in einem strukturierten, gängigen und maschinenlesbaren Format elektronisch übermittelt werden können. Die zuständige Behörde kann im Einzelfall Ausnahmen von den Anforderungen des Satzes 2 zulassen, soweit dies zur Vermeidung unbilliger Härten für den Lebensmittel- oder Futtermittelunternehmer geboten erscheint und es mit den in § 1 Absatz 1 Nummer 1 genannten Zwecken vereinbar ist. Sofern die zuständige Behörde Daten zum Wareneingang von Lebensmittelunternehmern anfordert, die von nicht mehr als zwanzig Lieferanten beliefert werden, genügen diese abweichend von Satz 3 ihrer Pflicht aus Satz 2, wenn sie die Daten vollständig und gut lesbar binnen 24 Stunden elektronisch übermitteln.
 
-(4) Ergänzend zu Artikel 19 Absatz 1 Satz 1 der Verordnung (EG) Nr. 178/2002 hat ein Lebensmittelunternehmer, der Grund zu der Annahme hat, dass
+(4) Nicht zur strafrechtlichen Verfolgung des Unterrichtenden oder Übermittelnden oder für ein Verfahren nach dem Gesetz über Ordnungswidrigkeiten gegen den Unterrichtenden oder Übermittelnden darf verwendet werden:
 
-- 1\. ein ihm angeliefertes Lebensmittel oder
-- 2\. ein von ihm erworbenes Lebensmittel, über das er die tatsächliche unmittelbare Sachherrschaft erlangt hat,
+- 1\. eine Unterrichtung nach Artikel 19 Absatz 1 oder 3 Satz 1 der Verordnung (EG) Nr. 178/2002 oder Artikel 20 Absatz 1 oder 3 Satz 1 der Verordnung (EG) Nr. 178/2002, auch in Verbindung mit Artikel 5 Absatz 1 der Verordnung (EG) Nr. 767/2009,
+- 2\. eine Übermittlung nach Absatz 3 Satz 1 oder nach Artikel 18 Absatz 3 Satz 2 der Verordnung (EG) Nr. 178/2002, auch in Verbindung mit Artikel 5 Absatz 1 der Verordnung (EG) Nr. 767/2009,
+- 3\. eine Übermittlung nach Artikel 17 Absatz 2 Satz 2 der Verordnung (EG) Nr. 1935/2004.
 
-einem Verkehrsverbot nach Artikel 14 Absatz 1 der Verordnung (EG) Nr. 178/2002 unterliegt, unverzüglich die zuständige Behörde schriftlich oder elektronisch unter Angabe seines Namens und seiner Anschrift darüber unter Angabe des Namens und der Anschrift desjenigen, von dem ihm das Lebensmittel angeliefert worden ist oder von dem er das Lebensmittel erworben hat, und des Datums der Anlieferung oder des Erwerbs zu unterrichten. Er unterrichtet dabei auch über von ihm hinsichtlich des Lebensmittels getroffene oder beabsichtigte Maßnahmen. Eine Unterrichtung nach Satz 1 ist nicht erforderlich bei einem Lebensmittel pflanzlicher Herkunft, das der Lebensmittelunternehmer
-
-- 1\. unschädlich beseitigt hat oder
-- 2\. so hergestellt oder behandelt hat oder nachvollziehbar so herzustellen oder zu behandeln beabsichtigt, dass es einem Verkehrsverbot nach Artikel 14 Absatz 1 der Verordnung (EG) Nr. 178/2002 nicht mehr unterliegt.
-
-(4a) Hat der Verantwortliche eines Labors, das Analysen bei Lebensmitteln durchführt, aufgrund einer von dem Labor erstellten Analyse einer im Inland von einem Lebensmittel gezogenen Probe Grund zu der Annahme, dass das Lebensmittel einem Verkehrsverbot nach Artikel 14 Absatz 1 der Verordnung (EG) Nr. 178/2002 unterliegen würde, so hat er die zuständige Behörde von dem Zeitpunkt und dem Ergebnis der Analyse, der angewandten Analysenmethode und dem Auftraggeber der Analyse unverzüglich schriftlich oder elektronisch zu unterrichten. Die Befugnisse nach § 42 Absatz 2 gelten auch im Fall des Satzes 1.
-
-(5) Ergänzend zu Artikel 20 Absatz 1 Satz 1 der Verordnung (EG) Nr. 178/2002, auch in Verbindung mit Artikel 5 Absatz 1 der Verordnung (EG) Nr. 767/2009, hat ein Futtermittelunternehmer, der Grund zu der Annahme hat, dass
-
-- 1\. ein ihm angeliefertes Futtermittel oder
-- 2\. ein von ihm erworbenes Futtermittel, über das er die tatsächliche unmittelbare Sachherrschaft erlangt hat,
-
-einem Verkehrsverbot nach Artikel 15 Absatz 1 der Verordnung (EG) Nr. 178/2002, auch in Verbindung mit Artikel 4 Absatz 1 Unterabsatz 2 der Verordnung (EG) Nr. 767/2009, unterliegt, unverzüglich die zuständige Behörde schriftlich oder elektronisch unter Angabe seines Namens und seiner Anschrift darüber unter Angabe des Namens und der Anschrift desjenigen, von dem ihm das Futtermittel angeliefert worden ist oder von dem er das Futtermittel erworben hat, und des Datums der Anlieferung oder des Erwerbs zu unterrichten. Er unterrichtet dabei auch über von ihm hinsichtlich des Futtermittels getroffene oder beabsichtigte Maßnahmen. Eine Unterrichtung nach Satz 1 ist nicht erforderlich bei
-
-- 1\. einem Futtermittel, das der Futtermittelunternehmer unschädlich beseitigt hat,
-- 2\. einem Futtermittel pflanzlicher Herkunft, das der Futtermittelunternehmer so hergestellt oder behandelt hat oder nachvollziehbar so herzustellen oder zu behandeln beabsichtigt, dass es einem Verkehrsverbot nach Artikel 15 Absatz 1 der Verordnung (EG) Nr. 178/2002, auch in Verbindung mit Artikel 4 Absatz 1 Unterabsatz 2 der Verordnung (EG) Nr. 767/2009, nicht mehr unterliegt.
-
-(5a) Hat der Verantwortliche eines Labors, das Analysen bei Futtermitteln durchführt, aufgrund einer von dem Labor erstellten Analyse einer im Inland von einem Futtermittel gezogenen Probe Grund zu der Annahme, dass das Futtermittel einem Verbot nach Artikel 15 Absatz 1 der Verordnung (EG) Nr. 178/2002 unterliegen würde, so hat er die zuständige Behörde von dem Zeitpunkt und dem Ergebnis der Analyse, der angewandten Analysenmethode und dem Auftraggeber der Analyse unverzüglich schriftlich oder elektronisch zu unterrichten. Die Befugnisse nach § 42 Absatz 2 gelten auch im Fall des Satzes 1.
-
-(6) Eine
-
-- 1\. Unterrichtung nach Artikel 19 Absatz 1 oder 3 Satz 1 der Verordnung (EG) Nr. 178/2002 oder Artikel 20 Absatz 1 oder 3 Satz 1 der Verordnung (EG) Nr. 178/2002, auch in Verbindung mit Artikel 5 Absatz 1 der Verordnung (EG) Nr. 767/2009, oder nach Absatz 4a oder Absatz 5a,
-- 2\. Übermittlung nach Absatz 3 Satz 1 oder nach Artikel 18 Absatz 3 Satz 2 der Verordnung (EG) Nr. 178/2002, auch in Verbindung mit Artikel 5 Absatz 1 der Verordnung (EG) Nr. 767/2009,
-- 3\. Übermittlung nach Artikel 17 Absatz 2 Satz 2 der Verordnung (EG) Nr. 1935/2004
-
-darf nicht zur strafrechtlichen Verfolgung des Unterrichtenden oder Übermittelnden oder für ein Verfahren nach dem Gesetz über Ordnungswidrigkeiten gegen den Unterrichtenden oder Übermittelnden verwendet werden. Satz 1 Nummer 1 gilt auch, wenn der Unterrichtung eine Unterrichtung nach Absatz 4 Satz 1 oder Absatz 5 Satz 1 vorausgegangen ist. Die durch eine Unterrichtung nach Artikel 19 Absatz 1 oder 3 Satz 1 oder Artikel 20 Absatz 1 oder 3 Satz 1 der Verordnung (EG) Nr. 178/2002, auch in Verbindung mit Artikel 5 Absatz 1 der Verordnung (EG) Nr. 767/2009, erlangten Informationen dürfen von der für die Überwachung zuständigen Behörde nur für Maßnahmen zur Erfüllung der in
+Die Information, die durch eine Unterrichtung nach Artikel 19 Absatz 1 oder 3 Satz 1 oder Artikel 20 Absatz 1 oder 3 Satz 1 der Verordnung (EG) Nr. 178/2002, auch in Verbindung mit Artikel 5 Absatz 1 der Verordnung (EG) Nr. 767/2009, erlangt werden, dürfen von der für die Überwachung zuständigen Behörde nur für Maßnahmen zur Erfüllung der Zwecke verwendet werden, die genannt werden in
 
 - 1\. § 1 Absatz 1 Nummer 1,
-- 2\. § 1 Absatz 1 Nummer 2, soweit ein Fall des § 1 Absatz 1a Nummer 1 vorliegt,
+- 2\. § 1 Absatz 1 Nummer 2, sofern ein Fall des § 1 Absatz 1a Nummer 1 vorliegt,
 - 3\. § 1 Absatz 1 Nummer 4 Buchstabe a Doppelbuchstabe aa oder
-- 4\. § 1 Absatz 2
+- 4\. § 1 Absatz 2.
 
-genannten Zwecke verwendet werden.
-
-<!-- norm id="BJNE007706116" -->
+<!-- norm id="BJNE007707130" -->
 ### § 44a Mitteilungs- und Übermittlungspflichten über Untersuchungsergebnisse zu gesundheitlich nicht erwünschten Stoffen
 
 (1) Ein Lebensmittelunternehmer oder ein Futtermittelunternehmer ist verpflichtet, unter Angabe seines Namens und seiner Anschrift ihm vorliegende Untersuchungsergebnisse über Gehalte an gesundheitlich nicht erwünschten Stoffen wie Pflanzenschutzmitteln, Stoffen mit pharmakologischer Wirkung, Schwermetallen, Mykotoxinen und Mikroorganismen in und auf Lebensmitteln oder Futtermitteln nach näherer Bestimmung einer Rechtsverordnung nach Absatz 3 den zuständigen Behörden mitzuteilen, sofern sich eine solche Verpflichtung nicht bereits aus anderen Rechtsvorschriften ergibt. Nicht nach Satz 1 mitzuteilen sind Untersuchungsergebnisse,
@@ -1171,7 +1135,7 @@ genannten Zwecke verwendet werden.
 
 Nicht als Untersuchung, in deren Rahmen der Gehalt eines in Satz 1 genannten Stoffs quantitativ bestimmt werden kann, ist dabei insbesondere eine Untersuchung anzusehen, die durchgeführt wird mit einem Screening-Verfahren im Sinne des Anhangs V Teil B Kapitel I Nummer 1 Unterabsatz 3 der Verordnung (EG) Nr. 152/2009 der Kommission vom 27. Januar 2009 zur Festlegung der Probenahmeverfahren und Analysemethoden für die amtliche Untersuchung von Futtermitteln (ABl. L 54 vom 26.2.2009, S. 1), die zuletzt durch die Verordnung (EU) 2017/771 (ABl. L 115 vom 4.5.2017, S. 22) geändert worden ist, oder des Anhangs I Kapitel I Nummer 1.2 der Verordnung (EU) 2017/644 der Kommission vom 5. April 2017 zur Festlegung der Probenahmeverfahren und Analysemethoden für die Kontrolle der Gehalte an Dioxinen, dioxinähnlichen PCB und nicht dioxinähnlichen PCB in bestimmten Lebensmitteln sowie zur Aufhebung der Verordnung (EU) Nr. 589/2014 (ABl. L 92 vom 6.4.2017, S. 9). Eine Mitteilung nach Satz 1 darf nicht zur strafrechtlichen Verfolgung des Mitteilenden oder für ein Verfahren nach dem Gesetz über Ordnungswidrigkeiten gegen den Mitteilenden verwendet werden.
 
-(2) Die zuständigen Behörden der Länder übermitteln nach näherer Bestimmung einer Rechtsverordnung nach Absatz 3 in anonymisierter Form die ihnen vorliegenden Untersuchungsergebnisse über Gehalte an gesundheitlich nicht erwünschten Stoffen in oder auf Lebensmitteln oder Futtermitteln an das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit, sofern sich eine solche Verpflichtung nicht bereits aufgrund anderer Rechtsvorschriften ergibt. Nicht nach Satz 1 zu übermitteln sind Untersuchungsergebnisse, die, soweit im Rahmen der Untersuchung der Gehalt eines in Satz 1 genannten Stoffs quantitativ bestimmt werden kann, keinen quantitativ bestimmten Gehalt eines in Satz 1 genannten Stoffs aufweisen, wobei, soweit ein solcher Gehalt einem Summenwert entspricht, kein einziger Beitrag zu diesem Summenwert quantitativ bestimmt worden sein darf. Nicht als Untersuchung, in deren Rahmen der Gehalt eines in Satz 1 genannten Stoffs quantitativ bestimmt werden kann, ist dabei insbesondere eine Untersuchung anzusehen, die durchgeführt wird mit einem Screening-Verfahren im Sinne des Anhangs V Teil B Kapitel I Nummer 1 Unterabsatz 3 der Verordnung (EG) Nr. 152/2009 oder des Anhangs I Kapitel I Nummer 1.2 der Verordnung (EU) 2017/644. Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit erstellt vierteljährlich einen Bericht über Gehalte an gesundheitlich nicht erwünschten Stoffen in oder auf Lebensmitteln oder Futtermitteln.
+(2) Die zuständigen Behörden der Länder übermitteln nach näherer Bestimmung einer Rechtsverordnung nach Absatz 3 in anonymisierter Form die ihnen vorliegenden Untersuchungsergebnisse über Gehalte an gesundheitlich nicht erwünschten Stoffen in oder auf Lebensmitteln oder Futtermitteln an das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit, sofern sich eine solche Verpflichtung nicht bereits aufgrund anderer Rechtsvorschriften ergibt. Nicht nach Satz 1 zu übermitteln sind Untersuchungsergebnisse, die, soweit im Rahmen der Untersuchung der Gehalt eines in Satz 1 genannten Stoffs quantitativ bestimmt werden kann, keinen quantitativ bestimmten Gehalt eines in Satz 1 genannten Stoffs aufweisen, wobei, soweit ein solcher Gehalt einem Summenwert entspricht, kein einziger Beitrag zu diesem Summenwert quantitativ bestimmt worden sein darf. Nicht als Untersuchung, in deren Rahmen der Gehalt eines in Satz 1 genannten Stoffs quantitativ bestimmt werden kann, ist dabei insbesondere eine Untersuchung anzusehen, die durchgeführt wird mit einem Screening-Verfahren im Sinne des Anhangs V Teil B Kapitel I Nummer 1 Unterabsatz 3 der Verordnung (EG) Nr. 152/2009 oder des Anhangs I Kapitel I Nummer 1.2 der Verordnung (EU) 2017/644. Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit erstellt halbjährlich einen Bericht über Gehalte an gesundheitlich nicht erwünschten Stoffen in oder auf Lebensmitteln oder Futtermitteln.
 
 (3) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit es zur Erfüllung der in § 1 Absatz 1 Nummer 1 oder 4 Buchstabe a Doppelbuchstabe aa, auch in Verbindung mit § 1 Absatz 3, genannten Zwecke erforderlich ist,
 
@@ -1661,7 +1625,7 @@ Die aufgrund des § 57a oder nach § 57b erlassenen Rechtsverordnungen sowie die
 - 1\. durch eine in Absatz 1 Nummer 8 oder Nummer 10 oder in Absatz 2 Nummer 1a Buchstabe a oder Buchstabe b bezeichnete Handlung aus grobem Eigennutz für sich oder einen anderen Vermögensvorteile großen Ausmaßes erlangt oder
 - 2\. eine in Absatz 1 Nummer 8 oder Nummer 10 oder in Absatz 2 Nummer 1a Buchstabe a oder Buchstabe b bezeichnete Handlung beharrlich wiederholt.
 
-<!-- norm id="BJNE006114116" -->
+<!-- norm id="BJNE006115130" -->
 ### § 60 Bußgeldvorschriften
 
 (1) Ordnungswidrig handelt, wer eine der in
@@ -1693,9 +1657,8 @@ bezeichneten Handlung fahrlässig begeht.
 - 18\. entgegen § 32 Absatz 2 in Verbindung mit einer Rechtsverordnung nach Absatz 1 Nummer 6 einen Bedarfsgegenstand in den Verkehr bringt,
 - 19\. entgegen § 44 Absatz 1 eine Maßnahme nach § 42 Absatz 2 Nummer 1 oder 2 oder eine Probenahme nach § 43 Absatz 1 Satz 1 nicht duldet oder eine in der Überwachung tätige Person nicht unterstützt,
 - 20\. entgegen § 44 Absatz 2 Satz 1 eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt,
-- 21\. entgegen § 44 Absatz 3 Satz 1, auch in Verbindung mit Satz 2, eine Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig übermittelt,
-- 22\. entgegen § 44 Absatz 4 Satz 1 oder Satz 2, Absatz 4a oder Absatz 5 Satz 1 oder Satz 2 oder Absatz 5a die zuständige Behörde nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig unterrichtet,
-- 22a\. entgegen § 44a Absatz 1 Satz 1 in Verbindung mit einer Rechtsverordnung nach § 44a Absatz 3 eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
+- 21\. entgegen § 44 Absatz 3 Satz 1, auch in Verbindung mit Satz 2, auch in Verbindung mit Satz 4, eine Information nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig übermittelt,
+- 22\. entgegen § 44a Absatz 1 Satz 1 in Verbindung mit einer Rechtsverordnung nach § 44a Absatz 3 eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
 - 23\. entgegen § 51 Absatz 3 Satz 2 eine dort genannte Maßnahme oder die Entnahme einer Probe nicht duldet oder eine in der Durchführung des Monitorings tätige Person nicht unterstützt,
 - 24\. in anderen als den in § 59 Absatz 1 Nummer 19 bezeichneten Fällen entgegen § 53 Absatz 1 Satz 1 ein Erzeugnis in das Inland verbringt,
 - 25\. entgegen § 57 Absatz 2 Satz 1 Nummer 2 in Verbindung mit einer Rechtsverordnung nach § 23 Nummer 1 oder entgegen § 57 Absatz 2 Satz 1 Nummer 3 ein Futtermittel ausführt,
@@ -1724,7 +1687,7 @@ bezeichneten Handlung fahrlässig begeht.
 
 - 1\. einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Gemeinschaft, der Europäischen Union oder der Europäischen Atomgemeinschaft zuwiderhandelt, die inhaltlich einem in Absatz 2
   - a) Nummer 1 bis 13, 18, 24 oder Nummer 25 bezeichneten Gebot oder Verbot entspricht, soweit eine Rechtsverordnung nach § 62 Absatz 1 Nummer 2 Buchstabe a für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
-  - b) Nummer 19 bis 22a oder Nummer 23 bezeichneten Gebot oder Verbot entspricht, soweit eine Rechtsverordnung nach § 62 Absatz 1 Nummer 2 Buchstabe b für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, oder
+  - b) Nummer 19 bis 22 oder Nummer 23 bezeichneten Gebot oder Verbot entspricht, soweit eine Rechtsverordnung nach § 62 Absatz 1 Nummer 2 Buchstabe b für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, oder
 - 2\. einer anderen als in Absatz 3 genannten unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Gemeinschaft, der Europäischen Union oder der Europäischen Atomgemeinschaft zuwiderhandelt, die inhaltlich einer Regelung entspricht, zu der die in Absatz 2
   - a) Nummer 26 Buchstabe a genannten Vorschriften ermächtigen, soweit eine Rechtsverordnung nach § 62 Absatz 1 Nummer 2 Buchstabe a für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
   - b) Nummer 26 Buchstabe b genannten Vorschriften ermächtigen, soweit eine Rechtsverordnung nach § 62 Absatz 1 Nummer 2 Buchstabe b für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.

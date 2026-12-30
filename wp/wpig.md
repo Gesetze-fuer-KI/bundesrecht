@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 9 G v. 9.4.2026 I Nr. 97
 ausfertigung: '2021-05-12'
 quelle: https://www.gesetze-im-internet.de/wpig/
 doknr: BJNR099010021
-builddate: '20261125215508'
+builddate: '20261229215554'
 ---
 
 # Gesetz zur Beaufsichtigung von Wertpapierinstituten (WpIG)
@@ -268,10 +268,10 @@ Für Einrichtungen und Unternehmen im Sinne von Satz 1 Nummern 4 und 5 gelten di
 
 (2) Ein Unternehmen mit Sitz im Inland, das keine Bankgeschäfte im Sinne des § 1 Absatz 1 Satz 2 des Kreditwesengesetzes betreibt und das als Wertpapierdienstleistung nur die Anlagevermittlung, die Anlageberatung oder das Platzierungsgeschäft erbringt und dies ausschließlich für Rechnung und unter der Haftung eines Wertpapierinstituts, das seinen Sitz im Inland hat oder nach § 73 Absatz 1 im Inland tätig ist (vertraglich gebundener Vermittler), gilt nicht als Wertpapierinstitut, wenn das haftende Wertpapierinstitut dies der Bundesanstalt zuvor angezeigt hat. Die Tätigkeit des vertraglich gebundenen Vermittlers wird dem haftenden Wertpapierinstitut zugerechnet. Ändern sich die von dem haftenden Wertpapierinstitut angezeigten Verhältnisse, sind die neuen Verhältnisse unverzüglich der Bundesanstalt anzuzeigen. Für den Inhalt der Anzeigen nach den Sätzen 1 und 3 und die beizufügenden Unterlagen und Nachweise können durch Rechtsverordnung nach § 14 Absatz 3 Satz 1 nähere Bestimmungen getroffen werden. Die Bundesanstalt führt über die ihr angezeigten vertraglich gebundenen Vermittler nach diesem Absatz ein öffentliches Register auf ihrer Internetseite, das das haftende Wertpapierinstitut, die vertraglich gebundenen Vermittler, das Datum des Beginns und des Endes der Tätigkeit nach Satz 1 ausweist. Für die Voraussetzungen zur Aufnahme in das Register, den Inhalt und die Führung des Registers können durch Rechtsverordnung nach § 14 Absatz 3 nähere Bestimmungen getroffen werden; insbesondere kann dem haftenden Unternehmen ein schreibender Zugriff auf die für dieses Unternehmen einzurichtende Seite des Registers eingeräumt und ihm die Verantwortlichkeit für die Richtigkeit und Aktualität dieser Seite übertragen werden.
 
-<!-- norm id="BJNE000500000" -->
+<!-- norm id="BJNE000501128" -->
 #### § 4 Gesetzlicher Aufsichtsrahmen für Große Wertpapierinstitute
 
-§ 1 Absatz 3c Satz 1, 2 Nummer 2 und 3, die §§ 2a, 2d, 2e, 3, 6a bis 10e, 10g bis 18, 19 bis 22, 24b bis 25d, 25f, 25g, 25l, 25m, 26 bis 31, 36 bis 38, 44 bis 48t, 49, 54a, 55, 55a, 55b, 56 Absatz 2 Nummer 3 Buchstabe b bis d und f bis n, Absatz 4, 4a, 5 bis 8 und § 60b des Kreditwesengesetzes, einschließlich der aufgrund dieser Bestimmungen erlassenen Rechtsverordnungen, gelten auch für Große Wertpapierinstitute. Die §§ 12, 20 bis 23, 38 bis 54, 55 Nummer 1 und 2 und § 56 bis 63 sowie 76 bis 78 dieses Gesetzes finden auf Große Wertpapierinstitute keine Anwendung.
+§ 1 Absatz 3c Satz 1, 2 Nummer 2 und 3, die §§ 2a, 2d, 2e, 3, 6a bis 10e, 10g bis 13, 13c, 15, 17 bis 19, 21, 24b bis 25d, 25f, 25g, 25l, 25m, 26 bis 31, 36 bis 38, 44 bis 48t, 49, 54a, 55, 55a, 55b, 56 Absatz 2 Nummer 3 Buchstabe b bis d und f bis n, Absatz 4, 4a, 5 bis 8 und § 60b des Kreditwesengesetzes, einschließlich der aufgrund dieser Bestimmungen erlassenen Rechtsverordnungen, gelten auch für Große Wertpapierinstitute. Die §§ 12, 20 bis 23, 38 bis 54, 55 Nummer 1 und 2 und § 56 bis 63 sowie 76 bis 78 dieses Gesetzes finden auf Große Wertpapierinstitute keine Anwendung.
 
 <!-- gliederung id="BJNG000300000" ebene="2" -->
 ### Abschnitt 2 Aufgaben und grundlegende Befugnisse der Bundesanstalt
@@ -1342,19 +1342,17 @@ Die Abberufung von Arbeitnehmervertretern im Aufsichtsrat erfolgt allein nach de
 - 1\. die Informationen zum geschlechtsspezifischen Lohngefälle, die für die Zwecke des Artikels 75 Absatz 1 der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 erforderlich sind; die Vorgaben der Anzeigenverordnung betreffend die Anzeigen nach § 24 Absatz 1d des Kreditwesengesetzes sind entsprechend anwendbar, und
 - 2\. die für einen Vergleich der Diversität in den Instituten nach Artikel 91 Absatz 9 in Verbindung mit Artikel 75 Absatz 1 der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 erforderlichen Informationen; die Vorgaben der Anzeigenverordnung betreffend die Anzeigen nach § 24 Absatz 1e des Kreditwesengesetzes sind entsprechend anwendbar.
 
-<!-- norm id="BJNE006703128" -->
+<!-- norm id="BJNE009900128" -->
 #### § 66 Anzeigepflichten für Kleine und Mittlere Wertpapierinstitute
 
-(1) Ein Kleines oder Mittleres Wertpapierinstitut, das über die Erlaubnis für die Dienstleistungen nach § 2 Absatz 2 Nummer 10 oder § 2 Absatz 3 Nummer 2 verfügt oder auf eigene Rechnung im Sinne des § 17 Absatz 1 handelt, hat der bei der Deutschen Bundesbank geführten Evidenzzentrale vierteljährlich (Beobachtungszeitraum) die Kreditnehmer (Millionenkreditnehmer) anzuzeigen, deren Kreditvolumen 1 Million Euro oder mehr beträgt (Millionenkreditmeldegrenze). § 14 Absatz 2 bis 4 und die §§ 19 und 20 des Kreditwesengesetzes sowie Teil 2 und 3 der Großkredit- und Millionenkreditverordnung gelten entsprechend.
+(1) Ein Kleines oder Mittleres Wertpapierinstitut hat der Deutschen Bundesbank unverzüglich nach Ablauf eines jeden Quartals Informationen zu seiner finanziellen Situation (Finanzinformationen) einzureichen. Die Deutsche Bundesbank leitet die Angaben mit ihrer Stellungnahme an die Bundesanstalt weiter; diese kann auf die Weiterleitung bestimmter Angaben verzichten. Die Bundesanstalt kann im Einzelfall die Frist zur Einreichung von einzelnen Informationen oder der Informationen insgesamt verkürzen.
 
-(2) Ein Kleines oder Mittleres Wertpapierinstitut hat der Deutschen Bundesbank unverzüglich nach Ablauf eines jeden Quartals Informationen zu seiner finanziellen Situation (Finanzinformationen) einzureichen. Die Deutsche Bundesbank leitet die Angaben mit ihrer Stellungnahme an die Bundesanstalt weiter; diese kann auf die Weiterleitung bestimmter Angaben verzichten. Die Bundesanstalt kann im Einzelfall die Frist zur Einreichung von einzelnen Informationen oder der Informationen insgesamt verkürzen.
-
-(3) Ein Mittleres Wertpapierinstitut hat der Bundesanstalt und der Deutschen Bundesbank jährlich anzuzeigen:
+(2) Ein Mittleres Wertpapierinstitut hat der Bundesanstalt und der Deutschen Bundesbank jährlich anzuzeigen:
 
 - 1\. die Informationen, die für einen Vergleich der Vergütungstrends und -praktiken im Sinne des Artikels 34 Absatz 1 der Richtlinie (EU) 2019/2034 in der Fassung vom 27. November 2024 erforderlich sind, wenn seine bilanziellen und außerbilanziellen Vermögenswerte, gemessen am Durchschnitt der letzten vier vorangegangenen Geschäftsjahre, mehr als 300 Millionen Euro betragen oder es von der Bundesanstalt oder der Deutschen Bundesbank dazu aufgefordert wird; der Vergleich umfasst auch die Vergütungstrends und -praktiken in Bezug auf die Mitglieder des Verwaltungs- oder Aufsichtsorgans, und
 - 2\. die Informationen über Geschäftsleiter, Mitglieder des Verwaltungs- oder Aufsichtsorgans und Mitarbeiter mit jeweils einer Gesamtvergütung von jährlich mindestens 1 Million Euro im Sinne des Artikels 34 Absatz 4 der Richtlinie (EU) 2019/2034 in der Fassung vom 27. November 2024, die für eine aggregierte Veröffentlichung durch die Europäische Bankenaufsichtsbehörde erforderlich sind.
 
-(4) Ein Mittleres Wertpapierinstitut, dessen bilanzielle und außerbilanzielle Vermögenswerte, gemessen am Durchschnitt der letzten vier vorangegangenen Geschäftsjahre, mehr als 300 Millionen Euro betragen oder das von der Bundesanstalt oder der Deutschen Bundesbank dazu aufgefordert wird, hat der Bundesanstalt und der Deutschen Bundesbank dreijährlich anzuzeigen:
+(3) Ein Mittleres Wertpapierinstitut, dessen bilanzielle und außerbilanzielle Vermögenswerte, gemessen am Durchschnitt der letzten vier vorangegangenen Geschäftsjahre, mehr als 300 Millionen Euro betragen oder das von der Bundesanstalt oder der Deutschen Bundesbank dazu aufgefordert wird, hat der Bundesanstalt und der Deutschen Bundesbank dreijährlich anzuzeigen:
 
 - 1\. die Informationen zum geschlechtsspezifischen Lohngefälle, die für die Zwecke des Artikels 34 Absatz 1 der Richtlinie (EU) 2019/2034 in der Fassung vom 27. November 2024 erforderlich sind, und
 - 2\. die Informationen zum Vergleich der Diversität in den Instituten, die für die Zwecke des Artikels 26 der Richtlinie (EU) 2019/2034 in der Fassung vom 27. November 2024 erforderlich sind.
@@ -1462,7 +1460,7 @@ hat dies der Bundesanstalt und der Deutschen Bundesbank unverzüglich anzuzeigen
 <!-- gliederung id="BJNG002300000" ebene="2" -->
 ### Abschnitt 2 Errichten einer Zweigniederlassung und grenzüberschreitender Dienstleistungsverkehr durch Wertpapierinstitute mit Sitz in einem anderen Vertragsstaat
 
-<!-- norm id="BJNE007403128" -->
+<!-- norm id="BJNE010000128" -->
 #### § 73 Errichten einer Zweigniederlassung durch Wertpapierinstitute mit Sitz in einem anderen Vertragsstaat
 
 (1) Ein Wertpapierinstitut mit Sitz in einem anderen Vertragsstaat darf ohne Erlaubnis durch die Bundesanstalt über eine Zweigniederlassung oder über nach § 3 Absatz 2 angezeigte vertraglich gebundene Vermittler, die ihren Sitz oder gewöhnlichen Aufenthalt im Inland haben, im Inland Wertpapierdienstleistungen erbringen, wenn das Wertpapierinstitut von der zuständigen Behörde seines Herkunftsvertragsstaates zugelassen worden ist, die erbrachten Wertpapierdienstleistungen von der Zulassung abgedeckt sind und das Wertpapierinstitut von der zuständigen Behörde im Einklang mit den einschlägigen unionsrechtlichen Vorgaben, insbesondere der Richtlinie 2014/65/EU, der Richtlinie (EU) 2019/2034 sowie der Verordnung (EU) 2019/2033, beaufsichtigt wird. § 53 des Kreditwesengesetzes ist in diesem Fall nicht anzuwenden. § 14 der Gewerbeordnung bleibt unberührt.
@@ -1683,7 +1681,7 @@ Der Sonderbeauftragte hat begangene Verstöße gegen eine Anordnung nach § 79 A
 
 (2) Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
 
-<!-- norm id="BJNE008405128" -->
+<!-- norm id="BJNE010100128" -->
 ### § 83 Bußgeldvorschriften
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
@@ -1694,14 +1692,15 @@ Der Sonderbeauftragte hat begangene Verstöße gegen eine Anordnung nach § 79 A
 - 4\. entgegen § 21 Absatz 6 ein Mitglied eines Verwaltungs- oder Aufsichtsorgans bestellt,
 - 5\. entgegen
   - a) § 24 Absatz 1 Satz 1, Absatz 2 Satz 1 oder 4, Absatz 3 Satz 1, auch in Verbindung mit Satz 2 oder 3, oder entgegen § 24 Absatz 5, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 14 Absatz 3 Satz 1 oder 3, oder
-  - b) § 64 Absatz 1 oder 2 Satz 2, den §§ 65, 66 Absatz 1 Satz 1, § 67 Absatz 1 oder 2 Satz 1, § 70 Absatz 1 Satz 1, auch in Verbindung mit Satz 2, § 71 Absatz 1 Satz 1 oder Absatz 4 Satz 1 oder § 72 Absatz 1 Satz 1
+  - b) § 64 Absatz 1 oder 2 Satz 2, § 65, § 67 Absatz 1 oder 2 Satz 1, § 70 Absatz 1 Satz 1, auch in Verbindung mit Satz 2, § 71 Absatz 1 Satz 1 oder Absatz 4 Satz 1 oder § 72 Absatz 1 Satz 1
   eine Anzeige nicht, nicht richtig oder nicht rechtzeitig erstattet,
 - 6\. entgegen § 28 Absatz 1 nicht sicherstellt, dass ein vertraglich gebundener Vermittler zuverlässig und geeignet ist und einen Kunden informiert und in Kenntnis setzt,
 - 7\. entgegen § 28 Absatz 2 einen Nachweis nicht oder nicht mindestens fünf Jahre aufbewahrt,
 - 8\. entgegen § 37 Nummer 1 eine Korrespondenzbeziehung oder eine sonstige Geschäftsbeziehung mit einer Bank-Mantelgesellschaft aufnimmt oder fortführt,
 - 9\. entgegen § 37 Nummer 2 erster Halbsatz ein Konto errichtet oder führt,
-- 10\. einer vollziehbaren Anordnung nach § 49, § 54 oder § 68 zuwiderhandelt oder
-- 11\. entgegen § 66 Absatz 2 Satz 1 oder § 76 Absatz 1 Satz 1 oder Satz 3 eine Finanzinformation, einen Jahresabschluss, einen Lagebericht oder einen Prüfungsbericht nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig einreicht.
+- 10\. einer vollziehbaren Anordnung nach § 49, § 54 oder § 68 zuwiderhandelt,
+- 11\. entgegen § 66 Absatz 1 Satz 1 eine Anzeige nicht, nicht richtig oder nicht rechtzeitig erstattet oder
+- 12\. entgegen § 76 Absatz 1 Satz 1 oder 3 einen Jahresabschluss, einen Lagebericht oder einen Prüfungsbericht nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig einreicht.
 
 (2) Ordnungswidrig handelt, wer eine Rückzahlung von Verbindlichkeiten aus Eigenmittelinstrumenten eines Großen Wertpapierinstituts, die nach Artikel 28 Absatz 1 Unterabsatz 1 Buchstabe b, Artikel 52 Absatz 1 Unterabsatz 1 Buchstabe a oder Artikel 63 Unterabsatz 1 Buchstabe a der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012 (ABl. L 176 vom 27.6.2013, S. 1; L 208 vom 2.8.2013, S. 68; L 321 vom 30.11.2013, S. 6; L 193 vom 21.7.2015, S. 166; L 20 vom 25.1.2017, S. 3), die zuletzt durch die Verordnung (EU) 2020/873 (ABl. L 204 vom 26.6.2020, S. 4) geändert worden ist, voll eingezahlt sein müssen, an einen Inhaber der betreffenden Eigenmittelinstrumente leistet.
 

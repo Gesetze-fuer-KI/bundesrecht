@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 3 G v. 9.4.2026 I Nr. 97
 ausfertigung: '2013-07-04'
 quelle: https://www.gesetze-im-internet.de/kagb/
 doknr: BJNR198110013
-builddate: '20260817215511'
+builddate: '20261229215632'
 ---
 
 # Kapitalanlagegesetzbuch (KAGB)
@@ -1401,7 +1401,7 @@ Auf die Werbung von Kapitalverwaltungsgesellschaften und extern verwalteten Inve
 >
 > (+++ § 33: Zur Anwendung vgl. § 51 Abs. 4 Satz 1, § 54 Abs. 4 Satz 1 u. § 66 Abs. 4 Satz 1 +++)
 
-<!-- norm id="BJNE003503123" -->
+<!-- norm id="BJNE003504128" -->
 ##### § 34 Anzeigepflichten von Verwaltungsgesellschaften gegenüber der Bundesanstalt und der Bundesbank
 
 (1) Eine Kapitalverwaltungsgesellschaft hat der Bundesanstalt alle wesentlichen Änderungen der Voraussetzungen für die Erlaubnis, insbesondere wesentliche Änderungen der nach § 21 Absatz 1 und § 22 Absatz 1 vorgelegten Angaben, vor Umsetzung der Änderung mitzuteilen.
@@ -1436,7 +1436,7 @@ Auf die Werbung von Kapitalverwaltungsgesellschaften und extern verwalteten Inve
 
 Als unmittelbare Beteiligung im Sinne des Satzes 1 Nummer 3 gilt das Halten von mindestens 25 Prozent der Anteile am Kapital des Unternehmens.
 
-(6) Für AIF-Kapitalverwaltungsgesellschaften, die für Rechnung eines AIF Gelddarlehen gewähren oder unverbriefte Darlehensforderungen erwerben, gilt § 14 des Kreditwesengesetzes entsprechend.
+(6) (weggefallen)
 
 > **Fußnote**
 >

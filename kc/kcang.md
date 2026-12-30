@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 12 Abs. 2 G v. 22.10.2026 I Nr. 318
 ausfertigung: '2024-03-27'
 quelle: https://www.gesetze-im-internet.de/kcang/
 doknr: BJNR06D0B0024
-builddate: '20261119215522'
+builddate: '20261229215549'
 ---
 
 # Gesetz zum Umgang mit Konsumcannabis (KCanG)
@@ -672,12 +672,16 @@ Die Landesregierungen werden ermächtigt, durch Rechtsverordnung die Zahl der An
 
 (2) Artikel 5 Unterabsatz 1 und 2 sowie Anhang I der Delegierten Verordnung (EU) 2022/126 der Kommission vom 7. Dezember 2021 zur Ergänzung der Verordnung (EU) 2021/2115 des Europäischen Parlaments und des Rates um zusätzliche Anforderungen für bestimmte, von den Mitgliedstaaten in ihren GAP-Strategieplänen für den Zeitraum 2023 bis 2027 gemäß der genannten Verordnung festgelegte Interventionskategorien sowie um Vorschriften über den Anteil für den Standard für den guten landwirtschaftlichen und ökologischen Zustand (GLÖZ-Standard) Nr. 1 (ABl. L 20 vom 31.1.2022, S. 52), die durch die Delegierte Verordnung (EU) 2023/330 (ABl. L 44 vom 14.2.2023, S. 1) geändert worden ist, in der jeweils geltenden Fassung gelten entsprechend. Im Übrigen gelten die Vorschriften des Integrierten Verwaltungs- und Kontrollsystems über den Anbau von Hanf entsprechend. Die Bundesanstalt für Landwirtschaft und Ernährung darf die Daten, die ihr nach den Vorschriften des Integrierten Verwaltungs- und Kontrollsystems über den Anbau von Hanf von den zuständigen Landesstellen übermittelt werden, sowie die Ergebnisse von THC-Kontrollen, die im Rahmen der Regelungen über die Direktzahlungen durchgeführt werden, zum Zweck der Überwachung nach dieser Vorschrift verwenden.
 
-<!-- norm id="BJNE003300000" -->
+<!-- norm id="BJNE003301130" -->
 ### § 32 Anzeige des Anbaus von Nutzhanf
 
-(1) Der Anbau von Nutzhanf im Sinne von § 1 Nummer 9 Buchstabe b ist bis zum 1. Juli des Anbaujahres der Bundesanstalt für Landwirtschaft und Ernährung anzuzeigen.
+(1) Der Anbau von Nutzhanf im Sinne von § 1 Nummer 9 Buchstabe b ist bis zum 1. Juli des Anbaujahres der Bundesanstalt für Landwirtschaft und Ernährung anzuzeigen. Abweichend von Satz 1 ist eine Anzeige entbehrlich, sofern das Unternehmen der Landwirtschaft
 
-(2) Für die Anzeige nach Absatz 1 ist das von der Bundesanstalt für Landwirtschaft und Ernährung herausgegebene amtliche Formblatt oder elektronische Formular zu verwenden. Die Anzeige muss enthalten:
+- 1\. bereits einen Sammelantrag nach § 5 des GAP-Integriertes Verwaltungs- und Kontrollsystem-Gesetzes gestellt hat,
+- 2\. in dem Sammelantrag nach Nummer 1 die Flächen bezeichnet hat, die für den Anbau von Nutzhanf genutzt werden, und
+- 3\. für alle Flächen nach Nummer 2 Direktzahlungen beantragt hat.
+
+(2) Für die Anzeige nach Absatz 1 Satz 1 ist das von der Bundesanstalt für Landwirtschaft und Ernährung herausgegebene amtliche Formblatt oder elektronische Formular zu verwenden. Die Anzeige muss enthalten:
 
 - 1\. den Namen, den Vornamen und die Anschrift des Landwirtes oder der Landwirtin, bei juristischen Personen den Namen des Unternehmens der Landwirtschaft sowie den Namen des gesetzlichen Vertreters oder der gesetzlichen Vertreterin,
 - 2\. die dem Landwirt, der Landwirtin oder dem Unternehmen der Landwirtschaft von der zuständigen Berufsgenossenschaft zugeteilte Mitglieds- oder Katasternummer,
@@ -686,7 +690,7 @@ Die Landesregierungen werden ermächtigt, durch Rechtsverordnung die Zahl der An
 
 Erfolgt die Aussaat von Nutzhanf nach dem 1. Juli des Anbaujahres, sind die amtlichen Etiketten nach Satz 1 Nummer 3 bis zum 1. September des Anbaujahres vorzulegen.
 
-(3) Die Bundesanstalt für Landwirtschaft und Ernährung hat eine von ihr abgezeichnete Ausfertigung der Anzeige unverzüglich nach der Abzeichnung der Ausfertigung der anzeigenden Person zu übersenden. Sie hat ferner eine Ausfertigung der Anzeige den zuständigen Polizeibehörden und Staatsanwaltschaften auf deren Ersuchen zu übersenden, wenn dies zur Verfolgung von Straftaten nach diesem Gesetz erforderlich ist. Liegen der Bundesanstalt für Landwirtschaft und Ernährung Anhaltspunkte dafür vor, dass der Anbau von Nutzhanf nicht den Anforderungen dieses Kapitels entspricht, so teilt sie dies der örtlich zuständigen Staatsanwaltschaft mit.
+(3) Die Bundesanstalt für Landwirtschaft und Ernährung hat eine von ihr abgezeichnete Ausfertigung der Anzeige unverzüglich nach der Abzeichnung der Ausfertigung der anzeigenden Person zu übersenden. Sie hat ferner den zuständigen Polizeibehörden und Staatsanwaltschaften auf deren Ersuchen eine Ausfertigung der Anzeige nach Absatz 1 Satz 1 oder die Angaben, die ihr von den Ländern nach § 27 Absatz 2 und 3 der GAPInVeKoS-Verordnung in Bezug auf Nutzhanf übersandt wurden, zur Verfügung zu stellen, wenn dies zur Verfolgung von Straftaten nach diesem Gesetz erforderlich ist. Liegen der Bundesanstalt für Landwirtschaft und Ernährung Anhaltspunkte dafür vor, dass der Anbau von Nutzhanf nicht den Anforderungen dieses Kapitels entspricht, so teilt sie dies der örtlich zuständigen Staatsanwaltschaft mit.
 
 <!-- gliederung id="BJNG001200000" ebene="1" -->
 ## Kapitel 6 Zuständigkeiten
@@ -775,7 +779,7 @@ War der Täter an der Tat beteiligt, muss sich sein Beitrag zur Aufklärung nach
 <!-- gliederung id="BJNG001500000" ebene="2" -->
 ### Abschnitt 2 Bußgeldvorschriften
 
-<!-- norm id="BJNE003803130" -->
+<!-- norm id="BJNE003804130" -->
 #### § 36 Bußgeldvorschriften
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
@@ -820,7 +824,7 @@ War der Täter an der Tat beteiligt, muss sich sein Beitrag zur Aufklärung nach
 - 34\. entgegen § 26 Absatz 5 Satz 1 eine Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig gibt,
 - 35\. entgegen § 29 Absatz 1 Satz 1 eine dort genannte Maßnahme nicht duldet,
 - 36\. entgegen § 29 Absatz 2 Satz 1 eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt oder
-- 37\. entgegen § 32 Absatz 1 eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet.
+- 37\. entgegen § 32 Absatz 1 Satz 1 eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet.
 
 (2) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 1 bis 6, 8 bis 10, 12, 13, 13a, 15, 16, 18, 20 bis 24, 28, 29 und 31 mit einer Geldbuße bis zu dreißigtausend Euro und in den übrigen Fällen des Absatzes 1 mit einer Geldbuße bis zu zehntausend Euro geahndet werden.
 

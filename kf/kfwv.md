@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 2 V v. 10.12.2026 I Nr. 384
 ausfertigung: '2013-09-20'
 quelle: https://www.gesetze-im-internet.de/kfwv/
 doknr: BJNR373500013
-builddate: '20261217215533'
+builddate: '20261229215651'
 ---
 
 # Verordnung zur Anwendung von bankaufsichtsrechtlichen Vorschriften auf die Kreditanstalt für Wiederaufbau sowie zur Zuweisung der Aufsicht über die Einhaltung dieser Vorschriften an die Bundesanstalt für Finanzdienstleistungsaufsicht (KfWV)
@@ -60,7 +60,7 @@ Folgende Vorschriften der Verordnung (EU) Nr. 575/2013, der Verordnung (EU) 2022
 - 7\. § 8 Absatz 2 des Kreditwesengesetzes und
 - 8\. die Artikel 3 und 4 der Verordnung (EU) 2022/2554.
 
-<!-- norm id="BJNE000402128" -->
+<!-- norm id="BJNE000403128" -->
 ## § 3 Vorschriften für Institute, Institutsgruppen, Finanzholding-Gruppen, Finanzkonglomerate, gemischte Finanzholding-Gesellschaften und gemischte Unternehmen
 
 Folgende Vorschriften der Verordnung (EU) Nr. 575/2013, der Verordnung (EU) 2022/2554 und des Kreditwesengesetzes sind auf die Anstalt und die KfW-Gruppe entsprechend anzuwenden:
@@ -70,7 +70,7 @@ Folgende Vorschriften der Verordnung (EU) Nr. 575/2013, der Verordnung (EU) 2022
 - 3\. die Artikel 11 bis 24 der Verordnung (EU) Nr. 575/2013 sowie § 10a des Kreditwesengesetzes,
 - 4\. die §§ 10b bis 10j des Kreditwesengesetzes,
 - 5\. § 12 des Kreditwesengesetzes,
-- 6\. die Artikel 387 bis 410 der Verordnung (EU) Nr. 575/2013 sowie die §§ 13 bis 13c, 15 und 17 bis 22 des Kreditwesengesetzes,
+- 6\. die Artikel 387 bis 410 der Verordnung (EU) Nr. 575/2013 sowie die §§ 13 bis 13c, 15, 17 bis 19 und 21 des Kreditwesengesetzes,
 - 7\. § 23 des Kreditwesengesetzes,
 - 8\. die §§ 24 bis 24b und 25 des Kreditwesengesetzes,
 - 9\. die §§ 25a und 25b des Kreditwesengesetzes, soweit sich nicht aus § 8 etwas Abweichendes ergibt,

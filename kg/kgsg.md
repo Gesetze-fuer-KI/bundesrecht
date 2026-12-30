@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 1 G v. 17.7.2025 I Nr. 167
 ausfertigung: '2016-07-31'
 quelle: https://www.gesetze-im-internet.de/kgsg/
 doknr: BJNR191410016
-builddate: '20260528215509'
+builddate: '20261229215625'
 ---
 
 # Gesetz zum Schutz von Kulturgut (KGSG)

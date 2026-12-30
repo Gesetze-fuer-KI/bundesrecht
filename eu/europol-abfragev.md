@@ -6,7 +6,7 @@ kurztitel: Europol-Abfrageverordnung
 ausfertigung: '2007-05-22'
 quelle: https://www.gesetze-im-internet.de/europol-abfragev/
 doknr: BJNR094000007
-builddate: '20210301212502'
+builddate: '20261229215553'
 ---
 
 # Verordnung zur innerstaatlichen Bestimmung der zuständigen Behörden für die Abfrage des Europol-Informationssystems (Europol-AbfrageV)

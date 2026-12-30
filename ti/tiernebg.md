@@ -2,16 +2,16 @@
 abkuerzung: TierNebG
 jurabk: TierNebG
 titel: Tierische Nebenprodukte-Beseitigungsgesetz
-stand: Zuletzt geändert durch Art. 2 Abs. 18 G v. 20.12.2022 I 2752
+stand: Zuletzt geändert durch Art. 5 G v. 21.12.2026 I Nr. 433
 ausfertigung: '2004-01-25'
 quelle: https://www.gesetze-im-internet.de/tiernebg/
 doknr: BJNR008210004
-builddate: '20231231214114'
+builddate: '20261229215516'
 ---
 
 # Tierische Nebenprodukte-Beseitigungsgesetz (TierNebG)
 
-Stand: Zuletzt geändert durch Art. 2 Abs. 18 G v. 20.12.2022 I 2752
+Stand: Zuletzt geändert durch Art. 5 G v. 21.12.2026 I Nr. 433
 
 Quelle: <https://www.gesetze-im-internet.de/tiernebg/>
 
@@ -23,6 +23,7 @@ Quelle: <https://www.gesetze-im-internet.de/tiernebg/>
 > (+++ Amtlicher Hinweis des Normgebers auf EG-Recht:
 > Durchführung der
 > EGV 1774/2002 (CELEX Nr: 32002R1774) vgl. § 1 der V +++)
+> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 21.12.2026 I Nr. 433 +++)
 > ```
 >
 > Das G wurde als Artikel 1 d. G. v. 25.1.2004 I 82 vom Bundestag mit Zustimmung des Bundesrates beschlossen. Es ist gem. Art. 6 Abs. 1 dieses G mWv 29.1.2004 in Kraft getreten.
@@ -81,12 +82,24 @@ Im Falle einer teilweisen Übertragung kann diese mit der Auflage verbunden werd
 >
 > (+++ § 3 Abs. 1 Satz 1 bis 3: Zur Anwendung vgl. § 4 Abs. 1 Satz 1 +++)
 
-<!-- norm id="BJNE000501123" -->
+<!-- norm id="BJNE000502129" -->
 ## § 4 Ausnahmen
 
 (1) § 3 Absatz 1 Satz 1 bis 3 gilt nicht für Heimtiere im Sinne des Artikels 3 Nummer 8 der Verordnung (EG) Nr. 1069/2009, soweit diese in einer Verbrennungsanlage, die die Voraussetzungen des Artikels 6 Nummer 1 der Verordnung (EU) Nr. 142/2011 erfüllt, verbrannt werden. Bis zur Abholung oder Ablieferung zur Verbrennung sind die Heimtiere geschützt vor Witterungseinflüssen so aufzubewahren, dass Menschen nicht unbefugt und Tiere nicht mit ihnen in Berührung kommen können.
 
-(2) Die zuständige Behörde kann Ausnahmen von § 3 Absatz 1 Satz 1 bis 3 genehmigen für Equiden im Sinne des Artikels 3 Nummer 6 Buchstabe b der Verordnung (EG) Nr. 1069/2009, soweit diese in einer Verbrennungsanlage, die die Voraussetzungen des Artikels 6 Nummer 1 der Verordnung (EU) Nr. 142/2011 erfüllt, verbrannt werden. Werden Equiden nicht unverzüglich zur Verbrennung abgeholt, sind sie in einem Zwischenbehandlungsbetrieb für Material der Kategorie 1 oder 2, in der tierärztlichen Praxis oder in der tierärztlichen Bildungsstätte so aufzubewahren, dass sie vor Witterungseinflüssen geschützt sind sowie Menschen nicht unbefugt und Tiere nicht mit ihnen in Berührung kommen können.
+(2) Für Equiden im Sinne des Artikels 3 Nummer 6 Buchstabe b der Verordnung (EG) Nr. 1069/2009 in der Fassung vom 5. Juni 2019 gilt § 3 Absatz 1 bis 3 nicht, sofern diese Equiden in einer Verbrennungsanlage, die die Voraussetzungen des Artikels 6 Nummer 1 der Verordnung (EU) Nr. 142/2011 in der Fassung vom 26. Januar 2026 erfüllt, verbrannt werden. Der Tierhalter hat die Verbrennung vor Abholung des Equiden gegenüber der zuständigen Behörde mit den Angaben nach Satz 3 anzuzeigen. Diese Anzeige hat zu enthalten:
+
+- 1\. Name und Anschrift des Tierhalters,
+- 2\. Abholort des toten Equiden einschließlich Anschrift oder geografischer Koordinaten, sofern nicht identisch mit der Anschrift unter Nummer 1,
+- 3\. Todesdatum des Equiden,
+- 4\. Passnummer und – sofern rechtlich vorgeschrieben – Transpondernummer des Equiden,
+- 5\. Name, Anschrift und Zulassungsnummer der zugelassenen Verbrennungsanlage.
+
+Werden Equiden nicht unverzüglich zur Verbrennung abgeholt, sind sie in einem Zwischenbehandlungsbetrieb für Material der Kategorie 1 oder 2, in der tierärztlichen Praxis oder in der tierärztlichen Bildungsstätte so aufzubewahren, dass
+
+- 1\. sie vor Witterungseinflüssen geschützt sind,
+- 2\. Menschen nicht unbefugt mit ihnen in Berührung kommen können und
+- 3\. Tiere nicht mit ihnen in Berührung kommen können.
 
 (3) Artikel 16 der Verordnung (EG) Nr. 1069/2009 bleibt unberührt.
 
@@ -187,7 +200,7 @@ die dort genannten Handlungen vornehmen. Eine Genehmigung nach Satz 1 Nummer 2 d
 
 (7) Die verfügungsberechtigte Person oder der Besitzer hat die Maßnahmen nach den Absätzen 4 bis 6 zu dulden, die mit diesen Maßnahmen beauftragten Personen zu unterstützen und auf deren Verlangen die geschäftlichen Unterlagen vorzulegen.
 
-<!-- norm id="BJNE002000123" -->
+<!-- norm id="BJNE002001129" -->
 ## § 12a Amtshilfe, gegenseitige Unterrichtung
 
 (1) Die zuständigen Behörden
@@ -197,16 +210,16 @@ die dort genannten Handlungen vornehmen. Eine Genehmigung nach Satz 1 Nummer 2 d
 
 (2) Die zuständigen Behörden erteilen der zuständigen Behörde eines anderen Mitgliedstaates unter Beifügung der erforderlichen Schriftstücke Auskünfte, die für die Einhaltung der Vorschriften des tierische Nebenprodukte-Beseitigungsrechts in diesem Mitgliedstaat erforderlich sind, insbesondere bei Verstößen oder Verdacht auf Verstöße gegen Vorschriften des tierische Nebenprodukte-Beseitigungsrechts.
 
-(3) Die zuständigen Behörden können, soweit dies zur Einhaltung der Vorschriften des tierische Nebenprodukte-Beseitigungsrechts erforderlich oder durch Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union vorgeschrieben ist, Daten, die sie im Rahmen der Überwachung der Einhaltung der Vorschriften des tierische Nebenprodukte-Beseitigungsrechts gewonnen haben, den anderen zuständigen Behörden, den anderen Mitgliedstaaten, dem Bundesministerium für Ernährung und Landwirtschaft (Bundesministerium) und der Europäischen Kommission mitteilen.
+(3) Die zuständigen Behörden können, soweit dies zur Einhaltung der Vorschriften des tierische Nebenprodukte-Beseitigungsrechts erforderlich oder durch Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union vorgeschrieben ist, Daten, die sie im Rahmen der Überwachung der Einhaltung der Vorschriften des tierische Nebenprodukte-Beseitigungsrechts gewonnen haben, den anderen zuständigen Behörden, den anderen Mitgliedstaaten, dem Bundesministerium für Landwirtschaft, Ernährung und Heimat (Bundesministerium) und der Europäischen Kommission mitteilen.
 
 (4) Der Verkehr mit den zuständigen Behörden anderer Mitgliedstaaten und der Europäischen Kommission obliegt dem Bundesministerium, soweit in diesem Gesetz nichts anderes bestimmt ist. Es kann diese Befugnis durch Rechtsverordnung ohne Zustimmung des Bundesrates auf das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit übertragen. Es kann diese Befugnis durch Rechtsverordnung mit Zustimmung des Bundesrates auf die zuständigen obersten Landesbehörden übertragen. Ferner kann es im Einzelfall im Benehmen mit der zuständigen obersten Landesbehörde dieser die Befugnis übertragen. Die obersten Landesbehörden können die Befugnisse nach den Sätzen 3 und 4 auf andere Behörden übertragen.
 
 (5) Die Absätze 1 bis 4 gelten entsprechend für Drittländer, die Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind.
 
-<!-- norm id="BJNE001405119" -->
+<!-- norm id="BJNE001406129" -->
 ## § 13 Ermächtigung zum Erlass von Rechtsverordnungen
 
-(1) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit dies für die Umsetzung oder Durchführung der in § 1 genannten Rechtsakte oder dieses Gesetzes erforderlich ist oder die in § 1 genannten Rechtsakte dies ermöglichen und Belange der Seuchenbekämpfung nicht entgegenstehen,
+(1) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit dies für die Umsetzung oder Durchführung der in § 1 genannten Rechtsakte oder dieses Gesetzes erforderlich ist oder die in § 1 genannten Rechtsakte dies ermöglichen und Belange der Seuchenbekämpfung nicht entgegenstehen,
 
 - 1\. Vorschriften zu erlassen über
   - a) die Einrichtung, den Betrieb, die Registrierung nach Artikel 23 der Verordnung (EG) Nr. 1069/2009 oder die Zulassung nach Artikel 24 der Verordnung (EG) Nr. 1069/2009 von Unternehmen, Anlagen oder Betrieben, die in ihnen anzuwendenden Verfahren sowie die Herstellung der Folgeprodukte und deren Inverkehrbringen,
@@ -254,13 +267,13 @@ und ihre Geltungsdauer auf einen Zeitraum von höchstens sechs Monaten begrenzt 
 
 Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer entgegen § 2a ein dort bezeichnetes tierisches Nebenprodukt oder Folgeprodukt abholt, sammelt, kennzeichnet, befördert, lagert, behandelt, verarbeitet, verwendet oder beseitigt.
 
-<!-- norm id="BJNE001503123" -->
+<!-- norm id="BJNE001504129" -->
 ## § 14 Bußgeldvorschriften
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
 - 1\. einer vollziehbaren Anordnung nach § 3 Absatz 4 Satz 1 oder § 12 Abs. 2 Satz 1 zuwiderhandelt,
-- 2\. einer mit einer Genehmigung nach § 4 verbundenen vollziehbaren Auflage zuwiderhandelt,
+- 2\. (weggefallen)
 - 3\. entgegen § 8 Abs. 3 Satz 1 ein dort genanntes tierisches Nebenprodukt oder Folgeprodukt nicht, nicht richtig oder nicht rechtzeitig herausgibt,
 - 4\. entgegen § 9 Abs. 1 ein tierisches Nebenprodukt oder Folgeprodukt nicht, nicht richtig oder nicht rechtzeitig abliefert,
 - 5\. entgegen § 10 Absatz 1 Satz 1 ein tierisches Nebenprodukt oder Folgeprodukt nicht, nicht richtig oder nicht für die vorgeschriebene Dauer aufbewahrt,
@@ -271,7 +284,8 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer ent
 
 (2) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-- 1\. entgegen § 7 Abs. 1 oder 3 eine Meldung nicht, nicht richtig oder nicht rechtzeitig macht,
+- 1\. entgegen § 4 Absatz 2 Satz 2 eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet,
+- 1a\. entgegen § 7 Abs. 1 oder 3 eine Meldung nicht, nicht richtig oder nicht rechtzeitig macht,
 - 2\. entgegen § 8 Abs. 3 Satz 2 nicht oder nicht richtig unterstützt,
 - 3\. entgegen § 12 Abs. 3 Satz 1 eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt,
 - 4\. entgegen § 12 Abs. 7 eine Maßnahme nicht duldet, eine Person nicht unterstützt oder eine Unterlage nicht oder nicht rechtzeitig vorlegt,

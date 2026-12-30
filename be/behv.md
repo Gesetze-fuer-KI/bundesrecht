@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 2 G v. 30.11.2026 I Nr. 359
 ausfertigung: '2020-12-17'
 quelle: https://www.gesetze-im-internet.de/behv/
 doknr: BJNR302600020
-builddate: '20261202215534'
+builddate: '20261229215646'
 ---
 
 # Verordnung zur Durchführung des Brennstoffemissionshandelsgesetzes (BEHV)

@@ -1,17 +1,17 @@
 ---
 abkuerzung: WaffGHZAOWiV
 jurabk: WaffGHZAOWiV
-titel: Verordnung über die Zuständigkeit der Hauptzollämter zur Verfolgung und Ahndung bestimmter Ordnungswidrigkeiten nach dem Waffengesetz und dem Sprengstoffgesetz
-stand: Zuletzt geändert durch Art. 8 G v. 11.10.2002 I 3970, 2003 I 1957
+titel: Verordnung über die Zuständigkeit der Zolldirektionen zur Verfolgung und Ahndung bestimmter Ordnungswidrigkeiten nach dem Waffengesetz und dem Sprengstoffgesetz
+stand: Zuletzt geändert durch Art. 24 Abs. 6 G v. 21.12.2026 I Nr. 432
 ausfertigung: '1976-06-01'
 quelle: https://www.gesetze-im-internet.de/waffghzaowiv/
 doknr: BJNR016160976
-builddate: '20261221215512'
+builddate: '20261229215531'
 ---
 
-# Verordnung über die Zuständigkeit der Hauptzollämter zur Verfolgung und Ahndung bestimmter Ordnungswidrigkeiten nach dem Waffengesetz und dem Sprengstoffgesetz (WaffGHZAOWiV)
+# Verordnung über die Zuständigkeit der Zolldirektionen zur Verfolgung und Ahndung bestimmter Ordnungswidrigkeiten nach dem Waffengesetz und dem Sprengstoffgesetz (WaffGHZAOWiV)
 
-Stand: Zuletzt geändert durch Art. 8 G v. 11.10.2002 I 3970, 2003 I 1957
+Stand: Zuletzt geändert durch Art. 24 Abs. 6 G v. 21.12.2026 I Nr. 432
 
 Quelle: <https://www.gesetze-im-internet.de/waffghzaowiv/>
 
@@ -20,6 +20,8 @@ Quelle: <https://www.gesetze-im-internet.de/waffghzaowiv/>
 > ```text
 > (+++ Textnachweis Geltung ab: 1.7.1977 +++)
 > ```
+>
+> Überschrift: IdF d. Art. 24 Abs. 6 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027
 
 <!-- norm id="BJNE000100304" -->
 ## Eingangsformel

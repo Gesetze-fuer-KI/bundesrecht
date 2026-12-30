@@ -2,16 +2,16 @@
 abkuerzung: KrWaffKontrGDV 3
 jurabk: KrWaffKontrGDV 3
 titel: Dritte Verordnung zur Durchführung des Gesetzes über die Kontrolle von Kriegswaffen
-stand: Zuletzt geändert durch Art. 32 V v. 31.8.2015 I 1474
+stand: Zuletzt geändert durch Art. 24 Abs. 4 G v. 21.12.2026 I Nr. 432
 ausfertigung: '1969-07-11'
 quelle: https://www.gesetze-im-internet.de/krwaffkontrgdv_3/
 doknr: BJNR008410969
-builddate: '20260506174844'
+builddate: '20261229215517'
 ---
 
 # Dritte Verordnung zur Durchführung des Gesetzes über die Kontrolle von Kriegswaffen (KrWaffKontrGDV 3)
 
-Stand: Zuletzt geändert durch Art. 32 V v. 31.8.2015 I 1474
+Stand: Zuletzt geändert durch Art. 24 Abs. 4 G v. 21.12.2026 I Nr. 432
 
 Quelle: <https://www.gesetze-im-internet.de/krwaffkontrgdv_3/>
 

@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 6 G v. 11.1.2026 I Nr. 6
 ausfertigung: '2005-09-23'
 quelle: https://www.gesetze-im-internet.de/zstvbetrv/
 doknr: BJNR288500005
-builddate: '20260624215516'
+builddate: '20261229215645'
 ---
 
 # Verordnung über den Betrieb des Zentralen Staatsanwaltschaftlichen Verfahrensregisters (ZStVBetrV)

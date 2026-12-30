@@ -2,16 +2,16 @@
 abkuerzung: MntZollDVDV
 jurabk: MntZollDVDV
 titel: Verordnung über den Vorbereitungsdienst für den mittleren nichttechnischen Zolldienst des Bundes
-stand: Zuletzt geändert durch Art. 2 Abs. 19 V v. 11.3.2026 I Nr. 67
+stand: Zuletzt geändert durch Art. 24 Abs. 24 G v. 21.12.2026 I Nr. 432
 ausfertigung: '2017-05-15'
 quelle: https://www.gesetze-im-internet.de/mntzolldvdv/
 doknr: BJNR117910017
-builddate: '20260506175351'
+builddate: '20261229215603'
 ---
 
 # Verordnung über den Vorbereitungsdienst für den mittleren nichttechnischen Zolldienst des Bundes (MntZollDVDV)
 
-Stand: Zuletzt geändert durch Art. 2 Abs. 19 V v. 11.3.2026 I Nr. 67
+Stand: Zuletzt geändert durch Art. 24 Abs. 24 G v. 21.12.2026 I Nr. 432
 
 Quelle: <https://www.gesetze-im-internet.de/mntzolldvdv/>
 

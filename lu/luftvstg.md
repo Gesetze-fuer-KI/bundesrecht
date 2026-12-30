@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 1 G v. 18.6.2026 I Nr. 182
 ausfertigung: '2010-12-09'
 quelle: https://www.gesetze-im-internet.de/luftvstg/
 doknr: BJNR188510010
-builddate: '20260630215554'
+builddate: '20261229215623'
 ---
 
 # Luftverkehrsteuergesetz (LuftVStG)

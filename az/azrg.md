@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 22 Abs. 8 G v. 22.12.2026 I Nr. 429
 ausfertigung: '1994-09-02'
 quelle: https://www.gesetze-im-internet.de/azrg/
 doknr: BJNR226500994
-builddate: '20261228215555'
+builddate: '20261229215636'
 ---
 
 # Gesetz über das Ausländerzentralregister (AZRG)

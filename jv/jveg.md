@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 13 G v. 8.12.2025 I Nr. 318
 ausfertigung: '2004-05-05'
 quelle: https://www.gesetze-im-internet.de/jveg/
 doknr: BJNR077600004
-builddate: '20260506175225'
+builddate: '20261229215550'
 ---
 
 # Gesetz über die Vergütung von Sachverständigen, Dolmetscherinnen, Dolmetschern, Übersetzerinnen und Übersetzern sowie die Entschädigung von ehrenamtlichen Richterinnen, ehrenamtlichen Richtern, Zeuginnen, Zeugen und Dritten (JVEG)

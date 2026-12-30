@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 9 G v. 24.10.2022 I 1838
 ausfertigung: '2009-10-05'
 quelle: https://www.gesetze-im-internet.de/kaffeestv_2010/
 doknr: BJNR333400009
-builddate: '20260506175923'
+builddate: '20261229215650'
 ---
 
 # Verordnung zur Durchführung des Kaffeesteuergesetzes (KaffeeStV)

@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 5 G v. 22.12.2025 I Nr. 340
 ausfertigung: '2016-05-04'
 quelle: https://www.gesetze-im-internet.de/enstransv/
 doknr: BJNR115810016
-builddate: '20260506175346'
+builddate: '20261229215602'
 ---
 
 # Verordnung zur Umsetzung unionsrechtlicher Veröffentlichungs-, Informations- und Transparenzpflichten im Energiesteuer- und im Stromsteuergesetz (EnSTransV)

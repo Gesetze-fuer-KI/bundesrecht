@@ -2,13 +2,16 @@
 abkuerzung: BMDVBeihÜbertrAnO
 jurabk: BMDVBeihÜbertrAnO
 titel: Anordnung des Bundesministeriums für Digitales und Verkehr zur Übertragung von Zuständigkeiten in Angelegenheiten der Beihilfe auf die Postbeamtenkrankenkasse
+stand: Geändert durch Art. 1 AnO v. 22.12.2026 I Nr. 435
 ausfertigung: '2025-03-26'
 quelle: https://www.gesetze-im-internet.de/bmdvbeih_bertrano/
 doknr: BJNR0610A0025
-builddate: '20260506175157'
+builddate: '20261229215543'
 ---
 
 # Anordnung des Bundesministeriums für Digitales und Verkehr zur Übertragung von Zuständigkeiten in Angelegenheiten der Beihilfe auf die Postbeamtenkrankenkasse (BMDVBeihÜbertrAnO)
+
+Stand: Geändert durch Art. 1 AnO v. 22.12.2026 I Nr. 435
 
 Quelle: <https://www.gesetze-im-internet.de/bmdvbeih_bertrano/>
 

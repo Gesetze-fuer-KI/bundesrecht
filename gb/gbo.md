@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 3 G v. 22.6.2026 I Nr. 192
 ausfertigung: '1897-03-24'
 quelle: https://www.gesetze-im-internet.de/gbo/
 doknr: BJNR001390897
-builddate: '20260930215505'
+builddate: '20261229215503'
 ---
 
 # Grundbuchordnung (GBO)

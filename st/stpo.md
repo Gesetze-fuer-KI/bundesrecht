@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 360
 ausfertigung: '1950-09-12'
 quelle: https://www.gesetze-im-internet.de/stpo/
 doknr: BJNR006290950
-builddate: '20261228215510'
+builddate: '20261229215513'
 ---
 
 # Strafprozeßordnung (StPO)

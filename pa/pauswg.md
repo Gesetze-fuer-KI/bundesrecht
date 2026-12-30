@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 11 G v. 8.12.2026 I Nr. 372
 ausfertigung: '2009-06-18'
 quelle: https://www.gesetze-im-internet.de/pauswg/
 doknr: BJNR134610009
-builddate: '20261211215509'
+builddate: '20261229215608'
 ---
 
 # Gesetz über Personalausweise und den elektronischen Identitätsnachweis (PAuswG)

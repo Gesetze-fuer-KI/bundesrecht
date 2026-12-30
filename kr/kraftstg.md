@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 1 G v. 22.12.2025 I Nr. 342
 ausfertigung: '1927-12-21'
 quelle: https://www.gesetze-im-internet.de/kraftstg/
 doknr: BJNR005090927
-builddate: '20260506174514'
+builddate: '20261229215507'
 ---
 
 # Kraftfahrzeugsteuergesetz 2002 (KraftStG 2002)

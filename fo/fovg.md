@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 414 V v. 31.8.2015 I 1474
 ausfertigung: '2002-05-22'
 quelle: https://www.gesetze-im-internet.de/fovg/
 doknr: BJNR165800002
-builddate: '20260506175521'
+builddate: '20261229215616'
 ---
 
 # Forstvermehrungsgutgesetz (FoVG)

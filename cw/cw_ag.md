@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 1 G v. 27.2.2024 I Nr. 71
 ausfertigung: '1994-08-02'
 quelle: https://www.gesetze-im-internet.de/cw_ag/
 doknr: BJNR195400994
-builddate: '20240416214522'
+builddate: '20261229215628'
 ---
 
 # Ausführungsgesetz zu dem Übereinkommen vom 13. Januar 1993 über das Verbot der Entwicklung, Herstellung, Lagerung und des Einsatzes chemischer Waffen und über die Vernichtung solcher Waffen (CWÜAG)

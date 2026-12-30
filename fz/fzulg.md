@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 3 G v. 22.12.2025 I Nr. 363
 ausfertigung: '2019-12-14'
 quelle: https://www.gesetze-im-internet.de/fzulg/
 doknr: BJNR276310019
-builddate: '20261228215601'
+builddate: '20261229215645'
 ---
 
 # Gesetz zur steuerlichen Förderung von Forschung und Entwicklung (FZulG)

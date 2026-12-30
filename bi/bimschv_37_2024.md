@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 2 G v. 1.6.2026 I Nr. 163
 ausfertigung: '2024-04-17'
 quelle: https://www.gesetze-im-internet.de/bimschv_37_2024/
 doknr: BJNR0830A0024
-builddate: '20261222215549'
+builddate: '20261229215552'
 ---
 
 # Siebenunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes (Verordnung zur Anrechnung von strombasierten Kraftstoffen und mitverarbeiteten biogenen Rohstoffen auf die Treibhausgasquote und zur Anrechnung auf die Verpflichtung nach Artikel 4 in Verbindung mit Anhang I der Verordnung (EU) 2023/2405) (37. BImSchV)

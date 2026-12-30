@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 3 G v. 8.12.2024 I Nr. 405
 ausfertigung: '2016-04-04'
 quelle: https://www.gesetze-im-internet.de/tabakerzg/
 doknr: BJNR056910016
-builddate: '20260506175147'
+builddate: '20261229215542'
 ---
 
 # Gesetz über Tabakerzeugnisse und verwandte Erzeugnisse (TabakerzG)

@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 393
 ausfertigung: '2009-07-15'
 quelle: https://www.gesetze-im-internet.de/schaumwzwstg_2009/
 doknr: BJNR189600009
-builddate: '20261221215536'
+builddate: '20261229215623'
 ---
 
 # Schaumwein- und Zwischenerzeugnissteuergesetz (SchaumwZwStG)

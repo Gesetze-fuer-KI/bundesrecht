@@ -7,7 +7,7 @@ stand: zuletzt geändert durch Art. 3 G v. 18.6.2026 I Nr. 183
 ausfertigung: '1974-03-15'
 quelle: https://www.gesetze-im-internet.de/bimschg/
 doknr: BJNR007210974
-builddate: '20261120220001'
+builddate: '20261229215515'
 ---
 
 # Gesetz zum Schutz vor schädlichen Umwelteinwirkungen durch Luftverunreinigungen, Geräusche, Erschütterungen und ähnliche Vorgänge (BImSchG)

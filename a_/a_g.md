@@ -7,7 +7,7 @@ stand: zuletzt geändert durch Art. 10 G v. 22.12.2025 I Nr. 369
 ausfertigung: '1972-08-07'
 quelle: https://www.gesetze-im-internet.de/a_g/
 doknr: BJNR113930972
-builddate: '20261223215523'
+builddate: '20261229215601'
 ---
 
 # Gesetz zur Regelung der Arbeitnehmerüberlassung (AÜG)

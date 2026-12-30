@@ -7,7 +7,7 @@ stand: zuletzt geändert durch Art. 23 G v. 22.12.2023 I Nr. 414
 ausfertigung: '1976-04-26'
 quelle: https://www.gesetze-im-internet.de/ezulv_1976/
 doknr: BJNR011010976
-builddate: '20241231222128'
+builddate: '20261229215527'
 ---
 
 # Verordnung über die Gewährung von Erschwerniszulagen (EZulV)

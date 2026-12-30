@@ -1,88 +1,152 @@
-Stand 2026-12-29: 84 geändert, 2 neu, 0 entfernt
+Stand 2026-12-30: 140 geändert, 2 neu, 8 entfernt
 
+- 36. BImSchV: Zuletzt geändert durch Art. 4 G v. 1.6.2026 I Nr. 163
+- 37. BImSchV: Zuletzt geändert durch Art. 2 G v. 1.6.2026 I Nr. 163
+- 38. BImSchV: Zuletzt geändert durch Art. 3 G v. 1.6.2026 I Nr. 163
+- AEntG: Zuletzt geändert durch Art. 8 Abs. 4 G v. 12.5.2026 I Nr. 137
+- AlkStG: Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 393
 - AlkStV: Zuletzt geändert durch Art. 10 G v. 24.10.2022 I 1838
 - AO: zuletzt geändert durch Art. 6 G v. 22.10.2026 I Nr. 320
+- ArbSchG: Zuletzt geändert durch Art. 7 G v. 22.12.2025 I Nr. 369
 - AStG: Zuletzt geändert durch Art. 6 G v. 22.12.2025 I Nr. 353
 - ATDG: Zuletzt geändert durch Art. 12 Abs. 6 G v. 22.10.2026 I Nr. 318
+- AÜG: zuletzt geändert durch Art. 10 G v. 22.12.2025 I Nr. 369
 - AufenthG: zuletzt geändert durch Art. 14 G v. 22.12.2026 I Nr. 429
 - AZRG: Zuletzt geändert durch Art. 22 Abs. 8 G v. 22.12.2026 I Nr. 429
+- AZRG-DV: Zuletzt geändert durch Art. 12 Abs. 8 G v. 22.10.2026 I Nr. 318
+- BAFinBefugV: Zuletzt geändert durch Art. 1 V v. 10.12.2026 I Nr. 384
 - BArtSchV: Zuletzt geändert durch Art. 10 G v. 21.1.2013 I 95
 - BBesG: Zuletzt geändert durch Art. 12 Abs. 18 G v. 22.10.2026 I Nr. 318
-- BeamtVG: zuletzt geändert durch Art. 8 G v. 22.12.2026 I Nr. 429
-- BewachRV: Geändert durch Art. 22 Abs. 16 G v. 22.12.2026 I Nr. 429
+- BEHV: Zuletzt geändert durch Art. 2 G v. 30.11.2026 I Nr. 359
+- BewG: zuletzt geändert durch Art. 19 G v. 22.6.2026 I Nr. 192
+- BierStG: Zuletzt geändert durch Art. 47 G v. 2.12.2024 I Nr. 387
+- BierStV: Zuletzt geändert durch Art. 48 G v. 2.12.2024 I Nr. 387
+- BImSchG: zuletzt geändert durch Art. 3 G v. 18.6.2026 I Nr. 183
+- BinSchAufgG: Zuletzt geändert durch Art. 8 G v. 22.10.2026 I Nr. 320
 - BKAG: Zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 364
-- BNDG: Zuletzt geändert durch Art. 2 G v. 2.12.2025 I Nr. 301
-- BPersVG: Zuletzt geändert durch Art. 13 G v. 9.1.2026 I Nr. 7
-- BPolG: Geändert durch Art. 1 G v. 30.11.2026 I Nr. 364
-- BSIG: Zuletzt geändert durch Art. 2 G v. 30.11.2026 I Nr. 364
-- BVerfSchG: Zuletzt geändert durch Art. 3 G v. 9.1.2026 I Nr. 7
-- EEV: Zuletzt geändert durch Art. 5 G v. 21.2.2025 I Nr. 51
-- EF-VO: geändert
+- BMDVBeihÜbertrAnO: Geändert durch Art. 1 AnO v. 22.12.2026 I Nr. 435
+- BMG: Zuletzt geändert durch Art. 10 G v. 22.7.2026 I Nr. 222
+- BNatSchG: Zuletzt geändert durch Art. 2 G v. 30.9.2026 I Nr. 286
+- BTÄO: zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 433
+- BVFG: zuletzt geändert durch Art. 12 Abs. 1 G v. 29.6.2026 I Nr. 197
+- BVLG: Zuletzt geändert durch Art. 8 Abs. 3 G v. 27.9.2021 I 4530
+- BZRG: zuletzt geändert durch Art. 15 Abs. 15 G v. 3.7.2026 I Nr. 199
+- CWÜAG: Zuletzt geändert durch Art. 1 G v. 27.2.2024 I Nr. 71
+- DüngG: Zuletzt geändert durch Art. 9 G v. 21.12.2026 I Nr. 433
+- EESDG: Geändert durch Art. 4 G v. 27.10.2025 I Nr. 256
 - EGAO: Zuletzt geändert durch Art. 4 G v. 29.6.2026 I Nr. 197
-- EmoG: Zuletzt geändert durch Art. 2 Abs. 34 G v. 20.12.2022 I 2752
-- EnFG: Zuletzt geändert durch Art. 25 G v. 18.12.2025 I Nr. 347
-- EnWG: Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 426
+- EGovG: Zuletzt geändert durch Art. 11 G v. 2.12.2025 I Nr. 301
+- EHV 2030: geändert
+- EnergieStG: Zuletzt geändert durch Art. 11 G v. 25.9.2026 I Nr. 275
+- EnergieStV: Zuletzt geändert durch Art. 12 G v. 25.9.2026 I Nr. 275
+- EnSTransV: Zuletzt geändert durch Art. 5 G v. 22.12.2025 I Nr. 340
 - ErbStG: zuletzt geändert durch Art. 10 G v. 22.6.2026 I Nr. 192
+- ESanMV: Zuletzt geändert durch Art. 1 V v. 4.11.2024 I Nr. 341
 - EStG: zuletzt geändert durch Art. 3 G v. 8.12.2026 I Nr. 371
 - EUAHiG: Zuletzt geändert durch Art. 3 G v. 22.12.2025 I Nr. 353
 - EUBeitrG: Geändert durch Art. 21 G v. 26.6.2013 I 1809
+- Europol-AbfrageV: geändert
+- EuropolG: Zuletzt geändert durch Art. 1 G v. 3.2.2026 I Nr. 26
 - EUStBV 1993: Zuletzt geändert durch Art. 25 G v. 21.12.2020 I 3096
+- EZulV: zuletzt geändert durch Art. 23 G v. 22.12.2023 I Nr. 414
+- FeV: Zuletzt geändert durch Art. 3 V v. 12.8.2026 I Nr. 236
 - FGO: zuletzt geändert durch Art. 24 G v. 21.12.2026 I Nr. 408
 - FKAustG: Zuletzt geändert durch Art. 3 G v. 22.12.2025 I Nr. 352
-- FrHfBremhGrV 2001: Zuletzt geändert durch Art. 1 V v. 28.4.2014 I 442
-- FStrBAG: Zuletzt geändert durch Art. 14 G v. 22.7.2026 I Nr. 224
+- FLEGTDG: Zuletzt geändert durch Art. 113 G v. 10.8.2021 I 3436
+- FoVG: Zuletzt geändert durch Art. 414 V v. 31.8.2015 I 1474
 - FVG: zuletzt geändert durch Art. 5 G v. 8.12.2026 I Nr. 371
 - FZulG: Zuletzt geändert durch Art. 3 G v. 22.12.2025 I Nr. 363
 - FZV: Zuletzt geändert durch Art. 5 G v. 12.5.2026 I Nr. 142
-- G 10: Zuletzt geändert durch Art. 2 Abs. 5 G v. 20.3.2026 I Nr. 95
-- GewO: Zuletzt geändert durch Art. 22 Abs. 11 G v. 22.12.2026 I Nr. 429
+- GBO: zuletzt geändert durch Art. 3 G v. 22.6.2026 I Nr. 192
+- GBV: zuletzt geändert durch Art. 1 V v. 24.4.2025 I Nr. 122
 - GewStG: zuletzt geändert durch Art. 8 G v. 29.6.2026 I Nr. 197
-- GrenzAV 2014: geändert
+- GÜG: Zuletzt geändert durch Art. 12 Abs. 3 G v. 22.10.2026 I Nr. 318
+- GüKG: Zuletzt geändert durch Art. 1 G v. 23.2.2026 I Nr. 47
 - GWB: Zuletzt geändert durch Art. 9 G v. 20.7.2026 I Nr. 215
-- GwG: Zuletzt geändert durch Art. 18 G v. 22.12.2026 I Nr. 429
-- HG 2026: geändert
-- HStatG: Zuletzt geändert durch Art. 3 G v. 7.12.2016 I 2826
-- IFG: Zuletzt geändert durch Art. 44 V v. 19.6.2020 I 1328
-- InfrGG: Zuletzt geändert durch Art. 8 G v. 22.12.2023 I Nr. 409
-- InnAusV: Zuletzt geändert durch Art. 6 G v. 21.2.2025 I Nr. 51
 - InvStG: Zuletzt geändert durch Art. 4 G v. 8.12.2026 I Nr. 371
-- KrWaffKontrG: zuletzt geändert durch Art. 1 V v. 19.2.2025 I Nr. 47
+- JVEG: Zuletzt geändert durch Art. 13 G v. 8.12.2025 I Nr. 318
+- KaffeeStG: Zuletzt geändert durch Art. 4 G v. 24.10.2022 I 1838
+- KaffeeStV: Zuletzt geändert durch Art. 9 G v. 24.10.2022 I 1838
+- KAGB: Zuletzt geändert durch Art. 3 G v. 9.4.2026 I Nr. 97
+- KCanG: Zuletzt geändert durch Art. 12 Abs. 2 G v. 22.10.2026 I Nr. 318
+- KfWV: Zuletzt geändert durch Art. 2 V v. 10.12.2026 I Nr. 384
+- KGSG: Zuletzt geändert durch Art. 1 G v. 17.7.2025 I Nr. 167
+- KraftStDV: Zuletzt geändert durch Art. 3 V v. 20.7.2023 I Nr. 199
+- KraftStG 2002: zuletzt geändert durch Art. 1 G v. 22.12.2025 I Nr. 342
+- KrWaffKontrGDV 3: Zuletzt geändert durch Art. 24 Abs. 4 G v. 21.12.2026 I Nr. 432
 - KStG: zuletzt geändert durch Art. 30 G v. 4.2.2026 I Nr. 33
 - KStTG: geändert
+- KWG: Zuletzt geändert durch Art. 9 G v. 12.5.2026 I Nr. 139
+- LFGB: zuletzt geändert durch Art. 3 G v. 3.2.2026 I Nr. 29
+- LStDV: zuletzt geändert durch Art. 3 V v. 19.12.2025 I Nr. 372
+- LuftSiG: Zuletzt geändert durch Art. 12 Abs. 16 G v. 22.10.2026 I Nr. 318
+- LuftSiZÜV: Zuletzt geändert durch Art. 5 G v. 22.4.2020 I 840
+- LuftVStDV: Zuletzt geändert durch Art. 8 V v. 14.8.2020 I 1960
+- LuftVStG: Zuletzt geändert durch Art. 1 G v. 18.6.2026 I Nr. 182
 - LuftVZO: Neufassung durch Bek. v. 10.7.2008 I 1229;
 - MADG: geändert
-- MedInfoFAngAusbV: Zuletzt geändert durch Art. 2 V v. 18.12.2026 I Nr. 430a
+- MiLoG: Zuletzt geändert durch Art. 8 Abs. 3 G v. 12.5.2026 I Nr. 137
+- MiLoMeldV: Zuletzt geändert durch Art. 19 Abs. 6 G v. 22.12.2025 I Nr. 369
 - MinStG: Zuletzt geändert durch Art. 1 G v. 22.12.2025 I Nr. 353
-- MTSKraftV: Geändert durch Art. 27 G v. 6.5.2024 I Nr. 149
-- NDÜV: Zuletzt geändert durch Art. 7 Abs. 29 G v. 12.5.2021 I 990
-- PKGrG: Zuletzt geändert durch Art. 10 G v. 19.4.2021 I 771
-- ProdGewStatG: Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 409
+- MntZollDVDV: Zuletzt geändert durch Art. 24 Abs. 24 G v. 21.12.2026 I Nr. 432
+- MOG: zuletzt geändert durch Art. 23 Abs. 62 G v. 21.12.2026 I Nr. 432
+- NpSG: Zuletzt geändert durch Art. 9a G v. 14.12.2026 I Nr. 383
+- PassG: zuletzt geändert durch Art. 9 G v. 8.12.2026 I Nr. 372
+- PAuswG: Zuletzt geändert durch Art. 11 G v. 8.12.2026 I Nr. 372
+- PflSchG: Zuletzt geändert durch Art. 1 G v. 21.12.2026 I Nr. 433
+- PrüfbV: Zuletzt geändert durch Art. 4 V v. 16.12.2026 I Nr. 388
+- PStTG: Zuletzt geändert durch Art. 5 G v. 22.12.2025 I Nr. 352
 - RED-G: Zuletzt geändert Art. 12 Abs. 5 G v. 22.10.2026 I Nr. 318
-- SatDSiG: Zuletzt geändert durch Art. 22 Abs. 15 G v. 22.12.2026 I Nr. 429
+- SchaumwZwStG: Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 393
 - SchaumwZwStV: Zuletzt geändert durch Art. 8 G v. 24.10.2022 I 1838
-- SGB X: zuletzt geändert durch Art. 2 G v. 15.10.2026 I Nr. 307
-- StiftFinG: geändert
+- SchwarzArbG: Zuletzt geändert durch Art. 9 G v. 21.12.2026 I Nr. 432
+- SGB 11: Zuletzt geändert durch Art. 3 G v. 14.12.2026 I Nr. 383
+- SGB 4: zuletzt geändert durch Art. 2 G v. 24.7.2026 I Nr. 228
+- SGB 5: Zuletzt geändert durch Art. 2 G v. 6.10.2026 I Nr. 289
+- SokaSiG: geändert
+- StAbwV: Zuletzt geändert durch Art. 1 V v. 21.12.2026 I Nr. 434
+- StFG: Zuletzt geändert durch Art. 31 G v. 4.2.2026 I Nr. 33
 - StPO: zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 360
+- StromStG: Zuletzt geändert durch Art. 15 G v. 21.12.2026 I Nr. 393
+- StromStV: Zuletzt geändert durch Art. 16 G v. 21.12.2026 I Nr. 393
 - StStatG: Zuletzt geändert durch Art. 46 G v. 2.12.2024 I Nr. 387
-- StTbV: geändert
-- StVO: Zuletzt geändert durch Art. 4 V v. 30.1.2026 I Nr. 32
-- SÜG: Zuletzt geändert durch Art. 11 G v. 22.10.2026 I Nr. 318
+- StVG: zuletzt geändert durch Art. 1 G v. 20.11.2026 I Nr. 356
+- StVZO: Zuletzt geändert durch Art. 1 V v. 10.6.2024 I Nr. 191
+- TabakerzG: Zuletzt geändert durch Art. 3 G v. 8.12.2024 I Nr. 405
+- TabStG: Zuletzt geändert durch Art. 4 G v. 20.11.2026 I Nr. 354
+- TabStV: Zuletzt geändert durch Art. 2 G v. 19.10.2026 I Nr. 309
 - TDDDG: Zuletzt geändert durch Art. 7 G v. 8.12.2026 I Nr. 372
+- TierNebG: Zuletzt geändert durch Art. 5 G v. 21.12.2026 I Nr. 433
 - TKG: Zuletzt geändert durch Art. 2 G v. 20.11.2026 I Nr. 355
 - TKÜV: Zuletzt geändert durch Art. 9 G v. 22.10.2026 I Nr. 318
-- TrZollV: Geändert durch Art. 9 Abs. 11 G v. 3.12.2015 I 2178
+- TrZollG: Zuletzt geändert durch Art. 4 G v. 22.12.2025 I Nr. 341
+- UStDV: zuletzt geändert durch Art. 7 V v. 19.12.2025 I Nr. 372
 - UStG: zuletzt geändert durch Art. 5 G v. 29.6.2026 I Nr. 197
-- VereinsG: Zuletzt geändert durch Art. 5 G v. 30.11.2020 I 2600
-- VwGO: zuletzt geändert durch Art. 13 G v. 22.10.2026 I Nr. 321
-- WaffRG: Zuletzt geändert durch Art. 22 Abs. 17 G v. 22.12.2026 I Nr. 429
-- WindSeeG: Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 425
-- WPG: Zuletzt geändert durch Art. 8 Abs. 10 G v. 23.7.2026 I Nr. 226
+- UZwG: Zuletzt geändert durch Art. 1 G v. 25.11.2025 I Nr. 281
+- VerbrVerbG: Zuletzt geändert durch Art. 5 G v. 22.12.2025 I Nr. 345
+- VStDÜV: Geändert durch Art. 11 G v. 24.10.2022 I 1838
+- WaffGHZAOWiV: Zuletzt geändert durch Art. 24 Abs. 6 G v. 21.12.2026 I Nr. 432
+- WaStrG: zuletzt geändert durch Art. 3 G v. 12.8.2025 I Nr. 189
+- WeinG 1994: zuletzt geändert durch Art. 2 G v. 11.1.2026 I Nr. 9
+- WpI-AnzV: Zuletzt geändert durch Art. 5 V v. 16.12.2026 I Nr. 388
+- WpIG: Zuletzt geändert durch Art. 9 G v. 9.4.2026 I Nr. 97
 - WRegG: Zuletzt geändert durch Art. 4 G v. 12.5.2026 I Nr. 137
+- WuSolvV: Geändert durch Art. 3 V v. 16.12.2026 I Nr. 388
+- ZahlPrüfbV: Zuletzt geändert durch Art. 3 V v. 10.12.2026 I Nr. 384
 - ZFdG: Zuletzt geändert durch Art. 3 G v. 22.10.2026 I Nr. 318
+- ZISAG: Zuletzt geändert durch Art. 26 Abs. 7 G v. 20.11.2019 I 1724
 - ZollKostV: Zuletzt geändert durch Art. 3 V v. 21.10.2019 I 1514
 - ZollV: Zuletzt geändert durch Art. 26 G v. 21.12.2020 I 3096
 - ZollVG: Zuletzt geändert durch Art. 6 G v. 22.10.2026 I Nr. 318
-- ZT 1986: geändert
-- ZTV 1986: Zuletzt geändert durch Art. 1 V v. 3.9.2000 II 1138
-- neu: BEG§172DV 68 (Achtundsechzigste Verordnung zur Durchführung des § 172 des Bundesentschädigungsgesetzes)
-- neu: NLspV (Verordnung zum Nationalen Luftsicherheitsprogramm)
+- ZStVBetrV: Zuletzt geändert durch Art. 6 G v. 11.1.2026 I Nr. 6
+- ZustBV-See: Zuletzt geändert durch Art. 54 V v. 2.6.2016 I 1257
+- neu: EntwaldfrProdDG (Gesetz zur Durchführung der EU-Verordnung für entwaldungsfreie Produkte)
+- neu: GroKV (Verordnung zur Ergänzung der Großkreditvorschriften nach der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012)
+- entfernt: betrpr_mdurchfg
+- entfernt: betrpr_mdurchfgzuckv
+- entfernt: betrpr_mdurchfv
+- entfernt: betrpr_mregv_2014
+- entfernt: gromikv_2014
+- entfernt: milchsoprg
+- entfernt: modgaufhg
+- entfernt: umvertpr_mg_2014

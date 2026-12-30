@@ -2,16 +2,16 @@
 abkuerzung: DüngG
 jurabk: DüngG
 titel: Düngegesetz
-stand: Zuletzt geändert durch Art. 2 Abs. 13 G v. 20.12.2022 I 2752
+stand: Zuletzt geändert durch Art. 9 G v. 21.12.2026 I Nr. 433
 ausfertigung: '2009-01-09'
 quelle: https://www.gesetze-im-internet.de/d_ngg/
 doknr: BJNR005400009
-builddate: '20260506174804'
+builddate: '20261229215507'
 ---
 
 # Düngegesetz (DüngG)
 
-Stand: Zuletzt geändert durch Art. 2 Abs. 13 G v. 20.12.2022 I 2752
+Stand: Zuletzt geändert durch Art. 9 G v. 21.12.2026 I Nr. 433
 
 Quelle: <https://www.gesetze-im-internet.de/d_ngg/>
 
@@ -22,6 +22,7 @@ Quelle: <https://www.gesetze-im-internet.de/d_ngg/>
 > (+++ Amtlicher Hinweis des Normgebers auf EG-Recht:
 > Beachtung der
 > EGRL 34/98 (CELEX Nr: 31998L0034) +++)
+> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 21.12.2026 I Nr. 433 +++)
 > ```
 
 <!-- norm id="BJNE000100000" -->
@@ -113,12 +114,12 @@ bedürfen des Einvernehmens mit dem Bundesministerium für Umwelt, Naturschutz u
 
 (7) Das Bundesministerium wird ermächtigt, durch Rechtsverordnung zu Forschungs- oder Versuchszwecken eine von den Absätzen 1 und 2 abweichende Regelung zu treffen, soweit hierfür ein berechtigtes Interesse besteht und Gesundheitsschäden bei Menschen und Tieren oder Gefährdungen des Naturhaushalts nicht zu befürchten sind.
 
-<!-- norm id="BJNE002001119" -->
+<!-- norm id="BJNE002002129" -->
 ## § 3a Nationales Aktionsprogramm zum Schutz von Gewässern vor Verunreinigung durch Nitrat aus landwirtschaftlichen Quellen, Öffentlichkeitsbeteiligung
 
-(1) Das Bundesministerium erarbeitet im Einvernehmen mit dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit und im Benehmen mit den Ländern ein nationales Aktionsprogramm im Sinne des Artikels 5 Absatz 1 in Verbindung mit den Absätzen 4 und 5 und Artikel 4 Absatz 1 Buchstabe a der Richtlinie 91/676/EWG des Rates vom 12. Dezember 1991 zum Schutz der Gewässer vor Verunreinigung durch Nitrat aus landwirtschaftlichen Quellen (ABl. L 375 vom 31.12.1991, S. 1), die zuletzt durch die Verordnung (EG) Nr. 1137/2008 (ABl. L 311 vom 21.11.2008, S. 1) geändert worden ist. Satz 1 gilt nicht im Hinblick auf die Beschaffenheit, die Lage, die Errichtung und den Betrieb von Anlagen zum Lagern oder Abfüllen von Gülle, Jauche oder Silagesickersäften sowie von vergleichbaren in der Landwirtschaft anfallenden Stoffen nach Anhang II Buchstabe A Nummer 5 der Richtlinie 91/676/EWG. Satz 1 in Verbindung mit Satz 2 gilt bei einer Änderung des Aktionsprogramms entsprechend. Zu dem Entwurf des Aktionsprogramms sowie zu Entwürfen zur Änderung des Aktionsprogramms wird eine Strategische Umweltprüfung nach dem Gesetz über die Umweltverträglichkeitsprüfung durchgeführt. Das Aktionsprogramm und seine Änderungen sind bei Erlass einer Rechtsverordnung auf Grund des § 3 Absatz 4 Satz 1 in Verbindung mit Satz 2 Nummer 3 und mit Absatz 5 in die Beratungen zur Erstellung des Entwurfes einzubeziehen.
+(1) Die Rechtsverordnungen auf Grund des § 3 Absatz 4 Satz 1 in Verbindung mit Satz 2 Nummer 3 und mit Absatz 5, auch in Verbindung mit § 15 Absatz 5 Satz 1, stellen den düngebezogenen Teil des nationalen Aktionsprogramms nach der Richtlinie 91/676/EWG dar, soweit hierdurch die Anforderungen des Artikels 5 Absatz 1 in Verbindung mit den Absätzen 4 und 5 und Artikel 4 Absatz 1 Buchstabe a der Richtlinie 91/676/EWG umgesetzt werden. Das Aktionsprogramm nach Satz 1 umfasst keine Anforderungen im Hinblick auf die Beschaffenheit, die Lage, die Errichtung und den Betrieb von Anlagen zum Lagern oder Abfüllen von Gülle, Jauche oder Silagesickersäften sowie von vergleichbaren in der Landwirtschaft anfallenden Stoffen nach Anhang II Buchstabe A Nummer 5 der Richtlinie 91/676/EWG. Zu dem Entwurf des Aktionsprogramms sowie zu Entwürfen zur Änderung des Aktionsprogramms wird eine Strategische Umweltprüfung durchgeführt, sofern dies nach dem Gesetz über die Umweltverträglichkeitsprüfung erforderlich ist.
 
-(2) Soweit ein Aktionsprogramm nach Absatz 1 geringfügig geändert wird und hierbei nach Maßgabe des § 14d des Gesetzes über die Umweltverträglichkeitsprüfung keine Strategische Umweltprüfung durchzuführen ist, ist die Öffentlichkeit nach Maßgabe der folgenden Bestimmungen zu beteiligen. Der Entwurf der Änderung des Aktionsprogramms sowie Informationen über das Beteiligungsverfahren sind im Bundesanzeiger zu veröffentlichen. Natürliche und juristische Personen sowie sonstige Vereinigungen, insbesondere Vereinigungen des Agrar- und Umweltbereichs, deren Belange oder deren satzungsgemäßer Aufgabenbereich durch den Entwurf berührt werden (betroffene Öffentlichkeit), haben innerhalb einer Frist von sechs Wochen Gelegenheit zur schriftlichen oder elektronischen Stellungnahme gegenüber dem Bundesministerium; der Zeitpunkt des Fristablaufs ist bei der Veröffentlichung nach Satz 2 mitzuteilen. Fristgemäß eingegangene Stellungnahmen der betroffenen Öffentlichkeit werden vom Bundesministerium bei der Erarbeitung der Änderung des Aktionsprogramms angemessen berücksichtigt. Die Fundstelle der vom Bundesministerium unter Berücksichtigung der Änderung des Aktionsprogramms erlassenen und im Bundesgesetzblatt verkündeten Rechtsverordnung ist im Bundesanzeiger zu veröffentlichen; dabei ist in zusammengefasster Form über den Ablauf des Beteiligungsverfahrens und über die Gründe und Erwägungen, auf denen die getroffene Entscheidung beruht, zu unterrichten.
+(2) Soweit ein Aktionsprogramm im Sinne des Absatzes 1 Satz 1 geringfügig geändert wird und hierbei nach Maßgabe des § 37 des Gesetzes über die Umweltverträglichkeitsprüfung keine Strategische Umweltprüfung durchzuführen ist, ist die Öffentlichkeit nach Maßgabe der folgenden Bestimmungen zu beteiligen. Der Entwurf der Änderung des Aktionsprogramms sowie Informationen über das Beteiligungsverfahren sind im Bundesanzeiger zu veröffentlichen. Natürliche und juristische Personen sowie sonstige Vereinigungen, insbesondere Vereinigungen des Agrar- und Umweltbereichs, deren Belange oder deren satzungsgemäßer Aufgabenbereich durch den Entwurf berührt werden (betroffene Öffentlichkeit), haben innerhalb einer Frist von sechs Wochen Gelegenheit zur schriftlichen oder elektronischen Stellungnahme gegenüber dem Bundesministerium; der Zeitpunkt des Fristablaufs ist bei der Veröffentlichung nach Satz 2 mitzuteilen. Fristgemäß eingegangene Stellungnahmen der betroffenen Öffentlichkeit werden vom Bundesministerium bei der Erarbeitung der Änderung des Aktionsprogramms angemessen berücksichtigt. Die Fundstelle der vom Bundesministerium erlassenen und im Bundesgesetzblatt verkündeten Rechtsverordnung ist im Bundesanzeiger zu veröffentlichen; dabei ist in zusammengefasster Form über den Ablauf des Beteiligungsverfahrens und über die Gründe und Erwägungen, auf denen die getroffene Entscheidung beruht, zu unterrichten.
 
 <!-- norm id="BJNE000502124" -->
 ## § 4 Mitwirkungshandlungen
@@ -391,7 +392,7 @@ sind.
 
 (4) Düngemittel und Stoffe, auf die sich eine Ordnungswidrigkeit nach Absatz 2 Nr. 1 Buchstabe e oder Nr. 2 bezieht, können eingezogen werden. § 23 des Gesetzes über Ordnungswidrigkeiten ist anzuwenden.
 
-<!-- norm id="BJNE001604119" -->
+<!-- norm id="BJNE001605129" -->
 ## § 15 Rechtsverordnungen in bestimmten Fällen
 
 (1) Das Bundesministerium wird ermächtigt, soweit dies zur Durchsetzung der Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union erforderlich ist, durch Rechtsverordnung ohne Zustimmung des Bundesrates die Tatbestände zu bezeichnen, die als Ordnungswidrigkeit nach § 14 Abs. 2 Nr. 6 geahndet werden können.
@@ -410,7 +411,7 @@ sind.
 - 1\. außer im Falle einer Rechtsverordnung nach § 3 Absatz 5 Nummer 2 bis 6, 8 und 10 die Ermächtigung durch Rechtsverordnung ganz oder teilweise auf andere Behörden zu übertragen,
 - 2\. im Falle einer Rechtsverordnung nach § 3 Absatz 4 auch in Verbindung mit Absatz 5 allgemein oder für den Einzelfall Ausnahmen von einzelnen Vorschriften zuzulassen, soweit dies erforderlich ist, um besonderen betrieblichen Gegebenheiten Rechnung zu tragen oder unbillige Härten zu vermeiden.
 
-Im Falle des Satzes 1 in Verbindung mit Satz 2 Nr. 2 gilt § 3a Absatz 1 Satz 4 und 5 sowie Absatz 2 entsprechend.
+Im Falle des Satzes 1, auch in Verbindung mit Satz 2 Nummer 2, gilt § 3a Absatz 1 Satz 3 sowie Absatz 2 entsprechend.
 
 <!-- norm id="BJNE001700000" -->
 ## § 16 Ermächtigung zur Aufhebung von Rechtsvorschriften

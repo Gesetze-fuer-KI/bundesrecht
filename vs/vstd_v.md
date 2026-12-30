@@ -7,7 +7,7 @@ stand: Geändert durch Art. 11 G v. 24.10.2022 I 1838
 ausfertigung: '2020-08-14'
 quelle: https://www.gesetze-im-internet.de/vstd_v/
 doknr: BJNR196100020
-builddate: '20221121214006'
+builddate: '20261229215628'
 ---
 
 # Verordnung zur elektronischen Übermittlung von Daten für die Verbrauchsteuern und die Luftverkehrsteuer (VStDÜV)

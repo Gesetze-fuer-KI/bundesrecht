@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 5 V v. 16.12.2026 I Nr. 388
 ausfertigung: '2023-12-07'
 quelle: https://www.gesetze-im-internet.de/wpi-anzv/
 doknr: BJNR15D0A0023
-builddate: '20261218215510'
+builddate: '20261229215614'
 ---
 
 # Verordnung über die Anzeigen und die Vorlage von Unterlagen nach dem Wertpapierinstitutsgesetz (WpI-AnzV)
@@ -323,13 +323,13 @@ Wird der geprüfte Jahresabschluss ohne Änderungen festgestellt, so genügt die
 <!-- gliederung id="BJNG000600000" ebene="1" -->
 ## Abschnitt 6 Finanzinformationen und Meldungen nach der Verordnung (EU) 2019/2033
 
-<!-- norm id="BJNE002100000" -->
-### § 19 Einreichung von Finanzinformationen nach § 66 Absatz 2 des Wertpapierinstitutsgesetzes bei der Deutschen Bundesbank
+<!-- norm id="BJNE002101128" -->
+### § 19 Einreichung von Finanzinformationen nach § 66 Absatz 1 des Wertpapierinstitutsgesetzes bei der Deutschen Bundesbank
 
-(1) Für die Einreichung von Finanzinformationen nach § 66 Absatz 2 des Wertpapierinstitutsgesetzes haben die Kleinen und Mittleren Wertpapierinstitute die folgenden Formulare aus den Anlagen dieser Verordnung zu verwenden:
+(1) Für die Einreichung von Finanzinformationen nach § 66 Absatz 1 des Wertpapierinstitutsgesetzes haben die Kleinen und Mittleren Wertpapierinstitute die folgenden Formulare aus den Anlagen dieser Verordnung zu verwenden:
 
-- 1\. für die Gewinn- und Verlustrechnung das Formular „Finanzinformationen gemäß § 66 Absatz 2 WpIG – Gewinn- und Verlustrechnung –“ nach Anlage 9 und
-- 2\. für den Vermögensstatus das Formular „Finanzinformationen gemäß § 66 Absatz 2 WpIG – Vermögensstatus –“ nach Anlage 10.
+- 1\. für die Gewinn- und Verlustrechnung das Formular „Finanzinformationen gemäß § 66 Absatz 1 WpIG – Gewinn- und Verlustrechnung –“ nach Anlage 9 und
+- 2\. für den Vermögensstatus das Formular „Finanzinformationen gemäß § 66 Absatz 1 WpIG – Vermögensstatus –“ nach Anlage 10.
 
 (2) Der Berichtszeitraum für die Finanzinformationen umfasst ein Quartal. Meldestichtag ist jeweils der letzte Kalendertag des Berichtszeitraums.
 
@@ -337,10 +337,8 @@ Wird der geprüfte Jahresabschluss ohne Änderungen festgestellt, so genügt die
 
 (4) Die Finanzinformationen sind der Deutschen Bundesbank elektronisch zu übermitteln. Die Bundesbank veröffentlicht auf ihrer Internetseite die zu verwendenden Datenformate und den Übertragungsweg.
 
-<!-- norm id="BJNE002200000" -->
-### § 20 Einreichung von Millionenkreditanzeigen nach § 66 Absatz 1 des Wertpapierinstitutsgesetzes
-
-Hinsichtlich der Einreichung von Millionenkreditanzeigen nach § 66 Absatz 1 des Wertpapierinstitutsgesetzes finden die Bestimmungen des Teils 2 der Großkredit- und Millionenkreditverordnung in der jeweils geltenden Fassung auf Kleine und Mittlere Wertpapierinstitute entsprechende Anwendung.
+<!-- norm id="BJNE002201128" -->
+### § 20 (weggefallen)
 
 <!-- norm id="BJNE002300000" -->
 ### § 21 Meldungen nach Artikel 54 oder Artikel 55 der Verordnung (EU) 2019/2033
@@ -904,8 +902,8 @@ Die geplante durchgerechnete Kapitalquote am Zielunternehmen beträgt ____ Proze
 | **7. Unterschrift** |  |
 | Ort/Datum | eigenhändige Unterschrift |
 
-<!-- norm id="BJNE003300000" -->
-### Anlage 9 (zu § 19)Formular WpI-GVWIFinanzinformationen gemäß § 66 Absatz 2 WpIG – Gewinn- und Verlustrechnung –
+<!-- norm id="BJNE003301128" -->
+### Anlage 9 (zu § 19)Formular WpI-GVWIFinanzinformationen gemäß § 66 Absatz 1 WpIG – Gewinn- und Verlustrechnung –
 
 |  |  |  |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -951,8 +949,8 @@ Die geplante durchgerechnete Kapitalquote am Zielunternehmen beträgt ____ Proze
 | 120 | Abschreibungen und Wertberichtigungen auf immaterielle Anlagewerte und Sachanlagen |  | 120 | ____________ |  |  |  |  |  |  |  |  |  |  |
 | 130 | Sonstige betriebliche Aufwendungen |  | 130 | ____________ |  |  |  |  |  |  |  |  |  |  |
 
-<!-- norm id="BJNE003400000" -->
-### Anlage 10 (zu § 19)Formular WpI-STWIFinanzinformationen gemäß § 66 Absatz 2 WpIG – Vermögensstatus –
+<!-- norm id="BJNE003401128" -->
+### Anlage 10 (zu § 19)Formular WpI-STWIFinanzinformationen gemäß § 66 Absatz 1 WpIG – Vermögensstatus –
 
 |  |  |  |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|

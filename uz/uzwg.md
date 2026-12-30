@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 1 G v. 25.11.2025 I Nr. 281
 ausfertigung: '1961-03-10'
 quelle: https://www.gesetze-im-internet.de/uzwg/
 doknr: BJNR001650961
-builddate: '20260506174718'
+builddate: '20261229215503'
 ---
 
 # Gesetz über den unmittelbaren Zwang bei Ausübung öffentlicher Gewalt durch Vollzugsbeamte des Bundes (UZwG)

@@ -7,7 +7,7 @@ stand: Geändert durch Art. 21 G v. 26.6.2013 I 1809
 ausfertigung: '2011-12-07'
 quelle: https://www.gesetze-im-internet.de/eubeitrg/
 doknr: BJNR259210011
-builddate: '20261228215600'
+builddate: '20261229215641'
 ---
 
 # Gesetz über die Durchführung der Amtshilfe bei der Beitreibung von Forderungen in Bezug auf bestimmte Steuern, Abgaben und sonstige Maßnahmen zwischen den Mitgliedstaaten der Europäischen Union (EUBeitrG)
@@ -120,6 +120,8 @@ Die örtliche Zuständigkeit richtet sich nach dem Dritten Abschnitt des Ersten 
 (3) Absatz 2 ist in keinem Fall so auszulegen, dass die Erteilung von Auskünften nur deshalb abgelehnt werden kann, weil die betreffenden Informationen sich bei einer Bank, einem sonstigen Finanzinstitut, einem Bevollmächtigten, Vertreter oder Treuhänder befinden oder sich auf Eigentumsanteile an einer Person beziehen.
 
 (4) Kann das Verbindungsbüro dem Auskunftsersuchen nicht stattgeben, so sind dem anderen Mitgliedstaat die Gründe hierfür mitzuteilen.
+
+(5) § 93 Absatz 9 der Abgabenordnung findet mit der Maßgabe Anwendung, dass ein Hinweis nach § 93 Absatz 9 Satz 1 erster Halbsatz der Abgabenordnung und eine Benachrichtigung nach § 93 Absatz 9 Satz 2 der Abgabenordnung unterbleiben, wenn eine Anhörung Beteiligter nach § 117 Absatz 4 Satz 3 zweiter Halbsatz der Abgabenordnung nicht erfolgt. Satz 1 findet sinngemäß für die Steuern Anwendung, die von der Zollverwaltung verwaltet werden. § 93b Absatz 2 Satz 2 der Abgabenordnung findet mit der Maßgabe Anwendung, dass als Finanzbehörde auch die zuständige Behörde eines anderen Mitgliedstaats gilt.
 
 <!-- norm id="BJNE000700000" -->
 ### § 6 Erteilen von Auskünften an andere Mitgliedstaaten ohne Ersuchen

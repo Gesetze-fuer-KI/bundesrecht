@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 9 G v. 12.5.2026 I Nr. 139
 ausfertigung: '1961-07-10'
 quelle: https://www.gesetze-im-internet.de/kredwg/
 doknr: BJNR008810961
-builddate: '20261208215505'
+builddate: '20261229215518'
 ---
 
 # Gesetz über das Kreditwesen (KWG)
@@ -706,7 +706,7 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 >
 > (+++ § 1b: Zur Geltung vgl. § 15 Abs. 1 Satz 6 KrZwMG +++)
 
-<!-- norm id="BJNE033115128" -->
+<!-- norm id="BJNE035202128" -->
 #### § 2 Ausnahmen
 
 (1) Als Kreditinstitut gelten vorbehaltlich der Absätze 2 und 3 nicht
@@ -2495,27 +2495,8 @@ Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung
 <!-- norm id="BJNE014501360" -->
 #### § 13d (weggefallen)
 
-<!-- norm id="BJNE027503128" -->
-#### § 14 Millionenkredite
-
-(1) Kreditinstitute, Finanzdienstleistungsinstitute im Sinne des § 1 Absatz 1a Satz 2 Nummer 4, 9 oder 10, Finanzinstitute im Sinne des Artikels 4 Absatz 1 Nummer 26 der Verordnung (EU) Nr. 575/2013 in Verbindung mit Anhang I Nummer 2 der Richtlinie 2013/36/EU, die das Factoring betreiben, und die in § 2 Absatz 2 genannten Unternehmen und Stellen (am Millionenkreditmeldeverfahren beteiligte Unternehmen) haben der bei der Deutschen Bundesbank geführten Evidenzzentrale vierteljährlich (Beobachtungszeitraum) die Kreditnehmer (Millionenkreditnehmer) anzuzeigen, deren Kreditvolumen 1 Million Euro oder mehr beträgt (Millionenkreditmeldegrenze); Anzeigeinhalte, Anzeigefristen und nähere Bestimmungen zum Beobachtungszeitraum sind durch die Rechtsverordnung nach § 22 zu regeln. Übergeordnete Unternehmen im Sinne des § 10a haben zugleich für die gruppenangehörigen Unternehmen deren Kreditnehmer im Sinne des entsprechend anzuwendenden Satzes 1 anzuzeigen. Dies gilt nicht, soweit diese Unternehmen selbst nach Satz 1 anzeigepflichtig sind oder nach § 2 Absatz 4, 7, 8, 9a oder 9e von der Anzeigepflicht befreit oder ausgenommen sind oder der Buchwert der Beteiligung an dem gruppenangehörigen Unternehmen gemäß Artikel 36 in Verbindung mit Artikel 19 Absatz 2 Buchstabe a der Verordnung (EU) Nr. 575/2013 in der jeweils gültigen Fassung von den Eigenmitteln des übergeordneten Unternehmens abgezogen wird. Die nicht selbst nach Satz 1 anzeigepflichtigen gruppenangehörigen Unternehmen haben dem übergeordneten Unternehmen die hierfür erforderlichen Angaben zu übermitteln. Satz 1 gilt bei Gemeinschaftskrediten von 1 Million Euro und mehr auch dann, wenn der Anteil des einzelnen Unternehmens 1 Million Euro nicht erreicht.
-
-(2) Ergibt sich, dass einem Kreditnehmer von einem oder mehreren Unternehmen Millionenkredite gewährt worden sind, hat die Deutsche Bundesbank die anzeigenden Unternehmen zu benachrichtigen. Die Benachrichtigung umfasst Angaben über die Gesamtverschuldung des Kreditnehmers und über die Gesamtverschuldung der Kreditnehmereinheit, der dieser zugehört, über die Anzahl der beteiligten Unternehmen sowie Informationen über die prognostizierte Ausfallwahrscheinlichkeit im Sinne der Artikel 92 bis 386 der Verordnung (EU) Nr. 575/2013 für diesen Kreditnehmer, soweit ein Unternehmen selbst eine solche gemeldet hat. Die Benachrichtigung ist nach Maßgabe der Rechtsverordnung nach § 22 aufzugliedern. Die Deutsche Bundesbank teilt einem anzeigepflichtigen Unternehmen auf Antrag den Schuldenstand eines Kreditnehmers oder voraussichtlichen Kreditnehmers oder, sofern der Kreditnehmer oder der voraussichtliche Kreditnehmer einer Kreditnehmereinheit angehört, den Schuldenstand der Kreditnehmereinheit mit. Sofern es sich um einen voraussichtlichen Kreditnehmer handelt, hat das Unternehmen auf Verlangen der Deutschen Bundesbank die Höhe der beabsichtigten Kreditgewährung mitzuteilen und nachzuweisen, dass der voraussichtliche Kreditnehmer in die Mitteilung eingewilligt hat. Die am Millionenkreditmeldeverfahren beteiligten Unternehmen und die Deutsche Bundesbank dürfen die Meldung nach Absatz 1, die Benachrichtigung nach Satz 1 sowie die Mitteilung nach Satz 4 auch im Wege der elektronischen Datenübertragung durchführen. Einzelheiten des Verfahrens regelt die Rechtsverordnung nach § 22. Soweit es für die Zwecke der Zuordnung der Meldung nach Absatz 1 zu einem bestimmten Kreditnehmer unerlässlich ist, darf die Deutsche Bundesbank personenbezogene Daten mehrerer Kreditnehmer an das anzeigepflichtige Unternehmen übermitteln. Diese Daten dürfen keine Angaben über finanzielle Verhältnisse der Kreditnehmer enthalten. Die bei einem anzeigepflichtigen Unternehmen beschäftigten Personen dürfen Angaben, die dem Unternehmen nach diesem Absatz mitgeteilt werden, Dritten nicht offenbaren und nicht verwerten. Die Deutsche Bundesbank protokolliert zum Zwecke der Datenschutzkontrolle durch die jeweils zuständige Stelle bei jeder Datenübertragung den Zeitpunkt, die übertragenen Daten und die beteiligten Stellen. Eine Verarbeitung der Protokolldaten für andere Zwecke ist unzulässig. Die Protokolldaten sind mindestens 18 Monate aufzubewahren und spätestens nach 24 Monaten zu löschen.
-
-(3) Gelten nach § 19 Abs. 2 mehrere Schuldner als ein Kreditnehmer, so sind in den Anzeigen nach Absatz 1 auch die Verschuldung und Informationen über die prognostizierten Ausfallwahrscheinlichkeiten der einzelnen Schuldner anzugeben. Die Verschuldung einzelner Schuldner sowie die Informationen über die prognostizierten Ausfallwahrscheinlichkeiten sind jeweils nur den Unternehmen mitzuteilen, die selbst oder deren gruppenangehörige Unternehmen im Sinne des Absatzes 1 diesen Schuldnern Kredite gewährt oder Informationen über die prognostizierten Ausfallwahrscheinlichkeiten dieses Schuldners gemeldet haben.
-
-(4) Die Deutsche Bundesbank darf im Einvernehmen mit der Bundesanstalt nach Maßgabe der allgemeinen datenschutzrechtlichen Vorschriften ausländischen Evidenzzentralen die bei ihr gespeicherten Daten über Kreditnehmer, auch zur Weitergabe an dort ansässige Kreditgeber, zur Verfügung stellen.
-
-> **Fußnote**
->
-> (+++ §§ 10 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 u. § 51c Abs. 4 +++)  
-> (+++ §§ 10c bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7b, Abs. 9e +++)  
-> (+++ §§ 11 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7 +++)  
-> (+++ §§ 12a bis 18: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 +++)  
-> (+++ § 14: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 3 +++)  
-> (+++ § 14: Zur Geltung vgl. § 2 Abs. 2 +++)  
-> (+++ § 14 Abs. 2 bis 4: Zur Anwendung vgl. § 32 Abs. 6 Satz 2 +++)  
-> (+++ § 14 Abs. 2 bis 4: Zur Geltung vgl. § 66 Abs. 1 Satz 2 WpIG +++)
+<!-- norm id="BJNE027504128" -->
+#### § 14 (weggefallen)
 
 <!-- norm id="BJNE004317128" -->
 #### § 15 Organtransaktionen
@@ -2682,59 +2663,20 @@ Bei einem Immobiliar-Verbraucherdarlehensvertrag umfassen die Umstände, die bei
 > (+++ § 18a: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 3 u. Abs. 3 Satz 2 +++)  
 > (+++ §§ 17 bis 22: Zur Anwendung vgl. § 3 Nr. 6 KfWV +++)
 
-<!-- norm id="BJNE004713128" -->
-#### § 19 Begriff des Kredits für § 14 und des Kreditnehmers für die §§ 14, 15 und 18
+<!-- norm id="BJNE034500128" -->
+#### § 19 Begriff des Kreditnehmers für die §§ 15 und 18 und des Aufsichtsorgans für die §§ 15 und 17
 
-(1) Kredite im Sinne des § 14 sind Bilanzaktiva, Derivate mit Ausnahme der Stillhalterverpflichtungen aus Kaufoptionen sowie die dafür übernommenen Gewährleistungen und andere außerbilanzielle Geschäfte. Bilanzaktiva im Sinne des Satzes 1 sind
+(1) (weggefallen)
 
-- 1\. Guthaben bei Zentralnotenbanken und Postgiroämtern,
-- 2\. Schuldtitel öffentlicher Stellen und Wechsel, die zur Refinanzierung bei Zentralnotenbanken zugelassen sind,
-- 3\. im Einzug befindliche Werte, für die entsprechende Zahlungen bereits bevorschußt wurden,
-- 4\. Forderungen an Kreditinstitute und Kunden, einschließlich der Warenforderungen von Kreditinstituten mit Warengeschäft sowie in der Bilanz aktivierte Ansprüche aus Leasingverträgen auf Zahlungen, zu denen der Leasingnehmer verpflichtet ist oder verpflichtet werden kann, und Optionsrechte des Leasingnehmers zum Kauf der Leasinggegenstände, die einen Anreiz zur Ausübung des Optionsrechts bieten,
-- 5\. Schuldverschreibungen und andere festverzinsliche Wertpapiere, soweit sie kein Recht verbriefen, das unter die in Satz 1 genannten Derivate fällt,
-- 6\. Aktien und andere nicht festverzinsliche Wertpapiere, soweit sie kein Recht verbriefen, das unter die in Satz 1 genannten Derivate fällt,
-- 7\. Beteiligungen,
-- 8\. Anteile an verbundenen Unternehmen,
-- 9\. (weggefallen)
-- 10\. sonstige Vermögensgegenstände, sofern sie einem Adressenausfallrisiko unterliegen.
+(1a) (weggefallen)
 
-Als andere außerbilanzielle Geschäfte im Sinne des Satzes 1 sind anzusehen
-
-- 1\. den Kreditnehmern abgerechnete eigene Ziehungen im Umlauf,
-- 2\. Indossamentsverbindlichkeiten aus weitergegebenen Wechseln,
-- 3\. Bürgschaften und Garantien für Bilanzaktiva,
-- 4\. Erfüllungsgarantien und andere als die in Nummer 3 genannten Garantien und Gewährleistungen, soweit sie sich nicht auf die in Satz 1 genannten Derivate beziehen,
-- 5\. Eröffnung und Bestätigung von Akkreditiven,
-- 6\. unbedingte Verpflichtungen der Bausparkassen zur Ablösung fremder Vorfinanzierungs- und Zwischenkredite an Bausparer,
-- 7\. Haftung aus der Bestellung von Sicherheiten für fremde Verbindlichkeiten,
-- 8\. beim Pensionsgeber vom Bestand abgesetzte Bilanzaktiva, die dieser mit der Vereinbarung auf einen anderen übertragen hat, daß er sie auf Verlangen zurücknehmen muß,
-- 9\. Verkäufe von Bilanzaktiva mit Rückgriff, bei denen das Kreditrisiko bei dem verkaufenden Institut verbleibt,
-- 10\. Terminkäufe auf Bilanzaktiva, bei denen eine unbedingte Verpflichtung zur Abnahme des Liefergegenstandes besteht,
-- 11\. Plazierung von Termineinlagen auf Termin,
-- 12\. Ankaufs- und Refinanzierungszusagen,
-- 13\. noch nicht in Anspruch genommene Kreditzusagen,
-- 14\. Kreditderivate,
-- 15\. noch nicht in der Bilanz aktivierte Ansprüche aus Leasingverträgen auf Zahlungen, zu denen der Leasingnehmer verpflichtet ist oder verpflichtet werden kann, und Optionsrechte des Leasingnehmers zum Kauf der Leasinggegenstände, die einen Anreiz zur Ausübung des Optionsrechts bieten, sowie
-- 16\. außerbilanzielle Geschäfte, sofern sie einem Adressenausfallrisiko unterliegen und von den Nummern 1 bis 14 nicht erfasst sind.
-
-(1a) Derivate im Sinne dieser Vorschrift sind als Kauf, Tausch oder durch anderweitigen Bezug auf einen Basiswert ausgestaltete Festgeschäfte oder Optionsgeschäfte, deren Wert durch den Basiswert bestimmt wird und deren Wert sich infolge eines für wenigstens einen Vertragspartner zeitlich hinausgeschobenen Erfüllungszeitpunkts künftig ändern kann, einschließlich finanzieller Differenzgeschäfte. Basiswert im Sinne von Satz 1 kann auch ein Derivat sein.
-
-(2) Als ein Kreditnehmer im Sinne des § 14 gelten
-
-- 1\. zwei oder mehr natürliche oder juristische Personen oder Personenhandelsgesellschaften, wenn eine von ihnen unmittelbar oder mittelbar beherrschenden Einfluss auf die andere oder die anderen ausüben kann. Unmittelbar oder mittelbar beherrschender Einfluss liegt insbesondere vor,
-  - a) bei allen Unternehmen, die im Sinne des § 290 Absatz 2 des Handelsgesetzbuchs konsolidiert werden, oder
-  - b) bei allen Unternehmen, die durch Verträge verbunden sind, die vorsehen, dass das eine Unternehmen verpflichtet ist, seinen ganzen Gewinn an ein anderes abzuführen, oder
-  - c) beim Halten von Stimmrechts- oder Kapitalanteilen an einem Unternehmen in Höhe von 50 Prozent oder mehr durch ein anderes Unternehmen oder eine Person, unabhängig davon, ob diese Anteile im Rahmen eines Treuhandverhältnisses verwaltet werden,
-- 2\. Personenhandelsgesellschaften oder Kapitalgesellschaften und jeder persönlich haftende Gesellschafter sowie Partnerschaften und jeder Partner,
-- 3\. alle Unternehmen, die demselben Konzern im Sinne des § 18 des Aktiengesetzes angehören.
-
-Die Zusammenfassungstatbestände nach den Nummern 1 bis 3 sind kumulativ anzuwenden.
+(2) (weggefallen)
 
 (3) Als ein Kreditnehmer im Sinne der §§ 15 und 18 gelten zwei oder mehr natürliche oder juristische Personen, die gemäß Artikel 4 Absatz 1 Nummer 39 der Verordnung (EU) Nr. 575/2013 eine Gruppe verbundener Kunden bilden.
 
 (4) Aufsichtsorgan im Sinne der §§ 15 und 17 ist ein zur Überwachung der Geschäftsleitung bestelltes Organ des Instituts, wenn die Überwachungsbefugnisse des Organs durch Gesetz geregelt sind.
 
-(5) Bei dem entgeltlichen Erwerb von Geldforderungen gilt der Veräußerer der Forderungen als Kreditnehmer im Sinne der §§ 14 bis 18, wenn er für die Erfüllung der übertragenen Forderung einzustehen oder sie auf Verlangen des Erwerbers zurückzuerwerben hat; andernfalls gilt der Schuldner der Verbindlichkeit als Kreditnehmer.
+(5) Bei dem entgeltlichen Erwerb von Geldforderungen gilt der Veräußerer der Forderungen als Kreditnehmer im Sinne der §§ 15 bis 18, wenn er für die Erfüllung der übertragenen Forderung einzustehen oder sie auf Verlangen des Erwerbers zurückzuerwerben hat; andernfalls gilt der Schuldner der Verbindlichkeit als Kreditnehmer.
 
 (6) (weggefallen)
 
@@ -2744,23 +2686,8 @@ Die Zusammenfassungstatbestände nach den Nummern 1 bis 3 sind kumulativ anzuwen
 > (+++ §§ 17 bis 22: Zur Anwendung vgl. § 3 Nr. 6 KfWV +++)  
 > (+++ § 19: Zur Geltung vgl. § 66 Abs. 1 Satz 2 WpIG +++)
 
-<!-- norm id="BJNE004814301" -->
-#### § 20 Ausnahmen von den Verpflichtungen nach § 14
-
-Als Kredite im Sinne des § 14 gelten nicht:
-
-- 1\. Kredite bei Wechselkursgeschäften, die im Rahmen des üblichen Abrechnungsverfahrens innerhalb von zwei Geschäftstagen ab Vorleistung abgewickelt werden,
-- 2\. Kredite bei Wertpapiergeschäften, die im Rahmen des üblichen Abrechnungsverfahrens innerhalb von fünf Geschäftstagen ab Vorleistung abgewickelt werden,
-- 3\. im Fall der Durchführung des Zahlungsverkehrs, einschließlich der Ausführung von Zahlungsdiensten, der Verrechnung und Abwicklung in jedweder Währung und des Korrespondenzbankgeschäfts, oder der Erbringung von Dienstleistungen für Kunden zur Verrechnung, Abwicklung und Verwahrung von Finanzinstrumenten, verspätete Zahlungseingänge bei Finanzierungen und andere Kredite im Kundengeschäft, die längstens bis zum folgenden Geschäftstag bestehen,
-- 4\. Geldsicherheiten, die im Kontext von Finanzmarktgeschäften für Kunden hinterlegt werden und deren vereinbarte Laufzeit oder Kündigungsfrist einen Geschäftstag nicht überschreitet,
-- 5\. Kredite, die im Fall der Durchführung des Zahlungsverkehrs, einschließlich der Ausführung von Zahlungsdiensten, der Verrechnung und Abwicklung in jedweder Währung und des Korrespondenzbankgeschäfts, an Institute vergeben werden, die diese Dienste erbringen, sofern die Kredite bis zum Geschäftsschluss zurückzuzahlen sind,
-- 6\. abgeschriebene Kredite und
-- 7\. Verfügungen über gutgeschriebene Beträge aus dem Lastschrifteinzugsverfahren, die mit dem Vermerk „Eingang vorbehalten“ versehen werden.
-
-> **Fußnote**
->
-> (+++ §§ 17 bis 22: Zur Anwendung vgl. § 3 Nr. 6 KfWV +++)  
-> (+++ § 20: Zur Geltung vgl. § 66 Abs. 1 Satz 2 WpIG +++)
+<!-- norm id="BJNE004815128" -->
+#### § 20 (weggefallen)
 
 <!-- norm id="BJNE017005301" -->
 #### (XXXX) §§ 20a bis 20c (weggefallen)
@@ -2809,25 +2736,8 @@ Zugunsten des Instituts bestehende Sicherheiten sowie Guthaben des Kreditnehmers
 > (+++ § 21 Abs. 2 Nr. 1: Zur Geltung vgl. § 15 Abs. 6 +++)  
 > (+++ §§ 17 bis 22: Zur Anwendung vgl. § 3 Nr. 6 KfWV +++)
 
-<!-- norm id="BJNE011908301" -->
-#### § 22 Verordnungsermächtigung für Millionenkredite
-
-Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, im Benehmen mit der Deutschen Bundesbank für Millionenkredite nähere Bestimmungen zu erlassen über
-
-- 1\. die Ermittlung der Kreditbeträge und Kreditnehmer,
-- 2\. die Ermittlung der Kreditäquivalenzbeträge von Derivaten sowie die Ermittlung von Pensions- und Leihgeschäften und von anderen mit diesen vergleichbaren Geschäften sowie der für diese Geschäfte übernommenen Gewährleistungen,
-- 3\. die Zurechnung von Krediten zu Kreditnehmern,
-- 4\. die Anzeigeinhalte, Anzeigefristen und den Beobachtungszeitraum nach § 14 Absatz 1 Satz 1,
-- 5\. weitere Angaben in der Benachrichtigung nach § 14 Absatz 2 Satz 2, soweit dies auf Grund von Informationen, die die Deutsche Bundesbank von ausländischen Evidenzzentralen erhalten hat, erforderlich ist,
-- 6\. Einzelheiten zu den Angaben in der Benachrichtigung nach § 14 Absatz 2 Satz 2, insbesondere zu den Voraussetzungen und den Inhalten der Rückmeldungen der Informationen über prognostizierte Ausfallwahrscheinlichkeiten, sowie die Aufgliederung dieser Benachrichtigung nach § 14 Absatz 2 Satz 3 und
-- 7\. Einzelheiten des Verfahrens der elektronischen Datenübertragung nach § 14 Absatz 2 Satz 6.
-
-Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt mit der Maßgabe übertragen, dass die Rechtsverordnung im Einvernehmen mit der Deutschen Bundesbank ergeht. Vor Erlass der Rechtsverordnung sind die Spitzenverbände der Institute anzuhören.
-
-> **Fußnote**
->
-> (+++ §§ 22 u. 23: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 3 +++)  
-> (+++ §§ 17 bis 22: Zur Anwendung vgl. § 3 Nr. 6 KfWV +++)
+<!-- norm id="BJNE011909128" -->
+#### § 22 (weggefallen)
 
 <!-- gliederung id="BJNG002400377" ebene="2" -->
 ### 2a. Refinanzierungsregister
@@ -4017,12 +3927,12 @@ Die Bestellung durch das Gericht ist endgültig. § 318 Abs. 5 des Handelsgesetz
 > (+++ § 28: Zur Anwendung vgl. § 38 Abs. 2 KAGB +++)  
 > (+++ §§ 28 bis 30: Zur Anwendung vgl. § 3 Nr. 13 KfWV +++)
 
-<!-- norm id="BJNE006256128" -->
+<!-- norm id="BJNE034602128" -->
 #### § 29 Besondere Pflichten des Prüfers
 
 (1) Als Teil der Prüfung des Jahresabschlusses sowie eines Zwischenabschlusses hat der Prüfer auch die wirtschaftlichen Verhältnisse des Instituts zu prüfen. Bei der Prüfung des Jahresabschlusses hat er insbesondere festzustellen, ob das Institut die folgenden Anzeigepflichten und Anforderungen erfüllt hat:
 
-- 1\. die Anzeigepflichten nach den §§ 11, 12a, 14 Absatz 1 sowie nach der Verordnung (EU) Nr. 575/2013 in ihrer jeweils geltenden Fassung, nach den §§ 15, 24 und 24a jeweils auch in Verbindung mit einer Rechtsverordnung nach § 24 Absatz 4 Satz 1, nach § 24a auch in Verbindung mit einer Rechtsverordnung nach § 24a Absatz 5, sowie
+- 1\. die Anzeigepflichten nach den §§ 11, 12a sowie nach der Verordnung (EU) Nr. 575/2013 in ihrer jeweils geltenden Fassung, nach den §§ 15, 24 und 24a jeweils auch in Verbindung mit einer Rechtsverordnung nach § 24 Absatz 4 Satz 1, nach § 24a auch in Verbindung mit einer Rechtsverordnung nach § 24a Absatz 5, sowie
 - 2\. die Anforderungen
   - a) nach § 3 Absatz 2 und 3, nach den §§ 10a, 10c bis 10j jeweils auch in Verbindung mit einer Rechtsverordnung nach § 10 Absatz 1 Satz 1 Nummer 5, nach den §§ 11, 13 bis 13c, 18, 18a, 25 Absatz 1 und 2, § 25a Absatz 1 Satz 3 jeweils auch in Verbindung mit einer Rechtsverordnung nach § 25 Absatz 3 und § 25a Absatz 5 auch in Verbindung mit einer Rechtsverordnung nach § 25a Absatz 6, nach § 25a Absatz 1 Satz 6 Nummer 1, Absatz 3, nach den §§ 25b, 25c Absatz 2 bis 4b, § 25d Absatz 3 bis 12, nach den §§ 26a und 26b, nach § 13, nach den §§ 26c und 26d, nach § 51a Absatz 1 auch in Verbindung mit einer Rechtsverordnung nach § 51a Absatz 1, nach § 51b Absatz 1 auch in Verbindung mit einer Rechtsverordnung nach § 51b Absatz 2 und nach § 51c Absatz 1,
   - b) nach den §§ 17, 20, 23, 25 und 27 des Finanzkonglomerate-Aufsichtsgesetzes,
@@ -4060,7 +3970,7 @@ zu erlassen, soweit dies zur Erfüllung der Aufgaben der Bundesanstalt erforderl
 >
 > (+++ §§ 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++)  
 > (+++ § 29 Abs. 1 Satz 2 in der ab 16.2.2013 geltenden Fassung: Zur erstmaligen Anwendung vgl. § 64o Abs. 2 +++)  
-> (+++ § 29 Abs. 1 Satz 2 Nr. 2 Buchst. m: Zur erstmaligen Anwendung vgl. § 65a Abs. 2 +++)  
+> (+++ § 29 Abs. 1 Satz 2 Nr. 2 Buchst. m: Zur erstmaligen Anwendung vgl. § 65a As. 2 +++)  
 > (+++ § 29 Abs. 1a in der ab 16.2.2013 geltenden Fassung: Zur erstmaligen Anwendung vgl. § 64o Abs. 3 +++)  
 > (+++ § 29 Abs. 1b: Zur Nichtanwendung vgl. § 64v Abs. 1 Satz 2 u. Abs. 2 Satz 2 +++)  
 > (+++ §§ 28 bis 30: Zur Anwendung vgl. § 3 Nr. 13 KfWV +++)
@@ -4078,12 +3988,12 @@ Unbeschadet der besonderen Pflichten des Prüfers nach § 29 kann die Bundesanst
 <!-- gliederung id="BJNG001204377" ebene="2" -->
 ### 7. Befreiungen
 
-<!-- norm id="BJNE029801119" -->
+<!-- norm id="BJNE029802128" -->
 #### § 31 Befreiungen; Verordnungsermächtigung
 
 (1) Das Bundesministerium der Finanzen kann nach Anhörung der Deutschen Bundesbank durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf,
 
-- 1\. alle Institute oder Arten oder Gruppen von Instituten von der Pflicht zur Anzeige bestimmter Kredite und Tatbestände nach § 14 Abs. 1 sowie § 24 Abs. 1 Nr. 1 bis 4 und 6 und Abs. 1a, Arten oder Gruppen von Instituten von der Pflicht zur Einreichung von Finanzinformationen nach § 25 oder von der Pflicht nach § 26 Abs. 1 Satz 2, den Jahresabschluß in einer Anlage zu erläutern, sowie Geschäftsleiter eines Instituts von der Pflicht zur Anzeige von Beteiligungen nach § 24 Abs. 3 Nr. 2 freistellen, wenn die Angaben für die Aufsicht ohne Bedeutung sind;
+- 1\. alle Institute oder Arten oder Gruppen von Instituten von der Pflicht zur Anzeige bestimmter Tatbestände nach § 24 Abs. 1 Nr. 1 bis 4 und 6 und Abs. 1a, Arten oder Gruppen von Instituten von der Pflicht zur Einreichung von Finanzinformationen nach § 25 oder von der Pflicht nach § 26 Abs. 1 Satz 2, den Jahresabschluß in einer Anlage zu erläutern, sowie Geschäftsleiter eines Instituts von der Pflicht zur Anzeige von Beteiligungen nach § 24 Abs. 3 Nr. 2 freistellen, wenn die Angaben für die Aufsicht ohne Bedeutung sind;
 - 2\. Arten oder Gruppen von Instituten von der Einhaltung des § 26 freistellen, wenn die Eigenart des Geschäftsbetriebes dies rechtfertigt;
 - 3\. alle Institute, die keine CRR-Institute sind, oder Arten oder Gruppen von Instituten, die keine CRR-Institute sind, von Pflichten zur Anzeige bestimmter Kredite und Tatbestände nach der Verordnung (EU) Nr. 575/2013 freistellen.
 
@@ -4110,7 +4020,7 @@ Das Bundesministerium der Finanzen kann diese Ermächtigung durch Rechtsverordnu
 <!-- gliederung id="BJNG001404377" ebene="2" -->
 ### 1. Zulassung zum Geschäftsbetrieb
 
-<!-- norm id="BJNE006543128" -->
+<!-- norm id="BJNE034701128" -->
 #### § 32 Erlaubnis
 
 (1) Wer im Inland gewerbsmäßig oder in einem Umfang, der einen in kaufmännischer Weise eingerichteten Geschäftsbetrieb erfordert, Bankgeschäfte betreiben oder Finanzdienstleistungen erbringen will, bedarf der schriftlichen oder elektronischen Erlaubnis der Aufsichtsbehörde; die Bundesanstalt hat § 37 Absatz 4 des Verwaltungsverfahrensgesetzes anzuwenden. Soweit diese Geschäfte durch eine Erlaubnis nach § 15 des Wertpapierinstitutsgesetzes gedeckt sind, tritt dahinter der Erlaubnisvorbehalt nach Satz 1 zurück und gilt das Unternehmen nicht als Institut im Sinne dieses Gesetzes bis zu dem Tag, an dem
@@ -4646,7 +4556,7 @@ Ein Mitglied eines Organs sowie ein Beschäftigter haben auf Verlangen auch nach
 <!-- gliederung id="BJNG001704377" ebene="2" -->
 ### 4. Maßnahmen in besonderen Fällen
 
-<!-- norm id="BJNE007924128" -->
+<!-- norm id="BJNE035500128" -->
 #### § 45 Maßnahmen zur Sicherstellung einer dauerhaften Erfüllung der regulatorischen Anforderungen
 
 (1) Die Aufsichtsbehörde kann gegenüber einem Institut Maßnahmen zur dauerhaften Erfüllung der jeweiligen Anforderung anordnen, wenn seine Vermögens-, Finanz- oder Ertragsentwicklung oder andere Umstände die Annahme rechtfertigen, dass es mindestens eine der folgenden Anforderungen nicht erfüllt oder zukünftig voraussichtlich nicht erfüllen wird:
@@ -4714,8 +4624,8 @@ Ist anzunehmen, dass das Institut einen Teil der variablen Vergütungsbestandtei
 > **Fußnote**
 >
 > (+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++)  
-> (+++ § 45: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1, Abs. 7, 7a u. 7b +++)  
-> (+++ §§ 45 bis 45b: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 u. Abs. 9e +++)  
+> (+++ §§ 45 bis 45b: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1, Abs. 9e +++)  
+> (+++ § 45: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1, Abs. 7, Abs. 7a, Abs. 7b +++)  
 > (+++ § 45 Abs. 5 Satz 1: Zur Anwendung vgl. § 41 Satz 4 KAGB +++)  
 > (+++ §§ 45 bis 46a: Zur Anwendung vgl. § 4 Nr. 4 KfWV +++)
 
@@ -4739,14 +4649,14 @@ Ist anzunehmen, dass das Institut einen Teil der variablen Vergütungsbestandtei
 > (+++ §§ 45 bis 45b: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1, Abs. 9e +++)  
 > (+++ §§ 45 bis 46a: Zur Anwendung vgl. § 4 Nr. 4 KfWV +++)
 
-<!-- norm id="BJNE017511123" -->
+<!-- norm id="BJNE017512128" -->
 #### § 45b Maßnahmen bei organisatorischen Mängeln
 
 (1) Verfügt ein Institut nicht über eine ordnungsgemäße Geschäftsorganisation im Sinne des § 25a Abs. 1, kann die Aufsichtsbehörde auch bereits vor oder gemeinsam mit einer Anordnung nach § 25a Absatz 2 Satz 2 oder nach § 25c Absatz 4c, auch in Verbindung mit einer Rechtsverordnung nach § 25a Absatz 4 oder Absatz 6 oder nach § 25b, auch in Verbindung mit einer Rechtsverordnung nach § 25b Absatz 5, insbesondere anordnen, dass das Institut
 
 - 1\. Maßnahmen zur Reduzierung von Risiken ergreift, soweit sich diese aus bestimmten Arten von Geschäften und Produkten oder der Nutzung bestimmter Systeme oder der Auslagerung von Aktivitäten und Prozessen auf ein anderes Unternehmen ergeben,
 - 2\. weitere Zweigstellen nur mit Zustimmung der Aufsichtsbehörde errichten darf und
-- 3\. einzelne Geschäftsarten, namentlich die Annahme von Einlagen, Geldern oder Wertpapieren von Kunden und die Gewährung von Krediten nach § 19 Abs. 1 nicht oder nur in beschränktem Umfang betreiben darf.
+- 3\. einzelne Geschäftsarten, namentlich die Annahme von Einlagen, Geldern oder Wertpapieren von Kunden und das Eingehen von Risikopositionen nach Artikel 5 Absatz 1 der Verordnung (EU) Nr. 575/2013, nicht oder nur in beschränktem Umfang betreiben darf.
 
 Die Aufsichtsbehörde ist berechtigt, Maßnahmen nach Satz 1 zusätzlich zu einer Festsetzung erhöhter Eigenmittelanforderungen nach § 10 Absatz 3 Satz 2 Nummer 2 sowie zusammen oder zusätzlich zu einer Festsetzung erhöhter Eigenmittelanforderungen nach § 51a Absatz 2 Nummer 4 anzuordnen.
 
@@ -4800,13 +4710,13 @@ Die Aufsichtsbehörde ist berechtigt, Maßnahmen nach Satz 1 zusätzlich zu eine
 > (+++ § 45c: Zur Anwendung vgl. § 37 Abs. 4 Satz 2 KrZwMG +++)  
 > (+++ § 45c: Zur Geltung vgl. § 23 Abs. 6 Satz 2 KMAG +++)
 
-<!-- norm id="BJNE008017128" -->
+<!-- norm id="BJNE034800128" -->
 #### § 46 Maßnahmen bei Gefahr
 
 (1) Besteht Gefahr für die Erfüllung der Verpflichtungen eines Instituts gegenüber seinen Gläubigern, insbesondere für die Sicherheit der ihm anvertrauten Vermögenswerte, oder besteht der begründete Verdacht, dass eine wirksame Aufsicht über das Institut nicht möglich ist (§ 33 Absatz 2), kann die Aufsichtsbehörde zur Abwendung dieser Gefahr einstweilige Maßnahmen treffen. Sie kann insbesondere
 
 - 1\. Anweisungen für die Geschäftsführung des Instituts erlassen,
-- 2\. die Annahme von Einlagen oder Geldern oder Wertpapieren von Kunden und die Gewährung von Krediten (§ 19 Abs. 1) verbieten,
+- 2\. die Annahme von Einlagen oder Geldern oder Wertpapieren von Kunden und das Eingehen von Risikopositionen im Sinne von Artikel 5 Absatz 1 der Verordnung (EU) Nr. 575/2013 verbieten,
 - 3\. Inhabern und Geschäftsleitern die Ausübung ihrer Tätigkeit untersagen oder beschränken,
 - 4\. vorübergehend ein Veräußerungs- und Zahlungsverbot an das Institut erlassen,
 - 5\. die Schließung des Instituts für den Verkehr mit der Kundschaft anordnen und
@@ -4829,7 +4739,7 @@ Die Löschung von zur Deckung verwendeten Werten im Deckungsregister steht deren
 > **Fußnote**
 >
 > (+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++)  
-> (+++ §§ 46 bis 46h: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)  
+> (+++ §§ 46 bis 46h: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)  
 > (+++ §§ 46 bis 46c: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++)  
 > (+++ § 46 Abs. 1 Satz 2 Nr. 4 bis 6: Zur Nichtanwendung vgl. § 2 Abs. 7 +++)  
 > (+++ § 46 Abs. 1 Satz 3 bis 6: Zur Geltung vgl. § 43 Abs. 3 KMAG +++)  
@@ -5367,7 +5277,7 @@ Ein Institut mit Sitz im Ausland darf eine Repräsentanz im Inland errichten ode
 >
 > (+++ § 53a: Zur Nichtanwendung vgl. § 2 Abs. 9e +++)
 
-<!-- norm id="BJNE011238128" -->
+<!-- norm id="BJNE034900128" -->
 ### § 53b Unternehmen mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums
 
 (1) Ein CRR-Kreditinstitut mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums darf ohne Erlaubnis durch die Aufsichtsbehörde über eine Zweigniederlassung oder über gemäß § 2 Absatz 10 angezeigte vertraglich gebundene Vermittler, die ihren Sitz oder gewöhnlichen Aufenthalt im Inland haben, sowie im Wege des grenzüberschreitenden Dienstleistungsverkehrs, auch durch vertraglich gebundene Vermittler, die ihren Sitz oder gewöhnlichen Aufenthalt im Herkunftsmitgliedstaat haben, im Inland Bankgeschäfte betreiben oder Finanzdienstleistungen erbringen, wenn das Unternehmen von den zuständigen Stellen seines Herkunftsmitgliedstaates zugelassen worden ist, die Geschäfte von der Zulassung abgedeckt sind und das Unternehmen von den zuständigen Stellen nach Maßgabe der Richtlinien und Verordnungen der Europäischen Union beaufsichtigt wird. Satz 1 gilt entsprechend für CRR-Kreditinstitute, die auch Zahlungsdienste im Sinne des Zahlungsdiensteaufsichtsgesetzes erbringen. § 53 ist in diesem Fall nicht anzuwenden. § 14 der Gewerbeordnung bleibt unberührt.
@@ -5383,7 +5293,7 @@ Ein Institut mit Sitz im Ausland darf eine Repräsentanz im Inland errichten ode
 - 1\. § 3 Absatz 1 und § 6 Absatz 2,
 - 1a\. § 10 Absatz 2,
 - 2\. (weggefallen)
-- 3\. die §§ 14, 18a, 22 und 23,
+- 3\. die §§ 18a und 23,
 - 4\. § 23a, sofern es sich um ein CRR-Kreditinstitut handelt,
 - 5\. § 24 Absatz 1 Nummer 5 und 7,
 - 6\. die §§ 24b, 24c, 25 und 25a Absatz 1 Satz 6 Nummer 2,
@@ -5404,7 +5314,7 @@ Für die Tätigkeiten im Wege des grenzüberschreitenden Dienstleistungsverkehrs
 
 (6) Die zuständigen Stellen des Herkunftsmitgliedstaates können nach vorheriger Unterrichtung der Aufsichtsbehörde selbst oder durch ihre Beauftragten die für die bankaufsichtliche Überwachung der Zweigniederlassung erforderlichen Informationen bei der Zweigniederlassung prüfen.
 
-(7) Ein Unternehmen mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums, das Bankgeschäfte im Sinne des § 1 Absatz 1 Satz 2 Nummer 1 bis 3, 5, 7 bis 9 betreibt, Finanzdienstleistungen im Sinne des § 1 Absatz 1a Satz 2 Nummer 7, 9 und 10, oder Zahlungsdienste im Sinne des Zahlungsdiensteaufsichtsgesetzes erbringt oder sich als Finanzunternehmen im Sinne des § 1 Absatz 3 betätigt, kann diese Tätigkeiten über eine Zweigniederlassung oder im Wege des grenzüberschreitenden Dienstleistungsverkehrs im Inland abweichend von § 32 ohne Erlaubnis der Aufsichtsbehörde ausüben, wenn
+(7) Ein Unternehmen mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums, das Bankgeschäfte im Sinne des § 1 Absatz. 1 Satz 2 Nummer 1 bis 3, 5, 7 bis 9 betreibt, Finanzdienstleistungen im Sinne des § 1 Absatz 1a Satz 2 Nummer 7, 9 und 10, oder Zahlungsdienste im Sinne des Zahlungsdiensteaufsichtsgesetzes erbringt oder sich als Finanzunternehmen im Sinne des § 1 Absatz 3 betätigt, kann diese Tätigkeiten über eine Zweigniederlassung oder im Wege des grenzüberschreitenden Dienstleistungsverkehrs im Inland abweichend von § 32 ohne Erlaubnis der Aufsichtsbehörde ausüben, wenn
 
 - 1\. das Unternehmen ein Tochterunternehmen eines CRR-Kreditinstituts oder ein gemeinsames Tochterunternehmen mehrere CRR-Kreditinstitute ist,
 - 2\. seine Satzung diese Tätigkeiten gestattet,
@@ -6141,23 +6051,7 @@ Die Vorschriften dieses Gesetzes über Zentralverwahrer sind auch auf DLT-Abwick
 
 (2) Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu einem Jahr oder Geldstrafe.
 
-<!-- norm id="BJNE012803377" -->
-### § 55a Unbefugte Verwertung von Angaben über Millionenkredite
-
-(1) Mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe wird bestraft, wer entgegen § 14 Abs. 2 Satz 10 eine Angabe verwertet.
-
-(2) Die Tat wird nur auf Antrag verfolgt.
-
-<!-- norm id="BJNE012904377" -->
-### § 55b Unbefugte Offenbarung von Angaben über Millionenkredite
-
-(1) Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer entgegen § 14 Abs. 2 Satz 10 eine Angabe offenbart.
-
-(2) Handelt der Täter gegen Entgelt oder in der Absicht, sich oder einen anderen zu bereichern oder einen anderen zu schädigen, ist die Strafe Freiheitsstrafe bis zu zwei Jahren oder Geldstrafe.
-
-(3) Die Tat wird nur auf Antrag verfolgt.
-
-<!-- norm id="BJNE033308128" -->
+<!-- norm id="BJNE035403128" -->
 ### § 56 Bußgeldvorschriften
 
 (1) Ordnungswidrig handelt, wer einer vollziehbaren Anordnung nach § 36 Absatz 1 Satz 1, Absatz 2 oder Absatz 3 Satz 1, § 53e erster Halbsatz, den §§ 53g, 53h, 53l Absatz 1 Satz 2 oder Absatz 2 oder nach § 53n Absatz 1 Satz 1, Absatz 2 erster Halbsatz, Absatz 3 Satz 1 oder 5 oder Absatz 4 Satz 5 oder 6 zuwiderhandelt.
@@ -6696,10 +6590,10 @@ Soweit ein Kreditinstitut bei Inkrafttreten dieses Gesetzes Bankgeschäfte in de
 
 (3) (weggefallen)
 
-<!-- norm id="BJNE010307377" -->
+<!-- norm id="BJNE010308128" -->
 ### § 64 Nachfolgeunternehmen der Deutschen Bundespost
 
-Ab 1. Januar 1995 gilt die Erlaubnis nach § 32 für das Nachfolgeunternehmen der Deutschen Bundespost POSTBANK als erteilt. Bei der Zusammenfassung gemäß § 19 Abs. 2 Satz 1 werden bis zum 31. Dezember 2002 Anteile an den Nachfolgeunternehmen der Deutschen Bundespost nicht berücksichtigt, die von der Bundesanstalt für Post und Telekommunikation Deutsche Bundespost gehalten werden.
+Ab 1. Januar 1995 gilt die Erlaubnis nach § 32 für das Nachfolgeunternehmen der Deutschen Bundespost POSTBANK als erteilt.
 
 <!-- norm id="BJNE011508128" -->
 ### § 64a Übergangsvorschrift zum Risikoreduzierungsgesetz

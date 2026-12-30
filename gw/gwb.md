@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 9 G v. 20.7.2026 I Nr. 215
 ausfertigung: '1998-08-26'
 quelle: https://www.gesetze-im-internet.de/gwb/
 doknr: BJNR252110998
-builddate: '20261228215558'
+builddate: '20261229215639'
 ---
 
 # Gesetz gegen Wettbewerbsbeschränkungen (GWB)
@@ -3117,7 +3117,7 @@ Satz 1 ist nicht anzuwenden, wenn das Unternehmen seinen Verpflichtungen dadurch
 >
 > (+++ § 123: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
-<!-- norm id="BJNE017213123" -->
+<!-- norm id="BJNE017214128" -->
 ###### § 124 Fakultative Ausschlussgründe
 
 (1) Öffentliche Auftraggeber können unter Berücksichtigung des Grundsatzes der Verhältnismäßigkeit ein Unternehmen zu jedem Zeitpunkt des Vergabeverfahrens von der Teilnahme an einem Vergabeverfahren ausschließen, wenn
@@ -3135,7 +3135,7 @@ Satz 1 ist nicht anzuwenden, wenn das Unternehmen seinen Verpflichtungen dadurch
   - b) versucht hat, vertrauliche Informationen zu erhalten, durch die es unzulässige Vorteile beim Vergabeverfahren erlangen könnte, oder
   - c) fahrlässig oder vorsätzlich irreführende Informationen übermittelt hat, die die Vergabeentscheidung des öffentlichen Auftraggebers erheblich beeinflussen könnten, oder versucht hat, solche Informationen zu übermitteln.
 
-(2) § 21 des Arbeitnehmer-Entsendegesetzes, § 98c des Aufenthaltsgesetzes, § 19 des Mindestlohngesetzes, § 21 des Schwarzarbeitsbekämpfungsgesetzes, § 20 des Ökodesign-Gesetzes, § 22 des Lieferkettensorgfaltspflichtengesetzes und § 14 des Bundestariftreuegesetzes bleiben unberührt.
+(2) § 21 des Arbeitnehmer-Entsendegesetzes, § 98c des Aufenthaltsgesetzes, § 19 des Mindestlohngesetzes, § 21 des Schwarzarbeitsbekämpfungsgesetzes, § 22 des Lieferkettensorgfaltspflichtengesetzes, § 14 des Bundestariftreuegesetzes und § 15 des Gesetzes zur Durchführung der EU-Verordnung für entwaldungsfreie Produkte bleiben unberührt.
 
 > **Fußnote**
 >

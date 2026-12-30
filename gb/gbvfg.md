@@ -7,7 +7,7 @@ stand: zuletzt geändert durch Art. 1 V v. 24.4.2025 I Nr. 122
 ausfertigung: '1935-08-08'
 quelle: https://www.gesetze-im-internet.de/gbvfg/
 doknr: BJNR706370935
-builddate: '20260506180030'
+builddate: '20261229215654'
 ---
 
 # Verordnung zur Durchführung der Grundbuchordnung (GBV)

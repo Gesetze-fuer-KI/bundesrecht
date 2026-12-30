@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 2 G v. 19.10.2026 I Nr. 309
 ausfertigung: '2009-10-05'
 quelle: https://www.gesetze-im-internet.de/tabstv_2010/
 doknr: BJNR326300009
-builddate: '20261020215520'
+builddate: '20261229215648'
 ---
 
 # Verordnung zur Durchführung des Tabaksteuergesetzes (TabStV)

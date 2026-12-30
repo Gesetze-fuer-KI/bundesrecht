@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 4 G v. 24.10.2022 I 1838
 ausfertigung: '2009-07-15'
 quelle: https://www.gesetze-im-internet.de/kaffeestg_2009/
 doknr: BJNR191900009
-builddate: '20221121214006'
+builddate: '20261229215626'
 ---
 
 # Kaffeesteuergesetz (KaffeeStG)

@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 393
 ausfertigung: '2013-06-21'
 quelle: https://www.gesetze-im-internet.de/alkstg/
 doknr: BJNR165100013
-builddate: '20261221215532'
+builddate: '20261229215615'
 ---
 
 # Alkoholsteuergesetz (AlkStG)

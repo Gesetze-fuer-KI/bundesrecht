@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 3 V v. 19.12.2025 I Nr. 372
 ausfertigung: '1949-06-16'
 quelle: https://www.gesetze-im-internet.de/lstdv/
 doknr: BJNR701570949
-builddate: '20261222215612'
+builddate: '20261229215653'
 ---
 
 # Lohnsteuer-Durchführungsverordnung (LStDV)

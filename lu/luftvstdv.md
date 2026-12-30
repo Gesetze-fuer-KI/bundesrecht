@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 8 V v. 14.8.2020 I 1960
 ausfertigung: '2012-08-22'
 quelle: https://www.gesetze-im-internet.de/luftvstdv/
 doknr: BJNR181200012
-builddate: '20260506175544'
+builddate: '20261229215619'
 ---
 
 # Verordnung zur Durchführung des Luftverkehrsteuergesetzes (LuftVStDV)

@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 10 G v. 22.7.2026 I Nr. 222
 ausfertigung: '2013-05-03'
 quelle: https://www.gesetze-im-internet.de/bmg/
 doknr: BJNR108410013
-builddate: '20261116220005'
+builddate: '20261229215600'
 ---
 
 # Bundesmeldegesetz (BMG)

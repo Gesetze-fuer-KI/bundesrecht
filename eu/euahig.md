@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 3 G v. 22.12.2025 I Nr. 353
 ausfertigung: '2013-06-26'
 quelle: https://www.gesetze-im-internet.de/euahig/
 doknr: BJNR180910013
-builddate: '20261228215544'
+builddate: '20261229215619'
 ---
 
 # Gesetz über die Durchführung der gegenseitigen Amtshilfe in Steuersachen zwischen den Mitgliedstaaten der Europäischen Union (EUAHiG)
@@ -148,7 +148,7 @@ Dies gilt auch, wenn der Vorbescheid im Zuge einer Außenprüfung erteilt oder g
 
 Ist eine andere Finanzbehörde für die Anwendung und Durchsetzung der in Satz 1 Nummer 1 bis 4 genannten Gesetze zuständig, darf auch diese ein Ersuchen nach Satz 1 stellen.
 
-(2) § 93 Absatz 9 der Abgabenordnung findet mit der Maßgabe Anwendung, dass ein Hinweis nach § 93 Absatz 9 Satz 1 erster Halbsatz der Abgabenordnung und eine Benachrichtigung nach § 93 Absatz 9 Satz 2 der Abgabenordnung unterbleiben, wenn eine Anhörung Beteiligter nach § 117 Absatz 4 Satz 3 zweiter Halbsatz der Abgabenordnung nicht erfolgt. § 93b Absatz 2 Satz 2 der Abgabenordnung findet mit der Maßgabe Anwendung, dass als Finanzbehörde auch die zuständige Behörde eines anderen Mitgliedstaats gilt.
+(2) § 93 Absatz 9 der Abgabenordnung findet mit der Maßgabe Anwendung, dass ein Hinweis nach § 93 Absatz 9 Satz 1 erster Halbsatz der Abgabenordnung und eine Benachrichtigung nach § 93 Absatz 9 Satz 2 der Abgabenordnung unterbleiben, wenn eine Anhörung Beteiligter nach § 117 Absatz 4 Satz 3 zweiter Halbsatz der Abgabenordnung nicht erfolgt. Satz 1 findet sinngemäß für die Steuern Anwendung, die von der Zollverwaltung verwaltet werden. § 93b Absatz 2 Satz 2 der Abgabenordnung findet mit der Maßgabe Anwendung, dass als Finanzbehörde auch die zuständige Behörde eines anderen Mitgliedstaats gilt.
 
 <!-- gliederung id="BJNG000200000" ebene="1" -->
 ## Abschnitt 2 Übermittlung von Informationen auf Ersuchen
@@ -313,7 +313,7 @@ Die Übermittlung erfolgt auf elektronischem Weg. Auf die praktischen Regelungen
 
 (14c) Das zentrale Verbindungsbüro übermittelt im Wege des automatischen Austauschs die ihm nach § 75 Absatz 1 des Mindeststeuergesetzes gemeldeten Informationen zu Mindeststeuer-Berichten steuerpflichtiger Geschäftseinheiten, die Angaben für einen Mitgliedstaat der Europäischen Union enthalten, an die zuständigen Behörden aller betroffenen Mitgliedstaaten der Europäischen Union.
 
-(15) Das Bundeszentralamt für Steuern ist berechtigt, die Informationen gemäß den Absätzen 1 bis 5, 7 und 9 bis 14b zur Erfüllung der ihm gesetzlich übertragenen Aufgaben auszuwerten. Auswertungen der Informationen nach Satz 1 durch die jeweils zuständige Landesfinanzbehörde bleiben hiervon unberührt. Für Informationen gemäß Absatz 14 Satz 2 finden § 138j der Abgabenordnung und § 21a Absatz 5 des Finanzverwaltungsgesetzes entsprechende Anwendung.
+(15) Das Bundeszentralamt für Steuern ist berechtigt, die Informationen gemäß den Absätzen 1 bis 5, 7 und 9 bis 14c zur Erfüllung der ihm gesetzlich übertragenen Aufgaben auszuwerten. Auswertungen der Informationen nach Satz 1 durch die jeweils zuständige Landesfinanzbehörde bleiben hiervon unberührt. Für Informationen gemäß Absatz 14 Satz 2 finden § 138j der Abgabenordnung und § 21a Absatz 5 des Finanzverwaltungsgesetzes entsprechende Anwendung.
 
 > **Fußnote**
 >
@@ -351,7 +351,7 @@ Das zentrale Verbindungsbüro leitet Informationen, die andere Mitgliedstaaten s
 - 2\. bei den behördlichen Ermittlungen zugegen sein dürfen, die auf deutschem Hoheitsgebiet von den Finanzbehörden durchgeführt werden, und
 - 3\. unter Einhaltung des deutschen Verfahrensrechts im Beisein eines zuständigen inländischen Bediensteten Personen befragen und Aufzeichnungen prüfen.
 
-Sofern angezeigt, ist die Teilnahme an behördlichen Ermittlungen, einschließlich der Befragung von Personen und der Prüfung von Aufzeichnungen, mittels elektronischer Kommunikationsmittel zu gestatten; § 87a Absatz 1 Satz 4 der Abgabenordnung gilt entsprechend. Das zentrale Verbindungsbüro bestätigt dem anderen Mitgliedstaat sein Einverständnis zu Ersuchen nach den vorstehenden Sätzen innerhalb von 60 Tagen nach Erhalt des Ersuchens. Lehnt es das Ersuchen ab, sind dem anderen Mitgliedstaat die Gründe hierfür mitzuteilen.
+Sofern angezeigt, ist die Teilnahme an behördlichen Ermittlungen, einschließlich der Befragung von Personen und der Prüfung von Aufzeichnungen, mittels elektronischer Kommunikationsmittel zu gestatten; § 87a Absatz 1 Satz 4 und Absatz 1a der Abgabenordnung gilt entsprechend. Das zentrale Verbindungsbüro bestätigt dem anderen Mitgliedstaat sein Einverständnis zu Ersuchen nach den vorstehenden Sätzen innerhalb von 60 Tagen nach Erhalt des Ersuchens. Lehnt es das Ersuchen ab, sind dem anderen Mitgliedstaat die Gründe hierfür mitzuteilen.
 
 (2) Bei dem Informationsaustausch gemäß Absatz 1 stellt die Finanzbehörde sicher, dass Bediensteten der anderen Mitgliedstaaten nur solche Informationen offenbart werden, die nach § 4 übermittelt werden dürfen. Sind die erbetenen Informationen in den Unterlagen enthalten, zu denen die Finanzbehörde Zugang hat, so werden den Bediensteten des anderen Mitgliedstaats Kopien dieser Unterlagen ausgehändigt.
 
@@ -515,7 +515,7 @@ In Fällen des Satzes 3 Nummer 2 können die erhaltenen Informationen und Schrif
 (2) Die zuständige Behörde übermittelt
 
 - 1\. der Europäischen Kommission
-  - a) jährlich Statistiken zum Umfang des automatischen Informationsaustauschs gemäß § 7 Absatz 1, 2, 10, 11, 14a und Angaben zu den administrativen und anderen einschlägigen Kosten und Nutzen des erfolgten Austauschs und zu allen möglichen Änderungen, sowohl für die Steuerverwaltung als auch für Dritte,
+  - a) jährlich Statistiken zum Umfang des automatischen Informationsaustauschs gemäß § 7 Absatz 1, 2, 10, 11, 14a und 14c sowie Angaben zu den administrativen und anderen einschlägigen Kosten und Nutzen des erfolgten Austauschs und zu allen möglichen Änderungen, sowohl für die Steuerverwaltung als auch für Dritte,
   - b) jährlich die Ergebnisse der Bewertung nach Absatz 1,
   - c) alle sachdienlichen Informationen, die für die Bewertung der Wirksamkeit der Zusammenarbeit der Verwaltungsbehörden gemäß der Amtshilferichtlinie bei der Bekämpfung von Steuerhinterziehung und -umgehung notwendig sind,
   - d) statistische Angaben, die der Bewertung der Amtshilferichtlinie dienen;

@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 48 G v. 2.12.2024 I Nr. 387
 ausfertigung: '2009-10-05'
 quelle: https://www.gesetze-im-internet.de/bierstv_2010/
 doknr: BJNR331900009
-builddate: '20250213223039'
+builddate: '20261229215649'
 ---
 
 # Verordnung zur Durchführung des Biersteuergesetzes (BierStV)

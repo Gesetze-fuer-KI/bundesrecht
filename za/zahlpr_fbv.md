@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 3 V v. 10.12.2026 I Nr. 384
 ausfertigung: '2009-10-15'
 quelle: https://www.gesetze-im-internet.de/zahlpr_fbv/
 doknr: BJNR364800009
-builddate: '20261217215532'
+builddate: '20261229215651'
 ---
 
 # Verordnung über die Prüfung der Jahresabschlüsse der Zahlungsinstitute und E-Geld-Institute sowie die darüber zu erstellenden Berichte (ZahlPrüfbV)
@@ -526,7 +526,7 @@ Prüfungsleiter vor Ort:
 | **D. Automatisierter Abruf von Kontoinformationen** |  |  |  |  |
 | 36. | § 27 Abs. 2 Satz 1 ZAG<br>i. V. m. § 24c KWG | Pflichten des Instituts im Zusammenhang mit dem automatisierten Abruf von Kontoinformationen |  |  |
 
-<!-- norm id="BJNE002803118" -->
+<!-- norm id="BJNE002804128" -->
 ### Anlage 3 (zu § 23)Datenübersicht für Zahlungs- und E-Geld-Institute
 
 Die angegebenen Beträge (kaufmännische Rundung) lauten auf Tsd. Euro (EUR);  

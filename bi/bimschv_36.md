@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 4 G v. 1.6.2026 I Nr. 163
 ausfertigung: '2007-01-29'
 quelle: https://www.gesetze-im-internet.de/bimschv_36/
 doknr: BJNR006010007
-builddate: '20261222215521'
+builddate: '20261229215507'
 ---
 
 # Sechsunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes (36. BImSchV)

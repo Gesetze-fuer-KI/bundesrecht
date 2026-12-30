@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 12 G v. 25.9.2026 I Nr. 275
 ausfertigung: '2006-07-31'
 quelle: https://www.gesetze-im-internet.de/energiestv/
 doknr: BJNR175310006
-builddate: '20261006215510'
+builddate: '20261229215617'
 ---
 
 # Verordnung zur Durchführung des Energiesteuergesetzes (EnergieStV)

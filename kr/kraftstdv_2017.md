@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 3 V v. 20.7.2023 I Nr. 199
 ausfertigung: '2017-07-12'
 quelle: https://www.gesetze-im-internet.de/kraftstdv_2017/
 doknr: BJNR237400017
-builddate: '20230831213536'
+builddate: '20261229215637'
 ---
 
 # Kraftfahrzeugsteuer-Durchführungsverordnung (KraftStDV)

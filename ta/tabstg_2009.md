@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 4 G v. 20.11.2026 I Nr. 354
 ausfertigung: '2009-07-15'
 quelle: https://www.gesetze-im-internet.de/tabstg_2009/
 doknr: BJNR187010009
-builddate: '20261125215512'
+builddate: '20261229215622'
 ---
 
 # Tabaksteuergesetz (TabStG)

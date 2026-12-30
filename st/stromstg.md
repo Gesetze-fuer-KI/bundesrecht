@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 15 G v. 21.12.2026 I Nr. 393
 ausfertigung: '1999-03-24'
 quelle: https://www.gesetze-im-internet.de/stromstg/
 doknr: BJNR037810999
-builddate: '20261221215518'
+builddate: '20261229215539'
 ---
 
 # Stromsteuergesetz (StromStG)

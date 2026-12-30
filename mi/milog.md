@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 8 Abs. 3 G v. 12.5.2026 I Nr. 137
 ausfertigung: '2014-08-11'
 quelle: https://www.gesetze-im-internet.de/milog/
 doknr: BJNR134810014
-builddate: '20260630215549'
+builddate: '20261229215609'
 ---
 
 # Gesetz zur Regelung eines allgemeinen Mindestlohns (MiLoG)

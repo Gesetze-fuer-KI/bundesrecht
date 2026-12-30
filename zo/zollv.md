@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 26 G v. 21.12.2020 I 3096
 ausfertigung: '1993-12-23'
 quelle: https://www.gesetze-im-internet.de/zollv/
 doknr: BJNR244900993
-builddate: '20261228215556'
+builddate: '20261229215637'
 ---
 
 # Zollverordnung (ZollV)

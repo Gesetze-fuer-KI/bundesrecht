@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 16 G v. 21.12.2026 I Nr. 393
 ausfertigung: '2000-05-31'
 quelle: https://www.gesetze-im-internet.de/stromstv/
 doknr: BJNR079400000
-builddate: '20261221215523'
+builddate: '20261229215551'
 ---
 
 # Verordnung zur Durchführung des Stromsteuergesetzes (StromStV)

@@ -7,7 +7,7 @@ stand: zuletzt geändert durch Art. 15 Abs. 15 G v. 3.7.2026 I Nr. 199
 ausfertigung: '1971-03-18'
 quelle: https://www.gesetze-im-internet.de/bzrg/
 doknr: BJNR002430971
-builddate: '20261216215502'
+builddate: '20261229215505'
 ---
 
 # Gesetz über das Zentralregister und das Erziehungsregister (BZRG)

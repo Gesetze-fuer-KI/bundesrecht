@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 4 V v. 16.12.2026 I Nr. 388
 ausfertigung: '2015-06-11'
 quelle: https://www.gesetze-im-internet.de/pr_fbv_2015/
 doknr: BJNR093000015
-builddate: '20261218215503'
+builddate: '20261229215553'
 ---
 
 # Verordnung über die Prüfung der Jahresabschlüsse der Kreditinstitute und Finanzdienstleistungsinstitute sowie über die darüber zu erstellenden Berichte (PrüfbV)
@@ -542,10 +542,10 @@ eingehalten werden.
 <!-- gliederung id="BJNG001100000" ebene="1" -->
 ## Abschnitt 4 Angaben zum Kreditgeschäft
 
-<!-- norm id="BJNE003302123" -->
+<!-- norm id="BJNE003303128" -->
 ### § 31 Berichterstattung über das Kreditgeschäft und das Verbriefungsgeschäft
 
-(1) Es sind die wesentlichen strukturellen Merkmale und Risiken des Kreditgeschäfts nach § 19 des Kreditwesengesetzes darzustellen und zu beurteilen. Dabei ist auch auf die Finanzinstrumente einzugehen, die das Institut für eigene Rechnung handelt. Auf wesentliche Besonderheiten ist hinzuweisen. Dabei ist auch zu beurteilen, ob die Artikel 387 bis 403 der Verordnung (EU) Nr. 575/2013 sowie die Artikel 5 bis 9, 18 bis 26, 26b bis 26e, 27 Absatz 1 und 4 und Artikel 43 Absatz 5 und 6 der Verordnung (EU) 2017/2402 des Europäischen Parlaments und des Rates vom 12. Dezember 2017 zur Festlegung eines allgemeinen Rahmens für Verbriefungen und zur Schaffung eines spezifischen Rahmens für einfache, transparente und standardisierte Verbriefung und zur Änderung der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 648/2012 (ABl. L 347 vom 28.12.2017, S. 35) eingehalten werden. Zudem ist über die Einhaltung des § 15 des Kreditwesengesetzes betreffend Organkredite zu berichten.
+(1) Es sind die wesentlichen strukturellen Merkmale und Risiken des Kreditgeschäfts nach Artikel 5 Nummer 1 der Verordnung (EU) Nr. 575/2013 sowie § 19 Absatz 3 und 5 des Kreditwesengesetzes darzustellen und zu beurteilen. Dabei ist auch auf die Finanzinstrumente einzugehen, die das Institut für eigene Rechnung handelt. Auf wesentliche Besonderheiten ist hinzuweisen. Dabei ist auch zu beurteilen, ob die Artikel 387 bis 403 der Verordnung (EU) Nr. 575/2013 sowie die Artikel 5 bis 9, 18 bis 26, 26b bis 26e, 27 Absatz 1 und 4 und Artikel 43 Absatz 5 und 6 der Verordnung (EU) 2017/2402 des Europäischen Parlaments und des Rates vom 12. Dezember 2017 zur Festlegung eines allgemeinen Rahmens für Verbriefungen und zur Schaffung eines spezifischen Rahmens für einfache, transparente und standardisierte Verbriefung und zur Änderung der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 648/2012 (ABl. L 347 vom 28.12.2017, S. 35) eingehalten werden. Zudem ist über die Einhaltung des § 15 des Kreditwesengesetzes betreffend Organkredite zu berichten.
 
 (2) Die institutsspezifischen Verfahren zur Sicherstellung der Bildung von sachgerechten Gruppen verbundener Kunden nach Artikel 4 Absatz 39 der Verordnung (EU) Nr. 575/2013 sind zu beurteilen; wesentliche Verfahrensänderungen während des Berichtszeitraums sind darzustellen.
 
@@ -1026,7 +1026,7 @@ Die auf das jeweilige Institut anwendbaren Formblätter in den Anlagen 1 bis 4 s
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt die Prüfungsberichtsverordnung vom 23. November 2009 (BGBl. I S. 3793), die zuletzt durch Artikel 4 der Verordnung vom 20. September 2013 (BGBl. I S. 3672) geändert worden ist, außer Kraft.
 
-<!-- norm id="BJNE007501118" -->
+<!-- norm id="BJNE007502128" -->
 ### Anlage 1 (zu § 70)SON01
 
 **Datenübersicht für Kreditinstitute und Finanzdienstleistungsinstitute der Gruppen I und II**

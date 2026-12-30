@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 4 G v. 12.5.2026 I Nr. 137
 ausfertigung: '2017-07-18'
 quelle: https://www.gesetze-im-internet.de/wregg/
 doknr: BJNR273910017
-builddate: '20261228215601'
+builddate: '20261229215644'
 ---
 
 # Gesetz zur Einrichtung und zum Betrieb eines Registers zum Schutz des Wettbewerbs um öffentliche Aufträge und Konzessionen (WRegG)
@@ -34,7 +34,7 @@ Quelle: <https://www.gesetze-im-internet.de/wregg/>
 
 (3) Das Wettbewerbsregister wird in Form einer elektronischen Datenbank geführt.
 
-<!-- norm id="BJNE000206128" -->
+<!-- norm id="BJNE000207128" -->
 ## § 2 Eintragungsvoraussetzungen
 
 (1) In das Wettbewerbsregister sind einzutragen:
@@ -51,8 +51,9 @@ Quelle: <https://www.gesetze-im-internet.de/wregg/>
   - c) nach den §§ 15, 15a, 16 Absatz 1 Nummer 1, 1a, 1c, 1d, 1f, 2, 7b und 11 bis 17 des Arbeitnehmerüberlassungsgesetzes,
   - d) nach § 21 Absatz 1 Nummer 1 bis 10, 12 und 13 sowie Absatz 2 des Mindestlohngesetzes,
   - e) nach § 23 Absatz 1 Nummer 1 bis 11 und 13 sowie Absatz 2 des Arbeitnehmer-Entsendegesetzes;
-- 3\. rechtskräftige Bußgeldentscheidungen, die nach § 30 des Gesetzes über Ordnungswidrigkeiten, auch in Verbindung mit § 130 des Gesetzes über Ordnungswidrigkeiten, wegen Straftaten nach Nummer 1 Buchstabe a bis d oder Straftaten oder Ordnungswidrigkeiten nach Nummer 2 ergangen sind; oder
-- 4\. rechtskräftige Bußgeldentscheidungen, die wegen Ordnungswidrigkeiten nach § 24 Absatz 1 des Lieferkettensorgfaltspflichtengesetzes vom 16. Juli 2021 (BGBl. I S. 2959) ergangen sind, wenn ein Bußgeld von wenigstens einhundertfünfundsiebzigtausend Euro festgesetzt worden ist.
+- 3\. rechtskräftige Bußgeldentscheidungen, die nach § 30 des Gesetzes über Ordnungswidrigkeiten, auch in Verbindung mit § 130 des Gesetzes über Ordnungswidrigkeiten, wegen Straftaten nach Nummer 1 Buchstabe a bis d oder Straftaten oder Ordnungswidrigkeiten nach Nummer 2 ergangen sind;
+- 4\. rechtskräftige Bußgeldentscheidungen, die wegen Ordnungswidrigkeiten nach § 24 Absatz 1 des Lieferkettensorgfaltspflichtengesetzes vom 16. Juli 2021 (BGBl. I S. 2959) ergangen sind, wenn eine Geldbuße von wenigstens einhundertfünfundsiebzigtausend Euro festgesetzt worden ist; oder
+- 5\. rechtskräftige strafgerichtliche Verurteilungen und Strafbefehle wegen Straftaten nach § 11 des Gesetzes zur Durchführung der EU-Verordnung für entwaldungsfreie Produkte sowie rechtskräftige Bußgeldentscheidungen, die wegen Ordnungswidrigkeiten nach § 13 Absatz 1 des Gesetzes zur Durchführung der EU-Verordnung für entwaldungsfreie Produkte ergangen sind, wenn eine Geldbuße von wenigstens fünftausend Euro festgesetzt worden ist.
 
 (2) In das Wettbewerbsregister werden ferner Bußgeldentscheidungen eingetragen, die wegen Ordnungswidrigkeiten nach § 81 Absatz 1 Nummer 1, Absatz 2 Nummer 1 in Verbindung mit § 1 des Gesetzes gegen Wettbewerbsbeschränkungen oder wegen Straftaten nach § 298 des Strafgesetzbuches ergangen sind, wenn eine Geldbuße von wenigstens fünfzigtausend Euro festgesetzt worden ist. Nicht eingetragen werden Bußgeldentscheidungen, die nach § 81a Absatz 1 bis 3 des Gesetzes gegen Wettbewerbsbeschränkungen ergangen sind.
 

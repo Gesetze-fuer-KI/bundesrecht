@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 47 G v. 2.12.2024 I Nr. 387
 ausfertigung: '2009-07-15'
 quelle: https://www.gesetze-im-internet.de/bierstg_2009/
 doknr: BJNR190800009
-builddate: '20260506175558'
+builddate: '20261229215625'
 ---
 
 # Biersteuergesetz (BierStG)

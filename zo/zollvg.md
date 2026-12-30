@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 6 G v. 22.10.2026 I Nr. 318
 ausfertigung: '1992-12-21'
 quelle: https://www.gesetze-im-internet.de/zollvg/
 doknr: BJNR121250992
-builddate: '20261228215535'
+builddate: '20261229215607'
 ---
 
 # Zollverwaltungsgesetz (ZollVG)

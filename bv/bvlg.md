@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 8 Abs. 3 G v. 27.9.2021 I 4530
 ausfertigung: '2002-08-06'
 quelle: https://www.gesetze-im-internet.de/bvlg/
 doknr: BJNR308400002
-builddate: '20220921215021'
+builddate: '20261229215647'
 ---
 
 # Gesetz über die Errichtung eines Bundesamtes für Verbraucherschutz und Lebensmittelsicherheit (BVLG)
@@ -29,7 +29,7 @@ Quelle: <https://www.gesetze-im-internet.de/bvlg/>
 
 Im Geschäftsbereich des Bundesministeriums für Ernährung und Landwirtschaft (Bundesministerium) ist ein "Bundesamt für Verbraucherschutz und Lebensmittelsicherheit" (Bundesamt) als selbständige Bundesoberbehörde errichtet.
 
-<!-- norm id="BJNE001514116" -->
+<!-- norm id="BJNE001515130" -->
 ## § 2 Tätigkeiten
 
 (1) Das Bundesamt wird, unbeschadet der Zuständigkeiten sonstiger Einrichtungen des Bundes für Fragen der Gesundheit des Menschen, insbesondere auf folgenden Gebieten tätig:
@@ -40,7 +40,7 @@ Im Geschäftsbereich des Bundesministeriums für Ernährung und Landwirtschaft (
 - 4\. Aufbereitung, Zusammenfassung, Dokumentation und Berichterstattung im Hinblick auf die bei der Durchführung der Lebensmittel- und Futtermittelüberwachung und des Monitorings nach den §§ 50 bis 52 des Lebensmittel- und Futtermittelgesetzbuches sowie die im Rahmen der Mitteilungen über gesundheitlich nicht erwünschte Stoffe übermittelten oder erhaltenen Daten und Ergebnisse,
 - 5\. Durchführung von Laborvergleichsuntersuchungen und Ringversuchen, soweit diese Aufgabe nicht von einer anderen Stelle wahrgenommen wird,
 - 6\. Zulassung und Registrierung von Tierarzneimitteln, ausgenommen immunologische Tierarzneimittel und die weiteren in § 65 Absatz 1 Nummer 1 des Tierarzneimittelgesetzes genannten Tierarzneimittel, nach den tierarzneimittelrechtlichen Vorschriften,
-- 7\. Wahrnehmung der Funktion eines gemeinschaftlichen und nationalen Referenzlabors für Rückstände nach der Richtlinie 96/23/EG des Rates vom 29. April 1996 über Kontrollmaßnahmen hinsichtlich bestimmter Stoffe und ihrer Rückstände in lebenden Tieren und tierischen Erzeugnissen und zur Aufhebung der Richtlinien 85/358/EWG und 86/469/EWG und der Entscheidungen 89/187/EWG und 91/664/EWG (ABl. EG Nr. L 125 S. 10) in ihrer jeweils geltenden Fassung, soweit für diese Tätigkeit durch Rechtsakte oder auf der Grundlage von Rechtsakten der Europäischen Gemeinschaft das Bundesgesundheitsamt oder das Bundesinstitut für gesundheitlichen Verbraucherschutz und Veterinärmedizin benannt ist, sowie Wahrnehmung der Funktion einer Zentralstelle nach Artikel 4 Abs. 1 der Richtlinie 96/23/EG,
+- 7\. (weggefallen)
 - 8\. Wahrnehmung der Funktion eines gemeinschaftlichen oder nationalen Referenzlabors, soweit für diese Tätigkeit durch Rechtsakte oder auf der Grundlage von Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union das Bundesamt benannt wird,
 - 9\. Wahrnehmung der Funktion einer koordinierenden Stelle für die Datensammlung und die Berichterstattung und Mitwirkung daran, insbesondere in den Bereichen Lebensmittel, Ernährung, Produktsicherheit, Verzehrserhebungen sowie Durchführung von Datensammlungen und Berichterstattung im Bereich Antibiotikaresistenz,
 - 10\. Erstellung eines Rückstandsüberwachungsplanes nach Maßgabe der Richtlinie 96/23/EG des Rates vom 29. April 1996 über Kontrollmaßnahmen hinsichtlich bestimmter Stoffe und ihrer Rückstände in lebenden Tieren und tierischen Erzeugnissen und zur Aufhebung der Richtlinien 85/358/EWG und 86/469/EWG und der Entscheidungen 89/187/EWG und 91/664/EWG (ABl. EG Nr. L 125 S. 10); die zuständigen Behörden der Länder sind zu beteiligen,

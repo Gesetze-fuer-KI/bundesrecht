@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 4 G v. 22.12.2025 I Nr. 341
 ausfertigung: '2009-05-19'
 quelle: https://www.gesetze-im-internet.de/trzollg/
 doknr: BJNR109010009
-builddate: '20260506174603'
+builddate: '20261229215600'
 ---
 
 # Gesetz zur Ausführung der zoll- und steuerrechtlichen Bestimmungen des NATO-Truppenstatuts, des Zusatzabkommens zum NATO-Truppenstatut hinsichtlich der in der Bundesrepublik Deutschland stationierten ausländischen Streitkräfte und des Protokolls und der Abkommen betreffend die in der Bundesrepublik Deutschland errichteten internationalen militärischen Hauptquartiere (TrZollG)

@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 5 G v. 22.12.2025 I Nr. 345
 ausfertigung: '1961-05-24'
 quelle: https://www.gesetze-im-internet.de/verbrverbg/
 doknr: BJNR006070961
-builddate: '20260506174522'
+builddate: '20261229215508'
 ---
 
 # Gesetz zur Überwachung strafrechtlicher und anderer Verbringungsverbote (VerbrVerbG)

@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 1 G v. 20.11.2026 I Nr. 356
 ausfertigung: '1909-05-03'
 quelle: https://www.gesetze-im-internet.de/stvg/
 doknr: BJNR004370909
-builddate: '20261203215502'
+builddate: '20261229215506'
 ---
 
 # Straßenverkehrsgesetz (StVG)

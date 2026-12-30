@@ -3,16 +3,16 @@ abkuerzung: 38. BImSchV
 jurabk: BImSchV 38 2017
 titel: Achtunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes
 kurztitel: Verordnung zur Festlegung weiterer Bestimmungen zur Treibhausgasminderung bei Kraftstoffen
-stand: Zuletzt geändert durch Art. 2 V v. 23.12.2025 I Nr. 367
+stand: Zuletzt geändert durch Art. 3 G v. 1.6.2026 I Nr. 163
 ausfertigung: '2017-12-08'
 quelle: https://www.gesetze-im-internet.de/bimschv_38_2017/
 doknr: BJNR389200017
-builddate: '20261222215612'
+builddate: '20261229215652'
 ---
 
 # Achtunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes (38. BImSchV)
 
-Stand: Zuletzt geändert durch Art. 2 V v. 23.12.2025 I Nr. 367
+Stand: Zuletzt geändert durch Art. 3 G v. 1.6.2026 I Nr. 163
 
 Quelle: <https://www.gesetze-im-internet.de/bimschv_38_2017/>
 

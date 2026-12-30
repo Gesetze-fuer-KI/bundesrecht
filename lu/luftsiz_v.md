@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 5 G v. 22.4.2020 I 840
 ausfertigung: '2007-05-23'
 quelle: https://www.gesetze-im-internet.de/luftsiz_v/
 doknr: BJNR094700007
-builddate: '20221207213004'
+builddate: '20261229215554'
 ---
 
 # Luftsicherheits-Zuverlässigkeitsüberprüfungsverordnung (LuftSiZÜV)

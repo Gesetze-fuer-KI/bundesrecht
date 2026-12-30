@@ -6,7 +6,7 @@ kurztitel: Sozialkassenverfahrensicherungsgesetz
 ausfertigung: '2017-05-16'
 quelle: https://www.gesetze-im-internet.de/sokasig/
 doknr: BJNR121000017
-builddate: '20260506175358'
+builddate: '20261229215605'
 ---
 
 # Gesetz zur Sicherung der Sozialkassenverfahren im Baugewerbe (SokaSiG)

@@ -7,7 +7,7 @@ stand: Geändert durch Art. 4 G v. 27.10.2025 I Nr. 256
 ausfertigung: '2023-04-20'
 quelle: https://www.gesetze-im-internet.de/eesdg/
 doknr: BJNR06A0B0023
-builddate: '20260506175212'
+builddate: '20261229215549'
 ---
 
 # Gesetz zur Durchführung des Einreise-/Ausreisesystems nach der Verordnung (EU) 2017/2226 (EESDG)

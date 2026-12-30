@@ -7,7 +7,7 @@ stand: zuletzt geändert durch Art. 12 Abs. 1 G v. 29.6.2026 I Nr. 197
 ausfertigung: '1953-05-19'
 quelle: https://www.gesetze-im-internet.de/bvfg/
 doknr: BJNR002010953
-builddate: '20260831215502'
+builddate: '20261229215504'
 ---
 
 # Gesetz über die Angelegenheiten der Vertriebenen und Flüchtlinge (BVFG)
