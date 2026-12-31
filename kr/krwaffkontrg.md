@@ -7,7 +7,7 @@ stand: zuletzt geändert durch Art. 1 V v. 19.2.2025 I Nr. 47
 ausfertigung: '1961-04-20'
 quelle: https://www.gesetze-im-internet.de/krwaffkontrg/
 doknr: BJNR004440961
-builddate: '20261228215505'
+builddate: '20261230215508'
 ---
 
 # Ausführungsgesetz zu Artikel 26 Abs. 2 des Grundgesetzes (KrWaffKontrG)
@@ -275,10 +275,12 @@ zuständig.
 
 (8) Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, durch Rechtsverordnung, die der Zustimmung des Bundesrates nicht bedarf, die ihm nach Absatz 1 zustehenden Überwachungsbefugnisse auf das Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA) zu übertragen.
 
-<!-- norm id="BJNE002103377" -->
+<!-- norm id="BJNE002104125" -->
 ### § 15 Bundeswehr und andere Organe
 
 (1) Die §§ 2 bis 4a und 12 gelten nicht für die Bundeswehr, die Polizeien des Bundes und die Zollverwaltung.
+
+(1a) Die §§ 2 bis 4a und 12 gelten nicht für den Bundesnachrichtendienst.
 
 (2) Die übrigen für die Aufrechterhaltung der öffentlichen Sicherheit zuständigen Behörden oder Dienststellen, das Beschaffungsamt des Bundesministeriums des Innern, die Beschussämter sowie die Behörden des Strafvollzugs bedürfen keiner Genehmigung
 

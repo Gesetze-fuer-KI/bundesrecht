@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 8 G v. 22.10.2026 I Nr. 320
 ausfertigung: '1956-02-15'
 quelle: https://www.gesetze-im-internet.de/binschg/
 doknr: BJNR203170956
-builddate: '20261229215635'
+builddate: '20261230215611'
 ---
 
 # Gesetz über die Aufgaben des Bundes auf dem Gebiet der Binnenschiffahrt (BinSchAufgG)

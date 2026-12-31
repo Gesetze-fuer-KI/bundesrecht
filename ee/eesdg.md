@@ -3,16 +3,16 @@ abkuerzung: EESDG
 jurabk: EESDG
 titel: Gesetz zur Durchführung des Einreise-/Ausreisesystems nach der Verordnung (EU) 2017/2226
 kurztitel: EES-Durchführungsgesetz
-stand: Geändert durch Art. 4 G v. 27.10.2025 I Nr. 256
+stand: Zuletzt geändert durch Art. 23 Abs. 12 G v. 21.12.2026 I Nr. 432
 ausfertigung: '2023-04-20'
 quelle: https://www.gesetze-im-internet.de/eesdg/
 doknr: BJNR06A0B0023
-builddate: '20261229215549'
+builddate: '20261230215542'
 ---
 
 # Gesetz zur Durchführung des Einreise-/Ausreisesystems nach der Verordnung (EU) 2017/2226 (EESDG)
 
-Stand: Geändert durch Art. 4 G v. 27.10.2025 I Nr. 256
+Stand: Zuletzt geändert durch Art. 23 Abs. 12 G v. 21.12.2026 I Nr. 432
 
 Quelle: <https://www.gesetze-im-internet.de/eesdg/>
 

@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 3 G v. 12.8.2025 I Nr. 189
 ausfertigung: '1968-04-02'
 quelle: https://www.gesetze-im-internet.de/wastrg/
 doknr: BJNR201730968
-builddate: '20261229215635'
+builddate: '20261230215611'
 ---
 
 # Bundeswasserstraßengesetz (WaStrG)

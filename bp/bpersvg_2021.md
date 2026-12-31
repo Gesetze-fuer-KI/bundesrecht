@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 13 G v. 9.1.2026 I Nr. 7
 ausfertigung: '2021-06-09'
 quelle: https://www.gesetze-im-internet.de/bpersvg_2021/
 doknr: BJNR161410021
-builddate: '20261228215542'
+builddate: '20261230215602'
 ---
 
 # Bundespersonalvertretungsgesetz (BPersVG)
@@ -1268,7 +1268,7 @@ Für die nachstehenden Zweige des öffentlichen Dienstes gilt dieses Gesetz, sow
 - 1\. Anordnungen für Polizeivollzugsbeamtinnen und -beamte, durch die Einsätze oder Einsatzübungen geregelt werden,
 - 2\. der Einstellung von Polizeivollzugsbeamtinnen und -beamten für die Grundausbildung.
 
-<!-- norm id="BJNE011300000" -->
+<!-- norm id="BJNE011301131" -->
 ##### § 112 Bundesnachrichtendienst
 
 (1) Teile und Stellen des Bundesnachrichtendienstes, die nicht zur Zentrale des Bundesnachrichtendienstes gehören, gelten als Dienststellen im Sinne des § 4 Absatz 1 Nummer 6. In Zweifelsfällen entscheidet die Präsidentin oder der Präsident des Bundesnachrichtendienstes über die Dienststelleneigenschaft.
@@ -1277,7 +1277,7 @@ Für die nachstehenden Zweige des öffentlichen Dienstes gilt dieses Gesetz, sow
 
 (3) Die Personalversammlungen finden nur in den Räumen der Dienststelle statt. Die Präsidentin oder der Präsident des Bundesnachrichtendienstes kann nach Anhörung des Personalrats bestimmen, dass Personalversammlungen als Teilversammlung durchgeführt werden. Die Leiterin oder der Leiter der Dienststelle kann nach Anhörung des Personalrats bestimmen, dass Beschäftigte, bei denen dies wegen ihrer dienstlichen Aufgaben zwingend geboten ist, nicht an der jeweiligen Personalversammlung teilnehmen. Die Tagesordnung der Personalversammlung und die in der Personalversammlung sowie im Tätigkeitsbericht zu behandelnden Punkte legt der Personalrat im Benehmen mit der Leiterin oder dem Leiter der Dienststelle fest. Andere Punkte dürfen nicht behandelt werden.
 
-(4) In den Fällen der §§ 22 und 24 sowie des § 28 Absatz 3 bestellt die Leiterin oder der Leiter der Dienststelle den Wahlvorstand. Die Beschäftigten des Bundesnachrichtendienstes wählen keine Stufenvertretung. Soweit eine Stufenvertretung zuständig ist, ist an ihrer Stelle der Gesamtpersonalrat zu beteiligen. Die Aufgaben der obersten Dienstbehörde nach diesem Gesetz nimmt die Chefin oder der Chef des Bundeskanzleramtes wahr. Die §§ 72 bis 75 sind nicht anzuwenden. § 71 ist mit der Maßgabe anzuwenden, dass die oberste Dienstbehörde endgültig entscheidet. In den Fällen des § 55 Absatz 2 tritt an die Stelle der Zustimmung die Mitwirkung nach Kapitel 4 Abschnitt 4.
+(4) In den Fällen der §§ 22 und 24 sowie des § 28 Absatz 3 bestellt die Leiterin oder der Leiter der Dienststelle den Wahlvorstand. Die Beschäftigten des Bundesnachrichtendienstes wählen keine Stufenvertretung. Soweit eine Stufenvertretung zuständig ist, ist an ihrer Stelle der Gesamtpersonalrat zu beteiligen. Die Aufgaben der obersten Dienstbehörde nach diesem Gesetz nimmt die Chefin oder der Chef des Bundeskanzleramtes wahr. Die §§ 72 bis 75 sind nicht anzuwenden. § 71 ist mit der Maßgabe anzuwenden, dass die oberste Dienstbehörde endgültig entscheidet. § 55 Absatz 2 gilt nicht für die an einer Dienststelle des Bundesnachrichtendienstes im Ausland eingesetzten Beschäftigten.
 
 (5) § 77 Absatz 2 Satz 2 Nummer 1 und § 85 Absatz 2 sind nicht anzuwenden. Die Regelungen der §§ 21, 37 Absatz 2, des § 42 Absatz 1 sowie des § 58 Absatz 2 über eine Beteiligung von Vertreterinnen oder Vertretern oder Beauftragten der Gewerkschaften und Arbeitgebervereinigungen sind nicht anzuwenden. Die Präsidentin oder der Präsident des Bundesnachrichtendienstes kann bestimmen, dass Beauftragte der Gewerkschaften zu einer sicherheitsempfindlichen Tätigkeit zugelassen sein müssen. Die Präsidentin oder der Präsident des Bundesnachrichtendienstes kann die Anwendung des § 13 Absatz 2 ausschließen.
 
@@ -1295,7 +1295,7 @@ Für die nachstehenden Zweige des öffentlichen Dienstes gilt dieses Gesetz, sow
 
 (10) Soweit sich aus den Absätzen 1 bis 9 nichts anderes ergibt, gelten die §§ 59 bis 63 des Soldatinnen- und Soldatenbeteiligungsgesetzes entsprechend.
 
-<!-- norm id="BJNE011400000" -->
+<!-- norm id="BJNE011401131" -->
 ##### § 113 Bundesamt für Verfassungsschutz
 
 (1) Die Präsidentin oder der Präsident des Bundesamtes für Verfassungsschutz kann nach Anhörung des Personalrats bestimmen, dass Beschäftigte, bei denen dies wegen ihrer dienstlichen Aufgaben dringend geboten ist, nicht an Personalversammlungen teilnehmen.
@@ -1303,6 +1303,8 @@ Für die nachstehenden Zweige des öffentlichen Dienstes gilt dieses Gesetz, sow
 (2) Die Regelungen der §§ 21, 37 Absatz 2, des § 42 Absatz 1 und des § 58 Absatz 2 über eine Beteiligung von Vertreterinnen oder Vertretern oder Beauftragten der Gewerkschaften und Arbeitgebervereinigungen sind nicht anzuwenden.
 
 (3) Bei der Beteiligung der Stufenvertretung und der Einigungsstelle sind Angelegenheiten, die lediglich Beschäftigte des Bundesamtes für Verfassungsschutz betreffen, in entsprechender Anwendung des § 125 wie Verschlusssachen des Geheimhaltungsgrades „VS-VERTRAULICH“ zu behandeln, soweit nicht die zuständige Stelle etwas anderes bestimmt.
+
+(4) Die Mitgliedschaft im Personalrat ruht bei Personen, die zu einer sicherheitsempfindlichen Tätigkeit nicht zugelassen sind.
 
 <!-- norm id="BJNE011500000" -->
 ##### § 114 Bundesagentur für Arbeit und andere bundesunmittelbare Körperschaften des öffentlichen Rechts im Bereich der Sozialversicherung

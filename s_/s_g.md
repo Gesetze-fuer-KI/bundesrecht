@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 11 G v. 22.10.2026 I Nr. 318
 ausfertigung: '1994-04-20'
 quelle: https://www.gesetze-im-internet.de/s_g/
 doknr: BJNR086700994
-builddate: '20261228215529'
+builddate: '20261230215543'
 ---
 
 # Gesetz über die Voraussetzungen und das Verfahren von Sicherheitsüberprüfungen des Bundes und den Schutz von Verschlusssachen (SÜG)
@@ -88,7 +88,7 @@ Die Entscheidung nach Satz 1 Nummer 2 trifft im öffentlichen Bereich die nach �
 
 Die in Satz 1 Nummer 1 bis 2 genannten Personen erhalten den Zugang zu Verschlusssachen kraft Amtes.
 
-<!-- norm id="BJNE001015125" -->
+<!-- norm id="BJNE001016125" -->
 ### § 3 Zuständigkeit
 
 (1) Zuständige Stelle für die Sicherheitsüberprüfung ist
@@ -106,7 +106,7 @@ In den Fällen des Satzes 1 Nummer 1 und 4 kann die oberste Bundesbehörde für 
 
 (1a) In der zuständigen Stelle sind die Aufgaben der die Sicherheitsakten führenden Stelle von einer von der Personalverwaltung, der oder dem Beauftragten für den Datenschutz und der Ansprechperson für Korruptionsprävention getrennten Organisationseinheit wahrzunehmen. Personen, die an Personalmaßnahmen beteiligt sind, dürfen nicht in dieser Stelle tätig sein.
 
-(2) Mitwirkende Behörde bei der Sicherheitsüberprüfung ist das Bundesamt für Verfassungsschutz nach § 3 Absatz 2 Satz 1 Nummer 1, 2 und 4 des Bundesverfassungsschutzgesetzes und im Geschäftsbereich des Bundesministeriums der Verteidigung der Militärische Abschirmdienst nach § 1 Absatz 3 Satz 1 Nummer 1 Buchstabe a bis c des MAD-Gesetzes, soweit nicht in Rechtsvorschriften über- oder zwischenstaatlicher Einrichtungen oder in völkerrechtlichen Verträgen, denen die gesetzgebenden Körperschaften gemäß Artikel 59 Absatz 2 des Grundgesetzes zugestimmt haben, etwas anderes bestimmt ist.
+(2) Mitwirkende Behörde bei der Sicherheitsüberprüfung ist das Bundesamt für Verfassungsschutz nach § 2 Absatz 5 Nummer 1 des Bundesverfassungsschutzgesetzes und im Geschäftsbereich des Bundesministeriums der Verteidigung der Militärische Abschirmdienst nach § 2 Absatz 3 des MAD-Gesetzes, soweit nicht in Rechtsvorschriften über- oder zwischenstaatlicher Einrichtungen oder in völkerrechtlichen Verträgen, denen die gesetzgebenden Körperschaften gemäß Artikel 59 Absatz 2 des Grundgesetzes zugestimmt haben, etwas anderes bestimmt ist.
 
 (3) Der Bundesnachrichtendienst, das Bundesamt für Verfassungsschutz und der Militärische Abschirmdienst sind jeweils zugleich zuständige Stelle für die Sicherheitsüberprüfung und mitwirkende Behörde für
 
@@ -126,7 +126,7 @@ Sie wenden hierbei die Vorschriften dieses Gesetzes an. Satz 1 Nummer 2 gilt nic
 
 (4) Die näheren Aufgaben der Geheimschutzbeauftragten und der Sabotageschutzbeauftragten regeln die allgemeinen Verwaltungsvorschriften im Sinne des § 35.
 
-<!-- norm id="BJNE001102125" -->
+<!-- norm id="BJNE001103125" -->
 ### § 4 Allgemeine Grundsätze zum Schutz von Verschlusssachen, Mitwirkung beim materiellen Geheimschutz
 
 (1) Verschlusssachen sind im öffentlichen Interesse, insbesondere zum Schutz des Wohles des Bundes oder eines Landes, geheimhaltungsbedürftige Tatsachen, Gegenstände oder Erkenntnisse, unabhängig von ihrer Darstellungsform. Verschlusssachen können auch Produkte und die dazugehörenden Dokumente sowie zugehörige Schlüsselmittel zur Entschlüsselung, Verschlüsselung und Übertragung von Informationen sein (Kryptomittel). Geheimhaltungsbedürftig im öffentlichen Interesse können auch Geschäfts-, Betriebs-, Erfindungs-, Steuer- oder sonstige private Geheimnisse oder Umstände des persönlichen Lebensbereichs sein.
@@ -161,9 +161,9 @@ Sie wenden hierbei die Vorschriften dieses Gesetzes an. Satz 1 Nummer 2 gilt nic
   - a) bei nichtöffentlichen Stellen mit mehrheitlicher Bundesbeteiligung, die Aufgaben der Bundeswehrverwaltung wahrnehmen, oder
   - b) bei dem Militärischen Abschirmdienst.
 
-(7) Das Bundesamt für Verfassungsschutz, der Militärische Abschirmdienst und der Bundesnachrichtendienst teilen dem Bundesamt für Sicherheit in der Informationstechnik nichtpersonenbezogene Erkenntnisse, die für den Schutz von Verschlusssachen oder die Aufrechterhaltung des Geheimschutzes von Bedeutung sein können, unverzüglich mit. Das gilt nicht, soweit die Erkenntnisse einem Weitergabeverbot unterliegen. § 23 des Bundesverfassungsschutzgesetzes gilt entsprechend.
+(7) Das Bundesamt für Verfassungsschutz, der Militärische Abschirmdienst und der Bundesnachrichtendienst teilen dem Bundesamt für Sicherheit in der Informationstechnik nichtpersonenbezogene Erkenntnisse, die für den Schutz von Verschlusssachen oder die Aufrechterhaltung des Geheimschutzes von Bedeutung sein können, unverzüglich mit. Das gilt nicht, soweit die Erkenntnisse einem Weitergabeverbot unterliegen. § 51 des Bundesverfassungsschutzgesetzes gilt entsprechend.
 
-<!-- norm id="BJNE001203125" -->
+<!-- norm id="BJNE001204125" -->
 ### § 5 Sicherheitsrisiken, sicherheitserhebliche Erkenntnisse
 
 (1) Im Sinne dieses Gesetzes liegt ein Sicherheitsrisiko vor, wenn tatsächliche Anhaltspunkte Folgendes begründen:
@@ -172,7 +172,7 @@ Sie wenden hierbei die Vorschriften dieses Gesetzes an. Satz 1 Nummer 2 gilt nic
 - 2\. eine besondere Gefährdung der betroffenen Person, insbesondere die Besorgnis der Erpressbarkeit, bei möglichen Anbahnungs- oder Werbungsversuchen
   - a) ausländischer Nachrichtendienste,
   - b) von Vereinigungen im Sinne der §§ 129 bis 129b des Strafgesetzbuches oder
-  - c) von Personenzusammenschlüssen und von Einzelpersonen, die Bestrebungen im Sinne des § 3 Absatz 1 des Bundesverfassungsschutzgesetzes verfolgen,
+  - c) von Personenzusammenschlüssen und von Einzelpersonen, die Bestrebungen im Sinne des § 2 Absatz 1 des Bundesverfassungsschutzgesetzes verfolgen,
   oder
 - 3\. Zweifel am Bekenntnis der betroffenen Person zur freiheitlichen demokratischen Grundordnung im Sinne des Grundgesetzes oder am jederzeitigen Eintreten für deren Erhaltung.
 
@@ -314,7 +314,7 @@ Zu den schutzwürdigen Interessen der betroffenen Person oder der mitbetroffenen
 <!-- gliederung id="BJNG000300307" ebene="1" -->
 ## Dritter Abschnitt Verfahren
 
-<!-- norm id="BJNE002012125" -->
+<!-- norm id="BJNE002013125" -->
 ### § 13 Sicherheitserklärung
 
 (1) In der Sicherheitserklärung sind von der betroffenen Person anzugeben:
@@ -335,7 +335,7 @@ Zu den schutzwürdigen Interessen der betroffenen Person oder der mitbetroffenen
 - 13\. laufende oder in den vergangenen fünf Jahren abgeschlossene Insolvenzverfahren, in den vergangenen fünf Jahren gegen sie durchgeführte Zwangsvollstreckungsmaßnahmen und ob zurzeit die finanziellen Verpflichtungen erfüllt werden können,
 - 14\. alle Kontakte zu ausländischen Nachrichtendiensten oder zu Nachrichtendiensten der Deutschen Demokratischen Republik,
 - 14a\. Beziehungen zu kriminellen oder terroristischen Vereinigungen,
-- 15\. Beziehungen zu Personenzusammenschlüssen oder, unter der Voraussetzung des § 4 Absatz 1 Satz 3 und 4 des Bundesverfassungsschutzgesetzes, Beziehungen zu Einzelpersonen, die Bestrebungen im Sinne des § 3 Absatz 1 des Bundesverfassungsschutzgesetzes verfolgen,
+- 15\. Beziehungen zu Personenzusammenschlüssen oder zu Einzelpersonen, die verfassungsfeindliche Bestrebungen im Sinne des § 3 Absatz 4 Nummer 1 des Bundesverfassungsschutzgesetzes verfolgen,
 - 16\. anhängige Strafverfahren im In- und Ausland einschließlich Ermittlungsverfahren sowie inländische Disziplinarverfahren,
 - 16a\. strafrechtliche Verurteilungen im Ausland,
 - 17\. Wohnsitze, Aufenthalte, Reisen, nahe Angehörige und sonstige Beziehungen in und zu Staaten, in denen nach Feststellung des Bundesministeriums des Innern besondere Sicherheitsrisiken für die mit sicherheitsempfindlicher Tätigkeit befassten Personen zu besorgen sind,
@@ -509,7 +509,7 @@ Im Falle des Satzes 3 Nummer 4 ist die Verarbeitung der Daten einzuschränken; d
 
 (2) Informationen gemäß § 18 Absatz 1, 2 und 4 dürfen auch dann gemäß Absatz 1 Satz 1 verarbeitet werden, wenn weitere personenbezogene Daten Dritter enthalten sind. Eine Abfrage personenbezogener Daten ist nur zulässig für die Daten der betroffenen und mitbetroffenen Person. Die eigenständige Verarbeitung personenbezogener Daten unbeteiligter Dritter ist unzulässig.
 
-<!-- norm id="BJNE002803125" -->
+<!-- norm id="BJNE002804125" -->
 ### § 21 Übermittlung und Zweckbindung
 
 (1) Die im Rahmen der Sicherheitsüberprüfung gespeicherten personenbezogenen Daten dürfen von der zuständigen Stelle oder mitwirkenden Behörde nur für
@@ -524,7 +524,7 @@ genutzt und übermittelt werden. Die Übermittlung und Nutzung nach Satz 1 Numme
 
 - 1\. von sicherheitsgefährdenden oder geheimdienstlichen Tätigkeiten für eine fremde Macht,
 - 2\. von Bestrebungen, die darauf gerichtet sind, Gewalt anzuwenden oder Gewaltanwendung vorzubereiten, oder
-- 3\. sonstiger Bestrebungen von erheblicher Bedeutung.
+- 3\. wenigstens erheblich beobachtungsbedürftiger Bedrohungen.
 
 (2) Die Übermittlung der nach § 20 in Dateisystemen gespeicherten Daten ist nur zulässig, soweit sie für die Erfüllung der in Absatz 1 genannten Zwecke erforderlich ist. Die nach § 20 Absatz 1 Satz 3 gespeicherten Daten dürfen zur Erfüllung aller Zwecke des Verfassungsschutzes genutzt und übermittelt werden.
 
@@ -714,7 +714,7 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des
 
 (4) Die allgemeinen Verwaltungsvorschriften zur Ausführung dieses Gesetzes bei den Nachrichtendiensten des Bundes erlässt die jeweils zuständige oberste Bundesbehörde im Einvernehmen mit dem Bundesministerium des Innern.
 
-<!-- norm id="BJNE004309125" -->
+<!-- norm id="BJNE004310125" -->
 ### § 36 Anwendung des Bundesdatenschutzgesetzes, Bundesverfassungsschutzgesetzes, MAD-Gesetzes und BND-Gesetzes
 
 (1) Das Bundesdatenschutzgesetz findet wie folgt Anwendung:
@@ -725,16 +725,16 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des
 
 (2) Zudem sind anzuwenden:
 
-- 1\. die Vorschriften des Ersten Abschnitts und die §§ 14 und 23 Absatz 1 Satz 2 des Bundesverfassungsschutzgesetzes,
+- 1\. die Vorschriften des Ersten Abschnitts und die §§ 41 und 51 Absatz 1 Nummer 3 des Bundesverfassungsschutzgesetzes,
 - 2\. § 2 sowie § 24 Absatz 1 und die §§ 30, 36, 37, 40 und 49 des MAD-Gesetzes und
-- 3\. § 8 sowie § 9e Absatz 1 Satz 2 des BND-Gesetzes.
+- 3\. § 61 des BND-Gesetzes.
 
-<!-- norm id="BJNE005701125" -->
+<!-- norm id="BJNE005702125" -->
 ### § 36a Unabhängige Datenschutzkontrolle
 
 (1) Jede Person kann sich an die Bundesbeauftragte oder den Bundesbeauftragten für den Datenschutz und die Informationsfreiheit wenden, wenn sie der Ansicht ist, bei der Verarbeitung ihrer personenbezogenen Daten nach diesem Gesetz durch öffentliche oder nichtöffentliche Stellen in ihren Rechten verletzt worden zu sein.
 
-(2) Die oder der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit kontrolliert bei den öffentlichen und den nichtöffentlichen Stellen die Einhaltung der anzuwendenden Vorschriften über den Datenschutz bei der Erfüllung der Aufgaben dieses Gesetzes. Soweit die Einhaltung von Vorschriften der Kontrolle durch die G 10-Kommission unterliegt, unterliegt sie nicht der Kontrolle durch die Bundesbeauftragte oder den Bundesbeauftragten für den Datenschutz und die Informationsfreiheit, es sei denn, die G 10-Kommission ersucht die Bundesbeauftragte oder den Bundesbeauftragten für den Datenschutz und die Informationsfreiheit, sie bei bestimmten Vorgängen oder in bestimmten Bereichen zu kontrollieren und ausschließlich ihr darüber zu berichten. Die betroffene Person kann Kontrollen der auf sie bezogenen Daten durch die Bundesbeauftragte oder den Bundesbeauftragten für den Datenschutz und die Informationsfreiheit gegenüber der zuständigen Stelle oder im nichtöffentlichen Bereich gegenüber der nichtöffentlichen Stelle widersprechen. Die nichtöffentliche Stelle leitet den Widerspruch an die zuständige Stelle und die zuständige Stelle an die mitwirkende Behörde weiter. In diesem Fall unterliegen der Kontrolle nur die nicht personenbezogenen Daten in Akten und Dateien über die Sicherheitsüberprüfung.
+(2) Die oder der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit kontrolliert bei den öffentlichen und den nichtöffentlichen Stellen die Einhaltung der anzuwendenden Vorschriften über den Datenschutz bei der Erfüllung der Aufgaben dieses Gesetzes. Soweit die Einhaltung von Vorschriften der Kontrolle durch den Unabhängigen Kontrollrat unterliegt, unterliegt sie nicht der Kontrolle durch die Bundesbeauftragte oder den Bundesbeauftragten für den Datenschutz und die Informationsfreiheit, es sei denn, der Unabhängige Kontrollrat ersucht die Bundesbeauftragte oder den Bundesbeauftragten für den Datenschutz und die Informationsfreiheit, ihn bei bestimmten Vorgängen oder in bestimmten Bereichen zu kontrollieren und ausschließlich ihm darüber zu berichten. Die betroffene Person kann Kontrollen der auf sie bezogenen Daten durch die Bundesbeauftragte oder den Bundesbeauftragten für den Datenschutz und die Informationsfreiheit gegenüber der zuständigen Stelle oder im nichtöffentlichen Bereich gegenüber der nichtöffentlichen Stelle widersprechen. Die nichtöffentliche Stelle leitet den Widerspruch an die zuständige Stelle und die zuständige Stelle an die mitwirkende Behörde weiter. In diesem Fall unterliegen der Kontrolle nur die nicht personenbezogenen Daten in Akten und Dateien über die Sicherheitsüberprüfung.
 
 (2a) Stellt die oder der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit bei Datenverarbeitungen der öffentlichen oder nichtöffentlichen Stellen Verstöße gegen die Vorschriften über den Datenschutz fest, beanstandet sie oder er dies gegenüber der obersten Bundesbehörde oder der zuständigen Stelle nach § 25 Absatz 1 und 2.
 

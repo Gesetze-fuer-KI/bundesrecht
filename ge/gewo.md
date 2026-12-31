@@ -2,16 +2,16 @@
 abkuerzung: GewO
 jurabk: GewO
 titel: Gewerbeordnung
-stand: Zuletzt geändert durch Art. 22 Abs. 11 G v. 22.12.2026 I Nr. 429
+stand: Zuletzt geändert durch Art. 1 G v. 20.7.2026 I Nr. 215
 ausfertigung: '1869-06-21'
 quelle: https://www.gesetze-im-internet.de/gewo/
 doknr: BJNR002450869
-builddate: '20261228215504'
+builddate: '20261230215504'
 ---
 
 # Gewerbeordnung (GewO)
 
-Stand: Zuletzt geändert durch Art. 22 Abs. 11 G v. 22.12.2026 I Nr. 429
+Stand: Zuletzt geändert durch Art. 1 G v. 20.7.2026 I Nr. 215
 
 Quelle: <https://www.gesetze-im-internet.de/gewo/>
 
@@ -821,7 +821,7 @@ Es kann ferner bestimmen, daß diese Vorschriften ganz oder teilweise auch auf n
 
 (4) Der gewerbsmäßige Ankauf beweglicher Sachen mit Gewährung des Rückkaufsrechts ist verboten.
 
-<!-- norm id="BJNE028103119" -->
+<!-- norm id="BJNE028104128" -->
 ##### § 34a Bewachungsgewerbe; Verordnungsermächtigung
 
 (1) Wer gewerbsmäßig Leben oder Eigentum fremder Personen bewachen will (Bewachungsgewerbe), bedarf der Erlaubnis der zuständigen Behörde. Die Erlaubnis kann mit Auflagen verbunden werden, soweit dies zum Schutz der Allgemeinheit oder der Auftraggeber erforderlich ist; unter denselben Voraussetzungen sind auch die nachträgliche Aufnahme, Änderung und Ergänzung von Auflagen zulässig. Die Erlaubnis ist zu versagen, wenn
@@ -835,7 +835,7 @@ Die erforderliche Zuverlässigkeit liegt in der Regel nicht vor, wenn der Antrag
 
 - 1\. Mitglied in einem Verein, der nach dem Vereinsgesetz als Organisation unanfechtbar verboten wurde oder der einem unanfechtbaren Betätigungsverbot nach dem Vereinsgesetz unterliegt, war und seit der Beendigung der Mitgliedschaft zehn Jahre noch nicht verstrichen sind,
 - 2\. Mitglied in einer Partei, deren Verfassungswidrigkeit das Bundesverfassungsgericht nach § 46 des Bundesverfassungsgerichtsgesetzes in der Fassung der Bekanntmachung vom 11. August 1993 (BGBl. I S. 1473), das zuletzt durch Artikel 8 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist, festgestellt hat, war und seit der Beendigung der Mitgliedschaft zehn Jahre noch nicht verstrichen sind,
-- 3\. einzeln oder als Mitglied einer Vereinigung Bestrebungen und Tätigkeiten im Sinne des § 3 Absatz 1 des Bundesverfassungsschutzgesetzes vom 20. Dezember 1990 (BGBl. I S. 2954, 2970), das zuletzt durch Artikel 1 des Gesetzes vom 26. Juli 2016 (BGBl. I S. 1818) geändert worden ist, verfolgt oder unterstützt oder in den letzten fünf Jahren verfolgt oder unterstützt hat,
+- 3\. einzeln oder als Mitglied einer Vereinigung Bestrebungen und Tätigkeiten im Sinne des § 2 Absatz 1 des Bundesverfassungsschutzgesetzes verfolgt oder unterstützt oder in den letzten fünf Jahren verfolgt oder unterstützt hat,
 - 4\. in den letzten fünf Jahren vor Stellung des Antrags wegen Versuchs oder Vollendung einer der nachstehend aufgeführten Straftaten zu einer Freiheitsstrafe, Jugendstrafe, Geldstrafe von mindestens 90 Tagessätzen oder mindestens zweimal zu einer geringeren Geldstrafe rechtskräftig verurteilt worden ist oder bei dem die Verhängung von Jugendstrafe ausgesetzt worden ist, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung fünf Jahre noch nicht verstrichen sind:
   - a) Verbrechen im Sinne von § 12 Absatz 1 des Strafgesetzbuches,
   - b) Straftat gegen die sexuelle Selbstbestimmung, des Menschenhandels oder der Förderung des Menschenhandels, der vorsätzlichen Körperverletzung, Freiheitsberaubung, des Diebstahls, der Unterschlagung, Erpressung, des Betrugs, der Untreue, Hehlerei, Urkundenfälschung, des Landfriedensbruchs oder Hausfriedensbruchs oder des Widerstands gegen oder des tätlichen Angriffs auf Vollstreckungsbeamte oder gegen oder auf Personen, die Vollstreckungsbeamten gleichstehen,

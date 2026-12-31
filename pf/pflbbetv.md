@@ -6,7 +6,7 @@ kurztitel: Pflegeberufebeteiligungsverordnung
 ausfertigung: '2026-02-10'
 quelle: https://www.gesetze-im-internet.de/pflbbetv/
 doknr: BJNR0290A0026
-builddate: '20260506175054'
+builddate: '20261230215534'
 ---
 
 # Verordnung über die Beteiligung der maßgeblichen Organisationen der Pflegeberufe auf Bundesebene (PflBBetV)

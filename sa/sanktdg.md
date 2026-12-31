@@ -6,7 +6,7 @@ kurztitel: Sanktionsdurchsetzungsgesetz
 ausfertigung: '2022-12-19'
 quelle: https://www.gesetze-im-internet.de/sanktdg/
 doknr: BJNR260610022
-builddate: '20230106214025'
+builddate: '20261230215619'
 ---
 
 # Gesetz zur Durchsetzung von wirtschaftlichen Sanktionsmaßnahmen (SanktDG)

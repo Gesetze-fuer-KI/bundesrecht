@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 54 V v. 2.6.2016 I 1257
 ausfertigung: '1994-03-04'
 quelle: https://www.gesetze-im-internet.de/seezustbv/
 doknr: BJNR044200994
-builddate: '20261229215541'
+builddate: '20261230215538'
 ---
 
 # Verordnung zur Bezeichnung der zuständigen Vollzugsbeamten des Bundes für bestimmte Aufgaben nach der Strafprozeßordnung auf dem Gebiet der Seeschiffahrt (ZustBV-See)
@@ -18,7 +18,9 @@ Quelle: <https://www.gesetze-im-internet.de/seezustbv/>
 
 > **Fußnote**
 >
+> ```text
 > (+++ Textnachweis ab: 13.3.1994 +++)
+> ```
 
 <!-- norm id="BJNE000100307" -->
 ## Eingangsformel

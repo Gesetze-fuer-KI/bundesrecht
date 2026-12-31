@@ -7,7 +7,7 @@ stand: zuletzt geändert durch Art. 8 G v. 22.12.2026 I Nr. 429
 ausfertigung: '1976-08-24'
 quelle: https://www.gesetze-im-internet.de/beamtvg/
 doknr: BJNR024850976
-builddate: '20261228215522'
+builddate: '20261230215534'
 ---
 
 # Gesetz über die Versorgung der Beamten und Richter des Bundes (BeamtVG)
@@ -528,10 +528,10 @@ Ein Unfall, den der Verletzte bei Durchführung des Heilverfahrens (§ 33) oder 
 
 (6) (weggefallen)
 
-<!-- norm id="BJNE012608311" -->
+<!-- norm id="BJNE012609311" -->
 ### § 31a Einsatzversorgung
 
-(1) Unfallfürsorge wie bei einem Dienstunfall wird auch dann gewährt, wenn ein Beamter auf Grund eines in Ausübung des Dienstes eingetretenen Unfalls oder einer derart eingetretenen Erkrankung im Sinne des § 31 bei einer besonderen Verwendung im Ausland eine gesundheitliche Schädigung erleidet (Einsatzunfall). Eine besondere Verwendung im Ausland ist eine Verwendung auf Grund eines Übereinkommens oder einer Vereinbarung mit einer über- oder zwischenstaatlichen Einrichtung oder mit einem auswärtigen Staat im Ausland oder außerhalb des deutschen Hoheitsgebietes auf Schiffen oder in Luftfahrzeugen,
+(1) Unfallfürsorge wie bei einem Dienstunfall wird auch dann gewährt, wenn ein Beamter auf Grund eines in Ausübung des Dienstes eingetretenen Unfalls oder einer derart eingetretenen Erkrankung im Sinne des § 31 bei einer besonderen Verwendung im Ausland eine gesundheitliche Schädigung erleidet (Einsatzunfall). Eine besondere Verwendung im Ausland im Sinne des Satzes 1 ist eine Verwendung auf Grund eines Übereinkommens oder einer Vereinbarung mit einer über- oder zwischenstaatlichen Einrichtung oder mit einem auswärtigen Staat im Ausland oder außerhalb des deutschen Hoheitsgebietes auf Schiffen oder in Luftfahrzeugen,
 
 - 1\. für die ein Beschluss der Bundesregierung vorliegt oder
 - 2\. die im Rahmen von Maßnahmen nach § 56 Absatz 1 Satz 2 Nummer 4 des Bundesbesoldungsgesetzes stattfindet.

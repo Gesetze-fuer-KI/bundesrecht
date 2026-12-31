@@ -7,7 +7,7 @@ stand: Zuletzt geändert Art. 6 G v. 12.8.2025 I Nr. 189
 ausfertigung: '1990-12-18'
 quelle: https://www.gesetze-im-internet.de/planzv_90/
 doknr: BJNR000580991
-builddate: '20260506174705'
+builddate: '20261230215503'
 ---
 
 # Verordnung über die Ausarbeitung der Bauleitpläne und die Darstellung des Planinhalts (PlanZV)
@@ -26,10 +26,10 @@ Quelle: <https://www.gesetze-im-internet.de/planzv_90/>
 
 Auf Grund des § 2 Abs. 5 Nr. 4 des Baugesetzbuchs in der Fassung der Bekanntmachung vom 8. Dezember 1986 (BGBl. I S. 2253) verordnet der Bundesminister für Raumordnung, Bauwesen und Städtebau:
 
-<!-- norm id="BJNE000200308" -->
+<!-- norm id="BJNE000201130" -->
 ## § 1 Planunterlagen
 
-(1) Als Unterlagen für Bauleitpläne sind Karten zu verwenden, die in Genauigkeit und Vollständigkeit den Zustand des Plangebiets in einem für den Planinhalt ausreichenden Grade erkennen lassen (Planunterlagen). Die Maßstäbe sind so zu wählen, daß der Inhalt der Bauleitpläne eindeutig dargestellt oder festgesetzt werden kann.
+(1) Als Unterlagen für Bauleitpläne sind Karten, auch im elektronischen Format, zu verwenden, die in Genauigkeit und Vollständigkeit den Zustand des Plangebiets in einem für den Planinhalt ausreichenden Grade erkennen lassen (Planunterlagen). Die Maßstäbe sind so zu wählen, daß der Inhalt der Bauleitpläne eindeutig dargestellt oder festgesetzt werden kann.
 
 (2) Aus den Planunterlagen für Bebauungspläne sollen sich die Flurstücke mit ihren Grenzen und Bezeichnungen in Übereinstimmung mit dem Liegenschaftskataster, die vorhandenen baulichen Anlagen, die Straßen, Wege und Plätze sowie die Geländehöhe ergeben. Von diesen Angaben kann insoweit abgesehen werden, als sie für die Festsetzungen nicht erforderlich sind. Der Stand der Planunterlagen (Monat, Jahr) soll angegeben werden.
 
@@ -66,7 +66,7 @@ Die bis zum 31. Oktober 1981 sowie die bis zum Inkrafttreten dieser Verordnung g
 
 Der Bundesrat hat zugestimmt.
 
-<!-- norm id="BJNE000704130" -->
+<!-- norm id="BJNE000705130" -->
 ## Anlage
 
 ****Anlage zur Planzeichenverordnung 1990****
@@ -98,7 +98,7 @@ Der Bundesrat hat zugestimmt.
 |  |  | Im Bebauungsplan können die farbigen Flächensignaturen<br>auch als Randsignaturen verwendet werden. |  |  |  |
 |  |  | Im Flächennutzungsplan kann bei den Planzeichen für<br>die Bauflächen der Nummern 1.1. bis 1.4. bei farbiger<br>Darstellung der Buchstabe entfallen. |  |  |  |
 | 1.5. | Beschleunigungsgebiete für die Windenergie an Land<br>(§ 249c BauGB) |  | *(Abbildung, siehe Originalfassung)* | *(Abbildung, siehe Originalfassung)* | *(Abbildung, siehe Originalfassung)*<br>Orange mittel |
-| 1.6. | Beschränkung der Zahl<br>der Wohnungen<br>(§ 9 Abs. 1 Nr. 6 BauGB) | Aus besonderen *städtebaulichen* Gründen kann die höchst-<br>zulässige Zahl der Wohnungen in Wohngebäuden durch<br>Ergänzungen der Planzeichen festgesetzt werden. |  |  |  |
+| 1.6. | Beschränkung der Zahl<br>der Wohnungen<br>(§ 9 Abs. 1 Nr. 6 BauGB) | Aus *städtebaulichen* Gründen kann die höchst-<br>zulässige Zahl der Wohnungen in Wohngebäuden durch<br>Ergänzungen der Planzeichen festgesetzt werden. |  |  |  |
 |  |  | z.B. | *(Abbildung, siehe Originalfassung)* | *(Abbildung, siehe Originalfassung)* |  |
 | **2.** | **Maß der baulichen Nutzung**<br>(§ 5 Abs. 2 Nr. 1, § 9 Abs. 1 Nr. 1 BauGB, § 16 BauNVO) |  |  |  |  |
 | 2.1. | Geschoßflächenzahl | Dezimalzahl im Kreis, als Höchstmaß | z.B. | *(Abbildung, siehe Originalfassung)* |  |
@@ -124,6 +124,12 @@ Der Bundesrat hat zugestimmt.
 |  |  | Oberkante **OK** | z.B. | **OK** 124,5 m über NN |  |
 |  | als Mindest- und<br>Höchstmaß |  |  | z.B. | **OK** 116,0 m bis 124,5 m<br>über NN |
 |  | zwingend |  |  | z.B. | *(Abbildung, siehe Originalfassung)* 124,5m über NN |
+| 2.9. | Zulässige Verkaufsfläche (VKF) |  |  |  |  |
+|  | VKF mit Flächenangabe |  |  | z. B. | VKF 800 m² |
+| 2.10. | Verkaufsflächenzahl (VKFZ) |  |  |  |  |
+|  | Dezimalzahl in Ellipse |  |  | z. B. | *(Abbildung, siehe Originalfassung)* |
+|  | oder VKFZ mit Dezimalzahl |  |  | z. B. |  |
+|  |  |  |  |  | VKFZ 0,3 |
 | **3.** | **Bauweise, Baulinien, Baugrenzen**<br>(§ 9 Abs. 1 Nr. 2 BauGB, §§ 22 und 23 BauNVO) |  |  |  |  |
 | 3.1. | Offene Bauweise |  |  | *(Abbildung, siehe Originalfassung)* |  |
 | 3.1.1. | nur Einzelhäuser zulässig |  |  | *(Abbildung, siehe Originalfassung)* |  |
@@ -185,19 +191,18 @@ Der Bundesrat hat zugestimmt.
 |  |  | z.B. Bereich ohne<br>Ein- und Ausfahrt |  | *(Abbildung, siehe Originalfassung)* |  |
 | 6.5. | Bahnen | Planzeichen vgl. Abschnitt 5.2. |  |  |  |
 | 6.6. | Luftverkehr | Planzeichen vgl. Abschnitt 5.4. |  |  |  |
-| **7.** | **Flächen für Versorgungsanlagen, für die Abfallentsorgung und Abwasserbeseitigung sowie für Ablagerungen; Anlagen, Einrichtungen und sonstige Maßnahmen, die dem Klimawandel entgegenwirken**<br>(§ 5 Absatz 2 Nummer 2 Buchstabe b, Nummer 4 und Absatz 4, § 9 Absatz 1 Nummer 12, 14 und Absatz 6 BauGB) |  |  |  |  |
+| **7.** | **Flächen für Versorgungsanlagen, für die Abfallentsorgung und die Ablagerung sowie für Schmutzwasserbeseitigung sowie Flächen und bauliche Maßnahmen zur Bewirtschaftung von Niederschlagswasser; Anlagen, Einrichtungen und sonstige Maßnahmen, die dem Klimawandel entgegenwirken**<br>(§ 5 Absatz 2 Nummer 2 Buchstabe b, Nummer 4 und Absatz 4, § 9 Absatz 1 Nummer 12, 14 und Absatz 6 BauGB) |  |  |  |  |
 |  |  |  | schwarz/weiß |  | farbig |
 |  |  |  | *(Abbildung, siehe Originalfassung)* |  | *(Abbildung, siehe Originalfassung)*<br>Gelb hell |
-|  |  | Im Bebauungsplan kann die farbige Flächensignatur auch<br>als Randsignatur verwendet werden. |  |  |  |
-|  | Zweckbestimmung bzw. Anlagen und Einrichtungen: |  |  |  |  |
-|  |  | Elektrizität | *(Abbildung, siehe Originalfassung)* | Abwasser | *(Abbildung, siehe Originalfassung)* |
+|  |  | Im Bebauungsplan kann die farbige Flächensignatur auch als Randsignatur verwendet werden. |  |  |  |
+|  |  | Zweckbestimmung bzw. Anlagen und Einrichtungen: |  |  |  |
+|  |  | Elektrizität | *(Abbildung, siehe Originalfassung)* | Schmutzwasser | *(Abbildung, siehe Originalfassung)* |
 |  |  | Gas | *(Abbildung, siehe Originalfassung)* | Abfall | *(Abbildung, siehe Originalfassung)* |
 |  |  | Fernwärme | *(Abbildung, siehe Originalfassung)* | Ablagerung | *(Abbildung, siehe Originalfassung)* |
-|  |  | Wasser | *(Abbildung, siehe Originalfassung)* |  |  |
-|  |  | Erneuerbare Energien | *(Abbildung, siehe Originalfassung)* |  |  |
-|  |  | Kraft-Wärme-Kopplung | *(Abbildung, siehe Originalfassung)* |  |  |
-|  |  | Die vorstehenden Zeichen können bei Bedarf durch Buchstaben<br>ergänzt werden. |  |  |  |
-|  |  | Im Flächennutzungsplan können die vorstehenden Zeichen<br>zur Kennzeichnung der Lage auch ohne Flächendarstellung<br>verwendet werden. |  |  |  |
+|  |  | Wasser | *(Abbildung, siehe Originalfassung)* | Niederschlagswasser | *(Abbildung, siehe Originalfassung)* |
+|  |  | Erneuerbare Energien | *(Abbildung, siehe Originalfassung)* | Kraft-Wärme-Kopplung | *(Abbildung, siehe Originalfassung)* |
+|  |  | Die vorstehenden Zeichen können bei Bedarf durch Buchstaben ergänzt werden. |  |  |  |
+|  |  | Im Flächennutzungsplan können die vorstehenden Zeichen zur Kennzeichnung der Lage auch ohne Flächendarstellung verwendet werden. |  |  |  |
 | **8.** | **Hauptversorgungs- und Hauptabwasserleitungen**<br>(§ 5 Abs. 2 Nr. 4 und Abs. 4, § 9 Abs. 1 Nr. 13 und Abs. 6 BauGB) |  |  |  |  |
 |  |  | oberirdisch | *(Abbildung, siehe Originalfassung)* |  |  |
 |  |  | unterirdisch | *(Abbildung, siehe Originalfassung)* |  |  |

@@ -3,16 +3,16 @@ abkuerzung: AZRG
 jurabk: AZRG
 titel: Gesetz über das Ausländerzentralregister
 kurztitel: AZR-Gesetz
-stand: Zuletzt geändert durch Art. 22 Abs. 8 G v. 22.12.2026 I Nr. 429
+stand: Zuletzt geändert durch Art. 23 Abs. 7 G v. 21.12.2026 I Nr. 432
 ausfertigung: '1994-09-02'
 quelle: https://www.gesetze-im-internet.de/azrg/
 doknr: BJNR226500994
-builddate: '20261229215636'
+builddate: '20261230215613'
 ---
 
 # Gesetz über das Ausländerzentralregister (AZRG)
 
-Stand: Zuletzt geändert durch Art. 22 Abs. 8 G v. 22.12.2026 I Nr. 429
+Stand: Zuletzt geändert durch Art. 23 Abs. 7 G v. 21.12.2026 I Nr. 432
 
 Quelle: <https://www.gesetze-im-internet.de/azrg/>
 
@@ -367,25 +367,26 @@ Die ersuchende Behörde hat alle Daten, die nicht zur betroffenen Person gehöre
 
 (6) Die Registerbehörde übermittelt auf Ersuchen im Register gespeicherte Dokumente (§ 6 Absatz 5), sofern die Kenntnis des Dokuments oder die Ansicht des Ausweis- oder Identifikationsdokuments für die ersuchende Stelle unerlässlich ist, weitere Informationen nicht rechtzeitig von der aktenführenden Behörde zu erlangen sind und ihr die Daten, auf die sich die Dokumente beziehen, übermittelt werden dürfen. Handelt es sich bei dem gespeicherten Dokument um eine Entscheidung des Bundesamtes für Migration und Flüchtlinge, die mit einer Rückkehrentscheidung nach dem Asyl- oder Aufenthaltsgesetz oder einer Entscheidung zu einem Einreise- und Aufenthaltsverbot nach dem Aufenthaltsgesetz einhergeht oder um eine entsprechende gerichtliche Entscheidung in einem asylrechtlichen Verfahren, übermittelt die Registerbehörde dieses Dokument auf Ersuchen zur Durchsetzung der Rückkehrentscheidung oder des Einreise- und Aufenthaltsverbots nur an die Ausländerbehörden, die Bundespolizei und andere mit der polizeilichen Kontrolle des grenzüberschreitenden Verkehrs beauftragte Behörden sowie an sonstige Polizeivollzugsbehörden des Bundes und der Länder.
 
-<!-- norm id="BJNE001507311" -->
+<!-- norm id="BJNE001508311" -->
 ##### § 11 Zweckbestimmung, Weiterübermittlung von Daten
 
 (1) Die ersuchende Stelle darf die in § 3 Absatz 1 Nummer 7 in Verbindung mit § 2 Absatz 2 Nummer 7 und 7a sowie § 3 Absatz 4 Nummer 7 in Verbindung mit § 2 Absatz 3 Nummer 7 bezeichneten Daten, die im Rahmen von Gruppenauskünften (§ 12) übermittelten Daten und Dokumente (§ 6 Absatz 5) nur zu dem Zweck verwenden, zu dem sie ihr übermittelt worden sind. Sonstige Daten darf sie zu einem anderen Zweck verwenden, wenn sie ihr auch zu diesem Zweck hätten übermittelt werden dürfen. Die neue Zweckbestimmung ist der Registerbehörde mitzuteilen, soweit es sich bei den übermittelten Daten nicht lediglich um die Grunddaten von Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, handelt.
 
 (1a) Die ersuchende Stelle darf Fingerabdruckdaten nach § 3 Absatz 2 Nummer 1 nur zu den in § 16 des Asylgesetzes und in den §§ 49 und 89 Absatz 2 des Aufenthaltsgesetzes festgelegten Zwecken verwenden.
 
-(2) Die ersuchende Stelle darf die ihr übermittelten Daten nach § 3 Absatz 1 Nummer 4 mit Ausnahme gesperrter Daten (§ 4) an eine andere öffentliche Stelle weiterübermitteln, wenn die Daten dieser Stelle zur Erfüllung ihrer Aufgaben und zu diesem Zweck aus dem Register unmittelbar hätten übermittelt werden dürfen. Weitere Daten mit Ausnahme von gesperrten Daten und von Dokumenten (§ 6 Absatz 5) dürfen unter den Voraussetzungen des Satzes 1 nur weiterübermittelt werden, wenn anderenfalls eine unvertretbare Verzögerung eintreten oder die Aufgabenerfüllung erheblich erschwert würde. Vor der Weiterübermittlung von Daten hat die ersuchende Stelle die Richtigkeit und Aktualität der Daten zu überprüfen. Für die Stelle, an die Daten weiterübermittelt worden sind, gelten die Sätze 1 bis 3 und Absatz 1 entsprechend. Die ersuchende Stelle hat der Registerbehörde den Empfang der Daten und den Verwendungszweck mitzuteilen, soweit es sich bei den übermittelten Daten nicht lediglich um die Grunddaten von Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, handelt. § 65 Absatz 1 des BND-Gesetzes bleibt unberührt.
+(2) Die ersuchende Stelle darf die ihr übermittelten Daten nach § 3 Absatz 1 Nummer 4 mit Ausnahme gesperrter Daten (§ 4) an eine andere öffentliche Stelle weiterübermitteln, wenn die Daten dieser Stelle zur Erfüllung ihrer Aufgaben und zu diesem Zweck aus dem Register unmittelbar hätten übermittelt werden dürfen. Weitere Daten mit Ausnahme von gesperrten Daten und von Dokumenten (§ 6 Absatz 5) dürfen unter den Voraussetzungen des Satzes 1 nur weiterübermittelt werden, wenn anderenfalls eine unvertretbare Verzögerung eintreten oder die Aufgabenerfüllung erheblich erschwert würde. Vor der Weiterübermittlung von Daten hat die ersuchende Stelle die Richtigkeit und Aktualität der Daten zu überprüfen. Für die Stelle, an die Daten weiterübermittelt worden sind, gelten die Sätze 1 bis 3 und Absatz 1 entsprechend. Die ersuchende Stelle hat der Registerbehörde den Empfang der Daten und den Verwendungszweck mitzuteilen, soweit es sich bei den übermittelten Daten nicht lediglich um die Grunddaten von Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, handelt. § 68 Absatz 1 des BND-Gesetzes bleibt unberührt.
 
-<!-- norm id="BJNE001605311" -->
+<!-- norm id="BJNE001606311" -->
 ##### § 12 Gruppenauskunft
 
-(1) Die Übermittlung von Daten einer Mehrzahl von Ausländern, die in einem Übermittlungsersuchen nicht mit vollständigen Grundpersonalien bezeichnet sind und die auf Grund im Register gespeicherter und im Übermittlungsersuchen angegebener gemeinsamer Merkmale zu einer Gruppe gehören (Gruppenauskunft), darf nur zur Erfüllung der gesetzlichen Aufgaben der in den §§ 15 bis 17 und 20 bezeichneten öffentlichen Stellen erfolgen. Sie ist zulässig, soweit sie
+(1) Die Übermittlung von Daten einer Mehrzahl von Ausländern, die in einem Übermittlungsersuchen nicht mit vollständigen Grundpersonalien bezeichnet sind und die auf Grund im Register gespeicherter und im Übermittlungsersuchen angegebener gemeinsamer Merkmale zu einer Gruppe gehören (Gruppenauskunft), darf nur zur Erfüllung der gesetzlichen Aufgaben der in den §§ 15 bis 17 und 20 bezeichneten öffentlichen Stellen erfolgen. Sie ist zulässig, soweit
 
-- 1\. im besonderen Interesse der betroffenen Personen liegt oder
-- 2\. erforderlich und angemessen ist und die Daten auf andere Weise nicht, nur mit unverhältnismäßigem Aufwand oder nicht rechtzeitig erlangt werden können,
+- 1\. sie im besonderen Interesse der betroffenen Personen liegt oder
+- 2\. sie erforderlich und angemessen ist
   - a) zur Abwehr von Gefahren für die öffentliche Sicherheit, für den Bestand oder die Sicherheit des Bundes oder eines Landes oder für die freiheitliche demokratische Grundordnung oder
-  - b) zur Verfolgung eines Verbrechens oder einer anderen erheblichen Straftat, von der auf Grund tatsächlicher Anhaltspunkte anzunehmen ist, daß sie gewerbs- oder gewohnheitsmäßig, von einem Bandenmitglied oder in anderer Weise organisiert begangen wird,
-- 3\. unter den in § 2 Abs. 1 Nr. 4 des BND-Gesetzes genannten Voraussetzungen erforderlich ist, um im Ausland Gefahren der in § 5 Abs. 1 Satz 3 des Artikel 10-Gesetzes genannten Art rechtzeitig zu erkennen und einer solchen Gefahr zu begegnen.
+  - b) zur Verfolgung eines Verbrechens oder einer anderen erheblichen Straftat, von der auf Grund tatsächlicher Anhaltspunkte anzunehmen ist, dass sie gewerbs- oder gewohnheitsmäßig, von einem Bandenmitglied oder in anderer Weise organisiert begangen wird,
+  und die Daten auf andere Weise nicht, nur mit unverhältnismäßigem Aufwand oder nicht rechtzeitig erlangt werden können oder
+- 3\. tatsächliche Anhaltspunkte dafür vorliegen, dass sie zur nachrichtendienstlichen Auslandsaufklärung im Sinne des § 2 Absatz 1 des BND-Gesetzes oder zum Schutz der von dem Auskunftsersuchen betroffenen Ausländer erforderlich ist.
 
 (1a) Bei einer Gruppenauskunft ist die Übermittlung der Daten nach § 3 Absatz 3 zu Ausländern nach § 2 Absatz 1a Nummer 1 und Absatz 2 Nummer 1 sowie die Übermittlung der Daten von Unionsbürgern, bei denen eine Feststellung des Nichtbestehens oder des Verlusts des Freizügigkeitsrechts nicht vorliegt, nicht zulässig.
 
@@ -393,14 +394,14 @@ Die ersuchende Behörde hat alle Daten, die nicht zur betroffenen Person gehöre
 
 (3) Die Registerbehörde hat nach Erteilung einer Gruppenauskunft die Bundesbeauftragte oder den Bundesbeauftragten für den Datenschutz und die Informationsfreiheit und, soweit die Daten an eine öffentliche Stelle eines Landes übermittelt worden sind, den Datenschutzbeauftragten des Landes zu unterrichten.
 
-<!-- norm id="BJNE001704311" -->
+<!-- norm id="BJNE001705311" -->
 ##### § 13 Aufzeichnungspflicht bei Datenübermittlung
 
 (1) Die Registerbehörde hat über die von ihr auf Grund der Übermittlungsersuchen vorgenommenen Abrufe, die Abrufe anderer Stellen und über die Mitteilungen nach § 11 Aufzeichnungen zu fertigen, aus denen der Zweck, die bei der Durchführung des Abrufs verwendeten Daten, die übermittelten Daten und Dokumente, der Tag und die Uhrzeit sowie die Bezeichnung der ersuchenden Stellen und die Angabe der abrufenden sowie der verantwortlichen Person hervorgehen müssen. Aus der Angabe zum Zweck der Abrufe muß die Erforderlichkeit der Datenübermittlung erkennbar sein. Bei einer Gruppenauskunft sind zusätzlich die Gruppenmerkmale aufzunehmen.
 
 (2) Die Aufzeichnungen dürfen nur für Auskünfte an die betroffene Person nach Artikel 15 der Verordnung (EU) 2016/679 in Verbindung mit § 34 sowie für die Mitteilung nach Artikel 19 der Verordnung (EU) 2016/679 und nach § 38 oder zur datenschutzrechtlichen Kontrolle der Zulässigkeit der Abrufe verwendet werden. Sie sind durch geeignete Maßnahmen gegen unberechtigten Zugriff zu sichern und nach Fristablauf zu löschen, wenn sie nicht für ein bereits eingeleitetes Kontrollverfahren benötigt werden. Aufzeichnungen über Gruppenauskünfte sind gesondert aufzubewahren.
 
-(3) Abweichend von Absatz 1 sind Abrufe der Verfassungsschutzbehörden des Bundes und der Länder, des Militärischen Abschirmdienstes und des Bundesnachrichtendienstes ausschließlich von diesen entsprechend § 6 Absatz 3 Satz 2 bis 5 des Bundesverfassungsschutzgesetzes zu protokollieren.
+(3) Abweichend von Absatz 1 sind Abrufe der Verfassungsschutzbehörden des Bundes und der Länder sowie des Militärischen Abschirmdienstes ausschließlich von diesen entsprechend § 6 Absatz 3 Satz 2 des Bundesverfassungsschutzgesetzes und Abrufe des Bundesnachrichtendienstes ausschließlich von diesem entsprechend § 62 Absatz 1 Satz 4 des BND-Gesetzes zu protokollieren. In Bezug auf die Verwendung, Aufbewahrung und Löschung dieser Protokolldaten gelten § 40 des Bundesverfassungsschutzgesetzes und § 57 des BND-Gesetzes entsprechend.
 
 <!-- norm id="BJNE001807311" -->
 ##### § 14 Datenübermittlung an alle öffentlichen Stellen
@@ -981,7 +982,7 @@ Die in § 32 bezeichneten Stellen können zum Abruf von Daten im automatisierten
 <!-- gliederung id="BJNG000601311" ebene="1" -->
 ## Kapitel 4 Rechte der betroffenen Person
 
-<!-- norm id="BJNE003908311" -->
+<!-- norm id="BJNE003909311" -->
 ### § 34 Auskunft an die betroffene Person; Datenschutzcockpit
 
 (1) In dem Antrag auf Auskunft nach Artikel 15 der Verordnung (EU) 2016/679 muss die betroffene Person ihre Grundpersonalien angeben.
@@ -994,7 +995,7 @@ Die in § 32 bezeichneten Stellen können zum Abruf von Daten im automatisierten
 
 und deswegen das Interesse der betroffenen Person an der Auskunftserteilung zurücktreten muß.
 
-(3) Sind die Daten der betroffenen Person von einer der in § 20 Abs. 1 bezeichneten öffentlichen Stellen, den Polizeivollzugsbehörden oder den Staatsanwaltschaften an das Register übermittelt worden, ist die Auskunft über die Herkunft der Daten nur mit deren Einwilligung zulässig. Dasselbe gilt für die Auskunft über den Empfänger oder Kategorien von Empfängern der Daten, soweit sie an die in Satz 1 bezeichneten Stellen oder an Gerichte übermittelt worden sind. Die Einwilligung darf nur unter den in Absatz 2 bezeichneten Voraussetzungen versagt werden. Die in § 20 Abs. 1 bezeichneten öffentlichen Stellen können ihre Einwilligung darüber hinaus unter den in § 15 Abs. 2 Nr. 2 des Bundesverfassungsschutzgesetzes, auch in Verbindung mit § 9 des BND-Gesetzes und § 9 des MAD-Gesetzes, bezeichneten Voraussetzungen versagen.
+(3) Sind die Daten der betroffenen Person von einer der in § 20 Abs. 1 bezeichneten öffentlichen Stellen, den Polizeivollzugsbehörden oder den Staatsanwaltschaften an das Register übermittelt worden, ist die Auskunft über die Herkunft der Daten nur mit deren Einwilligung zulässig. Dasselbe gilt für die Auskunft über den Empfänger oder Kategorien von Empfängern der Daten, soweit sie an die in Satz 1 bezeichneten Stellen oder an Gerichte übermittelt worden sind. Die Einwilligung darf nur unter den in Absatz 2 bezeichneten Voraussetzungen versagt werden. Die in § 20 Absatz 1 bezeichneten öffentlichen Stellen können ihre Einwilligung darüber hinaus unter den in § 71 Absatz 2 Nummer 2 des Bundesverfassungsschutzgesetzes, unter den in § 50 Absatz 2 in Verbindung mit § 30 des MAD-Gesetzes und unter den in § 102 Absatz 3 Nummer 2 des BND-Gesetzes bezeichneten Voraussetzungen versagen
 
 (4) Gegenüber der betroffenen Person bedarf die Ablehnung der Auskunftserteilung keiner Begründung, wenn dadurch der mit der Ablehnung verfolgte Zweck gefährdet würde. Die Begründung ist in diesem Fall zum Zweck einer datenschutzrechtlichen Kontrolle schriftlich oder elektronisch niederzulegen und fünf Jahre aufzubewahren. Sie ist durch geeignete Maßnahmen gegen unberechtigten Zugriff zu sichern. Die betroffene Person ist darauf hinzuweisen, dass sie sich an die Bundesbeauftragte oder den Bundesbeauftragten für den Datenschutz und die Informationsfreiheit wenden kann.
 
@@ -1002,10 +1003,10 @@ und deswegen das Interesse der betroffenen Person an der Auskunftserteilung zur�
 
 (6) Die Registerbehörde ist verpflichtet, sämtliche Datenübermittlungen nach diesem Gesetz an das Register und aus dem Register gemäß den §§ 9, 13 zu protokollieren und der betroffenen Person digital über eine zentrale Stelle transparent zu machen (AZR-Datenschutzcockpit). Dazu stellt die Registerbehörde eine IT-Komponente zur Verfügung, mit der sich natürliche Personen Auskünfte zu den sie betreffenden Datenübermittlungen nach diesem Gesetz von öffentlichen Stellen an das Register und vom Register an öffentliche Stellen anzeigen lassen können. Diese Daten werden im AZR-Datenschutzcockpit nur für die Dauer des jeweiligen Nutzungsvorgangs gespeichert; nach Beendigung des Nutzungsvorgangs sind sie unverzüglich zu löschen. Die Absätze 2 bis 5 gelten entsprechend. § 10 des Onlinezugangsgesetzes bleibt unberührt für Datenübermittlungen nach dem Identifikationsnummerngesetz. Sobald das Bundesministerium des Innern im Bundesanzeiger bekannt gibt, dass die technischen und rechtlichen Voraussetzungen für eine Anzeige der Datenübermittlungen nach diesem Gesetz im Datenschutzcockpit nach § 10 des Onlinezugangsgesetzes vorliegen, sollen das Datenschutzcockpit nach dem Onlinezugangsgesetz und das Datenschutzcockpit nach diesem Gesetz in der Weise zusammengeführt werden, dass das AZR-Datenschutzcockpit im Datenschutzcockpit nach dem Onlinezugangsgesetz aufgeht. § 9 Absatz 2 und 3 des Identifikationsnummerngesetzes gilt ab diesem Zeitpunkt entsprechend. Das Nähere zum Zugang, zu den technischen Verfahren, den technischen Formaten der Datensätze und den Übertragungswegen legt das Bundesministerium des Innern durch Rechtsverordnung fest.
 
-<!-- norm id="BJNE006001311" -->
+<!-- norm id="BJNE006002311" -->
 ### § 34a Datenschutzrechtliche Kontrolle
 
-(1) Die Kontrolle der Durchführung des Datenschutzes obliegt nach § 9 Absatz 1 des Bundesdatenschutzgesetzes der oder dem Bundesbeauftragten für den Datenschutz und die Informationsfreiheit. Die von den Ländern in das Ausländerzentralregister eingegebenen Datensätze können auch von den jeweiligen Landesbeauftragten für den Datenschutz im Zusammenhang mit der Wahrnehmung ihrer Prüfungsaufgaben in den Ländern kontrolliert werden, soweit die Länder nach § 8 Absatz 1 verantwortlich sind. Die oder der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit arbeitet insoweit mit den Landesbeauftragten für den Datenschutz zusammen.
+(1) Die Kontrolle der Durchführung des Datenschutzes obliegt nach § 9 Absatz 1 des Bundesdatenschutzgesetzes der oder dem Bundesbeauftragten für den Datenschutz und die Informationsfreiheit. Abweichend von Satz 1 werden die in das Ausländerzentralregister eingegebenen Datensätze von der Datenschutzaufsichtsbehörde kontrolliert, die für die Kontrolle der Datenverarbeitung der eingebenden Stelle zuständig ist. Die oder der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit arbeitet insoweit mit den nach Satz 2 zuständigen Stellen zusammen.
 
 (2) Die in Absatz 1 genannten Stellen sind im Rahmen ihrer jeweiligen Zuständigkeiten verpflichtet, regelmäßig die Durchführung des Datenschutzes zu kontrollieren.
 

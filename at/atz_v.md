@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 17 V v. 11.12.2024 I Nr. 411
 ausfertigung: '1999-07-01'
 quelle: https://www.gesetze-im-internet.de/atz_v/
 doknr: BJNR152500999
-builddate: '20260506175501'
+builddate: '20261230215601'
 ---
 
 # Verordnung für die Überprüfung der Zuverlässigkeit zum Schutz gegen Entwendung oder Freisetzung radioaktiver Stoffe nach dem Atomgesetz (AtZüV)

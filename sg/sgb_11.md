@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 3 G v. 14.12.2026 I Nr. 383
 ausfertigung: '1994-05-26'
 quelle: https://www.gesetze-im-internet.de/sgb_11/
 doknr: BJNR101500994
-builddate: '20261229215558'
+builddate: '20261230215545'
 ---
 
 # Sozialgesetzbuch (SGB) - Elftes Buch (XI) - Soziale Pflegeversicherung (Artikel 1 des Gesetzes vom 26. Mai 1994, BGBl. I S. 1014) (SGB 11)

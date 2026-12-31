@@ -7,7 +7,7 @@ stand: zuletzt geändert durch Art. 1 V v. 16.9.2026 I Nr. 266
 ausfertigung: '1987-02-09'
 quelle: https://www.gesetze-im-internet.de/apobetro_1987/
 doknr: BJNR005470987
-builddate: '20261216215503'
+builddate: '20261230215508'
 ---
 
 # Verordnung über den Betrieb von Apotheken (ApBetrO)
@@ -18,7 +18,9 @@ Quelle: <https://www.gesetze-im-internet.de/apobetro_1987/>
 
 > **Fußnote**
 >
+> ```text
 > (+++ Textnachweis ab: 1.7.1987 +++)
+> ```
 
 <!-- gliederung id="BJNG000101307" ebene="1" -->
 ## Erster Abschnitt Allgemeine Bestimmung

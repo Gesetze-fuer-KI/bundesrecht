@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 9 G v. 12.5.2026 I Nr. 139
 ausfertigung: '1961-07-10'
 quelle: https://www.gesetze-im-internet.de/kredwg/
 doknr: BJNR008810961
-builddate: '20261229215518'
+builddate: '20261230215516'
 ---
 
 # Gesetz über das Kreditwesen (KWG)
@@ -3224,7 +3224,7 @@ Besteht kein Grund, die Angemessenheit der Organisationsstruktur und der Finanzl
 > (+++ § 24b Abs. 5: Zur Anwendung vgl. § 46b Abs. 2 Satz 2 +++)  
 > (+++ §§ 24 bis 24b u. 25: Zur Anwendung vgl. § 3 Nr. 8 KfWV +++)
 
-<!-- norm id="BJNE013310128" -->
+<!-- norm id="BJNE013311128" -->
 #### § 24c Automatisierter Abruf von Kontoinformationen
 
 (1) Ein Kreditinstitut hat ein Dateisystem zu führen, in dem unverzüglich folgende Daten zu speichern sind:
@@ -3242,8 +3242,10 @@ Bei jeder Änderung einer Angabe nach Satz 1 ist unverzüglich ein neuer Datensa
 - 2\. den für die Leistung der internationalen Rechtshilfe in Strafsachen sowie im Übrigen für die Verfolgung und Ahndung von Straftaten zuständigen Behörden oder Gerichten, soweit dies für die Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist,
 - 3\. der für die Beschränkungen des Kapital- und Zahlungsverkehrs nach dem Außenwirtschaftsgesetz zuständigen nationalen Behörde, soweit dies für die Erfüllung ihrer sich aus dem Außenwirtschaftsgesetz oder Rechtsakten der Europäischen Union im Zusammenhang mit der Einschränkung von Wirtschafts- oder Finanzbeziehungen ergebenden Aufgaben erforderlich ist,
 - 4\. den nach § 13 Absatz 1 und § 22 Absatz 3 Satz 1 des Außenwirtschaftsgesetzes zuständigen Behörden, soweit dies für die Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist,
-- 5\. dem Zollkriminalamt, soweit dies zur Erfüllung seiner gesetzlichen Aufgaben nach § 4 Absatz 2 und 3 des Zollfahndungsdienstgesetzes erforderlich ist und
-- 6\. der Zentralstelle für Sanktionsdurchsetzung, soweit dies für die Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist.
+- 5\. dem Zollkriminalamt, soweit dies zur Erfüllung seiner gesetzlichen Aufgaben nach § 4 Absatz 2 und 3 des Zollfahndungsdienstgesetzes erforderlich ist,
+- 6\. der Zentralstelle für Sanktionsdurchsetzung, soweit dies für die Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist,
+- 7\. der registerführenden Stelle des Transparenzregisters nach § 18 des Geldwäschegesetzes, soweit dies zur Überprüfung der Daten nach § 18 Absatz 3b des Geldwäschegesetzes erforderlich ist, und
+- 8\. dem Bundesverwaltungsamt, soweit dies für die Erfüllung seiner Aufgaben nach § 25 Absatz 6 und § 56 Absatz 5 Satz 2 des Geldwäschegesetzes erforderlich ist.
 
 Kontenabrufersuchen an die Bundesanstalt sind nach amtlich vorgeschriebenem Datensatz über die amtlich bestimmten Schnittstellen elektronisch zu übermitteln. Die Bundesanstalt kann Ausnahmen von der elektronischen Übermittlung zulassen. Die Bundesanstalt hat die in den Dateisystemen gespeicherten Daten im automatisierten Verfahren abzurufen und sie an die ersuchende Stelle weiter zu übermitteln. Die Bundesanstalt prüft die Zulässigkeit der Übermittlung nur, soweit hierzu besonderer Anlass besteht. Die Verantwortung für die Zulässigkeit der Übermittlung trägt die ersuchende Stelle. Die Bundesanstalt darf zu den in Satz 1 genannten Zwecken ausländischen Stellen Auskunft aus dem Dateisystem nach Absatz 1 Satz 1 nach Maßgabe der allgemeinen datenschutzrechtlichen Vorschriften erteilen. § 9 Absatz 1 Satz 6 und 7 und Absatz 2 gilt entsprechend. Die Regelungen über die internationale Rechtshilfe in Strafsachen bleiben unberührt.
 
@@ -3773,6 +3775,16 @@ Verboten sind:
 > (+++ § 25m: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)  
 > (+++ § 25m: Zur Geltung vgl. § 27 Abs. 2 Satz 1 ZAG 2018 +++)  
 > (+++ §§ 25g bis 25m: Zur Anwendung vgl. § 3 Nr. 11 KfWV +++)
+
+<!-- norm id="BJNE038000128" -->
+#### § 25n Unterstützung Verdeckter Ermittlungen und des Zeugenschutzes
+
+(1) Zum Aufbau und zur Aufrechterhaltung von Legenden im Sinne des § 110a Absatz 2 der Strafprozessordnung und zum Zweck vorübergehender Tarnidentitäten im Sinne des § 5 des Zeugenschutz-Harmonisierungsgesetzes haben die Kreditinstitute und Finanzdienstleistungsinstitute im für die Umsetzung dieser Maßnahme erforderlichen Maße unterstützende Handlungen für die Strafverfolgungsbehörden vorzunehmen.
+
+(2) Handlungen nach Absatz 1 sind insbesondere
+
+- 1\. das Eröffnen und die Führung von Konten oder Depots auf Legendendaten und
+- 2\. die Weiterleitung von Zahlungen unter Legendendaten in das Inland und das Ausland.
 
 <!-- gliederung id="BJNG002700377" ebene="2" -->
 ### 5b. Vorlage von Rechnungslegungsunterlagen

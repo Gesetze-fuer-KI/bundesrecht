@@ -3,16 +3,16 @@ abkuerzung: HeilVfV
 jurabk: HeilVfV 2020
 titel: Verordnung über die Durchführung von Heilverfahren nach § 33 des Beamtenversorgungsgesetzes
 kurztitel: Heilverfahrensverordnung
-stand: Zuletzt geändert durch Art. 2 V v. 14.10.2025 I Nr. 240
+stand: Zuletzt geändert durch Art. 12 G v. 22.12.2026 I Nr. 438
 ausfertigung: '2020-11-09'
 quelle: https://www.gesetze-im-internet.de/heilvfv_2020/
 doknr: BJNR234910020
-builddate: '20260506175803'
+builddate: '20261230215616'
 ---
 
 # Verordnung über die Durchführung von Heilverfahren nach § 33 des Beamtenversorgungsgesetzes (HeilVfV)
 
-Stand: Zuletzt geändert durch Art. 2 V v. 14.10.2025 I Nr. 240
+Stand: Zuletzt geändert durch Art. 12 G v. 22.12.2026 I Nr. 438
 
 Quelle: <https://www.gesetze-im-internet.de/heilvfv_2020/>
 

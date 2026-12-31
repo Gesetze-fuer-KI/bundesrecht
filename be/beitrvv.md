@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 23 G v. 22.12.2025 I Nr. 355
 ausfertigung: '2006-05-03'
 quelle: https://www.gesetze-im-internet.de/beitrvv/
 doknr: BJNR113800006
-builddate: '20260630215542'
+builddate: '20261230215546'
 ---
 
 # Verordnung über die Berechnung, Zahlung, Weiterleitung, Abrechnung und Prüfung des Gesamtsozialversicherungsbeitrages (BVV)

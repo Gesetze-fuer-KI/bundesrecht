@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 2 G v. 30.9.2026 I Nr. 286
 ausfertigung: '2009-07-29'
 quelle: https://www.gesetze-im-internet.de/bnatschg_2009/
 doknr: BJNR254210009
-builddate: '20261229215640'
+builddate: '20261230215617'
 ---
 
 # Gesetz über Naturschutz und Landschaftspflege (BNatSchG)

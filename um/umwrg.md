@@ -7,7 +7,7 @@ stand: zuletzt geändert durch Art. 1 G v. 30.9.2026 I Nr. 286
 ausfertigung: '2006-12-07'
 quelle: https://www.gesetze-im-internet.de/umwrg/
 doknr: BJNR281600006
-builddate: '20261118220006'
+builddate: '20261230215620'
 ---
 
 # Gesetz über ergänzende Vorschriften zu Rechtsbehelfen in Umweltangelegenheiten nach der EG-Richtlinie 2003/35/EG (UmwRG)
@@ -209,7 +209,7 @@ Einwendungen, die eine Person oder eine Vereinigung im Sinne des § 1 Absatz 3 e
 >
 > (+++ § 6: Zur Nichtanwendung vgl. § 17e Abs. 5 Satz 6 FStrG F 29.11.2018 +++) (+++ § 6: Zur Nichtanwendung vgl. § 18e Abs. 5 Satz 6 AEG 1994 F 29.11.2018 +++) (+++ § 6: Zur Nichtanwendung vgl. § 14e Abs. 5 Satz 6 WaStRG F 29.11.2018 +++) §§ 5 u. 6: IdF d. Art. 1 Nr. 5 G v. 30.9.2026 I Nr. 286 mWv 6.10.2026
 
-<!-- norm id="BJNE000802130" -->
+<!-- norm id="BJNE000803130" -->
 ## § 7 Besondere Bestimmungen für Rechtsbehelfe gegen bestimmte Entscheidungen
 
 (1) Ist für Entscheidungen nach § 1 Absatz 1a Satz 1 Nummer 3 bis 5 und 6 nach den geltenden Rechtsvorschriften keine öffentliche Bekanntmachung vorgeschrieben, so hat die zuständige Behörde die im Einzelfall getroffene Entscheidung mit Rechtsbehelfsbelehrung einer oder mehreren genau zu bezeichnenden Personen oder Vereinigungen bekannt zu geben, wenn dies beantragt wird
@@ -221,7 +221,7 @@ Die Kosten der Bekanntgabe hat der Antragsteller zu tragen.
 
 (2) Über Rechtsbehelfe gegen eine Entscheidung nach § 1 Absatz 1a Satz 1 Nummer 2 oder deren Unterlassen entscheidet im ersten Rechtszug das Oberverwaltungsgericht, auch wenn kein Fall des § 47 Absatz 1 Nummer 1 oder 2 der Verwaltungsgerichtsordnung vorliegt. Ist eine Gestaltungs- oder Leistungsklage oder ein Antrag nach § 47 Absatz 1 der Verwaltungsgerichtsordnung nicht statthaft, ist § 47 der Verwaltungsgerichtsordnung entsprechend anzuwenden. Bei länderübergreifenden Plänen und Programmen ist das Oberverwaltungsgericht örtlich zuständig, in dessen Bezirk die Behörde, die die Entscheidung über die Annahme des Plans oder Programms getroffen hat, ihren Sitz hat.
 
-(3) Hat eine Vereinigung im Sinne des § 1 Absatz 3 Satz 1 in einem Verfahren nach § 1 Absatz 1a Satz 1 Nummer 2 Buchstabe a oder b, wenn die Voraussetzungen des § 2 Absatz 1 Satz 1 Nummer 3 Buchstabe b dieses Gesetzes erfüllt sind, Gelegenheit zur Äußerung gehabt, so ist sie im Verfahren über den Rechtsbehelf nach Absatz 2 mit allen Einwendungen ausgeschlossen, die sie im Verfahren nach § 1 Absatz 1a Satz 1 Nummer 2 Buchstabe a oder b nicht oder nach den geltenden Rechtsvorschriften nicht rechtzeitig geltend gemacht hat, aber hätte geltend machen können. Satz 1 gilt nicht für Verfahren zur Aufstellung, Änderung, Ergänzung oder Aufhebung von Bebauungsplänen nach § 10 des Baugesetzbuches.
+(3) Hat eine Vereinigung im Sinne des § 1 Absatz 3 Satz 1 in einem Verfahren nach § 1 Absatz 1a Satz 1 Nummer 2 Buchstabe a oder b, wenn die Voraussetzungen des § 2 Absatz 1 Satz 1 Nummer 3 Buchstabe b dieses Gesetzes erfüllt sind, Gelegenheit zur Äußerung gehabt, so ist sie im Verfahren über den Rechtsbehelf nach Absatz 2 mit allen Einwendungen ausgeschlossen, die sie im Verfahren nach § 1 Absatz 1a Satz 1 Nummer 2 Buchstabe a oder b nicht oder nach den geltenden Rechtsvorschriften nicht rechtzeitig geltend gemacht hat, aber hätte geltend machen können.
 
 (4) Im Rechtsbehelfsverfahren gegen eine Entscheidung nach § 1 Absatz 1 Satz 1 ist § 73 Absatz 2 Satz 4 und 5 sowie § 73c Absatz 1 Satz 2 des Verwaltungsverfahrensgesetzes nicht anzuwenden. Im Rechtsbehelfsverfahren gegen eine Entscheidung nach § 1 Absatz 1 Satz 1 Nummer 5 ist § 42 Absatz 3 Satz 3 und 4 des Gesetzes über die Umweltverträglichkeitsprüfung nicht anzuwenden.
 

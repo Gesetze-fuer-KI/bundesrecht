@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 13 G v. 22.10.2026 I Nr. 321
 ausfertigung: '1960-01-21'
 quelle: https://www.gesetze-im-internet.de/vwgo/
 doknr: BJNR000170960
-builddate: '20261228215502'
+builddate: '20261230215501'
 ---
 
 # Verwaltungsgerichtsordnung (VwGO)
@@ -418,7 +418,7 @@ Das Oberverwaltungsgericht entscheidet über das Rechtsmittel
 - 2\. der Beschwerde gegen andere Entscheidungen des Verwaltungsgerichts.
 - 3\. (weggefallen)
 
-<!-- norm id="BJNE006910311" -->
+<!-- norm id="BJNE006911131" -->
 #### § 47
 
 (1) Das Oberverwaltungsgericht entscheidet im Rahmen seiner Gerichtsbarkeit auf Antrag über die Gültigkeit
@@ -433,6 +433,11 @@ Das Oberverwaltungsgericht entscheidet über das Rechtsmittel
 (3) Das Oberverwaltungsgericht prüft die Vereinbarkeit der Rechtsvorschrift mit Landesrecht nicht, soweit gesetzlich vorgesehen ist, daß die Rechtsvorschrift ausschließlich durch das Verfassungsgericht eines Landes nachprüfbar ist.
 
 (4) Ist ein Verfahren zur Überprüfung der Gültigkeit der Rechtsvorschrift bei einem Verfassungsgericht anhängig, so kann das Oberverwaltungsgericht anordnen, daß die Verhandlung bis zur Erledigung des Verfahrens vor dem Verfassungsgericht auszusetzen sei.
+
+(4a) Ist nach Auffassung des Gerichts eine Rechtsvorschrift nach Absatz 1 Nummer 1 für ungültig zu erklären und kann der zugrundeliegende Mangel offensichtlich in absehbarer Zeit behoben werden, so kann das Gericht das Verfahren durch Beschluss für eine angemessene Dauer zur Behebung des Mangels aussetzen. Ein solcher Mangel kann insbesondere sein:
+
+- 1\. eine Verletzung von Verfahrens- oder Formvorschriften oder
+- 2\. ein Mangel in der Abwägung.
 
 (5) Das Oberverwaltungsgericht entscheidet durch Urteil oder, wenn es eine mündliche Verhandlung nicht für erforderlich hält, durch Beschluß. Kommt das Oberverwaltungsgericht zu der Überzeugung, daß die Rechtsvorschrift ungültig ist, so erklärt es sie für unwirksam; in diesem Fall ist die Entscheidung allgemein verbindlich und die Entscheidungsformel vom Antragsgegner ebenso zu veröffentlichen wie die Rechtsvorschrift bekanntzumachen wäre. Für die Wirkung der Entscheidung gilt § 183 entsprechend.
 
@@ -497,13 +502,15 @@ Das Bundesverwaltungsgericht entscheidet über das Rechtsmittel
 - 2\. der Revision gegen Urteile des Verwaltungsgerichts nach §§ 134 und 135,
 - 3\. der Beschwerde nach § 99 Abs. 2 und § 133 Abs. 1 dieses Gesetzes sowie nach § 17a Abs. 4 Satz 4 des Gerichtsverfassungsgesetzes.
 
-<!-- norm id="BJNE007219131" -->
+<!-- norm id="BJNE007220131" -->
 #### § 50
 
 (1) Das Bundesverwaltungsgericht entscheidet im ersten und letzten Rechtszug
 
 - 1\. über öffentlich-rechtliche Streitigkeiten nichtverfassungsrechtlicher Art zwischen dem Bund und den Ländern und zwischen verschiedenen Ländern,
 - 2\. über Klagen gegen die vom Bundesminister des Innern, für Bau und Heimat nach § 3 Abs. 2 Nr. 2 des Vereinsgesetzes ausgesprochenen Vereinsverbote und nach § 8 Abs. 2 Satz 1 des Vereinsgesetzes erlassenen Verfügungen,
+- 2a\. über Feststellungsanträge nach § 34 Absatz 5 des Bundesverfassungsschutzgesetzes oder § 97 Absatz 6 des BND-Gesetzes sowie über Klagen gegen eine Einstufung nach § 4 Absatz 2 des Bundesverfassungsschutzgesetzes oder eine Information der Öffentlichkeit über die Einstufung nach § 45 des Bundesverfassungsschutzgesetzes,
+- 2b\. über Klagen gegen Maßnahmen nach § 39 des UKRat-Gesetzes,
 - 3\. über Streitigkeiten gegen Abschiebungsanordnungen nach § 58a des Aufenthaltsgesetzes und ihre Vollziehung sowie den Erlass eines Einreise- und Aufenthaltsverbots auf dieser Grundlage,
 - 4\. über Klagen, denen Vorgänge im Geschäftsbereich des Bundesnachrichtendienstes zugrunde liegen,
 - 5\. über Klagen gegen Maßnahmen und Entscheidungen nach § 12 Absatz 3a des Abgeordnetengesetzes, nach den Vorschriften des Elften Abschnitts des Abgeordnetengesetzes, nach § 6b des Bundesministergesetzes und nach § 7 des Gesetzes über die Rechtsverhältnisse der Parlamentarischen Staatssekretäre in Verbindung mit § 6b des Bundesministergesetzes,

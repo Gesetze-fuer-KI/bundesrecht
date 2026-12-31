@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 21 G v. 25.3.2026 I Nr. 81
 ausfertigung: '2024-12-27'
 quelle: https://www.gesetze-im-internet.de/kmag/
 doknr: BJNR1B60B0024
-builddate: '20260702215525'
+builddate: '20261230215610'
 ---
 
 # Gesetz zur Aufsicht über Märkte für Kryptowerte (KMAG)

@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 1 V v. 22.6.2026 I Nr. 190
 ausfertigung: '2022-09-29'
 quelle: https://www.gesetze-im-internet.de/dipav/
 doknr: BJNR156800022
-builddate: '20261201215507'
+builddate: '20261230215601'
 ---
 
 # Verordnung zur Prüfung der Erstattungsfähigkeit digitaler Pflegeanwendungen nach dem Elften Buch Sozialgesetzbuch (DiPAV)

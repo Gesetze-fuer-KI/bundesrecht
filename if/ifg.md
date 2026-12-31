@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 44 V v. 19.6.2020 I 1328
 ausfertigung: '2005-09-05'
 quelle: https://www.gesetze-im-internet.de/ifg/
 doknr: BJNR272200005
-builddate: '20261228215600'
+builddate: '20261230215619'
 ---
 
 # Gesetz zur Regelung des Zugangs zu Informationen des Bundes (IFG)
@@ -39,7 +39,7 @@ Im Sinne dieses Gesetzes ist
 - 1\. amtliche Information: jede amtlichen Zwecken dienende Aufzeichnung, unabhängig von der Art ihrer Speicherung. Entwürfe und Notizen, die nicht Bestandteil eines Vorgangs werden sollen, gehören nicht dazu;
 - 2\. Dritter: jeder, über den personenbezogene Daten oder sonstige Informationen vorliegen.
 
-<!-- norm id="BJNE000300000" -->
+<!-- norm id="BJNE000301131" -->
 ## § 3 Schutz von besonderen öffentlichen Belangen
 
 Der Anspruch auf Informationszugang besteht nicht,
@@ -60,7 +60,12 @@ Der Anspruch auf Informationszugang besteht nicht,
 - 5\. hinsichtlich vorübergehend beigezogener Information einer anderen öffentlichen Stelle, die nicht Bestandteil der eigenen Vorgänge werden soll,
 - 6\. wenn das Bekanntwerden der Information geeignet wäre, fiskalische Interessen des Bundes im Wirtschaftsverkehr oder wirtschaftliche Interessen der Sozialversicherungen zu beeinträchtigen,
 - 7\. bei vertraulich erhobener oder übermittelter Information, soweit das Interesse des Dritten an einer vertraulichen Behandlung im Zeitpunkt des Antrags auf Informationszugang noch fortbesteht,
-- 8\. gegenüber den Nachrichtendiensten sowie den Behörden und sonstigen öffentlichen Stellen des Bundes, soweit sie Aufgaben im Sinne des § 10 Nr. 3 des Sicherheitsüberprüfungsgesetzes wahrnehmen.
+- 8\. gegenüber
+  - a) den Nachrichtendiensten des Bundes,
+  - b) dem Bundeskanzleramt, dem Bundesministerium des Innern und dem Bundesministerium der Verteidigung in ihrer Eigenschaft als zuständige Aufsichtsbehörden über die Nachrichtendienste und im Fall des Bundeskanzleramtes auch als Koordinierungsstelle über die Nachrichtendienste,
+  - c) dem Unabhängigen Kontrollrat in seiner Eigenschaft als Kontrollbehörde über die Nachrichtendienste des Bundes und
+  - d) anderen Behörden und sonstigen öffentlichen Stellen des Bundes, soweit sie Aufgaben im Sinne des § 10 Nummer 3 des Sicherheitsüberprüfungsgesetzes wahrnehmen,
+- 9\. wenn die Information Vorgänge oder Tätigkeiten von in Nummer 8 Buchstabe a genannten Stellen oder von Landesbehörden für Verfassungsschutz betrifft, insbesondere von diesen stammt oder deren Tätigkeit betreffen oder Rückschlüsse auf diese zulässt.
 
 <!-- norm id="BJNE000400000" -->
 ## § 4 Schutz des behördlichen Entscheidungsprozesses

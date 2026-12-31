@@ -7,7 +7,7 @@ stand: Zuletzt geändert Art. 9 G v. 22.10.2026 I Nr. 320
 ausfertigung: '2002-04-22'
 quelle: https://www.gesetze-im-internet.de/findag/
 doknr: BJNR131010002
-builddate: '20261119215523'
+builddate: '20261230215555'
 ---
 
 # Gesetz über die Bundesanstalt für Finanzdienstleistungsaufsicht (FinDAG)

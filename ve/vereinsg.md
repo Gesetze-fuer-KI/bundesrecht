@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 5 G v. 30.11.2020 I 2600
 ausfertigung: '1964-08-05'
 quelle: https://www.gesetze-im-internet.de/vereinsg/
 doknr: BJNR005930964
-builddate: '20261228215505'
+builddate: '20261230215509'
 ---
 
 # Gesetz zur Regelung des öffentlichen Vereinsrechts (VereinsG)
@@ -259,7 +259,7 @@ Die Bundesregierung kann durch Rechtsverordnung mit Zustimmung des Bundesrates
 - 3\. nähere Vorschriften über die Verwendung des eingezogenen Vermögens treffen,
 - 4\. Ausländervereine und ausländische Vereine einer Anmelde- und Auskunftspflicht unterwerfen, Vorschriften über Inhalt, Form und Verfahren der Anmeldung erlassen und die Auskunftspflicht näher regeln.
 
-<!-- norm id="BJNE002606116" -->
+<!-- norm id="BJNE002607130" -->
 ### § 20 Zuwiderhandlungen gegen Verbote
 
 (1) Wer im räumlichen Geltungsbereichs dieses Gesetzes durch eine darin ausgeübte Tätigkeit
@@ -267,17 +267,18 @@ Die Bundesregierung kann durch Rechtsverordnung mit Zustimmung des Bundesrates
 - 1\. den organisatorischen Zusammenhalt eines Vereins entgegen einem vollziehbaren Verbot oder entgegen einer vollziehbaren Feststellung, daß er Ersatzorganisation eines verbotenen Vereins ist, aufrechterhält oder sich in einem solchen Verein als Mitglied betätigt,
 - 2\. den organisatorischen Zusammenhalt einer Partei oder eines Vereins entgegen einer vollziehbaren Feststellung, daß sie Ersatzorganisation einer verbotenen Partei sind (§ 33 Abs. 3 des Parteiengesetzes), aufrechterhält oder sich in einer solchen Partei oder in einem solchen Verein als Mitglied betätigt,
 - 3\. den organisatorischen Zusammenhalt eines Vereines oder einer Partei der in den Nummern 1 und 2 bezeichneten Art oder deren weitere Betätigung unterstützt,
-- 4\. einem vollziehbaren Verbot nach § 14 Abs. 3 Satz 1 oder § 18 Satz 2 zuwiderhandelt oder
-- 5\. Kennzeichen einer der in den Nummern 1 und 2 bezeichneten Vereine oder Parteien oder eines von einem Betätigungsverbot nach § 15 Abs. 1 in Verbindung mit § 14 Abs. 3 Satz 1 betroffenen Vereins während der Vollziehbarkeit des Verbots oder der Feststellung verbreitet oder öffentlich oder in einer Versammlung verwendet,
+- 4\. einem vollziehbaren Verbot nach § 14 Absatz 3 Satz 1 oder § 18 Satz 2 zuwiderhandelt,
+- 5\. Kennzeichen einer der in den Nummern 1 und 2 bezeichneten Vereine oder Parteien oder eines von einem Betätigungsverbot nach § 15 Absatz 1 Satz 1 in Verbindung mit § 14 Absatz 3 Satz 1 betroffenen Vereins während der Vollziehbarkeit des Verbots oder der Feststellung verbreitet oder öffentlich, in einer Versammlung oder in einem von ihm verbreiteten Inhalt (§ 11 Absatz 3 des Strafgesetzbuches) verwendet oder
+- 6\. einen Inhalt (§ 11 Absatz 3 des Strafgesetzbuches), der ein in Nummer 5 bezeichnetes Kennzeichen darstellt oder enthält, zur Verbreitung oder Verwendung im Inland oder Ausland in der in Nummer 5 bezeichneten Art und Weise während der Vollziehbarkeit des Verbots oder der Feststellung herstellt, vorrätig hält, einführt oder ausführt,
 
-wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft, wenn die Tat nicht in den §§ 84, 85, 86a oder den §§ 129 bis 129b des Strafgesetzbuches mit Strafe bedroht ist. In den Fällen der Nummer 5 gilt § 9 Absatz 1 Satz 2, Absatz 2 oder 3 entsprechend.
+wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft, wenn die Tat nicht in den §§ 84, 85, 86a oder den §§ 129 bis 129b des Strafgesetzbuches mit Strafe bedroht ist. In den Fällen des Satzes 1 Nummer 5 und 6 gilt § 9 Absatz 1 Satz 2, Absatz 2 oder 3 entsprechend.
 
 (2) Das Gericht kann von einer Bestrafung nach Absatz 1 absehen, wenn
 
 - 1\. bei Beteiligten die Schuld gering oder deren Mitwirkung von untergeordneter Bedeutung ist oder
 - 2\. der Täter sich freiwillig und ernsthaft bemüht, das Fortbestehen der Partei oder des Vereins zu verhindern; erreicht er dieses Ziel oder wird es ohne sein Bemühen erreicht, so wird der Täter nicht bestraft.
 
-(3) Kennzeichen, auf die sich eine Straftat nach Absatz 1 Nr. 5 bezieht, können eingezogen werden.
+(3) Gegenstände, auf die sich eine Straftat nach Absatz 1 Satz 1 Nummer 5 oder 6 bezieht, können eingezogen werden.
 
 > **Fußnote**
 >

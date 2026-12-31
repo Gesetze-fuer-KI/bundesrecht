@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 10 G v. 19.4.2021 I 771
 ausfertigung: '2009-07-29'
 quelle: https://www.gesetze-im-internet.de/pkgrg/
 doknr: BJNR234610009
-builddate: '20261228215556'
+builddate: '20261230215615'
 ---
 
 # Gesetz über die parlamentarische Kontrolle nachrichtendienstlicher Tätigkeit des Bundes (PKGrG)
@@ -24,12 +24,12 @@ Quelle: <https://www.gesetze-im-internet.de/pkgrg/>
 >
 > Das G wurde als Art. 1 des G v. 29.7.2009 I 2346 vom Bundestag beschlossen. Es ist gem. Art. 4 Satz 1 dieses G am 4.8.2009 in Kraft getreten.
 
-<!-- norm id="BJNE000100000" -->
+<!-- norm id="BJNE000101125" -->
 ## § 1 Kontrollrahmen
 
 (1) Die Bundesregierung unterliegt hinsichtlich der Tätigkeit des Bundesamtes für Verfassungsschutz, des Militärischen Abschirmdienstes und des Bundesnachrichtendienstes der Kontrolle durch das Parlamentarische Kontrollgremium.
 
-(2) Die Rechte des Deutschen Bundestages, seiner Ausschüsse und der Kommission nach dem Artikel 10-Gesetz bleiben unberührt.
+(2) Die Rechte des Deutschen Bundestages und seiner Ausschüsse bleiben unberührt.
 
 <!-- norm id="BJNE000201377" -->
 ## § 2 Mitgliedschaft
@@ -77,7 +77,7 @@ Auf Verlangen des Parlamentarischen Kontrollgremiums hat die Bundesregierung auc
 
 (4) Gerichte und Behörden sind zur Rechts- und Amtshilfe, insbesondere zur Vorlage von Akten und Übermittlung von Dateien, verpflichtet. Soweit personenbezogene Daten betroffen sind, dürfen diese nur für Zwecke des Parlamentarischen Kontrollgremiums übermittelt und genutzt werden.
 
-<!-- norm id="BJNE001500305" -->
+<!-- norm id="BJNE001501125" -->
 ## § 5a Ständiger Bevollmächtigter
 
 (1) Das Parlamentarische Kontrollgremium wird durch regelmäßige und einzelfallbezogene Untersuchungen einer oder eines Ständigen Bevollmächtigten des Parlamentarischen Kontrollgremiums (die oder der Ständige Bevollmächtigte) unterstützt.
@@ -86,7 +86,7 @@ Auf Verlangen des Parlamentarischen Kontrollgremiums hat die Bundesregierung auc
 
 (3) Das Vertrauensgremium nach § 10a der Bundeshaushaltsordnung kann im Benehmen mit dem Parlamentarischen Kontrollgremium Aufträge an die Ständige Bevollmächtigte oder den Ständigen Bevollmächtigten erteilen, soweit sein Recht auf Kontrolle nach der Bundeshaushaltsordnung reicht. Absatz 2 Satz 2 und 3 gilt entsprechend.
 
-(4) Die oder der Ständige Bevollmächtigte bereitet die Sitzungen des Parlamentarischen Kontrollgremiums und dessen Berichte an das Plenum des Deutschen Bundestages vor. Sie oder er nimmt regelmäßig an den Sitzungen des Parlamentarischen Kontrollgremiums, der Kommission nach dem Artikel 10-Gesetz und des Vertrauensgremiums nach § 10a der Bundeshaushaltsordnung teil.
+(4) Die oder der Ständige Bevollmächtigte bereitet die Sitzungen des Parlamentarischen Kontrollgremiums und dessen Berichte an das Plenum des Deutschen Bundestages vor. Sie oder er nimmt regelmäßig an den Sitzungen des Parlamentarischen Kontrollgremiums und des Vertrauensgremiums nach § 10a der Bundeshaushaltsordnung teil.
 
 (5) Die oder der Ständige Bevollmächtigte soll dem Parlamentarischen Kontrollgremium bei jeder Sitzung über die Ergebnisse ihrer oder seiner Untersuchungen und ihre oder seine sonstige Tätigkeit berichten.
 
@@ -105,12 +105,12 @@ Auf Verlangen des Parlamentarischen Kontrollgremiums hat die Bundesregierung auc
 
 (5) Über die Erteilung einer Genehmigung, als Zeugin oder Zeuge auszusagen, entscheidet die Präsidentin oder der Präsident des Deutschen Bundestages im Einvernehmen mit dem Parlamentarischen Kontrollgremium. Die Genehmigung soll ihr oder ihm nur versagt werden, wenn die Aussage dem Wohl des Bundes oder eines deutschen Landes Nachteile bereiten oder die Erfüllung öffentlicher Aufgaben ernstlich gefährden oder erheblich erschweren würde. Die Genehmigung, ein Gutachten zu erstatten, kann versagt werden, wenn die Erstattung den dienstlichen Interessen Nachteile bereiten würde. § 28 des Bundesverfassungsgerichtsgesetzes bleibt unberührt.
 
-<!-- norm id="BJNE000601305" -->
+<!-- norm id="BJNE000602125" -->
 ## § 6 Umfang der Unterrichtungspflicht, Verweigerung der Unterrichtung
 
 (1) Die Verpflichtung der Bundesregierung nach den §§ 4 und 5 erstreckt sich nur auf Informationen und Gegenstände, die der Verfügungsberechtigung der Nachrichtendienste des Bundes unterliegen. Soweit diese nicht besteht, informiert die Bundesregierung das Parlamentarische Kontrollgremium. Auf Verlangen des Parlamentarischen Kontrollgremiums ergreift die Bundesregierung geeignete Maßnahmen, um das Parlamentarische Kontrollgremium über diese Informationen und Gegenstände unterrichten zu dürfen.
 
-(2) Soweit dies aus zwingenden Gründen des Nachrichtenzugangs oder aus Gründen des Schutzes von Persönlichkeitsrechten Dritter notwendig ist oder wenn der Kernbereich der exekutiven Eigenverantwortung betroffen ist, kann die Bundesregierung sowohl die Unterrichtung nach § 4 als auch die Erfüllung von Verlangen nach § 5 Absatz 1 verweigern sowie den in § 5 Absatz 2 genannten Personen untersagen, Auskunft zu erteilen. Macht die Bundesregierung von diesen Rechten Gebrauch, so hat das für den betroffenen Nachrichtendienst zuständige Mitglied der Bundesregierung (§ 2 Absatz 1 Satz 2 des Bundesverfassungsschutzgesetzes, § 1 Absatz 1 Satz 1 des MAD-Gesetzes, § 1 Absatz 1 Satz 1 des BND-Gesetzes) dies dem Parlamentarischen Kontrollgremium zu begründen.
+(2) Soweit dies aus zwingenden Gründen des Nachrichtenzugangs oder aus Gründen des Schutzes von Persönlichkeitsrechten Dritter notwendig ist oder wenn der Kernbereich der exekutiven Eigenverantwortung betroffen ist, kann die Bundesregierung sowohl die Unterrichtung nach § 4 als auch die Erfüllung von Verlangen nach § 5 Absatz 1 verweigern sowie den in § 5 Absatz 2 genannten Personen untersagen, Auskunft zu erteilen. Macht die Bundesregierung von diesen Rechten Gebrauch, so hat das für den betroffenen Nachrichtendienst zuständige Mitglied der Bundesregierung (§ 1 Absatz 2 Satz 2 des Bundesverfassungsschutzgesetzes, § 1 Absatz 1 Satz 1 des MAD-Gesetzes, § 1 Absatz 2 Satz 1 des BND-Gesetzes) dies dem Parlamentarischen Kontrollgremium zu begründen.
 
 <!-- norm id="BJNE000700000" -->
 ## § 7 Beauftragung eines Sachverständigen
@@ -155,12 +155,12 @@ Auf Verlangen des Parlamentarischen Kontrollgremiums hat die Bundesregierung auc
 
 (2) Die benannten Mitarbeiterinnen und Mitarbeiter sind befugt, die vom Gremium beigezogenen Akten und Dateien einzusehen und die Beratungsgegenstände des Parlamentarischen Kontrollgremiums mit den Mitgliedern des Gremiums zu erörtern. Sie haben grundsätzlich keinen Zutritt zu den Sitzungen des Kontrollgremiums. Das Gremium kann im Einzelfall mit Mehrheit von zwei Dritteln seiner Mitglieder beschließen, dass Mitarbeiter der Fraktionen an bestimmten Sitzungen teilnehmen können. § 10 Absatz 1 gilt entsprechend.
 
-<!-- norm id="BJNE001202377" -->
+<!-- norm id="BJNE001203125" -->
 ## § 12 Beschäftigte des Kontrollgremiums
 
 (1) Dem Parlamentarischen Kontrollgremium werden zur Unterstützung im erforderlichen Umfang Beschäftigte der Bundestagsverwaltung beigegeben. Die oder den Ständigen Bevollmächtigten unterstützt eine Unterabteilungsleiterin oder ein Unterabteilungsleiter. Die dafür zur Verfügung zu stellende Personal- und Sachausstattung ist im Einzelplan des Deutschen Bundestages in einem gesonderten Kapitel für die parlamentarische Kontrolle der Nachrichtendienste auszuweisen. Für die Beschäftigten gelten § 10 Absatz 1 und § 11 Absatz 1 Satz 2 entsprechend.
 
-(2) Die oder der Ständige Bevollmächtigte ist Vorgesetzte oder Vorgesetzter der dem Gremium beigegebenen Beschäftigten. Dies gilt auch für diejenigen Beschäftigten, die der Kommission nach dem Artikel 10-Gesetz beigegeben sind.
+(2) Die oder der Ständige Bevollmächtigte ist Vorgesetzte oder Vorgesetzter der dem Gremium beigegebenen Beschäftigten.
 
 (3) Die Aufträge für die Beschäftigten werden im Einzelfall durch Weisungen des Parlamentarischen Kontrollgremiums, in organisatorischen Fragen und in Eilfällen durch die Vorsitzende oder den Vorsitzenden sowie darüber hinaus – im Rahmen der Vorgaben des Parlamentarischen Kontrollgremiums – durch die Ständige Bevollmächtigte oder den Ständigen Bevollmächtigten erteilt. Für die Beschäftigten gilt § 5 nach Maßgabe der Weisungen entsprechend.
 
@@ -179,11 +179,11 @@ Das Parlamentarische Kontrollgremium erstattet dem Deutschen Bundestag Bericht �
 
 Das Bundesverfassungsgericht entscheidet über Streitigkeiten zwischen dem Parlamentarischen Kontrollgremium und der Bundesregierung auf Antrag der Bundesregierung oder von mindestens zwei Dritteln der Mitglieder des Parlamentarischen Kontrollgremiums.
 
-<!-- norm id="BJNE001800377" -->
+<!-- norm id="BJNE001801125" -->
 ## § 15 Zusammenwirken
 
 (1) Das Parlamentarische Kontrollgremium kann sich mit den für die Kontrolle der in Absatz 1 genannten Behörden zuständigen Stellen unter Wahrung der jeweils geltenden Geheimhaltungsvorschriften im Rahmen ihrer Kontrollzuständigkeit über allgemeine Angelegenheiten ihrer Kontrolltätigkeit austauschen. Dabei kann es sich insbesondere über Schwerpunkt, Methodik und Ergebnisse der Kontrolltätigkeit berichten lassen.
 
-(2) Die G 10-Kommission, der Unabhängige Kontrollrat und die oder der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit können auf Anforderung des Parlamentarischen Kontrollgremiums unter Wahrung der jeweils geltenden Geheimhaltungsvorschriften Informationen an das Parlamentarische Kontrollgremium weitergeben, soweit diese für eine Untersuchung nach § 5a Absatz 2 Satz 2 erforderlich sind. Die oder der Ständige Bevollmächtigte koordiniert diesen Austausch.
+(2) Der Unabhängige Kontrollrat und die oder der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit können auf Anforderung des Parlamentarischen Kontrollgremiums unter Wahrung der jeweils geltenden Geheimhaltungsvorschriften Informationen an das Parlamentarische Kontrollgremium weitergeben, soweit diese für eine Untersuchung nach § 5a Absatz 2 Satz 2 erforderlich sind. Die oder der Ständige Bevollmächtigte koordiniert diesen Austausch.
 
-(3) Der Unabhängige Kontrollrat, die G 10-Kommission und die oder der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit berichten dem Parlamentarischen Kontrollgremium über Fragen ihrer internationalen Zusammenarbeit vor deren Aufnahme.
+(3) Der Unabhängige Kontrollrat und die oder der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit berichten dem Parlamentarischen Kontrollgremium über Fragen ihrer internationalen Zusammenarbeit vor deren Aufnahme.

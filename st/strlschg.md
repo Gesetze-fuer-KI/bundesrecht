@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 12 Abs. 4 G v. 22.10.2026 I Nr. 318
 ausfertigung: '2017-06-27'
 quelle: https://www.gesetze-im-internet.de/strlschg/
 doknr: BJNR196610017
-builddate: '20261102215509'
+builddate: '20261230215608'
 ---
 
 # Gesetz zum Schutz vor der schädlichen Wirkung ionisierender Strahlung (StrlSchG)

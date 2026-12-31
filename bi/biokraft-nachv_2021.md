@@ -7,7 +7,7 @@ stand: Geändert durch Art. 5 G v. 1.6.2026 I Nr. 163
 ausfertigung: '2021-12-02'
 quelle: https://www.gesetze-im-internet.de/biokraft-nachv_2021/
 doknr: BJNR514300021
-builddate: '20261211215515'
+builddate: '20261230215625'
 ---
 
 # Verordnung über Anforderungen an eine nachhaltige Herstellung von Biokraftstoffen (Biokraft-NachV)

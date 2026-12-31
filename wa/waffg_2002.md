@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 12 Abs. 20 G v. 22.10.2026 I Nr. 318
 ausfertigung: '2002-10-11'
 quelle: https://www.gesetze-im-internet.de/waffg_2002/
 doknr: BJNR397010002
-builddate: '20261125215517'
+builddate: '20261230215624'
 ---
 
 # Waffengesetz (WaffG)

@@ -3,16 +3,16 @@ abkuerzung: InVorG
 jurabk: InVorG
 titel: Gesetz über den Vorrang für Investitionen bei Rückübertragungsansprüchen nach dem Vermögensgesetz
 kurztitel: Investitionsvorranggesetz
-stand: zuletzt geändert durch Art. 588 V v. 31.8.2015 I 1474
+stand: zuletzt geändert durch Art. 14 G v. 21.12.2026 I Nr. 436
 ausfertigung: '1992-07-14'
 quelle: https://www.gesetze-im-internet.de/invorg/
 doknr: BJNR012680992
-builddate: '20250305223021'
+builddate: '20261230215526'
 ---
 
 # Gesetz über den Vorrang für Investitionen bei Rückübertragungsansprüchen nach dem Vermögensgesetz (InVorG)
 
-Stand: zuletzt geändert durch Art. 588 V v. 31.8.2015 I 1474
+Stand: zuletzt geändert durch Art. 14 G v. 21.12.2026 I Nr. 436
 
 Quelle: <https://www.gesetze-im-internet.de/invorg/>
 
@@ -108,10 +108,10 @@ Das Grundstück oder Gebäude darf nur insoweit für den besonderen Investitions
 
 (4) Die Anhörung des Anmelders kann unterbleiben, wenn die voraussichtliche Dauer des Verfahrens bis zu ihrer Durchführung den Erfolg des geplanten Vorhabens gefährden würde.
 
-<!-- norm id="BJNE001302310" -->
+<!-- norm id="BJNE001303125" -->
 ### § 6 Unterrichtung der Gemeinde
 
-Soweit ein Grundstück nach diesem Gesetz veräußert wird, besteht kein Vorkaufsrecht der Gemeinde nach den Vorschriften des Bauplanungsrechts. Die Mitteilungspflicht nach § 28 des Baugesetzbuchs entfällt.
+Soweit ein Grundstück nach diesem Gesetz veräußert wird, besteht kein Vorkaufsrecht der Gemeinde nach den Vorschriften des Bauplanungsrechts. Die Mitteilungspflicht nach den §§ 28 und 28b des Baugesetzbuchs entfällt.
 
 <!-- norm id="BJNE001402307" -->
 ### § 7 Entscheidung

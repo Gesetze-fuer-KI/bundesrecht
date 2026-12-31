@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 3 G v. 7.12.2016 I 2826
 ausfertigung: '1990-11-02'
 quelle: https://www.gesetze-im-internet.de/hstatg_1990/
 doknr: BJNR024140990
-builddate: '20261228215521'
+builddate: '20261230215527'
 ---
 
 # Gesetz über die Statistik für das Hochschulwesen sowie für die Berufsakademien (HStatG)
@@ -36,14 +36,16 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 (2) Das Erhebungs- und Aufbereitungsprogramm ist so zu gestalten, daß die Ergebnisse für Zwecke der Gesetzgebung sowie der Planung in Bund, Ländern, Hochschulen und Berufsakademien im Rahmen der jeweiligen Zuständigkeiten Verwendung finden können.
 
-<!-- norm id="BJNE000303301" -->
+<!-- norm id="BJNE000304130" -->
 ## § 2 Erhebungsbereich
 
-Die Erhebungen erstrecken sich auf:
+(1) Die Erhebungen erstrecken sich auf
 
-- 1\. Hochschulen einschließlich der Hochschulkliniken und sonstiger der Ausbildung von Studenten dienenden Krankenanstalten,
+- 1\. Hochschulen einschließlich der Hochschulkliniken und sonstiger der Ausbildung von Studierenden dienenden Krankenanstalten,
 - 2\. staatliche und kirchliche Prüfungsämter, soweit sie Prüfungen abnehmen, die ein Studium an den in Nummer 1 genannten Einrichtungen abschließen, und
 - 3\. Berufsakademien.
+
+(2) Die Erhebungen nach Absatz 1 erstrecken sich nicht auf Daten von Studierenden, Prüfungsteilnehmenden sowie Exmatrikulierten, die für die Nachrichtendienste des Bundes und der Länder ausgebildet werden.
 
 <!-- norm id="BJNE000404301" -->
 ## § 3 Erhebungsmerkmale bei Einrichtungen nach § 2 Nummer 1 (Hochschulen und Hochschulkliniken)

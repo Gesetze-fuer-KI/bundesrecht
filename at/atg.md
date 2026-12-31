@@ -7,7 +7,7 @@ stand: zuletzt geändert durch Art. 16 G v. 22.7.2026 I Nr. 224
 ausfertigung: '1959-12-23'
 quelle: https://www.gesetze-im-internet.de/atg/
 doknr: BJNR008140959
-builddate: '20260818215511'
+builddate: '20261230215515'
 ---
 
 # Gesetz über die friedliche Verwendung der Kernenergie und den Schutz gegen ihre Gefahren (AtG)

@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 12 Abs. 16 G v. 22.10.2026 I Nr. 318
 ausfertigung: '2005-01-11'
 quelle: https://www.gesetze-im-internet.de/luftsig/
 doknr: BJNR007810005
-builddate: '20261229215516'
+builddate: '20261230215514'
 ---
 
 # Luftsicherheitsgesetz (LuftSiG)

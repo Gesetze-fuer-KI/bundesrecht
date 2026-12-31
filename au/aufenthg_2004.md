@@ -3,16 +3,16 @@ abkuerzung: AufenthG
 jurabk: AufenthG 2004
 titel: Gesetz über den Aufenthalt, die Erwerbstätigkeit und die Integration von Ausländern im Bundesgebiet
 kurztitel: Aufenthaltsgesetz
-stand: zuletzt geändert durch Art. 14 G v. 22.12.2026 I Nr. 429
+stand: zuletzt geändert durch Art. 23 Abs. 11 G v. 21.12.2026 I Nr. 432
 ausfertigung: '2004-07-30'
 quelle: https://www.gesetze-im-internet.de/aufenthg_2004/
 doknr: BJNR195010004
-builddate: '20261229215627'
+builddate: '20261230215607'
 ---
 
 # Gesetz über den Aufenthalt, die Erwerbstätigkeit und die Integration von Ausländern im Bundesgebiet (AufenthG)
 
-Stand: zuletzt geändert durch Art. 14 G v. 22.12.2026 I Nr. 429
+Stand: zuletzt geändert durch Art. 23 Abs. 11 G v. 21.12.2026 I Nr. 432
 
 Quelle: <https://www.gesetze-im-internet.de/aufenthg_2004/>
 
@@ -2176,7 +2176,7 @@ Eine Aufenthaltserlaubnis nach § 25 Absatz 4a Satz 1 soll auch dann widerrufen 
 - 1\. ein Sachverhalt vorliegt, der nach Absatz 3a eine Ausweisung rechtfertigt oder
 - 2\. eine nach den Vorschriften des Asylgesetzes erlassene Abschiebungsandrohung vollziehbar geworden ist.
 
-<!-- norm id="BJNE005812311" -->
+<!-- norm id="BJNE005813311" -->
 #### § 54 Ausweisungsinteresse
 
 (1) Das Ausweisungsinteresse im Sinne von § 53 Absatz 1 wiegt besonders schwer, wenn der Ausländer
@@ -2200,7 +2200,9 @@ Eine Aufenthaltserlaubnis nach § 25 Absatz 4a Satz 1 soll auch dann widerrufen 
   - f) gegen die öffentliche Sicherheit nach § 125 oder § 125a des Strafgesetzbuches,
   sofern die Straftat unter Verwendung einer Waffe oder eines anderen gefährlichen Werkzeugs begangen worden ist,
 - 2\. die freiheitliche demokratische Grundordnung oder die Sicherheit der Bundesrepublik Deutschland gefährdet; hiervon ist auszugehen, wenn Tatsachen die Schlussfolgerung rechtfertigen, dass er einer Vereinigung angehört oder angehört hat, die den Terrorismus unterstützt oder er eine derartige Vereinigung unterstützt oder unterstützt hat oder er eine in § 89a Absatz 1 des Strafgesetzbuchs bezeichnete terroristische Straftat nach § 89a Absatz 2 des Strafgesetzbuchs vorbereitet oder vorbereitet hat, es sei denn, der Ausländer nimmt erkennbar und glaubhaft von seinem sicherheitsgefährdenden Handeln Abstand,
-- 2a\. die Sicherheit der Bundesrepublik Deutschland gefährdet; hiervon ist auszugehen, wenn Tatsachen die Schlussfolgerung rechtfertigen, dass er einer Vereinigung im Sinne des § 129 des Strafgesetzbuches angehört oder angehört hat,
+- 2a\. die Sicherheit der Bundesrepublik Deutschland gefährdet; hiervon ist auszugehen, wenn Tatsachen die Schlussfolgerung rechtfertigen, dass
+  - a) er einer Vereinigung im Sinne des § 129 des Strafgesetzbuches angehört oder angehört hat oder
+  - b) er eine nach § 98 oder § 99 des Strafgesetzbuches strafbare Handlung vorbereitet, vorbereitet hat, ausübt oder ausgeübt hat,
 - 3\. zu den Leitern eines Vereins gehörte, der unanfechtbar verboten wurde, weil seine Zwecke oder seine Tätigkeit den Strafgesetzen zuwiderlaufen oder er sich gegen die verfassungsmäßige Ordnung oder den Gedanken der Völkerverständigung richtet,
 - 4\. sich zur Verfolgung politischer oder religiöser Ziele an Gewalttätigkeiten beteiligt oder öffentlich zur Gewaltanwendung aufruft oder mit Gewaltanwendung droht oder
 - 5\. zu Hass gegen Teile der Bevölkerung aufruft; hiervon ist auszugehen, wenn er auf eine andere Person gezielt und andauernd einwirkt, um Hass auf Angehörige bestimmter ethnischer Gruppen oder Religionen zu erzeugen oder zu verstärken oder öffentlich, in einer Versammlung oder durch Verbreiten von Schriften in einer Weise, die geeignet ist, die öffentliche Sicherheit und Ordnung zu stören, es sei denn, der Ausländer nimmt erkennbar und glaubhaft von seinem Handeln Abstand.

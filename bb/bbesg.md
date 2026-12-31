@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 12 Abs. 18 G v. 22.10.2026 I Nr. 318
 ausfertigung: '1975-05-23'
 quelle: https://www.gesetze-im-internet.de/bbesg/
 doknr: BJNR011740975
-builddate: '20261229215528'
+builddate: '20261230215525'
 ---
 
 # Bundesbesoldungsgesetz (BBesG)
@@ -944,8 +944,8 @@ der Bezüge nach Satz 1, so wird der volle Mehrbetrag als Mietzuschuss erstattet
 
 (4) Die Einzelheiten zur Festsetzung des Kaufkraftausgleichs regelt das Auswärtige Amt im Einvernehmen mit dem Bundesministerium des Innern, für Bau und Heimat und dem Bundesministerium der Finanzen, hinsichtlich der Bundeswehrstandorte im Ausland auch im Einvernehmen mit dem Bundesministerium der Verteidigung, durch allgemeine Verwaltungsvorschrift.
 
-<!-- norm id="BJNE013419126" -->
-### § 56 Auslandsverwendungszuschlag
+<!-- norm id="BJNE013420131" -->
+### § 56 Auslandsverwendungszuschlag; besondere Auslandsverwendung; Verordnungsermächtigung
 
 (1) Auslandsverwendungszuschlag wird gezahlt bei einer Verwendung im Rahmen einer humanitären oder unterstützenden Maßnahme, die auf Grund eines Übereinkommens, eines Vertrages oder einer Vereinbarung mit einer zwischenstaatlichen oder überstaatlichen Einrichtung oder mit einem auswärtigen Staat im Ausland oder außerhalb des deutschen Hoheitsgebietes auf Schiffen oder in Luftfahrzeugen stattfindet (besondere Verwendung im Ausland). Dies gilt für
 
@@ -963,7 +963,8 @@ Satz 1 gilt entsprechend für eine Verwendung im Ausland oder außerhalb des deu
 (2) Auslandsverwendungszuschlag wird auch gezahlt für eine besondere Verwendung im Ausland, die mit außergewöhnlichen Risiken und Gefährdungen verbunden ist. Dies gilt für
 
 - 1\. Angehörige der Spezialkräfte der Bundeswehr sowie Soldaten, die zur unmittelbaren Unterstützung der Spezialkräfte der Bundeswehr in dieser besonderen Verwendung im Ausland unter entsprechenden Belastungen eingesetzt werden, wenn das Bundesministerium der Verteidigung eine Maßnahme als entsprechende Verwendung festgelegt hat,
-- 2\. Angehörige der GSG 9 der Bundespolizei sowie Beamte, die zur unmittelbaren Unterstützung der GSG 9 der Bundespolizei in dieser besonderen Verwendung im Ausland unter entsprechenden Belastungen eingesetzt werden, wenn das Bundesministerium des Innern, für Bau und Heimat eine Maßnahme als entsprechende Verwendung festgelegt hat.
+- 2\. Angehörige der GSG 9 der Bundespolizei sowie Beamte, die zur unmittelbaren Unterstützung der GSG 9 der Bundespolizei in dieser besonderen Verwendung im Ausland unter entsprechenden Belastungen eingesetzt werden, wenn das Bundesministerium des Innern eine Maßnahme als entsprechende Verwendung festgelegt hat,
+- 3\. Angehörige des Bundesnachrichtendienstes, wenn das Bundeskanzleramt eine Maßnahme als entsprechende Verwendung festgelegt hat.
 
 (3) Der Auslandsverwendungszuschlag gilt alle materiellen Mehraufwendungen und immateriellen Belastungen der besonderen Verwendung im Ausland mit Ausnahme der nach deutschem Reisekostenrecht zustehenden Reisekostenvergütung ab. Dazu gehören insbesondere Mehraufwendungen auf Grund besonders schwieriger Bedingungen im Rahmen der Verwendung oder Belastungen durch Unterbringung in provisorischen Unterkünften sowie Belastungen durch eine spezifische Bedrohung der Mission oder deren Durchführung in einem Konfliktgebiet. Er wird für jeden Tag der Verwendung gewährt und bei einer Verwendung nach Absatz 1 als einheitlicher Tagessatz abgestuft nach dem Umfang der Mehraufwendungen und Belastungen für jede Verwendung festgesetzt. Der Tagessatz der höchsten Stufe beträgt 153 Euro. Dauert die Verwendung im Einzelfall weniger als 15 Tage, kann der Satz der nächstniedrigeren Stufe ausgezahlt werden. In den Fällen des Absatzes 2 wird der Tagessatz der höchsten Stufe gewährt. Die endgültige Abrechnung erfolgt nach Abschluss der Verwendung. Abschlagszahlungen können monatlich im Voraus geleistet werden. Ein Anspruch auf Auslandsdienstbezüge an einem anderen ausländischen Dienstort bleibt unberührt; auf den Auslandsverwendungszuschlag wird jedoch auf Grund der geringeren Aufwendungen und Belastungen am bisherigen ausländischen Dienstort pauschaliert ein Anteil des Auslandszuschlags nach § 53 angerechnet.
 

@@ -3,16 +3,16 @@ abkuerzung: MsbG
 jurabk: MessbG
 titel: Gesetz über den Messstellenbetrieb und die Datenkommunikation in intelligenten Energienetzen
 kurztitel: Messstellenbetriebsgesetz
-stand: Zuletzt geändert durch Art. 17 G v. 18.12.2025 I Nr. 347
+stand: Zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 426
 ausfertigung: '2016-08-29'
 quelle: https://www.gesetze-im-internet.de/messbg/
 doknr: BJNR203410016
-builddate: '20261223215533'
+builddate: '20261230215612'
 ---
 
 # Gesetz über den Messstellenbetrieb und die Datenkommunikation in intelligenten Energienetzen (MsbG)
 
-Stand: Zuletzt geändert durch Art. 17 G v. 18.12.2025 I Nr. 347
+Stand: Zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 426
 
 Quelle: <https://www.gesetze-im-internet.de/messbg/>
 

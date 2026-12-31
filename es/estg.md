@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 3 G v. 8.12.2026 I Nr. 371
 ausfertigung: '1934-10-16'
 quelle: https://www.gesetze-im-internet.de/estg/
 doknr: BJNR010050934
-builddate: '20261229215521'
+builddate: '20261230215518'
 ---
 
 # Einkommensteuergesetz (EStG)
