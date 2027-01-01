@@ -7,7 +7,7 @@ stand: zuletzt geändert durch Art. 12 Abs. 1 G v. 29.6.2026 I Nr. 197
 ausfertigung: '1953-05-19'
 quelle: https://www.gesetze-im-internet.de/bvfg/
 doknr: BJNR002010953
-builddate: '20261229215504'
+builddate: '20261231220018'
 ---
 
 # Gesetz über die Angelegenheiten der Vertriebenen und Flüchtlinge (BVFG)
@@ -217,10 +217,10 @@ Die Rechtsstellung der Spätaussiedler in der gesetzlichen Rentenversicherung un
 
 (5) Spätaussiedler, die glaubhaft machen, dass sie vor der Aussiedlung ein Handwerk als stehendes Gewerbe selbständig betrieben oder die Befugnis zur Anleitung von Lehrlingen besessen haben, sind auf Antrag bei der für den Ort ihres ständigen Aufenthaltes zuständigen Handwerkskammer in die Handwerksrolle einzutragen. Für die Glaubhaftmachung ist § 10 Abs. 3 und 4 entsprechend anzuwenden.
 
-<!-- norm id="BJNE003908125" -->
+<!-- norm id="BJNE003909130" -->
 ### § 15 Bescheinigungen
 
-(1) Das Bundesverwaltungsamt stellt Spätaussiedlern zum Nachweis ihrer Spätaussiedlereigenschaft eine Bescheinigung aus. Eine Wiederholung des Gesprächs im Sinne von § 6 Absatz 2 Satz 5 findet hierbei nicht statt. Bei Personen, die das 16. Lebensjahr vollendet haben, beteiligt das Bundesverwaltungsamt vor Erteilung der Bescheinigung den Bundesnachrichtendienst, das Bundesamt für Verfassungsschutz, den Militärischen Abschirmdienst, die Bundespolizei, das Bundeskriminalamt und das Zollkriminalamt, wenn dies zur Feststellung von Ausschlussgründen nach § 5 Nr. 1 Buchstabe d und e geboten ist. Die Entscheidung über die Ausstellung der Bescheinigung ist für Staatsangehörigkeitsbehörden und alle Behörden und Stellen verbindlich, die für die Gewährung von Rechten oder Vergünstigungen als Spätaussiedler nach diesem oder einem anderen Gesetz zuständig sind. Hält eine Behörde oder Stelle die Entscheidung des Bundesverwaltungsamtes über die Ausstellung der Bescheinigung nicht für gerechtfertigt, so kann sie nur ihre Änderung oder Aufhebung durch das Bundesverwaltungsamt beantragen.
+(1) Das Bundesverwaltungsamt stellt Spätaussiedlern zum Nachweis ihrer Spätaussiedlereigenschaft eine Bescheinigung aus. Eine Wiederholung des Gesprächs im Sinne von § 6 Absatz 2 Satz 5 findet hierbei nicht statt. Bei Personen, die das 16. Lebensjahr vollendet haben, beteiligt das Bundesverwaltungsamt vor Erteilung der Bescheinigung den Bundesnachrichtendienst, das Bundesamt für Verfassungsschutz, den Militärischen Abschirmdienst, die Bundespolizei, das Bundeskriminalamt und die Generalzolldirektion, wenn dies zur Feststellung von Ausschlussgründen nach § 5 Nr. 1 Buchstabe d und e geboten ist. Die Entscheidung über die Ausstellung der Bescheinigung ist für Staatsangehörigkeitsbehörden und alle Behörden und Stellen verbindlich, die für die Gewährung von Rechten oder Vergünstigungen als Spätaussiedler nach diesem oder einem anderen Gesetz zuständig sind. Hält eine Behörde oder Stelle die Entscheidung des Bundesverwaltungsamtes über die Ausstellung der Bescheinigung nicht für gerechtfertigt, so kann sie nur ihre Änderung oder Aufhebung durch das Bundesverwaltungsamt beantragen.
 
 (2) Das Bundesverwaltungsamt stellt dem in den Aufnahmebescheid des Spätaussiedlers einbezogenen Ehegatten oder Abkömmling eine Bescheinigung zum Nachweis des Status nach Artikel 116 Abs. 1 des Grundgesetzes sowie seiner Leistungsberechtigung nach § 7 Abs. 2 Satz 1 aus. Eine Bescheinigung nach Absatz 1 kann nur ausgestellt werden, wenn die Erteilung eines Aufnahmebescheides beantragt und nicht bestands- oder rechtskräftig abgelehnt worden ist. Im Übrigen gilt Absatz 1 entsprechend.
 
@@ -273,12 +273,12 @@ Personen, die die Aussiedlungsgebiete als Spätaussiedler verlassen wollen, um i
 
 (4) Für jedes Kalenderjahr dürfen so viele Aufnahmebescheide erteilt werden, dass die Zahl der aufzunehmenden Spätaussiedler, Ehegatten und Abkömmlinge die Zahl der vom Bundesverwaltungsamt im Jahre 1998 verteilten Personen im Sinne der §§ 4, 7 nicht überschreitet. Das Bundesverwaltungsamt kann hiervon um bis zu 10 vom Hundert nach oben oder unten abweichen.
 
-<!-- norm id="BJNE005206310" -->
+<!-- norm id="BJNE005207130" -->
 ### § 28 Verfahren
 
-Das Bundesverwaltungsamt führt das Aufnahmeverfahren durch und erteilt den Aufnahmebescheid. Zur Feststellung von Ausschlussgründen nach § 5 Nr. 1 Buchstabe d und e beteiligt das Bundesverwaltungsamt den Bundesnachrichtendienst, das Bundesamt für Verfassungsschutz, den Militärischen Abschirmdienst, die Bundespolizei, das Bundeskriminalamt und das Zollkriminalamt, wenn die zu überprüfende Person das 16. Lebensjahr vollendet hat.
+Das Bundesverwaltungsamt führt das Aufnahmeverfahren durch und erteilt den Aufnahmebescheid. Zur Feststellung von Ausschlussgründen nach § 5 Nr. 1 Buchstabe d und e beteiligt das Bundesverwaltungsamt den Bundesnachrichtendienst, das Bundesamt für Verfassungsschutz, den Militärischen Abschirmdienst, die Bundespolizei, das Bundeskriminalamt und die Generalzolldirektion, wenn die zu überprüfende Person das 16. Lebensjahr vollendet hat.
 
-<!-- norm id="BJNE005306310" -->
+<!-- norm id="BJNE005307130" -->
 ### § 29 Datenschutz
 
 (1) Das Bundesverwaltungsamt und die im Aufnahmeverfahren mitwirkenden Behörden dürfen, soweit es zur Feststellung der Voraussetzungen nach § 27 erforderlich ist,
@@ -288,7 +288,7 @@ Das Bundesverwaltungsamt führt das Aufnahmeverfahren durch und erteilt den Aufn
 
 Unter den gleichen Voraussetzungen dürfen sie ohne Mitwirkung des Betroffenen bei anderen öffentlichen und nichtöffentlichen Stellen auch außerhalb des Geltungsbereichs dieses Gesetzes personenbezogene Daten erheben, soweit die nach Satz 1 erhobenen Daten eine Entscheidung über den Antrag des Betroffenen nicht ermöglichen. Öffentliche Stellen sind zu diesem Zwecke zu Auskünften verpflichtet. Die Nutzung und Übermittlung nach Satz 1 Nr. 1 und nach den Sätzen 2 und 3 unterbleiben, wenn besondere gesetzliche Verwendungsregelungen oder überwiegende schutzwürdige Interessen des Betroffenen oder Dritter entgegenstehen.
 
-(1a) Zur Feststellung von Ausschlussgründen nach § 5 Nummer 1 Buchstabe d und e darf das Bundesverwaltungsamt folgende Daten des Spätaussiedlers, seines Ehegatten oder seiner Abkömmlinge, die in den Aufnahmebescheid einbezogen werden sollen, an den Bundesnachrichtendienst, das Bundesamt für Verfassungsschutz, den Militärischen Abschirmdienst, die Bundespolizei, das Bundeskriminalamt und das Zollkriminalamt übermitteln:
+(1a) Zur Feststellung von Ausschlussgründen nach § 5 Nummer 1 Buchstabe d und e darf das Bundesverwaltungsamt folgende Daten des Spätaussiedlers, seines Ehegatten oder seiner Abkömmlinge, die in den Aufnahmebescheid einbezogen werden sollen, an den Bundesnachrichtendienst, das Bundesamt für Verfassungsschutz, den Militärischen Abschirmdienst, die Bundespolizei, das Bundeskriminalamt und die Generalzolldirektion übermitteln:
 
 - 1\. den Familiennamen,
 - 2\. Bestandteile des Namens, die das deutsche Recht nicht vorsieht,

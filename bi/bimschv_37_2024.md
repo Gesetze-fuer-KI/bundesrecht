@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 2 G v. 1.6.2026 I Nr. 163
 ausfertigung: '2024-04-17'
 quelle: https://www.gesetze-im-internet.de/bimschv_37_2024/
 doknr: BJNR0830A0024
-builddate: '20261229215552'
+builddate: '20261231220138'
 ---
 
 # Siebenunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes (Verordnung zur Anrechnung von strombasierten Kraftstoffen und mitverarbeiteten biogenen Rohstoffen auf die Treibhausgasquote und zur Anrechnung auf die Verpflichtung nach Artikel 4 in Verbindung mit Anhang I der Verordnung (EU) 2023/2405) (37. BImSchV)
@@ -451,7 +451,7 @@ Der Nachweispflichtige hat die Nachweise bei der Biokraftstoffquotenstelle vorzu
 
 (3) Die Richtigkeit der Angaben nach Absatz 1 wird von den anerkannten Zertifizierungsstellen kontrolliert.
 
-<!-- norm id="BJNE002002130" -->
+<!-- norm id="BJNE002003130" -->
 #### § 18 Dokumentation der Lieferung in Massenbilanzsystemen
 
 (1) Um die Herkunft der erneuerbaren Kraftstoffe nicht biogenen Ursprungs von der Schnittstelle, die den Nachweis ausgestellt hat, nachzuweisen,
@@ -466,11 +466,11 @@ Der Nachweispflichtige hat die Nachweise bei der Biokraftstoffquotenstelle vorzu
   - a) den Erhalt und die Weitergabe der erneuerbaren Kraftstoffe nicht biogenen Ursprungs einschließlich der Angaben zum Nachweis nach § 17 Absatz 1 Nummer 7 sowie
   - b) den Ort und das Datum, an dem sie die erneuerbaren Kraftstoffe nicht biogenen Ursprungs erhalten und weitergegeben haben.
 
-Bei der Dokumentation nach Satz 1 Nummer 2 sind die berechtigten Interessen der Schnittstellen und Lieferanten, insbesondere ihre Geschäftsgeheimnisse, zu wahren. Die Anforderung nach Satz 1 Nummer 1 gilt bis zum Ablauf des 31. Dezember 2026 auch als erfüllt, wenn Lieferanten ihre Lieferungen in einem Massenbilanzsystem erfassen, das regelmäßigen Prüfungen durch die Hauptzollämter zur Überwachung der Einhaltung der Verpflichtung nach § 37a Absatz 1 Satz 1 und 2 in Verbindung mit Absatz 4 unterliegt.
+Bei der Dokumentation nach Satz 1 Nummer 2 sind die berechtigten Interessen der Schnittstellen und Lieferanten, insbesondere ihre Geschäftsgeheimnisse, zu wahren. Die Anforderung nach Satz 1 Nummer 1 gilt bis zum Ablauf des 31. Dezember 2026 auch als erfüllt, wenn Lieferanten ihre Lieferungen in einem Massenbilanzsystem erfassen, das regelmäßigen Prüfungen durch die Zolldirektionen zur Überwachung der Einhaltung der Verpflichtung nach § 37a Absatz 1 Satz 1 und 2 in Verbindung mit Absatz 4 unterliegt.
 
 (3) Bis zur Aufnahme des Betriebs der elektronischen Datenbank der zuständigen Behörde können die Informationen nach Absatz 2 Satz 1 Nummer 2 auch in Textform der zuständigen Behörde vorgelegt werden.
 
-(4) Die Hauptzollämter unterrichten die zuständige Behörde über Unregelmäßigkeiten, die sie im Rahmen ihrer Prüfungen nach Absatz 2 Satz 1 Nummer 1 Buchstabe b festgestellt haben.
+(4) Die Zolldirektionen unterrichten die zuständige Behörde über Unregelmäßigkeiten, die sie im Rahmen ihrer Prüfungen nach Absatz 2 Satz 1 Nummer 1 Buchstabe b festgestellt haben.
 
 (5) Die Erfüllung der Anforderungen nach Absatz 1 ist von dem Lieferanten, der den erneuerbaren Kraftstoff nicht biogenen Ursprungs an den Nachweispflichtigen liefert, in dem Nachweis zu bestätigen.
 
@@ -896,10 +896,10 @@ Die zuständige Behörde löscht die zur Führung des Registers für erneuerbare
 >
 > § 44 Abs. 2 Satz 1 Nr. 1 u. 2: IdF d. Art. 2 Nr. 36 Buchst. b G v. 1.6.2026 I Nr. 163 mWv 7.6.2026 (Kursivdruck: aufgrund offensichtlicher Unrichtigkeit wurde am Ende von Abs. 2 Satz 1 Nummer 2 ein Komma ergänzt)
 
-<!-- norm id="BJNE004701130" -->
+<!-- norm id="BJNE004702130" -->
 ### § 45 Datenabgleich
 
-(1) Soweit es zur Sicherstellung der Richtigkeit der Daten im Register für erneuerbare Kraftstoffe nicht biogenen Ursprungs erforderlich ist, gleicht die zuständige Behörde diese Daten durch Einsichtnahme mit den Daten ab, die der Biokraftstoffquotenstelle, den Hauptzollämtern sowie den Organen der Europäischen Kommission vorliegen.
+(1) Soweit es zur Sicherstellung der Richtigkeit der Daten im Register für erneuerbare Kraftstoffe nicht biogenen Ursprungs erforderlich ist, gleicht die zuständige Behörde diese Daten durch Einsichtnahme mit den Daten ab, die der Biokraftstoffquotenstelle, den Zolldirektionen sowie den Organen der Europäischen Kommission vorliegen.
 
 (2) Bei Nachweisen nach § 21 kann die zuständige Behörde, soweit dies zur Sicherstellung der Richtigkeit der Daten im Register für erneuerbare Kraftstoffe nicht biogenen Ursprungs erforderlich ist, diese Daten durch Einsichtnahme mit den Daten abgleichen, die der Behörde oder Stelle nach § 21 Absatz 1 Nummer 2, die diese Nachweise ausgestellt hat, vorliegen. § 52 Satz 2 bleibt davon unberührt.
 
@@ -908,10 +908,10 @@ Die zuständige Behörde löscht die zur Führung des Registers für erneuerbare
 <!-- gliederung id="BJNG001400000" ebene="1" -->
 ## Teil 6 Datenverarbeitung, Berichtspflichten, behördliches Verfahren
 
-<!-- norm id="BJNE004801130" -->
+<!-- norm id="BJNE004802130" -->
 ### § 46 Auskunftsrecht der zuständigen Behörde
 
-Die zuständige Behörde kann von Nachweispflichtigen, Zertifizierungsstellen, Schnittstellen, Lieferanten, Hauptzollämtern, der Biokraftstoffquotenstelle und von Zertifizierungssystemen weitere Informationen, insbesondere die Erteilung von Auskünften oder die Herausgabe von Unterlagen, verlangen, soweit dies erforderlich ist, um die folgenden Aufgaben zu erfüllen:
+Die zuständige Behörde kann von Nachweispflichtigen, Zertifizierungsstellen, Schnittstellen, Lieferanten, Zolldirektionen, der Biokraftstoffquotenstelle und von Zertifizierungssystemen weitere Informationen, insbesondere die Erteilung von Auskünften oder die Herausgabe von Unterlagen, verlangen, soweit dies erforderlich ist, um die folgenden Aufgaben zu erfüllen:
 
 - 1\. die der zuständigen Behörde nach dieser Verordnung übertragenen Aufgaben,
 - 2\. zu überwachen, ob die Anforderungen nach dieser Verordnung erfüllt werden,
@@ -927,7 +927,7 @@ Widerspruch und Anfechtungsklage gegen die Anordnung von Auskunfts- und Vorlagep
 
 (2) Bei einer Weiterentwicklung der Verordnung wird die Bundesregierung angemessene Übergangsfristen sowie Bestandsschutz- und Ausnahmeregelungen vorsehen.
 
-<!-- norm id="BJNE005001130" -->
+<!-- norm id="BJNE005002130" -->
 ### § 48 Datenübermittlung
 
 Soweit es zur Durchführung dieser Verordnung oder zur Erfüllung von Berichtspflichten der Bundesregierung erforderlich ist, darf die zuständige Behörde Informationen austauschen mit einer oder mehreren der folgenden Stellen:
@@ -937,7 +937,7 @@ Soweit es zur Durchführung dieser Verordnung oder zur Erfüllung von Berichtspf
   - b) dem Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit,
   - c) dem Bundesministerium für Wirtschaft und Energie,
   - d) dem Bundesministerium für Landwirtschaft, Ernährung und Heimat,
-  - e) den nachgeordneten Behörden dieser Bundesministerien, insbesondere der Biokraftstoffquotenstelle, der Bundesnetzagentur und den Hauptzollämtern, und
+  - e) den nachgeordneten Behörden dieser Bundesministerien, insbesondere der Biokraftstoffquotenstelle, der Bundesnetzagentur und den Zolldirektionen, und
   - f) der Deutschen Energie-Agentur GmbH,
 - 2\. Behörden anderer Mitgliedstaaten der Europäischen Union sowie anderer Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum,
 - 3\. Organen der Europäischen Union,

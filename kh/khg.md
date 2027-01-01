@@ -7,7 +7,7 @@ stand: zuletzt geändert durch Art. 3a G v. 14.12.2026 I Nr. 383
 ausfertigung: '1972-06-29'
 quelle: https://www.gesetze-im-internet.de/khg/
 doknr: BJNR010090972
-builddate: '20261217215504'
+builddate: '20261231220054'
 ---
 
 # Gesetz zur wirtschaftlichen Sicherung der Krankenhäuser und zur Regelung der Krankenhauspflegesätze (KHG)
@@ -36,7 +36,7 @@ Quelle: <https://www.gesetze-im-internet.de/khg/>
 
 (2) Bei der Durchführung des Gesetzes ist die Vielfalt der Krankenhausträger zu beachten. Dabei ist nach Maßgabe des Landesrechts insbesondere die wirtschaftliche Sicherung freigemeinnütziger und privater Krankenhäuser zu gewährleisten. Die Gewährung von Fördermitteln nach diesem Gesetz darf nicht mit Auflagen verbunden werden, durch die die Selbständigkeit und Unabhängigkeit von Krankenhäusern über die Erfordernisse der Krankenhausplanung und der wirtschaftlichen Betriebsführung hinaus beeinträchtigt werden.
 
-<!-- norm id="BJNE005603116" -->
+<!-- norm id="BJNE005604130" -->
 ### § 2 Begriffsbestimmungen
 
 Im Sinne dieses Gesetzes sind
@@ -49,7 +49,7 @@ Im Sinne dieses Gesetzes sind
   - d) Krankengymnast, Krankengymnastin, Physiotherapeut, Physiotherapeutin
   - e) Pflegefachfrau, Pflegefachmann,
   - f) Gesundheits- und Kinderkrankenpflegerin, Gesundheits- und Kinderkrankenpfleger,
-  - g) im Bereich der Pflegehilfe und -assistenz, insbesondere für die Berufe Krankenpflegehelfer, Krankenpflegehelferin, Pflegehelfer, Pflegehelferin, Pflegeassistent, Pflegeassistentin, Pflegefachassistent, Pflegefachassistentin,
+  - g) Pflegefachassistentin, Pflegefachassistent, Pflegefachassistenzperson,
   - h) medizinischer Technologe für Laboratoriumsanalytik, medizinische Technologin für Laboratoriumsanalytik,
   - i) medizinischer Technologe für Radiologie, medizinische Technologin für Radiologie,
   - j) Logopäde, Logopädin,
@@ -541,7 +541,7 @@ Der Ausgleichsfonds wird von der Landeskrankenhausgesellschaft errichtet und ver
 
 (11) Für ausbildende Krankenhäuser, die der Bundespflegesatzverordnung unterliegen, gilt § 21 des Krankenhausentgeltgesetzes mit der Maßgabe, dass die Daten nach Absatz 2 Nr. 1 Buchstabe a und c zu übermitteln sind.
 
-<!-- norm id="BJNE004342130" -->
+<!-- norm id="BJNE007701130" -->
 ### § 17b Einführung eines pauschalierenden Entgeltsystems für DRG-Krankenhäuser, Verordnungsermächtigung
 
 (1) Für die Vergütung der allgemeinen Krankenhausleistungen gilt ein durchgängiges, leistungsorientiertes und pauschalierendes Vergütungssystem, soweit die Absätze 4 und 4b keine abweichenden Regelungen enthalten. Das Vergütungssystem hat Komplexitäten und Komorbiditäten abzubilden; sein Differenzierungsgrad soll praktikabel sein. Mit den Entgelten nach Satz 1 werden die allgemeinen voll- und teilstationären Krankenhausleistungen für einen Behandlungsfall vergütet. Die Fallgruppen und ihre Bewertungsrelationen sind bundeseinheitlich festzulegen. Die Bewertungsrelationen sind als Relativgewichte auf eine Bezugsleistung zu definieren; sie sind für Leistungen, bei denen in erhöhtem Maße wirtschaftlich begründete Fallzahlsteigerungen eingetreten oder zu erwarten sind, gezielt abzusenken oder in Abhängigkeit von der Fallzahl bei diesen Leistungen abgestuft vorzugeben. Um mögliche Fehlanreize durch eine systematische Übervergütung der Sachkostenanteile bei voll- und teilstationären Leistungen jährlich zu analysieren und geeignete Maßnahmen zum Abbau vorhandener Übervergütung zu ergreifen, sind auf der Grundlage eines Konzepts des Instituts für das Entgeltsystem im Krankenhaus sachgerechte Korrekturen der Bewertungsrelationen der Fallpauschalen zu vereinbaren; die Korrekturen der Bewertungsrelationen sind erstmals für die Weiterentwicklung des Vergütungssystems für das Jahr 2021 ausschließlich innerhalb der Fallpauschalenvergütung durchzuführen. Soweit dies zur Ergänzung der Fallpauschalen in eng begrenzten Ausnahmefällen erforderlich ist, können die Vertragsparteien nach Absatz 2 Satz 1 Zusatzentgelte für Leistungen, Leistungskomplexe oder Arzneimittel vereinbaren, insbesondere für die Behandlung von Blutern mit Blutgerinnungsfaktoren oder für eine Dialyse, wenn die Behandlung des Nierenversagens nicht die Hauptleistung ist. Sie vereinbaren auch die Höhe der Entgelte; diese kann nach Regionen differenziert festgelegt werden. Nach Maßgabe des Krankenhausentgeltgesetzes können Entgelte für Leistungen, die nicht durch die Entgeltkataloge erfasst sind, durch die Vertragsparteien nach § 18 Absatz 2 vereinbart werden. Besondere Einrichtungen, deren Leistungen insbesondere aus medizinischen Gründen, wegen einer Häufung von schwerkranken Patienten oder von Patienten mit Behinderungen oder aus Gründen der Versorgungsstruktur mit den Entgeltkatalogen noch nicht sachgerecht vergütet werden, können aus dem Vergütungssystem ausgenommen werden; unabhängig davon, ob die Leistungen mit den Entgeltkatalogen sachgerecht vergütet werden, ist bei Palliativstationen oder -einheiten, die räumlich und organisatorisch abgegrenzt sind und über mindestens fünf Betten verfügen, sowie bei Krankenhäusern, die in die in Satz 14 genannte Liste aufgenommen sind, für das der Veröffentlichung der Liste folgende Kalenderjahr, dafür ein schriftlicher oder elektronischer Antrag des Krankenhauses ausreichend. Entstehen bei Patientinnen oder Patienten mit außerordentlichen Untersuchungs- und Behandlungsabläufen extrem hohe Kostenunterdeckungen, die mit dem pauschalierten Vergütungssystem nicht sachgerecht finanziert werden (Kostenausreißer), sind entsprechende Fälle zur Entwicklung geeigneter Vergütungsformen vertieft zu prüfen. Zur Förderung der palliativmedizinischen Versorgung durch Palliativdienste ist die Kalkulation eines Zusatzentgelts zu ermöglichen; im Einvernehmen mit der betroffenen medizinischen Fachgesellschaft sind die hierfür erforderlichen Kriterien bis zum 29. Februar 2016 zu entwickeln. Zur sachgerechten Abbildung der Kosten von telekonsiliarärztlichen Leistungen haben die Vertragsparteien nach Absatz 2 Satz 1 auf der Grundlage eines Konzepts des Instituts für das Entgeltsystem im Krankenhaus spätestens bis zum 30. September 2024 Entgelte zu vereinbaren. Das Institut für das Entgeltsystem im Krankenhaus ermittelt jährlich auf der Grundlage der nach § 21 Absatz 1 und 2 des Krankenhausentgeltgesetzes jeweils für das vorangegangene Kalenderjahr übermittelten Daten diejenigen Krankenhäuser, die die nachfolgenden Kriterien erfüllen, und veröffentlicht barrierefrei auf seiner Internetseite jährlich bis zum 30. Juni, erstmals bis zum 30. Juni 2025, eine Liste dieser Krankenhäuser:
@@ -577,7 +577,7 @@ Auf der Grundlage eines Konzepts des Instituts für das Entgeltsystem im Kranken
 
 - 1\. als Pflegefachkräfte Personen, die über die Erlaubnis zum Führen einer Berufsbezeichnung nach § 1 des Pflegeberufegesetzes oder § 58 Absatz 1 oder Absatz 2 des Pflegeberufegesetzes verfügen oder deren Erlaubnis zum Führen der Berufsbezeichnung nach dem Krankenpflegegesetz in der am 31. Dezember 2019 geltenden Fassung oder nach dem Altenpflegegesetz in der am 31. Dezember 2019 geltenden Fassung nach § 64 des Pflegeberufegesetzes fortgilt,
 - 2\. als Pflegehilfskräfte
-  - a) Personen, die erfolgreich eine landesrechtlich geregelte Assistenz- oder Helferausbildung in der Pflege von mindestens einjähriger Dauer abgeschlossen haben, die die von der 89. Arbeits- und Sozialministerkonferenz 2012 und der 86. Gesundheitsministerkonferenz 2013 als Mindestanforderungen beschlossenen Eckpunkte für die in Länderzuständigkeit liegenden Ausbildungen zu Assistenz- und Helferberufen in der Pflege (BAnz AT 17.02.2016 B3) erfüllt,
+  - a) Personen, denen die Erlaubnis zum Führen der Berufsbezeichnung nach § 1 des Pflegefachassistenzgesetzes erteilt worden ist oder deren Erlaubnis zum Führen der Berufsbezeichnung oder deren gleichwertiges ausgestelltes Abschlusszeugnis nach § 50 Satz 2 des Pflegefachassistenzgesetzes als Erlaubnis nach § 1 des Pflegefachassistenzgesetzes gilt,
   - b) (weggefallen)
   - c) Personen, denen auf der Grundlage des Krankenpflegegesetzes in der am 31. Dezember 2003 geltenden Fassung eine Erlaubnis als Krankenpflegehelferin oder Krankenpflegehelfer erteilt worden ist,
   - d) Medizinische Fachangestellte, die erfolgreich eine Ausbildung nach der Verordnung über die Berufsausbildung zum Medizinischen Fachangestellten/zur Medizinischen Fachangestellten abgeschlossen haben oder eine Qualifikation vorweisen, die dieser Ausbildung entspricht,

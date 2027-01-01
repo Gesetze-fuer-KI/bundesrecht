@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 8 G v. 22.10.2026 I Nr. 320
 ausfertigung: '1956-02-15'
 quelle: https://www.gesetze-im-internet.de/binschg/
 doknr: BJNR203170956
-builddate: '20261230215611'
+builddate: '20261231220236'
 ---
 
 # Gesetz über die Aufgaben des Bundes auf dem Gebiet der Binnenschiffahrt (BinSchAufgG)
@@ -419,7 +419,7 @@ Die Amtsgerichte, bei denen ein Binnenschiffsregister geführt wird, teilen Tats
 
 der Datei führenden Stelle nach § 9 Absatz 1 mit.
 
-<!-- norm id="BJNE002010119" -->
+<!-- norm id="BJNE002011119" -->
 ## § 11 Ordnungswidrigkeitendatei
 
 (1) Die Generaldirektion Wasserstraßen und Schifffahrt führt eine Datei über die von ihr verfolgten Ordnungswidrigkeiten in der Schifffahrt zur
@@ -450,7 +450,7 @@ zu bestimmen.
   - b) auf Grund dieses Gesetzes oder des Seeaufgabengesetzes erlassener Rechtsvorschriften
   an Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes und der Polizeidienststellen der Länder sowie an die Bundeskasse,
 - 2\. Verfolgung von Straftaten, die im Zusammenhang mit dem Schiffsverkehr oder sonst im Zusammenhang mit Wasserfahrzeugen oder Dokumenten, die das Schiff, seine Ladung oder Besatzung betreffen, stehen, oder von Ordnungswidrigkeiten auf dem Gebiet der Schifffahrt an Gerichte, Staatsanwaltschaften, Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes und Polizeidienststellen der Länder,
-- 3\. Vollstreckung von Bußgeldbescheiden oder von Anordnungen der Einziehung des Wertes von Taterträgen im Sinne des § 29a des Gesetzes über Ordnungswidrigkeiten an Gerichte, Staatsanwaltschaften und Hauptzollämter oder
+- 3\. Vollstreckung von Bußgeldbescheiden oder von Anordnungen der Einziehung des Wertes von Taterträgen im Sinne des § 29a des Gesetzes über Ordnungswidrigkeiten an Gerichte, Staatsanwaltschaften und Zolldirektionen oder
 - 4\. Auswertung von Schiffsunfällen an Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes
 
 übermittelt werden.

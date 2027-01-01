@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 54 V v. 2.6.2016 I 1257
 ausfertigung: '1994-03-04'
 quelle: https://www.gesetze-im-internet.de/seezustbv/
 doknr: BJNR044200994
-builddate: '20261230215538'
+builddate: '20261231220129'
 ---
 
 # Verordnung zur Bezeichnung der zuständigen Vollzugsbeamten des Bundes für bestimmte Aufgaben nach der Strafprozeßordnung auf dem Gebiet der Seeschiffahrt (ZustBV-See)
@@ -27,10 +27,10 @@ Quelle: <https://www.gesetze-im-internet.de/seezustbv/>
 
 Auf Grund des § 4 Abs. 3 des Seeaufgabengesetzes in der Fassung der Bekanntmachung vom 21. Januar 1987 (BGBl. I S. 541), der durch Artikel 5 des Gesetzes vom 2. August 1993 (BGBl. I S. 1407) eingefügt worden ist, verordnet das Bundesministerium für Verkehr im Einvernehmen mit dem Bundesministerium des Innern, dem Bundesministerium der Justiz und dem Bundesministerium der Finanzen:
 
-<!-- norm id="BJNE000203305" -->
+<!-- norm id="BJNE000204119" -->
 ## § 1
 
-Seewärts der Begrenzung des deutschen Küstenmeeres sind die Beamten der Bundespolizei sowie, soweit sie im deutschen Küstenmeer zuständig sind, die Beamten des Zollgrenz- und des Zollfahndungsdienstes zur Durchführung der Maßnahmen nach der Strafprozeßordnung zuständig bei
+Seewärts der Begrenzung des deutschen Küstenmeeres sind die Beamten der Bundespolizei sowie, soweit sie im deutschen Küstenmeer zuständig sind, die Beamten der Zollverwaltung zur Durchführung der Maßnahmen nach der Strafprozeßordnung zuständig bei
 
 - 1\. Taten, die auf Schiffen begangen worden sind, die berechtigt sind, die Bundesflagge zu führen;
 - 2\. folgenden Taten, die auf anderen als den in Nummer 1 genannten Schiffen begangen worden sind, die nicht völkerrechtliche Immunität im Sinne der Artikel 95 und 96 des Seerechtsübereinkommens der Vereinten Nationen von 1982 (BGBl. 1994 II S. 1798, 1799) genießen,

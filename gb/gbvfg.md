@@ -7,7 +7,7 @@ stand: zuletzt geändert durch Art. 1 V v. 24.4.2025 I Nr. 122
 ausfertigung: '1935-08-08'
 quelle: https://www.gesetze-im-internet.de/gbvfg/
 doknr: BJNR706370935
-builddate: '20261229215654'
+builddate: '20261231220308'
 ---
 
 # Verordnung zur Durchführung der Grundbuchordnung (GBV)
@@ -555,7 +555,7 @@ Erforderliche maschinell erstellte Zwischenverfügungen und die nach den §§ 55
 
 (3) Soweit die Einsicht gestattet ist, kann eine Abschrift verlangt werden, die auf Antrag auch zu beglaubigen ist. Die Abschrift kann dem Antragsteller auch elektronisch übermittelt werden.
 
-<!-- norm id="BJNE016204125" -->
+<!-- norm id="BJNE016205131" -->
 ### § 46a
 
 (1) Das Protokoll, das nach § 12 Absatz 4 der Grundbuchordnung über Einsichten in das Grundbuch zu führen ist, muss enthalten:
@@ -577,7 +577,7 @@ Erfolgt die Einsicht durch einen Bevollmächtigten des Eigentümers oder des Inh
 
 Durch die Abgabe einer erneuten Erklärung nach Satz 1 Nummer 2 verlängert sich die Sperrfrist um sechs Monate; mehrmalige Fristverlängerung ist zulässig. Wurde dem Grundstückseigentümer oder dem Inhaber eines grundstücksgleichen Rechts eine Grundbucheinsicht nicht mitgeteilt und wird die Einsicht nach Ablauf der Sperrfrist auf Grund eines neuerlichen Auskunftsbegehrens bekanntgegeben, so sind die Gründe für die abweichende Auskunft mitzuteilen.
 
-(3a) Die Grundbucheinsicht durch eine Verfassungsschutzbehörde, den Bundesnachrichtendienst, den Militärischen Abschirmdienst, die Zentralstelle für Sanktionsdurchsetzung oder die Zentralstelle für Finanztransaktionsuntersuchungen ist im Rahmen einer Auskunft nach Absatz 2 Satz 1 nicht mitzuteilen, wenn die Behörde erklärt hat, dass die Bekanntgabe der Einsicht ihre Aufgabenwahrnehmung gefährden würde. Die Auskunftssperre endet, wenn die Behörde mitteilt, dass die Aufgabengefährdung entfallen ist, spätestens zwei Jahre nach Zugang der Erklärung nach Satz 1.Sie verlängert sich um weitere zwei Jahre, wenn die Behörde erklärt, dass die Aufgabengefährdung fortbesteht; mehrmalige Fristverlängerung ist zulässig. Absatz 3 Satz 3 gilt entsprechend.
+(3a) Die Grundbucheinsicht durch eine Verfassungsschutzbehörde, den Bundesnachrichtendienst, den Militärischen Abschirmdienst, die Generalzolldirektion, soweit sie Aufgaben nach dem Sanktionsdurchsetzungsgesetz wahrnimmt, oder die Zentralstelle für Finanztransaktionsuntersuchungen ist im Rahmen einer Auskunft nach Absatz 2 Satz 1 nicht mitzuteilen, wenn die Behörde erklärt hat, dass die Bekanntgabe der Einsicht ihre Aufgabenwahrnehmung gefährden würde. Die Auskunftssperre endet, wenn die Behörde mitteilt, dass die Aufgabengefährdung entfallen ist, spätestens zwei Jahre nach Zugang der Erklärung nach Satz 1.Sie verlängert sich um weitere zwei Jahre, wenn die Behörde erklärt, dass die Aufgabengefährdung fortbesteht; mehrmalige Fristverlängerung ist zulässig. Absatz 3 Satz 3 gilt entsprechend.
 
 (4) Nach Ablauf des zweiten auf die Erstellung der Protokolle folgenden Kalenderjahres werden die nach Absatz 1 gefertigten Protokolle gelöscht. Die Protokolldaten zu Grundbucheinsichten nach Absatz 3 Satz 1 und Absatz 3a Satz 1 werden für die Dauer von zwei Jahren nach Ablauf der Frist, in der eine Bekanntgabe nicht erfolgen darf, für Auskünfte an den Grundstückseigentümer oder den Inhaber eines grundstücksgleichen Rechts aufbewahrt; danach werden sie gelöscht.
 
@@ -959,7 +959,7 @@ Für die Einsicht in das maschinell geführte Grundbuch und die Erteilung von Ab
 
 (2) Wird ein Abrufverfahren für den Fall eigener Berechtigung an einem Grundstück, einem grundstücksgleichen Recht oder einem Recht an einem solchen Recht, für den Fall der Zustimmung des Eigentümers oder für Maßnahmen der Zwangsvollstreckung eingerichtet (eingeschränktes Abrufverfahren), so ist der berechtigten Stelle in der Genehmigung zusätzlich zur Auflage zu machen, daß der einzelne Abruf nur unter Verwendung eines Codezeichens erfolgen darf, das die Art des Abrufs bezeichnet. Das zusätzliche Codezeichen kann mit dem Codezeichen für die Abrufberechtigung verbunden werden.
 
-<!-- norm id="BJNE012810125" -->
+<!-- norm id="BJNE012811131" -->
 #### § 83 Abrufprotokollierung
 
 (1) Die Rechtmäßigkeit der Abrufe durch einzelne Abrufberechtigte prüft das Grundbuchamt nur, wenn es dazu nach den konkreten Umständen Anlaß hat. Für die Kontrolle der Rechtmäßigkeit der Abrufe, für die Sicherstellung der ordnungsgemäßen Datenverarbeitung und für die Erhebung der Kosten durch die Justizverwaltung protokolliert das Grundbuchamt alle Abrufe. Das Grundbuchamt hält das Protokoll für Stichprobenverfahren durch die aufsichtsführenden Stellen bereit. Das Protokoll muß jeweils das Grundbuchamt, die Bezeichnung des Grundbuchblatts, die abrufende Person oder Stelle, deren Geschäfts- oder Aktenzeichen, den Zeitpunkt des Abrufs, die für die Durchführung des Abrufs verwendeten Daten sowie bei eingeschränktem Abrufverfahren auch eine Angabe über die Art der Abrufe ausweisen.
@@ -971,7 +971,7 @@ Für die Einsicht in das maschinell geführte Grundbuch und die Erteilung von Ab
 
 Durch die Abgabe einer erneuten Erklärung nach Satz 3 Nummer 2 verlängert sich die Sperrfrist um sechs Monate; mehrmalige Fristverlängerung ist zulässig. Wurde dem Grundstückseigentümer oder dem Inhaber eines grundstücksgleichen Rechts nach den Sätzen 3 und 4 ein Abruf nicht mitgeteilt und wird der Abruf nach Ablauf der Sperrfrist auf Grund eines neuerlichen Auskunftsbegehrens bekannt gegeben, so sind die Gründe für die abweichende Auskunft mitzuteilen. Die protokollierten Daten sind durch geeignete Vorkehrungen gegen zweckfremde Nutzung und gegen sonstigen Mißbrauch zu schützen.
 
-(2a) Für die Mitteilung des Abrufs durch eine Verfassungsschutzbehörde, den Bundesnachrichtendienst, den Militärischen Abschirmdienst oder die Zentralstelle für Sanktionsdurchsetzung im Rahmen einer Auskunft nach Absatz 2 Satz 2 gilt § 46a Absatz 3a entsprechend. Die Landesjustizverwaltungen können bestimmen, dass die Erklärung nach § 46a Absatz 3a Satz 1 GBV durch die Verwendung eines Codezeichens abzugeben ist.
+(2a) Für die Mitteilung des Abrufs durch eine Verfassungsschutzbehörde, den Bundesnachrichtendienst, den Militärischen Abschirmdienst, die Generalzolldirektion, soweit sie Aufgaben nach dem Sanktionsdurchsetzungsgesetz wahrnimmt, oder die Zentralstelle für Finanztransaktionsuntersuchungen im Rahmen einer Auskunft nach Absatz 2 Satz 2 gilt § 46a Absatz 3a entsprechend. Die Landesjustizverwaltungen können bestimmen, dass die Erklärung nach § 46a Absatz 3a Satz 1 GBV durch die Verwendung eines Codezeichens abzugeben ist.
 
 (3) Nach Ablauf des zweiten auf die Erstellung der Protokolle folgenden Kalenderjahres werden die nach Absatz 1 Satz 2 gefertigten Protokolle vernichtet. Die Protokolldaten zu Abrufen nach Absatz 2 Satz 3 und Absatz 2a Satz 1 werden für die Dauer von zwei Jahren nach Ablauf der Frist, in der eine Bekanntgabe nicht erfolgen darf, für Auskünfte an den Grundstückseigentümer oder den Inhaber eines grundstücksgleichen Rechts aufbewahrt; danach werden sie gelöscht. Protokolle, die im Rahmen eines Stichprobenverfahrens den aufsichtsführenden Stellen zur Verfügung gestellt wurden, sind dort spätestens ein Jahr nach ihrem Eingang zu vernichten, sofern sie nicht für weitere bereits eingeleitete Prüfungen benötigt werden.
 

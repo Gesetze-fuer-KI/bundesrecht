@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 360
 ausfertigung: '1950-09-12'
 quelle: https://www.gesetze-im-internet.de/gvg/
 doknr: BJNR005130950
-builddate: '20261202215518'
+builddate: '20261231220029'
 ---
 
 # Gerichtsverfassungsgesetz (GVG)
@@ -1968,7 +1968,7 @@ Stimmt der Zivilsenat der Verfahrensführung in englischer Sprache zu, so gilt �
 - 3\. die geeigneten Kommunikationshilfen, mit Hilfe derer die in den Absätzen 1 und 2 genannte Verständigung zu gewährleisten ist, und
 - 4\. ob und wie die Person mit Hör- oder Sprachbehinderung mitzuwirken hat.
 
-<!-- norm id="BJNE020904311" -->
+<!-- norm id="BJNE020905131" -->
 ### § 187
 
 (1) Das Gericht zieht für den Beschuldigten oder Verurteilten, der der deutschen Sprache nicht mächtig ist, einen Dolmetscher oder Übersetzer heran, soweit dies zur Ausübung seiner strafprozessualen Rechte erforderlich ist. Das Gericht weist den Beschuldigten in einer ihm verständlichen Sprache darauf hin, dass er insoweit für das gesamte Strafverfahren die unentgeltliche Hinzuziehung eines Dolmetschers oder Übersetzers beanspruchen kann.
@@ -1977,14 +1977,14 @@ Stimmt der Zivilsenat der Verfahrensführung in englischer Sprache zu, so gilt �
 
 (3) Der Beschuldigte kann auf eine schriftliche Übersetzung nur wirksam verzichten, wenn er zuvor über sein Recht auf eine schriftliche Übersetzung nach den Absätzen 1 und 2 und über die Folgen eines Verzichts auf eine schriftliche Übersetzung belehrt worden ist. Die Belehrung nach Satz 1 und der Verzicht des Beschuldigten sind zu dokumentieren.
 
-(4) Absatz 1 gilt entsprechend für Personen, die nach § 395 der Strafprozessordnung berechtigt sind, sich der öffentlichen Klage mit der Nebenklage anzuschließen.
+(4) Absatz 1 gilt entsprechend für Personen, die nach § 395 der Strafprozessordnung berechtigt sind, sich der öffentlichen Klage mit der Nebenklage anzuschließen. Für eine Person, der nach § 406g Absatz 3 der Strafprozessordnung ein psychosozialer Prozessbegleiter beigeordnet worden ist, gilt Absatz 1 entsprechend mit der Maßgabe, dass das Gericht einen Dolmetscher heranzieht, sofern sich die Person und der psychosoziale Prozessbegleiter nicht in einer beiden verständlichen Sprache verständigen können. Satz 2 gilt auch für die Verständigung mit einer hör- oder sprachbehinderten Person.
 
 <!-- norm id="BJNE021000666" -->
 ### § 188
 
 Personen, die der deutschen Sprache nicht mächtig sind, leisten Eide in der ihnen geläufigen Sprache.
 
-<!-- norm id="BJNE021106125" -->
+<!-- norm id="BJNE021108131" -->
 ### § 189
 
 (1) Der Dolmetscher hat einen Eid dahin zu leisten, daß er treu und gewissenhaft übertragen werde. Gibt der Dolmetscher an, daß er aus Glaubens- oder Gewissensgründen keinen Eid leisten wolle, so hat er eine Bekräftigung abzugeben. Diese Bekräftigung steht dem Eid gleich; hierauf ist der Dolmetscher hinzuweisen.

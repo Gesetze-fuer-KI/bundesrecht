@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 12 Abs. 8 G v. 22.10.2026 I Nr. 318
 ausfertigung: '1995-05-17'
 quelle: https://www.gesetze-im-internet.de/azrg-dv/
 doknr: BJNR069500995
-builddate: '20261230215541'
+builddate: '20261231220134'
 ---
 
 # Verordnung zur Durchführung des Gesetzes über das Ausländerzentralregister (AZRG-DV)
@@ -137,7 +137,7 @@ Die Dokumente sind unverzüglich zu übermitteln.
 <!-- gliederung id="BJNG001100000" ebene="1" -->
 ## Abschnitt 3 Datenübermittlung durch die Registerbehörde
 
-<!-- norm id="BJNE001227311" -->
+<!-- norm id="BJNE001231311" -->
 ### § 8 Übermittlungsersuchen
 
 (1) Jede öffentliche Stelle, die um Übermittlung von Daten aus dem Register ersucht, hat vor dem Übermittlungsersuchen zu prüfen, ob die Kenntnis der im Register gespeicherten Daten zur Erfüllung ihrer Aufgaben erforderlich ist.
@@ -160,8 +160,8 @@ Die Dokumente sind unverzüglich zu übermitteln.
 - 10\. Erfüllung von Verpflichtungen aus völkerrechtlichen Verträgen,
 - 10a\. Austausch von Zusatzinformationen im Sinne der SIS-Verordnungen,
 - 11\. Identitätsfeststellung nach § 15 Absatz 3 des AZR-Gesetzes,
-- 12\. Unterstützung der Zollfahndungsämter,
-- 13\. selbständige Ermittlungen des Zollkriminalamtes,
+- 12\. Unterstützung der Zolldirektionen,
+- 13\. selbständige Ermittlungen der Generalzolldirektion,
 - 14\. Bekämpfung der illegalen Beschäftigung,
 - 15\. Aufgaben nach dem Staatsangehörigkeitsgesetz,
 - 16\. Aufgaben nach dem Bundesvertriebenengesetz,

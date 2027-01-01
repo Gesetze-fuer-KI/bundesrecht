@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 12 Abs. 18 G v. 22.10.2026 I Nr. 318
 ausfertigung: '1975-05-23'
 quelle: https://www.gesetze-im-internet.de/bbesg/
 doknr: BJNR011740975
-builddate: '20261230215525'
+builddate: '20261231220058'
 ---
 
 # Bundesbesoldungsgesetz (BBesG)
@@ -1347,7 +1347,7 @@ Die Anpassung nach § 14 Absatz 2 gilt entsprechend für
 
 Für die Beamten und Richter der Länder, der Gemeinden, der Gemeindeverbände sowie der sonstigen der Aufsicht eines Landes unterstehenden Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts gilt das Bundesbesoldungsgesetz in der bis zum 31. August 2006 geltenden Fassung, soweit nichts anderes bestimmt ist.
 
-<!-- norm id="BJNE025061130" -->
+<!-- norm id="BJNE025062131" -->
 ### Anlage I (zu § 20 Absatz 2 Satz 1)Bundesbesoldungsordnungen A und B
 
 **Vorbemerkungen**
@@ -1651,9 +1651,9 @@ Sind gleichzeitig mehrere Tatbestände nach Satz 1 Nummer 1 bis 3 erfüllt, wird
 
 Beamte in Laufbahnen des mittleren Dienstes, in denen die Meisterprüfung oder die Abschlussprüfung als staatlich geprüfter Techniker vorgeschrieben ist, erhalten, wenn sie die Prüfung bestanden haben, eine Stellenzulage nach Anlage IX.
 
-**13. Zulage für Beamte im Außendienst der Steuerprüfung oder der Zollfahndung sowie bei der Zentralstelle für Finanztransaktionsuntersuchungen**
+**13. Zulage für Beamte im Außendienst des Prüfungsdienstes der Steuer- oder Zollverwaltung sowie bei der Zentralstelle für Finanztransaktionsuntersuchungen**
 
-(1) Beamte des mittleren Dienstes und des gehobenen Dienstes in der Steuerverwaltung und der Zollverwaltung erhalten für die Zeit ihrer Verwendung im Außendienst der Steuerprüfung oder der Zollfahndung eine Stellenzulage nach Anlage IX.
+(1) Beamte des mittleren Dienstes und des gehobenen Dienstes in der Steuerverwaltung und der Zollverwaltung erhalten für die Zeit ihrer Verwendung im Außendienst des Prüfungsdienstes der Steuer- oder Zollverwaltung eine Stellenzulage nach Anlage IX.
 
 (2) Beamte, die bei der Zentralstelle für Finanztransaktionsuntersuchungen verwendet werden, erhalten eine Stellenzulage nach Anlage IX. Mit der Zulage werden die mit der Tätigkeit allgemein verbundenen Aufwendungen abgegolten.
 

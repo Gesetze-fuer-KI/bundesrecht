@@ -7,7 +7,7 @@ stand: Geändert durch Art. 4 G v. 13.7.2026 I Nr. 207
 ausfertigung: '2026-07-13'
 quelle: https://www.gesetze-im-internet.de/verpackdg/
 doknr: BJNR0CF0B0026
-builddate: '20261116220004'
+builddate: '20261231220141'
 ---
 
 # Gesetz zur Durchführung der Verordnung (EU) 2025/40 betreffend Verpackungen (VerpackDG)
@@ -682,7 +682,7 @@ Die Veröffentlichungspflicht nach Satz 1 gilt nicht, wenn es sich um ein Gesch�
 
 (5) § 40 Absatz 4 gilt entsprechend mit der Maßgabe, dass die zu veröffentlichenden Angaben nach Nummer 2 auf die beteiligten nicht systembeteiligungspflichtigen Verpackungen und Verpackungen nach § 39 Absatz 1 Satz 1 Nummer 4 bezogen werden.
 
-<!-- norm id="BJNE004400000" -->
+<!-- norm id="BJNE004401130" -->
 #### § 42 Anforderungen an die Verwertung
 
 (1) Die Systeme haben die durch die Sammlung nach § 40 Absatz 1 Satz 1 erfassten restentleerten Verpackungen nach Maßgabe des § 8 Absatz 1 Satz 1 des Kreislaufwirtschaftsgesetzes vorrangig einer Vorbereitung zur Wiederverwendung oder dem Recycling zuzuführen. Soweit die Abfälle nach Satz 1 nicht verwertet werden, sind sie dem zuständigen öffentlich-rechtlichen Entsorgungsträger nach Maßgabe des § 17 Absatz 1 Satz 2 des Kreislaufwirtschaftsgesetzes zu überlassen.
@@ -693,7 +693,7 @@ Die Veröffentlichungspflicht nach Satz 1 gilt nicht, wenn es sich um ein Gesch�
 - 2\. 90 Masseprozent bei Papier, Pappe und Karton,
 - 3\. 90 Masseprozent bei Eisenmetallen, 95 Masseprozent ab dem 1. Januar 2028,
 - 4\. 90 Masseprozent bei Aluminium, 95 Masseprozent ab dem 1. Januar 2028,
-- 5\. 80 Masseprozent bei Getränkekartonverpackungen,
+- 5\. 80 Masseprozent bei Flüssigkeitskartons,
 - 6\. 70 Masseprozent bei sonstigen Verbundverpackungen,
 - 7\. 75 Masseprozent bei Kunststoffen ab dem 1. Januar 2028, 80 Masseprozent ab dem 1. Januar 2030.
 

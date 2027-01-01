@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 11 Abs. 10 G v. 16.4.2026 I Nr. 107
 ausfertigung: '1996-07-23'
 quelle: https://www.gesetze-im-internet.de/alttzg_1996/
 doknr: BJNR107810996
-builddate: '20261223215523'
+builddate: '20261231220149'
 ---
 
 # Altersteilzeitgesetz (AltTZG 1996)
@@ -128,10 +128,10 @@ und
 
 (3) Eine Vereinbarung zwischen Arbeitnehmer und Arbeitgeber über die Altersteilzeitarbeit, die die Beendigung des Arbeitsverhältnisses ohne Kündigung zu einem Zeitpunkt vorsieht, in dem der Arbeitnehmer Anspruch auf eine Rente wegen Alters hat, ist zulässig.
 
-<!-- norm id="BJNE002301308" -->
+<!-- norm id="BJNE002302126" -->
 ## § 8a Insolvenzsicherung
 
-(1) Führt eine Vereinbarung über die Altersteilzeitarbeit im Sinne von § 2 Abs. 2 zum Aufbau eines Wertguthabens, das den Betrag des Dreifachen des Regelarbeitsentgelts nach § 6 Abs. 1 einschließlich des darauf entfallenden Arbeitgeberanteils am Gesamtsozialversicherungsbeitrag übersteigt, ist der Arbeitgeber verpflichtet, das Wertguthaben einschließlich des darauf entfallenden Arbeitgeberanteils am Gesamtsozialversicherungsbeitrag mit der ersten Gutschrift in geeigneter Weise gegen das Risiko seiner Zahlungsunfähigkeit abzusichern; § 7e des Vierten Buches Sozialgesetzbuch findet keine Anwendung. Bilanzielle Rückstellungen sowie zwischen Konzernunternehmen (§ 18 des Aktiengesetzes) begründete Einstandspflichten, insbesondere Bürgschaften, Patronatserklärungen oder Schuldbeitritte, gelten nicht als geeignete Sicherungsmittel im Sinne des Satzes 1.
+(1) Führt eine Vereinbarung über die Altersteilzeitarbeit im Sinne von § 2 Absatz 2 zum Aufbau eines Wertguthabens, das den Betrag des Dreifachen des Regelarbeitsentgelts nach § 6 Absatz 1 einschließlich des darauf entfallenden Arbeitgeberanteils am Gesamtsozialversicherungsbeitrag übersteigt, ist der Arbeitgeber verpflichtet, das Wertguthaben einschließlich des darauf entfallenden Arbeitgeberanteils am Gesamtsozialversicherungsbeitrag mit der ersten Gutschrift in geeigneter Weise gegen das Risiko seiner Zahlungsunfähigkeit abzusichern; § 7e des Vierten Buches Sozialgesetzbuch findet mit Ausnahme von § 7e Absatz 7 und 8 des Vierten Buches Sozialgesetzbuch keine Anwendung. Bilanzielle Rückstellungen sowie zwischen Konzernunternehmen (§ 18 des Aktiengesetzes) begründete Einstandspflichten, insbesondere Bürgschaften, Patronatserklärungen oder Schuldbeitritte, gelten nicht als geeignete Sicherungsmittel im Sinne des Satzes 1.
 
 (2) Bei der Ermittlung der Höhe des zu sichernden Wertguthabens ist eine Anrechnung der Leistungen nach § 3 Abs. 1 Nr. 1 Buchstabe a und b und § 4 Abs. 2 sowie der Zahlungen des Arbeitgebers zur Übernahme der Beiträge im Sinne des § 187a des Sechsten Buches Sozialgesetzbuch unzulässig.
 

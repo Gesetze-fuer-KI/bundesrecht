@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 1 V v. 15.10.2026 I Nr. 303
 ausfertigung: '2008-06-12'
 quelle: https://www.gesetze-im-internet.de/vfbazv/
 doknr: BJNR100400008
-builddate: '20261019215511'
+builddate: '20261231220143'
 ---
 
 # Verordnung über die Zuweisungen an das Sondervermögen „Versorgungsfonds der Bundesagentur für Arbeit“ (VFBAZV)
@@ -26,10 +26,10 @@ Quelle: <https://www.gesetze-im-internet.de/vfbazv/>
 
 Auf Grund des § 366a Abs. 4 Satz 3 und 5 des Dritten Buches Sozialgesetzbuch – Arbeitsförderung – (Artikel 1 des Gesetzes vom 24. März 1997, BGBl. I S. 594, 595), der durch Artikel 1 Nr. 6 des Gesetzes vom 22. Dezember 2007 (BGBl. I S. 3245) eingefügt worden ist, in Verbindung mit § 1 der Verordnung zur Übertragung der Befugnis zum Erlass von Rechtsverordnungen nach dem Dritten Buch Sozialgesetzbuch auf den Vorstand der Bundesagentur für Arbeit vom 15. Januar 2008 (BGBl. I S. 34) verordnet der Vorstand der Bundesagentur für Arbeit im Einvernehmen mit dem Bundesministerium für Arbeit und Soziales und dem Bundesministerium der Finanzen:
 
-<!-- norm id="BJNE000204126" -->
+<!-- norm id="BJNE000205126" -->
 ## § 1 Höhe des Zuweisungssatzes
 
-Der für die Höhe der regelmäßigen Zuweisungen nach § 366a Absatz 2 Nummer 1 des Dritten Buches Sozialgesetzbuch an das Sondervermögen „Versorgungsfonds der Bundesagentur für Arbeit“ maßgebende Prozentsatz der ruhegehaltfähigen Dienstbezüge oder Entgeltzahlungen (Zuweisungssatz) beträgt für die Beamtinnen und Beamten der Bundesagentur für Arbeit 147,7 Prozent.
+Der für die Höhe der regelmäßigen Zuweisungen nach § 366a Absatz 2 Nummer 1 des Dritten Buches Sozialgesetzbuch an das Sondervermögen „Versorgungsfonds der Bundesagentur für Arbeit“ maßgebende Prozentsatz der ruhegehaltfähigen Dienstbezüge oder Entgeltzahlungen (Zuweisungssatz) beträgt für die Beamtinnen und Beamten der Bundesagentur für Arbeit 134,1 Prozent.
 
 <!-- norm id="BJNE000301360" -->
 ## § 2 Verrechnung

@@ -6,7 +6,7 @@ stand: Geändert durch Art. 1 V v. 3.11.2026 I Nr. 329
 ausfertigung: '2019-01-08'
 quelle: https://www.gesetze-im-internet.de/seearbg_119abs4v/
 doknr: BJNR000900019
-builddate: '20261106215501'
+builddate: '20261231220002'
 ---
 
 # Verordnung nach § 119 Absatz 4 des Seearbeitsgesetzes (SeeArbG§119Abs4V)
@@ -42,12 +42,12 @@ Auf Grund des § 119 Absatz 4 Satz 4 des Seearbeitsgesetzes, der durch Artikel 1
 
 (2) Der Leistungsanspruch entfällt ganz oder teilweise, soweit der bewilligte Gesamtbetrag für die dem Leistungsberechtigten zugeordneten Auslandsmissionen oder inländischen Abteilungen für die Auslandsmissionen ausgegeben wird. Auf Verlangen der Berufsgenossenschaft hat die Sozialeinrichtung zu bestätigen, dass der bewilligte Gesamtbetrag nicht für die dem Leistungsberechtigten zugeordneten Auslandsmissionen oder inländischen Abteilungen für die Auslandsmissionen ausgegeben wird.
 
-<!-- norm id="BJNE000400000" -->
+<!-- norm id="BJNE000401119" -->
 ## § 3 Antragstellung, Ausschlussfrist
 
 (1) Die Gewährung des Anspruchs nach § 119 Absatz 4 Satz 2 des Seearbeitsgesetzes ist durch die Sozialeinrichtung bei der Berufsgenossenschaft zu beantragen.
 
-(2) Der Antrag ist schriftlich zu stellen.
+(2) Der Antrag ist elektronisch zu stellen.
 
 (3) Im Antrag sind die für die Gewährung erforderlichen Angaben zu machen. Auf Verlangen der Berufsgenossenschaft sind die Angaben nach Satz 1 durch geeignete Unterlagen nachzuweisen.
 

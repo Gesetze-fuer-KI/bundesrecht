@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 7 G v. 22.12.2025 I Nr. 369
 ausfertigung: '1996-08-07'
 quelle: https://www.gesetze-im-internet.de/arbschg/
 doknr: BJNR124610996
-builddate: '20261229215607'
+builddate: '20261231220204'
 ---
 
 # Gesetz über die Durchführung von Maßnahmen des Arbeitsschutzes zur Verbesserung der Sicherheit und des Gesundheitsschutzes der Beschäftigten bei der Arbeit (ArbSchG)
@@ -156,7 +156,7 @@ Der Arbeitgeber hat den Beschäftigten auf ihren Wunsch unbeschadet der Pflichte
 
 (2) Bei einer Arbeitnehmerüberlassung trifft die Pflicht zur Unterweisung nach Absatz 1 den Entleiher. Er hat die Unterweisung unter Berücksichtigung der Qualifikation und der Erfahrung der Personen, die ihm zur Arbeitsleistung überlassen werden, vorzunehmen. Die sonstigen Arbeitsschutzpflichten des Verleihers bleiben unberührt.
 
-<!-- norm id="BJNE001601377" -->
+<!-- norm id="BJNE001602131" -->
 ### § 13 Verantwortliche Personen
 
 (1) Verantwortlich für die Erfüllung der sich aus diesem Abschnitt ergebenden Pflichten sind neben dem Arbeitgeber
@@ -167,7 +167,7 @@ Der Arbeitgeber hat den Beschäftigten auf ihren Wunsch unbeschadet der Pflichte
 - 4\. Personen, die mit der Leitung eines Unternehmens oder eines Betriebes beauftragt sind, im Rahmen der ihnen übertragenen Aufgaben und Befugnisse,
 - 5\. sonstige nach Absatz 2 oder nach einer auf Grund dieses Gesetzes erlassenen Rechtsverordnung oder nach einer Unfallverhütungsvorschrift verpflichtete Personen im Rahmen ihrer Aufgaben und Befugnisse.
 
-(2) Der Arbeitgeber kann zuverlässige und fachkundige Personen schriftlich damit beauftragen, ihm obliegende Aufgaben nach diesem Gesetz in eigener Verantwortung wahrzunehmen.
+(2) Der Arbeitgeber kann zuverlässige und fachkundige Personen in Textform damit beauftragen, ihm obliegende Aufgaben nach diesem Gesetz in eigener Verantwortung wahrzunehmen.
 
 <!-- norm id="BJNE001700000" -->
 ### § 14 Unterrichtung und Anhörung der Beschäftigten des öffentlichen Dienstes
@@ -310,10 +310,10 @@ Die übertragenen Daten dürfen von den Unfallversicherungsträgern nur zur Erf�
 
 (5) Soweit nachfolgend nichts anderes bestimmt ist, ist zuständige Behörde für die Durchführung dieses Gesetzes und der auf dieses Gesetz gestützten Rechtsverordnungen in den Betrieben und Verwaltungen des Bundes die Zentralstelle für Arbeitsschutz beim Bundesministerium des Innern, für Bau und Heimat. Im Auftrag der Zentralstelle handelt, soweit nichts anderes bestimmt ist, die Unfallversicherung Bund und Bahn, die insoweit der Aufsicht des Bundesministeriums des Innern, für Bau und Heimat unterliegt; Aufwendungen werden nicht erstattet. Im öffentlichen Dienst im Geschäftsbereich des Bundesministeriums für Verkehr und digitale Infrastruktur führt die Unfallversicherung Bund und Bahn, soweit die Eisenbahn-Unfallkasse bis zum 31. Dezember 2014 Träger der Unfallversicherung war, dieses Gesetz durch. Für Betriebe und Verwaltungen in den Geschäftsbereichen des Bundesministeriums der Verteidigung und des Auswärtigen Amtes hinsichtlich seiner Auslandsvertretungen führt das jeweilige Bundesministerium, soweit es jeweils zuständig ist, oder die von ihm jeweils bestimmte Stelle dieses Gesetz durch. Im Geschäftsbereich des Bundesministeriums der Finanzen führt die Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation dieses Gesetz durch, soweit der Geschäftsbereich des ehemaligen Bundesministeriums für Post und Telekommunikation betroffen ist. Die Sätze 1 bis 4 gelten auch für Betriebe und Verwaltungen, die zur Bundesverwaltung gehören, für die aber eine Berufsgenossenschaft Träger der Unfallversicherung ist. Die zuständigen Bundesministerien können mit den Berufsgenossenschaften für diese Betriebe und Verwaltungen vereinbaren, daß das Gesetz von den Berufsgenossenschaften durchgeführt wird; Aufwendungen werden nicht erstattet.
 
-<!-- norm id="BJNE002801126" -->
+<!-- norm id="BJNE002802131" -->
 ### § 22 Befugnisse der zuständigen Behörden
 
-(1) Die zuständige Behörde kann vom Arbeitgeber oder von den verantwortlichen Personen die zur Durchführung ihrer Überwachungsaufgabe erforderlichen Auskünfte und die Überlassung von entsprechenden Unterlagen verlangen. Werden Beschäftigte mehrerer Arbeitgeber an einem Arbeitsplatz tätig, kann die zuständige Behörde von den Arbeitgebern oder von den verantwortlichen Personen verlangen, dass das Ergebnis der Abstimmung über die zu treffenden Maßnahmen nach § 8 Absatz 1 schriftlich vorgelegt wird. Die auskunftspflichtige Person kann die Auskunft auf solche Fragen oder die Vorlage derjenigen Unterlagen verweigern, deren Beantwortung oder Vorlage sie selbst oder einen ihrer in § 383 Abs. 1 Nr. 1 bis 3 der Zivilprozeßordnung bezeichneten Angehörigen der Gefahr der Verfolgung wegen einer Straftat oder Ordnungswidrigkeit aussetzen würde. Die auskunftspflichtige Person ist darauf hinzuweisen.
+(1) Die zuständige Behörde kann vom Arbeitgeber oder von den verantwortlichen Personen die zur Durchführung ihrer Überwachungsaufgabe erforderlichen Auskünfte und die Überlassung von entsprechenden Unterlagen verlangen. Werden Beschäftigte mehrerer Arbeitgeber an einem Arbeitsplatz tätig, kann die zuständige Behörde von den Arbeitgebern oder von den verantwortlichen Personen verlangen, dass das Ergebnis der Abstimmung über die zu treffenden Maßnahmen nach § 8 Absatz 1 schriftlich oder elektronisch vorgelegt wird. Die auskunftspflichtige Person kann die Auskunft auf solche Fragen oder die Vorlage derjenigen Unterlagen verweigern, deren Beantwortung oder Vorlage sie selbst oder einen ihrer in § 383 Abs. 1 Nr. 1 bis 3 der Zivilprozeßordnung bezeichneten Angehörigen der Gefahr der Verfolgung wegen einer Straftat oder Ordnungswidrigkeit aussetzen würde. Die auskunftspflichtige Person ist darauf hinzuweisen.
 
 (2) Die mit der Überwachung beauftragten Personen sind befugt, zu den Betriebs- und Arbeitszeiten Betriebsstätten, Geschäfts- und Betriebsräume zu betreten, zu besichtigen und zu prüfen sowie in die geschäftlichen Unterlagen der auskunftspflichtigen Person Einsicht zu nehmen, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist. Außerdem sind sie befugt, Betriebsanlagen, Arbeitsmittel und persönliche Schutzausrüstungen zu prüfen, Arbeitsverfahren und Arbeitsabläufe zu untersuchen, Messungen vorzunehmen und insbesondere arbeitsbedingte Gesundheitsgefahren festzustellen und zu untersuchen, auf welche Ursachen ein Arbeitsunfall, eine arbeitsbedingte Erkrankung oder ein Schadensfall zurückzuführen ist. Sie sind berechtigt, die Begleitung durch den Arbeitgeber oder eine von ihm beauftragte Person zu verlangen. Der Arbeitgeber oder die verantwortlichen Personen haben die mit der Überwachung beauftragten Personen bei der Wahrnehmung ihrer Befugnisse nach den Sätzen 1 und 2 zu unterstützen. Außerhalb der in Satz 1 genannten Zeiten dürfen die mit der Überwachung beauftragten Personen ohne Einverständnis des Arbeitgebers die Maßnahmen nach den Sätzen 1 und 2 nur treffen, soweit sie zur Verhütung dringender Gefahren für die öffentliche Sicherheit und Ordnung erforderlich sind. Wenn sich die Arbeitsstätte in einer Wohnung befindet, dürfen die mit der Überwachung beauftragten Personen die Maßnahmen nach den Sätzen 1 und 2 ohne Einverständnis der Bewohner oder Nutzungsberechtigten nur treffen, soweit sie zur Verhütung dringender Gefahren für die öffentliche Sicherheit und Ordnung erforderlich sind. Die auskunftspflichtige Person hat die Maßnahmen nach den Sätzen 1, 2, 5 und 6 zu dulden. Die Sätze 1 und 5 gelten entsprechend, wenn nicht feststeht, ob in der Arbeitsstätte Personen beschäftigt werden, jedoch Tatsachen gegeben sind, die diese Annahme rechtfertigen. Das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) wird insoweit eingeschränkt.
 
@@ -324,7 +324,7 @@ Die übertragenen Daten dürfen von den Unfallversicherungsträgern nur zur Erf�
 
 Die zuständige Behörde hat, wenn nicht Gefahr im Verzug ist, zur Ausführung der Anordnung eine angemessene Frist zu setzen. Wird eine Anordnung nach Satz 1 nicht innerhalb einer gesetzten Frist oder eine für sofort vollziehbar erklärte Anordnung nicht sofort ausgeführt, kann die zuständige Behörde die von der Anordnung betroffene Arbeit oder die Verwendung oder den Betrieb der von der Anordnung betroffenen Arbeitsmittel untersagen. Maßnahmen der zuständigen Behörde im Bereich des öffentlichen Dienstes, die den Dienstbetrieb wesentlich beeinträchtigen, sollen im Einvernehmen mit der obersten Bundes- oder Landesbehörde oder dem Hauptverwaltungsbeamten der Gemeinde getroffen werden.
 
-<!-- norm id="BJNE002912125" -->
+<!-- norm id="BJNE002913131" -->
 ### § 23 Betriebliche Daten, Zusammenarbeit mit anderen Behörden, Jahresbericht, Bundesfachstelle
 
 (1) Der Arbeitgeber hat der zuständigen Behörde zu einem von ihr bestimmten Zeitpunkt Mitteilungen über
@@ -352,7 +352,7 @@ zu machen. Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durc
 - 10\. Verstöße gegen das Mindestlohngesetz,
 - 11\. Verstöße gegen das Arbeitnehmer-Entsendegesetz,
 
-unterrichten sie die für die Verfolgung und Ahndung zuständigen Behörden, die Träger der Sozialhilfe sowie die Behörden nach § 71 des Aufenthaltsgesetzes. In den Fällen des Satzes 1 arbeiten die zuständigen Behörden insbesondere mit den Agenturen für Arbeit, den Hauptzollämtern, den Rentenversicherungsträgern, den Krankenkassen als Einzugsstellen für die Sozialversicherungsbeiträge, den Trägern der gesetzlichen Unfallversicherung, den nach Landesrecht für die Verfolgung und Ahndung von Verstößen gegen das Gesetz zur Bekämpfung der Schwarzarbeit zuständigen Behörden, den Trägern der Sozialhilfe, den in § 71 des Aufenthaltsgesetzes genannten Behörden, den Finanzbehörden und der Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen zusammen.
+unterrichten sie die für die Verfolgung und Ahndung zuständigen Behörden, die Träger der Sozialhilfe sowie die Behörden nach § 71 des Aufenthaltsgesetzes. In den Fällen des Satzes 1 arbeiten die zuständigen Behörden insbesondere mit den Agenturen für Arbeit, den Zolldirektionen, den Rentenversicherungsträgern, den Krankenkassen als Einzugsstellen für die Sozialversicherungsbeiträge, den Trägern der gesetzlichen Unfallversicherung, den nach Landesrecht für die Verfolgung und Ahndung von Verstößen gegen das Gesetz zur Bekämpfung der Schwarzarbeit zuständigen Behörden, den Trägern der Sozialhilfe, den in § 71 des Aufenthaltsgesetzes genannten Behörden, den Finanzbehörden und der Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen zusammen.
 
 (3a) Leitet die Generalzolldirektion im Rahmen ihrer Funktion als Verbindungsbüro im Sinne des Artikels 4 Absatz 1 der Richtlinie 96/71/EG in der Fassung vom 28. Juni 2018 ein über das Binnenmarkt-Informationssystem eingehendes Ersuchen, das die Mindestarbeitsbedingungen nach Artikel 3 Absatz 1 Buchstabe e der Richtlinie 96/71/EG in der Fassung vom 28. Juni 2018 betrifft, an die zuständigen Behörden weiter, so können diese die zur Beantwortung erforderlichen Informationen an die Generalzolldirektion zur Weiterleitung an die ersuchenden Behörden übermitteln.
 

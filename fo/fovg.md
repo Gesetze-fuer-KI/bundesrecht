@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 414 V v. 31.8.2015 I 1474
 ausfertigung: '2002-05-22'
 quelle: https://www.gesetze-im-internet.de/fovg/
 doknr: BJNR165800002
-builddate: '20261230215603'
+builddate: '20261231220218'
 ---
 
 # Forstvermehrungsgutgesetz (FoVG)
@@ -361,7 +361,7 @@ und das nicht die Anforderungen dieses Gesetzes erfüllt. Die Erlaubnisse der Bu
 
 Wer entgegen § 14 Abs. 1 Nr. 3 Buchstabe a Vermehrungsgut in Verkehr bringt, wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft.
 
-<!-- norm id="BJNE002400000" -->
+<!-- norm id="BJNE002401119" -->
 ### § 23 Bußgeldvorschriften
 
 (1) Ordnungswidrig handelt, wer eine in § 22 bezeichnete Handlung fahrlässig begeht.
@@ -391,7 +391,7 @@ Wer entgegen § 14 Abs. 1 Nr. 3 Buchstabe a Vermehrungsgut in Verkehr bringt, wi
 (4) Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungswidrigkeiten ist
 
 - 1\. die Bundesanstalt in den Fällen des Absatzes 2 Nr. 2, 6, 12 und 13, soweit die Ordnungswidrigkeit bei der Einfuhr oder beim Verbringen zwischen Mitgliedstaaten der Europäischen Union begangen worden ist,
-- 2\. das Hauptzollamt, in dessen Bezirk das Vermehrungsgut erstmalig den Einfuhrvorschriften unterworfen ist, in den Fällen des Absatzes 2 Nr. 13 Buchstabe b bei Verstößen gegen eine Rechtsverordnung nach § 19 Abs. 2 Satz 1.
+- 2\. die Zolldirektion, in deren Bezirk das Vermehrungsgut erstmalig den Einfuhrvorschriften unterworfen ist, in den Fällen des Absatzes 2 Nr. 13 Buchstabe b bei Verstößen gegen eine Rechtsverordnung nach § 19 Abs. 2 Satz 1.
 
 <!-- norm id="BJNE002500000" -->
 ### § 24 Übergangsvorschriften

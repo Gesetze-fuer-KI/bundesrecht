@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 12 Abs. 6 G v. 22.10.2026 I Nr. 318
 ausfertigung: '2006-12-22'
 quelle: https://www.gesetze-im-internet.de/atdg/
 doknr: BJNR340910006
-builddate: '20261230215623'
+builddate: '20261231220303'
 ---
 
 # Gesetz zur Errichtung einer standardisierten zentralen Antiterrordatei von Polizeibehörden und Nachrichtendiensten von Bund und Ländern (ATDG)
@@ -24,10 +24,10 @@ Quelle: <https://www.gesetze-im-internet.de/atdg/>
 >
 > Das G wurde als Artikel 1 des G v. 22.12.2006 I 3409 vom Bundestag erlassen. Es tritt gem. Art. 5 Abs. 2 dieses G mit Ablauf des 30. Dezember 2017 außer Kraft und ist fünf Jahre nach dem Inkrafttreten unter Einbeziehung eines wissenschaftlichen Sachverständigen, der im Einvernehmen mit dem Deutschen Bundestag bestellt wird, zu evaluieren. Zur Geltungsverlängerung vgl. Hinweis zum Stand.
 
-<!-- norm id="BJNE000104125" -->
+<!-- norm id="BJNE000105125" -->
 ## § 1 Antiterrordatei
 
-(1) Das Bundeskriminalamt, die in der Rechtsverordnung nach § 93 Absatz 1 des Bundespolizeigesetzes bestimmte Bundespolizeibehörde, die Landeskriminalämter, die Verfassungsschutzbehörden des Bundes und der Länder, der Militärische Abschirmdienst, der Bundesnachrichtendienst und das Zollkriminalamt (beteiligte Behörden) führen beim Bundeskriminalamt zur Erfüllung ihrer jeweiligen gesetzlichen Aufgaben zur Aufklärung oder Bekämpfung des internationalen Terrorismus mit Bezug zur Bundesrepublik Deutschland eine gemeinsame standardisierte zentrale Antiterrordatei (Antiterrordatei).
+(1) Das Bundeskriminalamt, die in der Rechtsverordnung nach § 93 Absatz 1 des Bundespolizeigesetzes bestimmte Bundespolizeibehörde, die Landeskriminalämter, die Verfassungsschutzbehörden des Bundes und der Länder, der Militärische Abschirmdienst, der Bundesnachrichtendienst und die Generalzolldirektion (beteiligte Behörden) führen beim Bundeskriminalamt zur Erfüllung ihrer jeweiligen gesetzlichen Aufgaben zur Aufklärung oder Bekämpfung des internationalen Terrorismus mit Bezug zur Bundesrepublik Deutschland eine gemeinsame standardisierte zentrale Antiterrordatei (Antiterrordatei).
 
 (2) Der Bundesminister des Innern, für Bau und Heimat kann, bei Landesbehörden auf Ersuchen des jeweils zuständigen Landes, durch Rechtsverordnung weitere Polizeivollzugsbehörden als beteiligte Behörden zur Teilnahme an der Antiterrordatei berechtigen, soweit
 
@@ -86,7 +86,7 @@ und die Kenntnis der Daten für die Aufklärung oder Bekämpfung des internation
 
 (4) Das Bundeskriminalamt legt die Kriterien und Kategorien für die zu speichernden Datenarten in den Fällen des Absatzes 1 Nummer 1 Buchstabe b Doppelbuchstabe gg, hh, ii, kk und nn in einer Verwaltungsvorschrift fest. Diese ist in der jeweils aktuellen Fassung im Bundesanzeiger zu veröffentlichen. Das Bundeskriminalamt kann Kriterien für die zu speichernden Datenarten in den weiteren Fällen des Absatzes 1 in derselben Verwaltungsvorschrift vorsehen.
 
-<!-- norm id="BJNE000406125" -->
+<!-- norm id="BJNE000407125" -->
 ## § 4 Beschränkte und verdeckte Speicherung
 
 (1) Soweit besondere Geheimhaltungsinteressen oder besonders schutzwürdige Interessen des Betroffenen dies ausnahmsweise erfordern, darf eine beteiligte Behörde entweder von einer Speicherung der in § 3 Abs. 1 Nr. 1 Buchstabe b genannten erweiterten Grunddaten ganz oder teilweise absehen (beschränkte Speicherung) oder alle jeweiligen Daten zu in § 2 genannten Personen, Vereinigungen, Gruppierungen, Stiftungen, Unternehmen, Sachen, Bankverbindungen, Anschriften, Telekommunikationsanschlüssen, Telekommunikationsendgeräte, Internetseiten oder Adressen für elektronische Post in der Weise eingeben, dass die anderen beteiligten Behörden im Falle einer Abfrage die Speicherung der Daten nicht erkennen und keinen Zugriff auf die gespeicherten Daten erhalten (verdeckte Speicherung). Über beschränkte und verdeckte Speicherungen entscheidet der jeweilige Behördenleiter oder ein von ihm besonders beauftragter Beamter des höheren Dienstes.
@@ -102,8 +102,8 @@ und die Kenntnis der Daten für die Aufklärung oder Bekämpfung des internation
 - 5\. Maßnahmen innerhalb von Wohnungen nach § 34 des Bundeskriminalamtgesetzes,
 - 6\. (weggefallen)
 - 7\. Maßnahmen nach den §§ 22 und 25 bis 27 des Bundesverfassungsschutzgesetzes,
-- 8\. Maßnahmen innerhalb von Wohnungen nach § 62 Absatz 2 des Zollfahndungsdienstgesetzes,
-- 9\. Maßnahmen nach § 72 des Zollfahndungsdienstgesetzes,
+- 8\. Maßnahmen innerhalb von Wohnungen nach § 51a des Zollkriminalitätsbekämpfungsgesetzes,
+- 9\. Maßnahmen nach § 72 des Zollkriminalitätsbekämpfungsgesetzes,
 - 10\. Maßnahmen nach § 29 Absatz 2 des BND-Gesetzes, nach § 32 des BND-Gesetzes, wenn es sich um Kommunikationsdaten mit qualifiziertem Inlandsbezug handelt, und nach § 35 Absatz 2 des BND-Gesetzes oder
 
 durch Maßnahmen nach entsprechenden landesrechtlichen Regelungen erlangt wurden, sind verdeckt zu speichern. Sofern zu einer Person nach § 2 Satz 1 Nummer 1 und 2 oder einer Angabe nach § 2 Satz 1 Nummer 3 sowohl Daten nach Satz 1 als auch andere Daten zu speichern sind, müssen nur die Daten nach Satz 1 verdeckt gespeichert werden oder kann die einstellende Behörde von der Speicherung der Daten nach Satz 1 absehen (beschränkte Speicherung).

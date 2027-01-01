@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 11 G v. 21.12.2026 I Nr. 393
 ausfertigung: '1993-06-30'
 quelle: https://www.gesetze-im-internet.de/asylblg/
 doknr: BJNR107410993
-builddate: '20261221215524'
+builddate: '20261231220149'
 ---
 
 # Asylbewerberleistungsgesetz (AsylbLG)
@@ -443,10 +443,10 @@ zu erteilen.
 
 Für Leistungsberechtigte des Asylbewerberleistungsgesetzes, auf die bis zum 21. August 2019 gemäß § 2 Absatz 1 des Asylbewerberleistungsgesetzes das Zwölfte Buch Sozialgesetzbuch entsprechend anzuwenden war, ist § 2 des Asylbewerberleistungsgesetzes in der Fassung der Bekanntmachung vom 5. August 1997 (BGBl. I S. 2022), das zuletzt durch Artikel 4 des Gesetzes vom 17. Juli 2017 (BGBl. I S. 2541; 2019 I S. 162) geändert worden ist, weiter anzuwenden.
 
-<!-- norm id="BJNE003002130" -->
+<!-- norm id="BJNE003003130" -->
 ## § 16 Sofortzuschlag
 
-Minderjährige Leistungsberechtigte sowie Leistungsberechtigte, die das 25. Lebensjahr noch nicht vollendet haben, unverheiratet sind und mit mindestens einem Elternteil in einer Wohnung im Sinne von § 42a Absatz 2 Satz 2 des Zwölften Buches Sozialgesetzbuch zusammenleben, haben Anspruch auf einen monatlichen Sofortzuschlag in Höhe von 25 Euro. Der Sofortzuschlag wird erstmalig für den Monat Juli 2022 erbracht.
+Minderjährige Leistungsberechtigte sowie Leistungsberechtigte, die das 25. Lebensjahr noch nicht vollendet haben, unverheiratet sind und mit mindestens einem Elternteil in einer Wohnung im Sinne von § 42a Absatz 2 Satz 2 des Zwölften Buches Sozialgesetzbuch zusammenleben, haben Anspruch auf einen monatlichen Sofortzuschlag in Höhe von 25 Euro. Der Sofortzuschlag wurde erstmals für den Monat Juli 2022 und wird vorbehaltlich des Satzes 3 letztmals für den Monat Dezember 2026 erbracht. Abweichend von Satz 2 ist Satz 1 für Sofortzuschläge, die vor dem 1. Januar 2027 bewilligt worden sind, bis zum Ende des jeweiligen Bewilligungszeitraums, längstens jedoch bis zum Ablauf des 31. Mai 2027, weiter anzuwenden. Soweit die Bewilligung des Sofortzuschlags über den 31. Mai 2027 hinausreicht, wird sie mit Ablauf dieses Tages unwirksam. Die leistungsberechtigte Person ist über die Unwirksamkeit der Bewilligung des Sofortzuschlags zu unterrichten.
 
 <!-- norm id="BJNE003100116" -->
 ## § 17 Einmalzahlung für den Monat Juli 2022

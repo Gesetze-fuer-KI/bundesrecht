@@ -7,7 +7,7 @@ stand: Geändert durch Art. 2 G v. 25.11.2025 I Nr. 286
 ausfertigung: '2025-09-30'
 quelle: https://www.gesetze-im-internet.de/battdg/
 doknr: BJNR0E90B0025
-builddate: '20260813215504'
+builddate: '20261231220143'
 ---
 
 # Gesetz zur Durchführung der Verordnung (EU) 2023/1542 betreffend Batterien und Altbatterien (BattDG)
@@ -237,18 +237,16 @@ Eine Information nach Satz 1 muss nicht veröffentlicht werden, wenn es sich um 
 <!-- gliederung id="BJNG000700000" ebene="3" -->
 #### Abschnitt 3 Rücknahme von Gerätealtbatterien und LV-Altbatterien
 
-<!-- norm id="BJNE001400000" -->
+<!-- norm id="BJNE001402130" -->
 ##### § 13 Sammelziele
 
-(1) Abweichend von Artikel 59 Absatz 3 Satz 1 Buchstabe a der Verordnung (EU) 2023/1542 müssen die Organisationen für Herstellerverantwortung, die für die Wahrnehmung der Herstellerverantwortung für Gerätebatterien zugelassen worden sind, jeweils im eigenen Rücknahme- und Sammelsystem nach Artikel 59 Absatz 1 Buchstabe a der Verordnung (EU) 2023/1542 in der Fassung vom 13. Juni 2024 für Gerätealtbatterien eine Sammelquote von mindestens 50 Prozent erreichen und dauerhaft sicherstellen. Die Masse der zurückgenommenen Altbatterien, die in Erfüllung der Auffangsammelpflicht nach § 12 Absatz 2 gesammelt werden, bleiben bei der Sammelquote nach Satz 1 unberücksichtigt.
+(1) Bei der Berechnung der Sammelquote nach Artikel 59 Absatz 3 Satz 2 in Verbindung mit Anhang XI der Verordnung (EU) 2023/1542 darf die Masse der im Berichtsjahr zurückgenommenen Blei-Säure-Gerätealt- batterien nur soweit herangezogen werden, als sie die Masse der von den jeweils im Berichtsjahr beteiligten Herstellern im Durchschnitt der vorausgegangenen drei Kalenderjahre erstmals auf dem Markt bereitgestellten Blei-Säure-Gerätebatterien, die im Geltungsbereich dieses Gesetzes für eine getrennte Erfassung zur Verfügung steht, nicht übersteigt.
 
-(2) Bei der Berechnung der Sammelquote nach Absatz 1 und Artikel 59 Absatz 3 Satz 2 in Verbindung mit Anhang XI der Verordnung (EU) 2023/1542 darf die Masse der im Berichtsjahr zurückgenommenen Blei-Säure-Gerätealtbatterien nur insoweit herangezogen werden, als sie die Masse der von den jeweils im Berichtsjahr beteiligten Herstellern im Durchschnitt der vorausgegangenen drei Kalenderjahre erstmals auf den Markt bereitgestellten Blei-Säure-Gerätebatterien, die im Geltungsbereich dieses Gesetzes für eine getrennte Erfassung zur Verfügung steht, nicht übersteigt.
+(2) Für die Berechnung der Sammelquote nach Absatz 1 und Artikel 59 Absatz 3 Satz 1 sowie Artikel 60 Absatz 3 Satz 1 der Verordnung (EU) 2023/1542 in Verbindung mit Anhang XI der Verordnung (EU) 2023/1542 bezogen auf das Berichtsjahr ist auf die Massen an Gerätebatterien oder LV-Batterien abzustellen, die insgesamt von den jeweils im Berichtsjahr an der Organisation für Herstellerverantwortung beteiligten Herstellern jeweils durchschnittlich in den dem Berichtsjahr vorangegangenen drei Kalenderjahren erstmals auf dem Markt bereitgestellt wurden.
 
-(3) Für die Berechnung der Sammelquote nach den Absätzen 1 und 2 und Artikel 59 Absatz 3 Satz 1 sowie Artikel 60 Absatz 3 Satz 1 der Verordnung (EU) 2023/1542 in Verbindung mit Anhang XI der Verordnung (EU) 2023/1542 bezogen auf das Berichtsjahr ist auf die Massen an Gerätebatterien oder LV-Batterien abzustellen, die insgesamt von den jeweils im Berichtsjahr an der Organisation für Herstellerverantwortung beteiligten Herstellern jeweils durchschnittlich in den dem Berichtsjahr vorangegangenen drei Kalenderjahren erstmals auf dem Markt bereitgestellt wurden.
+(3) Bei einem unterjährigen Wechsel eines Herstellers von einer Organisation für Herstellerverantwortung zu einer anderen Organisation für Herstellerverantwortung wird die erstmals auf dem Markt bereitgestellte Masse an Gerätebatterien oder Batterien für leichte Verkehrsmittel der dem Berichtsjahr vorangegangenen drei Kalenderjahre bei der Berechnung der Sammelquote nach den Absätzen 2 bis 3 und Artikel 59 Absatz 3 und Artikel 60 Absatz 3 der Verordnung (EU) 2023/1542 im zeitlichen Verhältnis der jeweiligen Beteiligung im Berichtsjahr der jeweiligen Organisation für Herstellerverantwortung zugerechnet. Hersteller, die die Beauftragung einer Organisation für Herstellerverantwortung beenden, ohne daran anschließend eine andere Organisation für Herstellerverantwortung zu beauftragen, gelten für die Berechnung der Sammelquote bis zum Ablauf des dritten Kalenderjahres nach Beendigung der Beauftragung als bei der bisherigen Organisation für Herstellerverantwortung beteiligt.
 
-(4) Bei einem unterjährigen Wechsel eines Herstellers von einer Organisation für Herstellerverantwortung zu einer anderen Organisation für Herstellerverantwortung wird die erstmals auf dem Markt bereitgestellte Masse an Gerätebatterien oder Batterien für leichte Verkehrsmittel der dem Berichtsjahr vorangegangenen drei Kalenderjahre bei der Berechnung der Sammelquote nach den Absätzen 1 bis 3 und Artikel 59 Absatz 3 und Artikel 60 Absatz 3 der Verordnung (EU) 2023/1542 im zeitlichen Verhältnis der jeweiligen Beteiligung im Berichtsjahr der jeweiligen Organisation für Herstellerverantwortung zugerechnet. Hersteller, die die Beauftragung einer Organisation für Herstellerverantwortung beenden, ohne daran anschließend eine andere Organisation für Herstellerverantwortung zu beauftragen, gelten für die Berechnung der Sammelquote bis zum Ablauf des dritten Kalenderjahres nach Beendigung der Beauftragung als bei der bisherigen Organisation für Herstellerverantwortung beteiligt.
-
-(5) Jeder Hersteller ist verpflichtet, der Organisation für Herstellerverantwortung, an der er beteiligt ist, die zur Erfüllung der Ermittlung der Sammelquote erforderlichen Daten auf Verlangen der Organisation für Herstellerverantwortung bereitzustellen. Absatz 1 gilt für Hersteller, die die erweiterte Herstellerverantwortung individuell wahrnehmen, entsprechend.
+(4) Jeder Hersteller ist verpflichtet, der Organisation für Herstellerverantwortung, an der er beteiligt ist, die zur Erfüllung der Ermittlung der Sammelquote erforderlichen Daten auf Verlangen der Organisation für Herstellerverantwortung bereitzustellen. Absatz 1 gilt für Hersteller, die die erweiterte Herstellerverantwortung individuell wahrnehmen entsprechend.
 
 <!-- norm id="BJNE001500000" -->
 ##### § 14 Rücknahmepflichten der Händler
@@ -867,7 +865,7 @@ Die Höhe des Zwangsgelds im Verwaltungszwangsverfahren des Bundesamtes für Wir
 <!-- gliederung id="BJNG002400000" ebene="1" -->
 ## Teil 7 Bußgeldvorschriften, Schlussbestimmungen
 
-<!-- norm id="BJNE006100000" -->
+<!-- norm id="BJNE006102130" -->
 ### § 60 Bußgeldvorschriften
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
@@ -879,7 +877,7 @@ Die Höhe des Zwangsgelds im Verwaltungszwangsverfahren des Bundesamtes für Wir
 - 2\. entgegen § 4 Absatz 3 Nummer 3 die Lagerhaltung, Verpackung, Adressierung oder den Versand einer Batterie vornimmt,
 - 3\. entgegen § 10 Absatz 2 Satz 1 einen Bericht nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet,
 - 4\. entgegen § 11 Absatz 5 Satz 1 eine Batterie nicht zurücknimmt,
-- 5\. entgegen § 13 Absatz 1 Satz 1 eine dort genannte Sammelquote nicht sicherstellt,
+- 5\. (weggefallen)
 - 6\. entgegen § 14 Absatz 3 Satz 1, § 16 Absatz 1, § 17 Absatz 1 oder 2 oder § 22 Absatz 2 eine Altbatterie einer Organisation für Herstellerverantwortung nicht überlässt,
 - 7\. entgegen § 19 Absatz 1 Satz 1 ein Pfand nicht oder nicht rechtzeitig erhebt,
 - 8\. entgegen § 19 Absatz 1 Satz 2 oder Absatz 2 Satz 2 ein Pfand nicht oder nicht rechtzeitig erstattet,
@@ -926,14 +924,14 @@ Die Höhe des Zwangsgelds im Verwaltungszwangsverfahren des Bundesamtes für Wir
 - 30\. einer vollziehbaren Anordnung nach Artikel 79 Absatz 4 Unterabsatz 1 oder Artikel 83 Absatz 2 zuwiderhandelt oder
 - 31\. entgegen Artikel 81 Absatz 2 nicht gewährleistet, dass eine Korrekturmaßnahme ergriffen wird.
 
-(3) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 12 Buchstabe c und des Absatzes 2 Nummer 14 bis 18, 20 und 22 mit einer Geldbuße bis zu fünfhunderttausend Euro, in den Fällen des Absatzes 1 Nummer 1 und 2, 4 bis 6, 11 und 12 Buchstabe a sowie in den Fällen des Absatzes 2 Nummer 10, 21, 23 bis 25, 30 und 31 mit einer Geldbuße bis zu hunderttausend Euro und in den übrigen Fällen mit einer Geldbuße bis zu zehntausend Euro geahndet werden.
+(3) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 12 Buchstabe c und des Absatzes 2 Nummer 14 bis 18, 20 und 22 mit einer Geldbuße bis zu fünfhunderttausend Euro, in den Fällen des Absatzes 1 Nummer 1 und 2, 4, 6, 11 und 12 Buchstabe a sowie in den Fällen des Absatzes 2 Nummer 10, 21, 23 bis 25, 30 und 31 mit einer Geldbuße bis zu hunderttausend Euro und in den übrigen Fällen mit einer Geldbuße bis zu zehntausend Euro geahndet werden.
 
-<!-- norm id="BJNE006200000" -->
+<!-- norm id="BJNE006201130" -->
 ### § 61 Zuständige Verwaltungsbehörde
 
 (1) Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist
 
-- 1\. in den Fällen des § 60 Absatz 1 Nummer 1 Buchstabe a, Nummer 2 bis 5, 11 und 12 Buchstabe a sowie des § 60 Absatz 2 Nummer 23 bis 25 das Umweltbundesamt und
+- 1\. in den Fällen des § 60 Absatz 1 Nummer 1 Buchstabe a, Nummer 2 bis 4, 11 und 12 Buchstabe a sowie des § 60 Absatz 2 Nummer 23 bis 25 das Umweltbundesamt und
 - 2\. in den Fällen des § 60 Absatz 1 Nummer 12 Buchstabe b und c sowie des § 60 Absatz 2 Nummer 14 bis 22 das Bundesamt für Wirtschaft und Ausfuhrkontrolle.
 
 (2) In den Fällen des Absatzes 1 fließen auch die im gerichtlichen Verfahren angeordneten Geldbußen und die Geldbeträge, deren Einziehung nach § 29a des Gesetzes über Ordnungswidrigkeiten gerichtlich angeordnet wurde, der Bundeskasse zu, die auch die der Staatskasse auferlegten Kosten trägt.

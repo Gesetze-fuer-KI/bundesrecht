@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 2 G v. 10.2.2026 I Nr. 39
 ausfertigung: '1982-12-23'
 quelle: https://www.gesetze-im-internet.de/irg/
 doknr: BJNR020710982
-builddate: '20261030220010'
+builddate: '20261231220110'
 ---
 
 # Gesetz über die internationale Rechtshilfe in Strafsachen (IRG)
@@ -997,7 +997,7 @@ Im Zusammenhang mit deutschen Rechtshilfeersuchen kann einem ausländischen Staa
 >
 > § 77: Änderung durch Art. 1 G v. 21.7.2004 I 1748 mWv 23.8.2004 nichtig gem. BVerfGE v. 18.7.2005; die Vorschrift gilt daher wieder in der am 22.8.2004 geltenden Fassung
 
-<!-- norm id="BJNE015609131" -->
+<!-- norm id="BJNE015612131" -->
 #### § 77a Elektronische Kommunikation und Aktenführung
 
 (1) Ist nach diesem Gesetz für die Leistung von Rechtshilfe die Einreichung schriftlicher Unterlagen einschließlich von Originalen oder beglaubigten Abschriften notwendig, können auch elektronische Dokumente vorgelegt werden, soweit dies durch Rechtsverordnung nach § 77b zugelassen ist. Die elektronischen Dokumente sind mit einer qualifizierten elektronischen Signatur zu versehen und müssen für die Bearbeitung durch eine Behörde oder ein Gericht geeignet sein. Das Gleiche gilt für Erklärungen, Anträge oder Begründungen, die nach diesem Gesetz ausdrücklich schriftlich abzufassen oder zu unterzeichnen sind.

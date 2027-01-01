@@ -7,7 +7,7 @@ stand: zuletzt geändert durch Art. 2 G v. 19.10.2026 I Nr. 314
 ausfertigung: '1954-07-09'
 quelle: https://www.gesetze-im-internet.de/wistrg_1954/
 doknr: BJNR001750954
-builddate: '20261022215501'
+builddate: '20261231220008'
 ---
 
 # Gesetz zur weiteren Vereinfachung des Wirtschaftsstrafrechts (WiStrG 1954)
@@ -67,13 +67,13 @@ begeht, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraf
 
 (3) Die Ordnungswidrigkeit und der Versuch einer Ordnungswidrigkeit können mit einer Geldbuße bis zu fünfundzwanzigtausend Euro geahndet werden.
 
-<!-- norm id="BJNE000602377" -->
+<!-- norm id="BJNE000603130" -->
 ### § 3 Verstöße gegen die Preisregelung
 
 (1) Ordnungswidrig handelt, wer in anderen als den in den §§ 1, 2 bezeichneten Fällen vorsätzlich oder fahrlässig einer Rechtsvorschrift über
 
 - 1\. Preise, Preisspannen, Zuschläge oder Abschläge,
-- 2\. Preisangaben,
+- 2\. (weggefallen)
 - 3\. Zahlungs- oder Lieferungsbedingungen oder
 - 4\. andere der Preisbildung oder dem Preisschutz dienende Maßnahmen
 

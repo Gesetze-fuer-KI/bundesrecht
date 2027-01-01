@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 3 G v. 12.8.2025 I Nr. 189
 ausfertigung: '1968-04-02'
 quelle: https://www.gesetze-im-internet.de/wastrg/
 doknr: BJNR201730968
-builddate: '20261230215611'
+builddate: '20261231220235'
 ---
 
 # Bundeswasserstraßengesetz (WaStrG)
@@ -725,7 +725,7 @@ Die Wasserstraßen- und Schifffahrtsverwaltung des Bundes ist dafür verantwortl
 
 (3) Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungswidrigkeiten ist die Generaldirektion Wasserstraßen und Schifffahrt.
 
-<!-- norm id="BJNE007605119" -->
+<!-- norm id="BJNE007606119" -->
 ### § 51 Ordnungswidrigkeitendatei
 
 (1) Die Generaldirektion Wasserstraßen und Schifffahrt führt eine Datei über die von ihr verfolgten Ordnungswidrigkeiten gemäß § 50 zum Zweck der Bearbeitung von Ordnungswidrigkeitenverfahren und der Vorgangsverwaltung.
@@ -757,7 +757,7 @@ Die Wasserstraßen- und Schifffahrtsverwaltung des Bundes ist dafür verantwortl
   - b) nach Rechtsvorschriften, die auf Grund dieses Gesetzes erlassen wurden,
   den Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes und der Wasserschutzpolizeien der Länder sowie der Bundeskasse,
 - 2\. zur Verfolgung von Straftaten oder Ordnungswidrigkeiten, die im Zusammenhang mit der als Ordnungswidrigkeit verfolgten Tat stehen, den Gerichten, Staatsanwaltschaften sowie den Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes und der Wasserschutzpolizeien der Länder oder
-- 3\. zur Vollstreckung von Bußgeldbescheiden oder von Anordnungen der Einziehung des Wertes von Taterträgen im Sinne des § 29a des Gesetzes über Ordnungswidrigkeiten den Gerichten, Staatsanwaltschaften und Hauptzollämtern.
+- 3\. zur Vollstreckung von Bußgeldbescheiden oder von Anordnungen der Einziehung des Wertes von Taterträgen im Sinne des § 29a des Gesetzes über Ordnungswidrigkeiten den Gerichten, Staatsanwaltschaften und Zolldirektionen.
 
 (5) Die nach Absatz 2 gespeicherten personenbezogenen Daten sind zu löschen, soweit sie für die Aufgaben nach Absatz 1 nicht mehr erforderlich sind, spätestens jedoch nach dem Ende der Vollstreckungsverjährung. Dies gilt nicht, soweit bei Verfahren von besonderer Bedeutung eine längere Frist erforderlich ist.
 

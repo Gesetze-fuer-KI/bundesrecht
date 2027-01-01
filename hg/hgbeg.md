@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 7 G v. 21.12.2026 I Nr. 412
 ausfertigung: '1897-05-10'
 quelle: https://www.gesetze-im-internet.de/hgbeg/
 doknr: BJNR004370897
-builddate: '20261222215519'
+builddate: '20261231220026'
 ---
 
 # Einführungsgesetz zum Handelsgesetzbuch (HGBEG)
@@ -890,3 +890,11 @@ Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes od
 - 3\. Wertpapierinstitute im Sinne des § 2 Absatz 1 des Wertpapierinstitutsgesetzes sind,
 
 § 257 Absatz 4 des Handelsgesetzbuchs in der ab dem 1. Januar 2025 geltenden Fassung erstmals auf Unterlagen anzuwenden, deren Aufbewahrungsfrist nach § 257 Absatz 4 des Handelsgesetzbuchs in der bis einschließlich 31. Dezember 2024 geltenden Fassung am 1. Januar 2026 noch nicht abgelaufen ist.
+
+<!-- gliederung id="BJNG005700129" ebene="1" -->
+## Siebenundfünfzigster Abschnitt Übergangsvorschrift zum Gesetz zur Fortentwicklung von Kassenaufzeichnungen, zur Bekämpfung von Steuerhinterziehung, zur weiteren Digitalisierung handels- und steuerrechtlicher Aufzeichnungen sowie zur Änderung weiterer Gesetze
+
+<!-- norm id="BJNE008900129" -->
+### Art 96
+
+§ 257 Absatz 3 Satz 1 des Handelsgesetzbuchs in der ab dem 1. Januar 2027 geltenden Fassung gilt erstmals für Unterlagen, deren Aufbewahrungsfrist am 1. Januar 2027 noch nicht abgelaufen ist.

@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 1 V v. 22.6.2026 I Nr. 190
 ausfertigung: '2022-09-29'
 quelle: https://www.gesetze-im-internet.de/dipav/
 doknr: BJNR156800022
-builddate: '20261230215601'
+builddate: '20261231220215'
 ---
 
 # Verordnung zur Prüfung der Erstattungsfähigkeit digitaler Pflegeanwendungen nach dem Elften Buch Sozialgesetzbuch (DiPAV)
@@ -98,7 +98,7 @@ Auf Grund des § 78a Absatz 6 und 9 Satz 3 des Elften Buches Sozialgesetzbuch �
 
 (2) Aus begründetem Anlass darf das Bundesinstitut für Arzneimittel und Medizinprodukte zusätzliche Prüfungen vornehmen. Hierzu kann es vom Hersteller der digitalen Pflegeanwendung die Vorlage der erforderlichen Nachweise, insbesondere die für das Konformitätsbewertungsverfahren notwendigen Erklärungen und Bescheinigungen, verlangen. § 3 Absatz 3 Satz 3 gilt entsprechend.
 
-<!-- norm id="BJNE000601126" -->
+<!-- norm id="BJNE000602126" -->
 ### § 5 Anforderungen an Datenschutz und Datensicherheit
 
 (1) Digitale Pflegeanwendungen müssen die gesetzlichen Vorgaben des Datenschutzes und die Anforderungen an die Datensicherheit nach dem Stand der Technik unter Berücksichtigung der Art der verarbeiteten Daten und der damit verbundenen Schutzstufen sowie des Schutzbedarfs gewährleisten.
@@ -110,7 +110,7 @@ Auf Grund des § 78a Absatz 6 und 9 Satz 3 des Elften Buches Sozialgesetzbuch �
 
 (3) Die personenbezogenen Daten, die im Rahmen der Nutzung einer digitalen Pflegeanwendung und der sie ergänzenden Unterstützungsleistungen verarbeitet werden, dürfen nur aufgrund einer Einwilligung nach Artikel 9 Absatz 2 Buchstabe a der Verordnung (EU) 2016/679 (Datenschutz-Grundverordnung) und ausschließlich zu den folgenden Zwecken verarbeitet werden:
 
-- 1\. zur Gewährung und Erbringung der ergänzenden Unterstützungsleistungen nach § 39a des Elften Buches Sozialgesetzbuch sowie der bestimmungsgemäßen Versorgung mit der digitalen Pflegeanwendung nach § 40a des Elften Buches Sozialgesetzbuch,
+- 1\. zur Gewährung und Erbringung der ergänzenden Unterstützungsleistungen nach § 40c des Elften Buches Sozialgesetzbuch sowie der bestimmungsgemäßen Versorgung mit der digitalen Pflegeanwendung nach § 40a des Elften Buches Sozialgesetzbuch,
 - 2\. zu dem Nachweis des pflegerischen Nutzens im Rahmen einer Erprobung nach § 78a Absatz 6a des Elften Buches Sozialgesetzbuch,
 - 3\. zur dauerhaften Gewährleistung der Sicherheit, der Funktionstauglichkeit, der altersgerechten Nutzbarkeit und der qualitätsorientierten Weiterentwicklung der Versorgung mit der digitalen Pflegeanwendung.
 
@@ -278,7 +278,7 @@ Im Umfang geringfügige und lediglich redaktionelle Änderungen der Angaben und 
 <!-- gliederung id="BJNG000501126" ebene="1" -->
 ## Abschnitt 5 Inhalte und Veröffentlichung des Verzeichnisses für digitale Pflegeanwendungen
 
-<!-- norm id="BJNE001701126" -->
+<!-- norm id="BJNE001702126" -->
 ### § 19 Inhalte des elektronischen Verzeichnisses
 
 (1) Das Bundesinstitut für Arzneimittel und Medizinprodukte listet im Verzeichnis für digitale Pflegeanwendungen die nach § 40a des Elften Buches Sozialgesetzbuch erstattungsfähigen digitalen Pflegeanwendungen. Jede digitale Pflegeanwendung erhält eine eineindeutige Verzeichnisnummer. Die Aufnahme in das Verzeichnis für digitale Pflegeanwendungen erfolgt ausschließlich für die von dem Hersteller angegebenen Gruppen der Pflegebedürftigen und sonstigen Nutzer.
@@ -291,7 +291,7 @@ Im Umfang geringfügige und lediglich redaktionelle Änderungen der Angaben und 
 - 2\. den nach § 11 vorgelegten Studien in Form von Zusammenfassungen zum Forschungsdesign und zu den Ergebnissen einschließlich eines Verweises auf den Ort der Registrierung sowie auf den Ort der vollumfänglichen Veröffentlichung der Studien nach § 11 Absatz 5 im Internet,
 - 3\. den Vergütungsbeträgen nach § 78a Absatz 1 des Elften Buches Sozialgesetzbuch,
 - 4\. den Mehrkosten, die Pflegebedürftige nach § 40a Absatz 2 des Elften Buches Sozialgesetzbuch selbst zu tragen haben, sofern zutreffend, und
-- 5\. den vom Hersteller für erforderlich gehaltenen ergänzenden Unterstützungsleistungen nach § 39a des Elften Buches Sozialgesetzbuch.
+- 5\. den vom Hersteller für erforderlich gehaltenen ergänzenden Unterstützungsleistungen nach § 40c des Elften Buches Sozialgesetzbuch.
 
 Neben den Angaben nach Satz 1 ist im Verzeichnis für digitale Pflegeanwendungen zu veröffentlichen, ob eine digitale Pflegeanwendung desselben Herstellers mit einer im Wesentlichen gleichen Zweckbestimmung, Wirkungsweise oder Funktion auch als digitale Gesundheitsanwendung in dem Verzeichnis für digitale Gesundheitsanwendungen nach § 139e Absatz 1 des Fünften Buches Sozialgesetzbuch gelistet ist.
 
@@ -489,7 +489,7 @@ Für die Erstattung von Auslagen gilt § 12 Absatz 1 des Bundesgebührengesetzes
 <!-- gliederung id="BJNG000901126" ebene="1" -->
 ## Abschnitt 9 Inhalte des Berichtes über digitale Pflegeanwendungen
 
-<!-- norm id="BJNE003401126" -->
+<!-- norm id="BJNE003402126" -->
 ### § 36 Inhalte des Berichtes über digitale Pflegeanwendungen
 
 (1) Der Bericht nach § 78a Absatz 9 des Elften Buches Sozialgesetzbuch enthält insbesondere Folgendes:
@@ -508,7 +508,7 @@ Für die Erstattung von Auslagen gilt § 12 Absatz 1 des Bundesgebührengesetzes
   - c) den Leistungsausgaben für digitale Pflegeanwendungen insgesamt, unterteilt nach dauerhaft und zur Erprobung aufgenommen sowie aufgeschlüsselt nach Pflegegrad,
   - d) den Leistungsausgaben für ergänzende Unterstützungsleistungen insgesamt und aufgeschlüsselt nach Pflegegrad;
 - 4\. Informationen zu Schiedsverfahren;
-- 5\. eine Darstellung, auf welche Art und in welchem Umfang Pflegekassen ihre Versicherten über Leistungen nach den §§ 39a, 40a und 40b des Elften Buches Sozialgesetzbuch informieren.
+- 5\. eine Darstellung, auf welche Art und in welchem Umfang Pflegekassen ihre Versicherten über Leistungen nach den §§ 40a bis 40c des Elften Buches Sozialgesetzbuch informieren.
 
 Die Angaben nach Satz 1 Nummer 2 und 3 sind nach Alter, Geschlechtsidentität und Wohnort nach Bundesland zu erheben.
 

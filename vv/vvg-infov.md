@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 13 G v. 26.5.2026 I Nr. 156
 ausfertigung: '2007-12-18'
 quelle: https://www.gesetze-im-internet.de/vvg-infov/
 doknr: BJNR300400007
-builddate: '20260601215502'
+builddate: '20261231220259'
 ---
 
 # Verordnung über Informationspflichten bei Versicherungsverträgen (VVG-InfoV)
@@ -62,7 +62,7 @@ Auf Grund des § 7 Abs. 2 und 3 des Versicherungsvertragsgesetzes vom 23. Novemb
 
 (2) Soweit die Mitteilung durch Übermittlung der Vertragsbestimmungen einschließlich der Allgemeinen Versicherungsbedingungen erfolgt, bedürfen die Informationen nach Absatz 1 Nr. 3, 13 und 15 einer hervorgehobenen und deutlich gestalteten Form.
 
-<!-- norm id="BJNE000304360" -->
+<!-- norm id="BJNE000305123" -->
 ## § 2 Informationspflichten bei der Lebensversicherung, der Berufsunfähigkeitsversicherung und der Unfallversicherung mit Prämienrückgewähr
 
 (1) Bei der Lebensversicherung hat der Versicherer dem Versicherungsnehmer gemäß § 7 Abs. 1 Satz 1 des Versicherungsvertragsgesetzes zusätzlich zu den in § 1 Abs. 1 genannten Informationen die folgenden Informationen zur Verfügung zu stellen:
@@ -94,7 +94,7 @@ Auf Grund des § 7 Abs. 2 und 3 des Versicherungsvertragsgesetzes vom 23. Novemb
 - 1\. stets die jährliche Wertentwicklung vor Kosten zugrunde zu legen, die bei der Berechnung des Gesamtkostenindikators nach Anhang VI der Delegierten Verordnung (EU) 2017/653 verwendet würde, und
 - 2\. die in diesem Gesamtkostenindikator enthaltene Kostenkomponente für das biometrische Risiko zu übernehmen, wenn das zugrunde liegende Produkt eine zumindest 90-prozentige Beteiligung an Risikoüberschüssen gewährleistet.
 
-Die jährliche Wertentwicklung vor Kosten kann durch einen angemessenen Schätzwert ersetzt werden, wenn der in Satz 2 genannte Gesamtkostenindikator nicht zu berechnen ist. Die Sätze 1 bis 3 sind nicht anzuwenden auf Altersvorsorgeverträge und Basisrentenverträge im Sinne der §§ 1 und 2 des Altersvorsorgeverträge-Zertifizierungsgesetzes.
+Die jährliche Wertentwicklung vor Kosten kann durch einen angemessenen Schätzwert ersetzt werden, wenn der in Satz 2 genannte Gesamtkostenindikator nicht zu berechnen ist. Die Sätze 1 bis 3 sind nicht anzuwenden auf Altersvorsorgeverträge im Sinne des § 1 des Altersvorsorgeverträge-Zertifizierungsgesetzes.
 
 <!-- norm id="BJNE000404119" -->
 ## § 3 Informationspflichten bei der Krankenversicherung
@@ -129,14 +129,15 @@ Die jährliche Wertentwicklung vor Kosten kann durch einen angemessenen Schätzw
 
 (3) Die in §§ 1 bis 4 vorgesehenen Informationspflichten bleiben unberührt.
 
-<!-- norm id="BJNE000701118" -->
+<!-- norm id="BJNE000702123" -->
 ## § 6 Informationspflichten während der Laufzeit des Vertrages
 
 (1) Der Versicherer hat dem Versicherungsnehmer während der Laufzeit des Versicherungsvertrages folgende Informationen mitzuteilen:
 
 - 1\. jede Änderung der Identität oder der ladungsfähigen Anschrift des Versicherers und der etwaigen Niederlassung, über die der Vertrag abgeschlossen worden ist;
 - 2\. Änderungen bei den Angaben nach § 1 Abs. 1 Nr. 6 Buchstabe b, Nr. 7 bis 9 und 14 sowie nach § 2 Abs. 1 Nr. 3 bis 7, sofern sie sich aus Änderungen von Rechtsvorschriften ergeben;
-- 3\. soweit nach dem Vertrag eine Überschussbeteiligung vorgesehen ist, alljährlich eine Information über den Stand der Überschussbeteiligung sowie Informationen darüber, inwieweit diese Überschussbeteiligung garantiert ist; dies gilt nicht für die Krankenversicherung.
+- 3\. soweit nach dem Vertrag eine Überschussbeteiligung vorgesehen ist, alljährlich eine Information über den Stand der Überschussbeteiligung sowie Informationen darüber, inwieweit diese Überschussbeteiligung garantiert ist; dies gilt nicht für die Krankenversicherung;
+- 4\. bei Basisrentenverträgen gemäß § 2 des Altersvorsorgeverträge-Zertifizierungsgesetzes alljährlich die im abgelaufenen Beitragsjahr angefallenen tatsächlichen Kosten.
 
 (2) Bei der substitutiven Krankenversicherung nach § 146 Absatz 1 des Versicherungsaufsichtsgesetzes hat der Versicherer bei jeder Prämienerhöhung unter Beifügung des Textes der gesetzlichen Regelung auf die Möglichkeit des Tarifwechsels (Umstufung) gemäß § 204 des Versicherungsvertragsgesetzes hinzuweisen. Bei Versicherten, die das 60. Lebensjahr vollendet haben, ist der Versicherungsnehmer auf Tarife, die einen gleichartigen Versicherungsschutz wie die bisher vereinbarten Tarife bieten und bei denen eine Umstufung zu einer Prämienreduzierung führen würde, hinzuweisen. Der Hinweis muss solche Tarife enthalten, die bei verständiger Würdigung der Interessen des Versicherungsnehmers für eine Umstufung besonders in Betracht kommen. Zu den in Satz 2 genannten Tarifen zählen jedenfalls diejenigen Tarife mit Ausnahme des Basistarifs, die jeweils im abgelaufenen Geschäftsjahr den höchsten Neuzugang, gemessen an der Zahl der versicherten Personen, zu verzeichnen hatten. Insgesamt dürfen nicht mehr als zehn Tarife genannt werden. Dabei ist jeweils anzugeben, welche Prämien für die versicherten Personen im Falle eines Wechsels in den jeweiligen Tarif zu zahlen wären. Darüber hinaus ist auf die Möglichkeit eines Wechsels in den Standardtarif oder Basistarif hinzuweisen. Dabei sind die Voraussetzungen des Wechsels in den Standardtarif oder Basistarif, die in diesem Falle zu entrichtende Prämie sowie die Möglichkeit einer Prämienminderung im Basistarif gemäß § 152 Absatz 4 des Versicherungsaufsichtsgesetzes mitzuteilen. Auf Anfrage ist dem Versicherungsnehmer der Übertragungswert gemäß § 146 Absatz 1 Nummer 5 des Versicherungsaufsichtsgesetzes anzugeben; ab dem 1. Januar 2013 ist der Übertragungswert jährlich mitzuteilen.
 

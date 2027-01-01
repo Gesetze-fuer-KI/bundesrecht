@@ -6,7 +6,7 @@ kurztitel: Pflegeberufebeteiligungsverordnung
 ausfertigung: '2026-02-10'
 quelle: https://www.gesetze-im-internet.de/pflbbetv/
 doknr: BJNR0290A0026
-builddate: '20261230215534'
+builddate: '20261231220125'
 ---
 
 # Verordnung über die Beteiligung der maßgeblichen Organisationen der Pflegeberufe auf Bundesebene (PflBBetV)
@@ -66,14 +66,14 @@ Hat der Spitzenverband Bund der Pflegekassen oder ein anderer Vereinbarungspartn
 
 (2) Die Beteiligung der weiteren Körperschaften und Organisationen nach Absatz 1 Satz 1 soll frühzeitig erfolgen. Um die weiteren Körperschaften und Organisationen nach Absatz 1 Satz 1 in die Lage zu versetzen, eine Stellungnahme nach Absatz 1 Satz 1 einzureichen, werden diesen von den maßgeblichen Organisationen der Pflegeberufe auf Bundesebene die dafür erforderlichen Unterlagen rechtzeitig zur Verfügung gestellt.
 
-<!-- norm id="BJNE000800000" -->
+<!-- norm id="BJNE000801126" -->
 ## § 7 Erstattung von Reisekosten und Ersatz des Verdienstausfalls
 
 (1) Ehrenamtlich Tätige, die nach Maßgabe von § 5 von den maßgeblichen Organisationen der Pflegeberufe auf Bundesebene in die Gremien des Qualitätsausschusses nach § 113b des Elften Buches Sozialgesetzbuch entsandt werden, haben Anspruch auf Erstattung der Reisekosten in entsprechender Anwendung der Vorschriften des Bundesreisekostengesetzes sowie auf den Ersatz des Verdienstausfalls in entsprechender Anwendung des § 41 Absatz 2 des Vierten Buches Sozialgesetzbuch. Im Fall einer Erstattung der Reisekosten und des Ersatzes des Verdienstausfalls durch Dritte kommt eine Erstattung oder ein Ersatz nach dieser Vorschrift nicht in Betracht.
 
 (2) Der Antrag ist an die Geschäftsstelle nach § 113b Absatz 6 des Elften Buches Sozialgesetzbuch zu richten. Das Nähere regeln die Vereinbarungspartner nach § 113b Absatz 7 des Elften Buches Sozialgesetzbuch.
 
-(3) Die Kosten nach Absatz 1 werden aus den Mitteln des Ausgleichsfonds der Pflegeversicherung gemäß § 8 Absatz 4 des Elften Buches Sozialgesetzbuch getragen.
+(3) Die Kosten nach Absatz 1 werden aus den Mitteln des Ausgleichsfonds der Pflegeversicherung gemäß § 113b Absatz 11 des Elften Buches Sozialgesetzbuch getragen.
 
 <!-- norm id="BJNE000900000" -->
 ## § 8 Übergangsregelung

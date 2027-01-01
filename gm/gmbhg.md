@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 5 G v. 30.11.2026 I Nr. 361
 ausfertigung: '1892-04-20'
 quelle: https://www.gesetze-im-internet.de/gmbhg/
 doknr: BJNR004770892
-builddate: '20261202215516'
+builddate: '20261231220027'
 ---
 
 # Gesetz betreffend die Gesellschaften mit beschränkter Haftung (GmbHG)
@@ -230,16 +230,16 @@ Bestimmt das Gesetz oder der Gesellschaftsvertrag, dass von der Gesellschaft etw
 
 Auf jeden Geschäftsanteil ist eine Einlage zu leisten. Die Höhe der zu leistenden Einlage richtet sich nach dem bei der Errichtung der Gesellschaft im Gesellschaftsvertrag festgesetzten Nennbetrag des Geschäftsanteils. Im Fall der Kapitalerhöhung bestimmt sich die Höhe der zu leistenden Einlage nach dem in der Übernahmeerklärung festgesetzten Nennbetrag des Geschäftsanteils.
 
-<!-- norm id="BJNE001801140" -->
+<!-- norm id="BJNE001802129" -->
 ### § 15 Übertragung von Geschäftsanteilen
 
 (1) Die Geschäftsanteile sind veräußerlich und vererblich.
 
 (2) Erwirbt ein Gesellschafter zu seinem ursprünglichen Geschäftsanteil weitere Geschäftsanteile, so behalten dieselben ihre Selbständigkeit.
 
-(3) Zur Abtretung von Geschäftsanteilen durch Gesellschafter bedarf es eines in notarieller Form geschlossenen Vertrags.
+(3) Zur Abtretung von Geschäftsanteilen durch Gesellschafter bedarf es eines in notarieller Form geschlossenen Vertrages. Die notarielle Beurkundung der Abtretung kann auch mittels Videokommunikation gemäß den §§ 16a bis 16e des Beurkundungsgesetzes erfolgen. Bei der Erfüllung der Amtspflichten nach § 17 Absatz 1 des Beurkundungsgesetzes soll der Notar in besonderer Weise dafür Sorge tragen, dass unerfahrene und ungewandte Beteiligte durch das Beurkundungsverfahren mittels Videokommunikation nicht benachteiligt werden.
 
-(4) Der notariellen Form bedarf auch eine Vereinbarung, durch welche die Verpflichtung eines Gesellschafters zur Abtretung eines Geschäftsanteils begründet wird. Eine ohne diese Form getroffene Vereinbarung wird jedoch durch den nach Maßgabe des vorigen Absatzes geschlossenen Abtretungsvertrag gültig.
+(4) Der notariellen Form bedarf auch eine Vereinbarung, durch welche die Verpflichtung eines Gesellschafters zur Abtretung eines Geschäftsanteils begründet wird; Absatz 3 Satz 2 und 3 gilt entsprechend. Eine ohne diese Form getroffene Vereinbarung wird jedoch durch den nach Maßgabe des vorigen Absatzes geschlossenen Abtretungsvertrag gültig.
 
 (5) Durch den Gesellschaftsvertrag kann die Abtretung der Geschäftsanteile an weitere Voraussetzungen geknüpft, insbesondere von der Genehmigung der Gesellschaft abhängig gemacht werden.
 
@@ -554,14 +554,14 @@ Der Bestimmung der Gesellschafter unterliegen:
 - 7\. die Bestellung von Prokuristen und von Handlungsbevollmächtigten zum gesamten Geschäftsbetrieb;
 - 8\. die Geltendmachung von Ersatzansprüchen, welche der Gesellschaft aus der Gründung oder Geschäftsführung gegen Geschäftsführer oder Gesellschafter zustehen, sowie die Vertretung der Gesellschaft in Prozessen, welche sie gegen die Geschäftsführer zu führen hat.
 
-<!-- norm id="BJNE005303140" -->
+<!-- norm id="BJNE005304129" -->
 ### § 47 Abstimmung
 
 (1) Die von den Gesellschaftern in den Angelegenheiten der Gesellschaft zu treffenden Bestimmungen erfolgen durch Beschlußfassung nach der Mehrheit der abgegebenen Stimmen.
 
 (2) Jeder Euro eines Geschäftsanteils gewährt eine Stimme.
 
-(3) Vollmachten bedürfen zu ihrer Gültigkeit der Textform.
+(3) Vollmachten bedürfen zu ihrer Gültigkeit der Textform. Die notarielle Errichtung der Vollmacht kann auch mittels Videokommunikation gemäß den §§ 16a bis 16e des Beurkundungsgesetzes erfolgen.
 
 (4) Ein Gesellschafter, welcher durch die Beschlußfassung entlastet oder von einer Verbindlichkeit befreit werden soll, hat hierbei kein Stimmrecht und darf ein solches auch nicht für andere ausüben. Dasselbe gilt von einer Beschlußfassung, welche die Vornahme eines Rechtsgeschäfts oder die Einleitung oder Erledigung eines Rechtsstreits gegenüber einem Gesellschafter betrifft.
 
@@ -651,10 +651,10 @@ Für die gerichtliche Entscheidung über das Auskunfts- und Einsichtsrecht finde
 
 (3) Die Abänderung hat keine rechtliche Wirkung, bevor sie in das Handelsregister des Sitzes der Gesellschaft eingetragen ist.
 
-<!-- norm id="BJNE006203360" -->
+<!-- norm id="BJNE006204129" -->
 ### § 55 Erhöhung des Stammkapitals
 
-(1) Wird eine Erhöhung des Stammkapitals beschlossen, so bedarf es zur Übernahme jedes Geschäftsanteils an dem erhöhten Kapital einer notariell aufgenommenen oder beglaubigten Erklärung des Übernehmers. Die notarielle Aufnahme oder Beglaubigung der Erklärung kann auch mittels Videokommunikation gemäß den §§ 16a bis 16e und 40a des Beurkundungsgesetzes erfolgen.
+(1) Wird eine Erhöhung des Stammkapitals beschlossen, so bedarf es zur Übernahme jedes Geschäftsanteils an dem erhöhten Kapital einer notariell aufgenommenen oder beglaubigten Erklärung des Übernehmers. Die notarielle Aufnahme oder Beglaubigung der Erklärung kann auch mittels Videokommunikation gemäß den §§ 16a bis 16e und 40a des Beurkundungsgesetzes erfolgen. Die in Satz 1 bestimmte Form gilt auch für eine Vollmacht zur Abgabe der Erklärung. Die notarielle Errichtung einer Vollmacht kann auch mittels Videokommunikation gemäß den §§ 16a bis 16e des Beurkundungsgesetzes erfolgen.
 
 (2) Zur Übernahme eines Geschäftsanteils können von der Gesellschaft die bisherigen Gesellschafter oder andere Personen, welche durch die Übernahme ihren Beitritt zu der Gesellschaft erklären, zugelassen werden. Im letzteren Fall sind außer dem Nennbetrag des Geschäftsanteils auch sonstige Leistungen, zu welchen der Beitretende nach dem Gesellschaftsvertrag verpflichtet sein soll, in der in Absatz 1 bezeichneten Urkunde ersichtlich zu machen.
 

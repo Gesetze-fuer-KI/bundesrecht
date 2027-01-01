@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 11 G v. 8.12.2026 I Nr. 372
 ausfertigung: '2009-06-18'
 quelle: https://www.gesetze-im-internet.de/pauswg/
 doknr: BJNR134610009
-builddate: '20261229215608'
+builddate: '20261231220209'
 ---
 
 # Gesetz über Personalausweise und den elektronischen Identitätsnachweis (PAuswG)
@@ -480,7 +480,7 @@ Dabei sind dem jeweiligen Stand der Technik entsprechende Maßnahmen zur Sichers
 
 (2) Der Identifizierungsdiensteanbieter hat die personenbezogenen Daten des Ausweisinhabers zu löschen, sobald die Identifizierung abgeschlossen und gegebenenfalls das elektronische Formular sowie die auf Grund gesetzlicher Aufzeichnungspflichten aufgezeichneten Daten an den Auftraggeber übermittelt wurden.
 
-<!-- norm id="BJNE002105130" -->
+<!-- norm id="BJNE002106130" -->
 ### § 20 Verwendung durch öffentliche und nichtöffentliche Stellen
 
 (1) Der Inhaber kann den Ausweis bei öffentlichen und nichtöffentlichen Stellen als Identitätsnachweis und Legitimationspapier verwenden.
@@ -490,7 +490,7 @@ Dabei sind dem jeweiligen Stand der Technik entsprechende Maßnahmen zur Sichers
 (3) Die Seriennummern dürfen nicht mit Hilfe automatisierter Verfahren zum Abruf oder zur Verknüpfung personenbezogener Daten verwendet werden. Abweichend hiervon dürfen die Seriennummern mit Hilfe automatisierter Verfahren zum Abruf verwenden
 
 - 1\. die Personalausweisbehörden zur Erfüllung ihrer Aufgaben,
-- 2\. die Polizeibehörden des Bundes und der Länder, der Militärische Abschirmdienst, der Bundesnachrichtendienst, die Verfassungsschutzbehörden des Bundes und der Länder, die Steuerfahndungsdienststellen der Länder, der Zollfahndungsdienst und die Hauptzollämter zur Klärung,
+- 2\. die Polizeibehörden des Bundes und der Länder, der Militärische Abschirmdienst, der Bundesnachrichtendienst, die Verfassungsschutzbehörden des Bundes und der Länder, die Steuerfahndungsdienststellen der Länder, die Behörden der Zollverwaltung zur Klärung,
   - a) wer Inhaber des Personalausweises ist für den Fall, dass eine ausländische öffentliche Stelle die Seriennummer des Personalausweises übermittelt hat und anhand der übrigen von der ausländischen Stelle übermittelten Daten eine Feststellung des Ausweisinhabers nicht möglich ist,
   - b) ob der Personalausweis durch einen Nichtberechtigten genutzt wird oder
   - c) ob der Personalausweis für ungültig erklärt oder abhandengekommen ist.
@@ -633,12 +633,12 @@ Hinsichtlich der Daten, die auch im Melderegister gespeichert sind, müssen die 
 
 (4) Die Daten des Personalausweisregisters und des Melderegisters dürfen zur Berichtigung des jeweils anderen Registers verwendet werden.
 
-<!-- norm id="BJNE002604130" -->
+<!-- norm id="BJNE002605130" -->
 ### § 25 Datenübertragung und automatisierter Abruf von Lichtbildern
 
 (1) In den Fällen des § 24 Abs. 2 dürfen personenbezogene Daten auch durch Datenübertragung übermittelt werden. § 12 Abs. 1 Satz 3 gilt entsprechend.
 
-(2) Die Ordnungsbehörden dürfen das Lichtbild zum Zweck der Verfolgung von Verkehrsordnungswidrigkeiten im automatisierten Verfahren abrufen, wenn die Personalausweisbehörde auf andere Weise nicht erreichbar ist und ein weiteres Abwarten den Ermittlungszweck gefährden würde. Zuständig für den Abruf sind die Polizeivollzugsbehörden auf Ebene der Landkreise und kreisfreien Städte, die durch Landesrecht bestimmt werden. Die abrufende Behörde trägt die Verantwortung dafür, dass die Voraussetzungen der Absätze 1 und 2 Satz 1 vorliegen. Die Polizeibehörden des Bundes und der Länder, der Militärische Abschirmdienst, der Bundesnachrichtendienst, die Verfassungsschutzbehörden des Bundes und der Länder, Steuerfahndungsdienststellen der Länder, der Zollfahndungsdienst und die Hauptzollämter dürfen das Lichtbild zur Erfüllung ihrer Aufgaben im automatisierten Verfahren abrufen. Ferner dürfen die zur Ausstellung
+(2) Die Ordnungsbehörden dürfen das Lichtbild zum Zweck der Verfolgung von Verkehrsordnungswidrigkeiten im automatisierten Verfahren abrufen, wenn die Personalausweisbehörde auf andere Weise nicht erreichbar ist und ein weiteres Abwarten den Ermittlungszweck gefährden würde. Zuständig für den Abruf sind die Polizeivollzugsbehörden auf Ebene der Landkreise und kreisfreien Städte, die durch Landesrecht bestimmt werden. Die abrufende Behörde trägt die Verantwortung dafür, dass die Voraussetzungen der Absätze 1 und 2 Satz 1 vorliegen. Die Polizeibehörden des Bundes und der Länder, der Militärische Abschirmdienst, der Bundesnachrichtendienst, die Verfassungsschutzbehörden des Bundes und der Länder, Steuerfahndungsdienststellen der Länder, die Behörden der Zollverwaltung dürfen das Lichtbild zur Erfüllung ihrer Aufgaben im automatisierten Verfahren abrufen. Ferner dürfen die zur Ausstellung
 
 - 1\. des Führerscheins,
 - 2\. des Fahrerqualifizierungsnachweises oder

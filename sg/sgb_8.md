@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 9 G v. 23.4.2026 I Nr. 111
 ausfertigung: '1990-06-26'
 quelle: https://www.gesetze-im-internet.de/sgb_8/
 doknr: BJNR111630990
-builddate: '20260731215514'
+builddate: '20261231220151'
 ---
 
 # Sozialgesetzbuch (SGB) - Achtes Buch (VIII) - Kinder- und Jugendhilfe - (Artikel 1 des Gesetzes v. 26. Juni 1990, BGBl. I S. 1163) (SGB 8)
@@ -2114,7 +2114,7 @@ als Bundesstatistik durchzuführen.
 
 (2) Zur Verfolgung der gesellschaftlichen Entwicklung im Bereich der elterlichen Sorge sind im Rahmen der Kinder- und Jugendhilfestatistik auch laufende Erhebungen über Sorgeerklärungen durchzuführen.
 
-<!-- norm id="BJNE012522126" -->
+<!-- norm id="BJNE012523126" -->
 ### § 99 Erhebungsmerkmale
 
 (1) Erhebungsmerkmale bei den Erhebungen über Hilfe zur Erziehung nach den §§ 27 bis 35, Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche nach § 35a und Hilfe für junge Volljährige nach § 41 sind
@@ -2209,8 +2209,8 @@ gegliedert nach Geschlecht, Altersgruppen und zusätzlich bei Nummer 4 nach dem 
   - e) Anzahl der Schließtage an regulären Öffnungstagen im vorangegangenen Jahr sowie
   - f) Öffnungszeiten,
 - 2\. für jede dort tätige Person
-  - a) Geschlecht und Beschäftigungsumfang,
-  - b) für das pädagogisch und in der Verwaltung tätige Personal zusätzlich Geburtsmonat und Geburtsjahr, die Art des Berufsausbildungsabschlusses, Stellung im Beruf, Art der Beschäftigung und Arbeitsbereiche einschließlich Gruppenzugehörigkeit, Monat und Jahr des Beginns der Tätigkeit in der derzeitigen Einrichtung,
+  - a) Geschlecht, Arbeitsbereiche und Beschäftigungsumfang,
+  - b) für das pädagogisch tätige Personal zusätzlich Geburtsmonat und Geburtsjahr, die Art des Berufsbildungsabschlusses, Stellung im Beruf, Art der Beschäftigung, einschließlich Gruppenzugehörigkeit je Arbeitsbereich, Monat und Jahr des Beginns der Tätigkeit in der derzeitigen Einrichtung, sowie zusätzlich bei Personen, die sich in berufsabschlussbezogenen Qualifizierungen, insbesondere in Ausbildung oder Studium, befinden, die Art und das Jahr der Qualifizierung,
 - 3\. für die dort geförderten Kinder
   - a) Geschlecht, Geburtsmonat und Geburtsjahr sowie Schulbesuch und Klassenstufe,
   - b) ausländische Herkunft mindestens eines Elternteils,
@@ -2224,7 +2224,7 @@ gegliedert nach Geschlecht, Altersgruppen und zusätzlich bei Nummer 4 nach dem 
 
 - 1\. für jede tätige Person
   - a) Geschlecht, Geburtsmonat und Geburtsjahr,
-  - b) Art und Umfang der Qualifikation, höchster allgemeinbildender Schulabschluss, höchster beruflicher Ausbildungs- und Hochschulabschluss, Anzahl der betreuten Kinder (Betreuungsverhältnisse am Stichtag) insgesamt und nach dem Ort der Betreuung,
+  - b) Art und Umfang der Qualifikation, höchster allgemeinbildender Schulabschluss, höchster beruflicher Ausbildungs- und Hochschulabschluss, Monat und Jahr der erstmaligen Erlaubnis zur Kindertagespflege, Stellung im Beruf, Anzahl der betreuten Kinder (Betreuungsverhältnisse am Stichtag) insgesamt und nach dem Ort der Betreuung,
 - 2\. für die dort geförderten Kinder
   - a) Geschlecht, Geburtsmonat und Geburtsjahr sowie Schulbesuch,
   - b) ausländische Herkunft mindestens eines Elternteils,

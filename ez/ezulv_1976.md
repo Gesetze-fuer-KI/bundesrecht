@@ -7,7 +7,7 @@ stand: zuletzt geändert durch Art. 23 G v. 22.12.2023 I Nr. 414
 ausfertigung: '1976-04-26'
 quelle: https://www.gesetze-im-internet.de/ezulv_1976/
 doknr: BJNR011010976
-builddate: '20261229215527'
+builddate: '20261231220057'
 ---
 
 # Verordnung über die Gewährung von Erschwerniszulagen (EZulV)
@@ -430,7 +430,7 @@ soweit in den Vorschriften dieses Abschnitts nichts anderes bestimmt ist. In den
 
 (2) Sofern neben den Voraussetzungen nach Absatz 1 auch die Voraussetzungen nach § 21 Absatz 3 oder 4 erfüllt sind, wird nur die höhere Zulage gewährt.
 
-<!-- norm id="BJNE004416360" -->
+<!-- norm id="BJNE004417131" -->
 ### § 22 Zulage für besondere Einsätze
 
 (1) Beamte und Soldaten mit Anspruch auf die Stellenzulage nach den Nummern 8 oder 9 der Vorbemerkungen zu den Bundesbesoldungsordnungen A und B des Bundesbesoldungsgesetzes erhalten eine Zulage, wenn sie für besondere Einsätze verwendet werden. Eine Zulage erhalten auch Beamte mit Anspruch auf die Zulage nach Nummer 15 der Vorbemerkungen zu den Bundesbesoldungsordnungen A und B des Bundesbesoldungsgesetzes, wenn sie
@@ -444,8 +444,8 @@ soweit in den Vorschriften dieses Abschnitts nichts anderes bestimmt ist. In den
 |---|---|---|
 | 1 | 2 |  |
 | 1 | in der Bundespolizei in der GSG 9 | 500 |
-| 2 | im Zollfahndungsdienst in der Zentralen Unterstützungsgruppe Zoll | 469 |
-| 3 | im Zollfahndungsdienst in einer Observationseinheit Zoll |  |
+| 2 | in der Generalzolldirektion in der Zentralen Unterstützungsgruppe Zoll | 469 |
+| 3 | in den Zolldirektionen in einer Observationseinheit Zoll |  |
 | 4 | im Bundeskriminalamt in einem Mobilen Einsatzkommando |  |
 | 5 | in einem Personenschutzkommando, das für Personenschutzaufgaben in ausländischen Einsatzgebieten mit sehr hohen oder extremen Belastungen nach § 3 Absatz 1 Nummer 5 oder 6 der Auslandsverwendungszuschlagsverordnung eingerichtet ist | 375 |
 | 6 | in der Bundespolizei als Flugsicherheitsbegleiter an Bord deutscher Luftfahrzeuge oder als Verdeckter Ermittler unter einer verliehenen, auf Dauer angelegten veränderten Identität (Legende) | 325 |
@@ -455,7 +455,7 @@ soweit in den Vorschriften dieses Abschnitts nichts anderes bestimmt ist. In den
 | 10 | in der Bundespolizei in einer Beweissicherungs- und Festnahmehundertschaft |  |
 | 11 | bei den Nachrichtendiensten des Bundes in einer Observationsgruppe |  |
 | 12 | bei den Nachrichtendiensten des Bundes als zur verdeckten Informationsbeschaffung operativ tätiger Beamter im Außendienst oder mit unmittelbarem Kontakt zu Personen von nachrichtendienstlichem Interesse |  |
-| 13 | bei den Nachrichtendiensten des Bundes, bei den Polizeibehörden des Bundes sowie beim Zollfahndungsdienst als überwiegend im Außendienst zur verdeckten Einsatz- und Ermittlungsunterstützung eingesetzter Operativtechniker | 188. |
+| 13 | bei den Nachrichtendiensten des Bundes, bei den Polizeibehörden des Bundes sowie in der Zollverwaltung als überwiegend im Außendienst zur verdeckten Einsatz- und Ermittlungsunterstützung eingesetzter Operativtechniker | 188. |
 
 Die Zulage erhalten auch Beamte und Soldaten, die sich nach Abschluss eines Auswahlverfahrens in der Ausbildung zu einer der in Satz 1 genannten Verwendungen befinden. Abweichend von Satz 2 erhalten folgende Besoldungsempfänger eine Zulage erst nach Abschluss der Ausbildung zu der jeweiligen Verwendung:
 

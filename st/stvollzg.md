@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 6 G v. 22.10.2026 I Nr. 321
 ausfertigung: '1976-03-16'
 quelle: https://www.gesetze-im-internet.de/stvollzg/
 doknr: BJNR005810976
-builddate: '20261109215505'
+builddate: '20261231220037'
 ---
 
 # Gesetz über den Vollzug der Freiheitsstrafe und der freiheitsentziehenden Maßregeln der Besserung und Sicherung (StVollzG)
@@ -1068,7 +1068,7 @@ Um die Flucht aus einer offenen Anstalt zu vereiteln, dürfen keine Schußwaffen
 
 Über den Antrag entscheidet die Strafvollstreckungskammer, in deren Bezirk die beteiligte Vollzugsbehörde ihren Sitz hat.
 
-<!-- norm id="BJNE025221131" -->
+<!-- norm id="BJNE025222131" -->
 #### § 110a Elektronische Aktenführung; Verordnungsermächtigungen
 
 (1) Die Gerichtsakten werden elektronisch geführt. Akten, die in Papierform angelegt wurden, können in Papierform weitergeführt werden. Sie können auch ab einem bestimmten Stichtag oder Ereignis in elektronischer Form weitergeführt werden. Der Beginn der Weiterführung der Akten in elektronischer Form ist aktenkundig zu machen.

@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 4 G v. 30.11.2026 I Nr. 361
 ausfertigung: '1965-09-06'
 quelle: https://www.gesetze-im-internet.de/aktg/
 doknr: BJNR010890965
-builddate: '20261202215523'
+builddate: '20261231220056'
 ---
 
 # Aktiengesetz (AktG)
@@ -237,10 +237,10 @@ Ein Unternehmen, dem eine Mitteilung nach § 20 Abs. 1, 3 oder 4, § 21 Abs. 1 o
 <!-- gliederung id="BJNG002700308" ebene="2" -->
 ### Zweiter Teil Gründung der Gesellschaft
 
-<!-- norm id="BJNE002801307" -->
+<!-- norm id="BJNE002802129" -->
 #### § 23 Feststellung der Satzung
 
-(1) Die Satzung muß durch notarielle Beurkundung festgestellt werden. Bevollmächtigte bedürfen einer notariell beglaubigten Vollmacht.
+(1) Die Satzung muss durch notarielle Beurkundung festgestellt werden. Die notarielle Feststellung der Satzung kann auch mittels Videokommunikation gemäß den §§ 16a bis 16e des Beurkundungsgesetzes erfolgen, sofern andere Formvorschriften nicht entgegenstehen. Satz 2 ist auf Willenserklärungen und einstimmig gefasste Beschlüsse, welche nicht der notariellen Form bedürfen, entsprechend anzuwenden; sie müssen in die nach Satz 2 errichtete elektronische Niederschrift aufgenommen werden. Bevollmächtigte bedürfen einer notariell errichteten oder beglaubigten Vollmacht. Die notarielle Errichtung der Vollmacht kann auch mittels Videokommunikation gemäß den §§ 16a bis 16e des Beurkundungsgesetzes erfolgen.
 
 (2) In der Urkunde sind anzugeben
 
@@ -309,10 +309,10 @@ Die Aktionäre, die die Satzung festgestellt haben, sind die Gründer der Gesell
 
 Mit der Übernahme aller Aktien durch die Gründer ist die Gesellschaft errichtet.
 
-<!-- norm id="BJNE003500308" -->
+<!-- norm id="BJNE003501129" -->
 #### § 30 Bestellung des Aufsichtsrats, des Vorstands und des Abschlußprüfers
 
-(1) Die Gründer haben den ersten Aufsichtsrat der Gesellschaft und den Abschlußprüfer für das erste Voll- oder Rumpfgeschäftsjahr zu bestellen. Die Bestellung bedarf notarieller Beurkundung.
+(1) Die Gründer haben den ersten Aufsichtsrat der Gesellschaft und den Abschlußprüfer für das erste Voll- oder Rumpfgeschäftsjahr zu bestellen. Die Bestellung bedarf notarieller Beurkundung. Wird der Bestellungsbeschluss einstimmig gefasst, so kann die Beurkundung auch mittels Videokommunikation entsprechend den §§ 16a bis 16e des Beurkundungsgesetzes erfolgen; er muss in die nach § 23 Absatz 1 Satz 2 errichtete elektronische Niederschrift aufgenommen werden.
 
 (2) Auf die Zusammensetzung und die Bestellung des ersten Aufsichtsrats sind die Vorschriften über die Bestellung von Aufsichtsratsmitgliedern der Arbeitnehmer nicht anzuwenden.
 
@@ -3651,10 +3651,10 @@ Ein Mangel, der die Bestimmungen über den Gegenstand des Unternehmens betrifft,
 >
 > (+++ § 279: Zur Anwendung vgl. § 140 Abs. 2 KAGB +++)
 
-<!-- norm id="BJNE034002377" -->
+<!-- norm id="BJNE034003129" -->
 ### § 280 Feststellung der Satzung. Gründer
 
-(1) Die Satzung muß durch notarielle Beurkundung festgestellt werden. In der Urkunde sind bei Nennbetragsaktien der Nennbetrag, bei Stückaktien die Zahl, der Ausgabebetrag und, wenn mehrere Gattungen bestehen, die Gattung der Aktien anzugeben, die jeder Beteiligte übernimmt. Bevollmächtigte bedürfen einer notariell beglaubigten Vollmacht.
+(1) Die Satzung muss durch notarielle Beurkundung festgestellt werden. Die notarielle Feststellung der Satzung kann auch mittels Videokommunikation gemäß den §§ 16a bis 16e des Beurkundungsgesetzes erfolgen, sofern andere Formvorschriften nicht entgegenstehen. In der Urkunde sind bei Nennbetragsaktien der Nennbetrag, bei Stückaktien die Zahl, der Ausgabebetrag und, wenn mehrere Gattungen bestehen, die Gattung der Aktien anzugeben, die jeder Beteiligte übernimmt. Satz 2 ist auf Willenserklärungen und einstimmig gefasste Beschlüsse, welche nicht der notariellen Form bedürfen, entsprechend anzuwenden; sie müssen in die nach Satz 2 errichtete elektronische Niederschrift aufgenommen werden. Bevollmächtigte bedürfen einer notariell errichteten oder beglaubigten Vollmacht. Die notarielle Errichtung der Vollmacht kann auch mittels Videokommunikation gemäß den §§ 16a bis 16e des Beurkundungsgesetzes erfolgen.
 
 (2) Alle persönlich haftenden Gesellschafter müssen sich bei der Feststellung der Satzung beteiligen. Außer ihnen müssen die Personen mitwirken, die als Kommanditaktionäre Aktien gegen Einlagen übernehmen.
 

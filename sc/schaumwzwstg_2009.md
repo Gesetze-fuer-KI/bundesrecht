@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 393
 ausfertigung: '2009-07-15'
 quelle: https://www.gesetze-im-internet.de/schaumwzwstg_2009/
 doknr: BJNR189600009
-builddate: '20261229215623'
+builddate: '20261231220228'
 ---
 
 # Schaumwein- und Zwischenerzeugnissteuergesetz (SchaumwZwStG)
@@ -738,12 +738,12 @@ Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung ohne
 
 (3) Auf Zwischenerzeugnisse finden vorbehaltlich des § 31 der § 1 Absatz 3 und 4 und die §§ 3 bis 28 des Teils 1 entsprechende Anwendung.
 
-<!-- norm id="BJNE003102123" -->
+<!-- norm id="BJNE003103123" -->
 ### § 30 Steuertarif
 
-(1) Die Steuer beträgt für Zwischenerzeugnisse vorbehaltlich der Absätze 2 und 3 153 Euro/hl.
+(1) Die Steuer beträgt für Zwischenerzeugnisse vorbehaltlich der Absätze 2 und 3 184 Euro/hl.
 
-(2) Die Steuer beträgt für Zwischenerzeugnisse mit einem vorhandenen Alkoholgehalt von nicht mehr als 15 Volumenprozent in anderer Aufmachung als in Absatz 3 102 Euro/hl.
+(2) Die Steuer beträgt für Zwischenerzeugnisse mit einem vorhandenen Alkoholgehalt von nicht mehr als 15 Volumenprozent in anderer Aufmachung als in Absatz 3 122 Euro/hl.
 
 (3) Die Steuer beträgt für Zwischenerzeugnisse mit einem vorhandenen Alkoholgehalt von nicht mehr als 15 Volumenprozent
 

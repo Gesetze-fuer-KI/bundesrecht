@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 6 G v. 11.1.2026 I Nr. 6
 ausfertigung: '2005-09-23'
 quelle: https://www.gesetze-im-internet.de/zstvbetrv/
 doknr: BJNR288500005
-builddate: '20261229215645'
+builddate: '20261231220257'
 ---
 
 # Verordnung über den Betrieb des Zentralen Staatsanwaltschaftlichen Verfahrensregisters (ZStVBetrV)
@@ -51,7 +51,7 @@ In dem Register werden die in § 4 bezeichneten Daten zu in der Bundesrepublik D
 
 (3) Die Übermittlung kann vorübergehend zurückgestellt werden, wenn eine Gefährdung des Untersuchungszwecks zu besorgen ist und diese Gefährdung auf andere Weise, insbesondere durch eine Maßgabe nach Absatz 2, nicht abgewendet werden kann. Die Gründe für eine Zurückstellung der Übermittlung sind zu dokumentieren.
 
-<!-- norm id="BJNE000500000" -->
+<!-- norm id="BJNE000501131" -->
 ## § 4 Zu speichernde Daten
 
 (1) Es werden die folgenden Identifizierungsdaten der beschuldigten Person gespeichert:
@@ -81,7 +81,7 @@ Die Angaben nach Satz 1 Nr. 3 und 4 können unter Verwendung eines Straftatensch
 (3) Es werden die folgenden Vorgangsdaten gespeichert:
 
 - 1\. die mitteilende Stelle,
-- 2\. die sachbearbeitende Stelle der Polizei, der Zoll- und der Steuerfahndung,
+- 2\. die sachbearbeitende Stelle der Polizei, der Zollverwaltung- und der Steuerfahndung,
 - 3\. die Aktenzeichen und Tagebuchnummern der in den Nummern 1 und 2 bezeichneten Stellen.
 
 (4) Es werden die folgenden Daten zum Verfahrensstand gespeichert:
@@ -101,7 +101,7 @@ Die Angaben nach Satz 1 Nr. 3 und 4 können unter Verwendung eines Straftatensch
 
 Die Berichtigung, Löschung und Einschränkung der Verarbeitung der gespeicherten Daten bestimmen sich nach § 494 Absatz 1 bis 3 der Strafprozessordnung.
 
-<!-- norm id="BJNE000708131" -->
+<!-- norm id="BJNE000709131" -->
 ## § 6 Auskunft an Behörden
 
 (1) Auf Ersuchen erhalten Auskunft über die in § 4 genannten Daten
@@ -112,7 +112,10 @@ Die Berichtigung, Löschung und Einschränkung der Verarbeitung der gespeicherte
   - a) nach Maßgabe des § 492 Absatz 3 Satz 3 der Strafprozessordnung und des § 39 des Bundeskriminalamtgesetzes, soweit dies im Einzelfall zur Erfüllung seiner Aufgaben nach § 5 Absatz 1 des Bundeskriminalamtgesetzes erforderlich ist, oder
   - b) nach Maßgabe des § 492 Absatz 3 Satz 3 der Strafprozessordnung und des § 9 Absatz 2 und 5 des Bundeskriminalamtgesetzes, soweit dies im Einzelfall zur Erfüllung seiner Aufgaben nach § 6 Absatz 1 oder § 7 Absatz 1 oder Absatz 2 des Bundeskriminalamtgesetzes erforderlich ist,
 - 3\. die Finanzbehörden in steuerstrafrechtlichen Ermittlungsverfahren der Staatsanwaltschaft (§ 402 der Abgabenordnung),
-- 4\. die Steuer- und Zollfahndungsdienststellen, soweit sie im Einzelfall strafverfolgend tätig sind,
+- 4\. die Steuerfahndungsdienststellen, soweit sie im Einzelfall strafverfolgend tätig sind,
+- 4a\. die Behörden der Zollverwaltung,
+  - a) soweit sie im Einzelfall strafverfolgend tätig sind, oder
+  - b) nach Maßgabe des § 492 Absatz 3 Satz 4 der Strafprozessordnung oder des § 63 Absatz 6 Satz 3 des Zollkriminalitätsbekämpfungsgesetzes,
 - 5\. die Waffenbehörden nach Maßgabe des § 492 Absatz 3 Satz 4 der Strafprozessordnung und des § 5 Absatz 5 Satz 1 Nummer 2 und Satz 2 des Waffengesetzes,
 - 5a\. die Sprengstoffbehörden nach Maßgabe des § 492 Absatz 3 Satz 4 der Strafprozessordnung und des § 8a Absatz 5 Satz 1 Nummer 2 und Satz 3 des Sprengstoffgesetzes,
 - 5b\. die an Sicherheitsüberprüfungen mitwirkenden Behörden nach Maßgabe des § 492 Absatz 3 Satz 4 der Strafprozessordnung und des § 12 Absatz 1 Nummer 2 des Sicherheitsüberprüfungsgesetzes oder einer entsprechenden landesrechtlichen Vorschrift,

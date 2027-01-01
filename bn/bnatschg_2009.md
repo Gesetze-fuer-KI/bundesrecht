@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 2 G v. 30.9.2026 I Nr. 286
 ausfertigung: '2009-07-29'
 quelle: https://www.gesetze-im-internet.de/bnatschg_2009/
 doknr: BJNR254210009
-builddate: '20261230215617'
+builddate: '20261231220247'
 ---
 
 # Gesetz über Naturschutz und Landschaftspflege (BNatSchG)
@@ -640,21 +640,16 @@ wenn sie zur Erreichung des in Absatz 1 genannten Zieles geeignet sind.
 > § 21 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 22 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 535)  
 > § 21 Abs. 5 Satz 1 idF d. G v. 29.7.2009 I 2542: Hamburg - Abweichung durch § 9 Abs. 2 des Hamburgischen Gesetzes zur Ausführung des Bundesnaturschutzgesetzes (HmbBNatSchAG) v. 11.5.2010 HmbGVBl. S. 350, 402 mWv 1.6.2010 (vgl. BGBl. I 2011, 93)
 
-<!-- norm id="BJNE002306377" -->
+<!-- norm id="BJNE009700377" -->
 #### § 22 Erklärung zum geschützten Teil von Natur und Landschaft
 
 (1) Die Unterschutzstellung von Teilen von Natur und Landschaft erfolgt durch Erklärung. Die Erklärung bestimmt den Schutzgegenstand, den Schutzzweck, die zur Erreichung des Schutzzwecks notwendigen Gebote und Verbote, und, soweit erforderlich, die Pflege-, Entwicklungs- und Wiederherstellungsmaßnahmen oder enthält die erforderlichen Ermächtigungen hierzu. Schutzgebiete können in Zonen mit einem entsprechend dem jeweiligen Schutzzweck abgestuften Schutz gegliedert werden; hierbei kann auch die für den Schutz notwendige Umgebung einbezogen werden.
 
-(2) Soweit in den Absätzen 2a bis 2c, nichts Näheres bestimmt ist, richten sich Form und Verfahren der Unterschutzstellung, die Beachtlichkeit von Form- und Verfahrensfehlern und die Möglichkeit ihrer Behebung sowie die Fortgeltung bestehender Erklärungen zum geschützten Teil von Natur und Landschaft nach Landesrecht. Die Unterschutzstellung kann auch länderübergreifend erfolgen.
+(2) Form und Verfahren der Unterschutzstellung, die Beachtlichkeit von Form- und Verfahrensfehlern und die Möglichkeit ihrer Behebung sowie die Fortgeltung bestehender Erklärungen zum geschützten Teil von Natur und Landschaft richten sich nach Landesrecht. Die Unterschutzstellung kann auch länderübergreifend erfolgen.
 
-(2a) Erklärungen zur Unterschutzstellung nach Absatz 1, die
+(2a) (weggefallen)
 
-- 1\. durch Gesetz, Rechtsverordnung oder Satzung erfolgt sind und
-- 2\. mit Vorgaben der Richtlinie 2001/42/EG des Europäischen Parlaments und des Rates vom 27. Juni 2001 über die Prüfung der Umweltauswirkungen bestimmter Pläne und Programme (ABl. L 197 vom 21.7.2001, S. 30) ganz oder teilweise unvereinbar sind, weil eine danach erforderliche Strategische Umweltprüfung nicht durchgeführt wurde,
-
-gelten fort, wenn sich die Unvereinbarkeit mit diesen Vorgaben aus einer Entscheidung des Gerichtshofes der Europäischen Union ergibt und soweit und solange nach der Entscheidung eine Fortgeltung zulässig ist. Die zur Beseitigung der Unvereinbarkeit mit den Vorgaben der Richtlinie 2001/42/EG erforderlichen Handlungen müssen im Rahmen eines ergänzenden Verfahrens unverzüglich nachgeholt werden. Die Erklärung zur Unterschutzstellung muss, sofern sich infolge der nachgeholten Handlungen eine Erforderlichkeit dafür ergibt, angepasst werden. Für die Nachholung der erforderlichen Handlungen nach Satz 2 und Anpassungen nach Satz 3 gelten die Bestimmungen dieses Gesetzes sowie des Gesetzes über die Umweltverträglichkeitsprüfung oder entsprechender landesrechtlicher Vorschriften entsprechend. Der Zeitraum, innerhalb dessen die erforderlichen Handlungen nach Satz 2 und Anpassungen nach Satz 3 nachgeholt werden müssen, richtet sich nach der Entscheidung des Gerichtshofes der Europäischen Union und hat nur den Zeitraum zu umfassen, der zwingend notwendig ist, um Maßnahmen zu treffen, die die Beseitigung der Unvereinbarkeit mit den Vorgaben der Richtlinie 2001/42/EG ermöglichen. Sind die erforderlichen Handlungen nach Satz 2 und Anpassungen nach Satz 3 innerhalb der Frist nach Satz 5 nachgeholt, ist die Unvereinbarkeit mit den Vorgaben der Richtlinie 2001/42/EG geheilt. Sind die erforderlichen Handlungen nach Satz 2 und Anpassungen nach Satz 3 bei Ablauf der Frist nach Satz 5 nicht nachgeholt worden, tritt die Erklärung zur Unterschutzstellung außer Kraft.
-
-(2b) Absatz 2a findet auch Anwendung auf Erklärungen zur Unterschutzstellung nach der rahmenrechtlichen Vorschrift des § 22 Absatz 1 und 2 des Bundesnaturschutzgesetzes in der bis zum 28. Februar 2010 geltenden Fassung sowie nach ausfüllendem Landesrecht. Pläne zur Durchführung von Pflege-, Entwicklungs- und Wiederherstellungsmaßnahmen im Sinne des Absatzes 1 Satz 2 bleiben gültig.
+(2b) (weggefallen)
 
 (2c) Die Absätze 2a und 2b gelten entsprechend für Erklärungen zur Unterschutzstellung, die mit den Vorgaben der Richtlinie 92/43/EWG unvereinbar sind, weil eine danach erforderliche Prüfung, Feststellung oder Maßnahme nicht durchgeführt wurde. Ist in den Fällen des Satzes 1 eine Fortgeltung des mit den Vorgaben des Rechts der Europäischen Union unvereinbaren Teiles der Erklärung zur Unterschutzstellung ausgeschlossen, finden insoweit die §§ 33 bis 36 Anwendung. Satz 2 gilt entsprechend, wenn die Erklärung zur Unterschutzstellung insgesamt unwirksam ist.
 
@@ -666,6 +661,7 @@ gelten fort, wenn sich die Unvereinbarkeit mit diesen Vorgaben aus einer Entsche
 
 > **Fußnote**
 >
+> (+++ § 22: Im Hinblick auf die Einfügung d. Abs. 2c durch Art. 5 Nr. 1 Buchst. c G v. 8.5.2024 I Nr. 153 sind Prüfungen geplant +++)  
 > § 22 idF d. G v. 29.7.2009 I 2542: Bayern - Abweichung durch Art. 54 Abs. 3 des Bayerischen Naturschutzgesetzes (BayNatSchG) v. 23.2.2011 GVBl S. 82, BayRS 791-1-UG mWv 1.3.2011 (vgl. BGBl. I 2011, 365)  
 > § 22 Abs. 1 idF d. G v. 29.7.2009 I 2542: Hamburg - Abweichung durch § 10 Abs. 1 Satz 3 des Hamburgischen Gesetzes zur Ausführung des Bundesnaturschutzgesetzes (HmbBNatSchAG) v. 11.5.2010 HmbGVBl. S. 350, 402 mWv 1.6.2010 (vgl. BGBl. I 2011, 93)  
 > § 22 Abs. 1 Satz 2 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 29 Abs. 2 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 536)  
@@ -908,7 +904,7 @@ Die für Naturschutz und Landschaftspflege zuständige Behörde kann im Einzelfa
 
 Der Bund und die Länder erfüllen die sich aus den Richtlinien 92/43/EWG und 2009/147/EG ergebenden Verpflichtungen zum Aufbau und Schutz des zusammenhängenden europäischen ökologischen Netzes „Natura 2000“ im Sinne des Artikels 3 der Richtlinie 92/43/EWG.
 
-<!-- norm id="BJNE003306377" -->
+<!-- norm id="BJNE003305377" -->
 #### § 32 Schutzgebiete
 
 (1) Die Länder wählen die Gebiete, die der Kommission nach Artikel 4 Absatz 1 der Richtlinie 92/43/EWG und Artikel 4 Absatz 1 und 2 der Richtlinie 2009/147/EG zu benennen sind, nach den in diesen Vorschriften genannten Maßgaben aus. Sie stellen das Benehmen mit dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit her. Dieses beteiligt die anderen fachlich betroffenen Bundesministerien und benennt die ausgewählten Gebiete der Kommission. Es übermittelt der Kommission gleichzeitig Schätzungen über eine finanzielle Beteiligung der Gemeinschaft, die zur Erfüllung der Verpflichtungen nach Artikel 6 Absatz 1 der Richtlinie 92/43/EWG einschließlich der Zahlung eines finanziellen Ausgleichs insbesondere für die Land- und Forstwirtschaft erforderlich ist.
@@ -923,7 +919,7 @@ Der Bund und die Länder erfüllen die sich aus den Richtlinien 92/43/EWG und 20
 
 (6) Die Auswahl und die Erklärung von Gebieten im Sinne des Absatzes 1 Satz 1 und des Absatzes 2 im Bereich der deutschen ausschließlichen Wirtschaftszone und des Festlandsockels zu geschützten Teilen von Natur und Landschaft im Sinne des § 20 Absatz 2 richten sich nach § 57.
 
-(7) Für Schutzerklärungen im Sinne der Absätze 2 und 3, für den Schutz nach anderen Rechtsvorschriften im Sinne von Absatz 4 sowie für Pläne im Sinne von Absatz 5 gilt § 22 Absatz 2a bis 2c entsprechend. Dies gilt auch für Schutzerklärungen nach § 33 Absatz 2 bis 4 des Bundesnaturschutzgesetzes in der bis zum 28. Februar 2010 geltenden Fassung.
+(7) (weggefallen)
 
 > **Fußnote**
 >
@@ -1707,12 +1703,12 @@ Die Verortung von vorgezogenen Ausgleichs- und Ersatzmaßnahmen erfolgt im Beneh
 
 Die Übernahme der Verantwortung erfolgt durch unbedingte schriftliche Vereinbarung, die nicht widerrufen werden kann. Der Verursacher oder sein Rechtsnachfolger übermittelt die Vereinbarung der für die Zulassungsentscheidung zuständigen Behörde.
 
-<!-- norm id="BJNE005806377" -->
+<!-- norm id="BJNE005805377" -->
 ### § 57 Geschützte Meeresgebiete im Bereich der deutschen ausschließlichen Wirtschaftszone und des Festlandsockels; Ermächtigung zum Erlass von Rechtsverordnungen
 
 (1) Die Auswahl von geschützten Meeresgebieten im Bereich der deutschen ausschließlichen Wirtschaftszone und des Festlandsockels erfolgt durch das Bundesamt für Naturschutz unter Beteiligung der Behörden, deren Aufgabenbereich berührt ist, und unter Einbeziehung der Öffentlichkeit und mit Zustimmung des Bundesministeriums für Umwelt, Naturschutz und nukleare Sicherheit. Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit beteiligt die fachlich betroffenen Bundesministerien und stellt das Benehmen mit den angrenzenden Ländern her.
 
-(2) Die Erklärung der Meeresgebiete zu geschützten Teilen von Natur und Landschaft im Sinne des § 20 Absatz 2 erfolgt durch das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit unter Beteiligung der fachlich betroffenen Bundesministerien durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf. Für die Herstellung der Vereinbarkeit mit Vorgaben aus der Richtlinie 2001/42/EG und der Richtlinie 92/43/EWG sowie für die Fortgeltung bestehender Schutzerklärungen gilt § 22 Absatz 2a und 2b Satz 2 sowie Absatz 2c.
+(2) Die Erklärung der Meeresgebiete zu geschützten Teilen von Natur und Landschaft im Sinne des § 20 Absatz 2 erfolgt durch das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit unter Beteiligung der fachlich betroffenen Bundesministerien durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf.
 
 (3) Für die Erklärung der Meeresgebiete zu geschützten Teilen von Natur und Landschaft im Sinne des § 20 Absatz 2, einschließlich ihrer Auswahl, sind die folgenden Maßgaben zu beachten:
 
@@ -2013,7 +2009,7 @@ Im Rahmen des Kapitels 5 gilt Satz 1 nur für die §§ 39 und 40, 42 und 43.
 > § 69 Abs. 3 Nr. 19 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 57 Abs. 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450)  
 > § 69 Abs. 3 Nr. 26 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 57 Abs. 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450)
 
-<!-- norm id="BJNE007102118" -->
+<!-- norm id="BJNE007103119" -->
 ### § 70 Verwaltungsbehörde
 
 Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist
@@ -2024,7 +2020,7 @@ Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordn
   - c) des § 69 Absatz 3 Nummer 25 und Absatz 4 Nummer 4 bei Maßnahmen des Bundesamtes,
   - d) des § 69 Absatz 4 Nummer 1 und Absatz 5 Nummer 2,
   - e) von sonstigen Ordnungswidrigkeiten nach § 69 Absatz 1 bis 6, die im Bereich der deutschen ausschließlichen Wirtschaftszone oder des Festlandsockels begangen worden sind,
-- 2\. das zuständige Hauptzollamt in den Fällen des § 69 Absatz 3 Nummer 22 und 23 und Absatz 4 Nummer 2,
+- 2\. die zuständige Zolldirektion in den Fällen des § 69 Absatz 3 Nummer 22 und 23 und Absatz 4 Nummer 2,
 - 3\. in allen übrigen Fällen die nach Landesrecht zuständige Behörde.
 
 <!-- norm id="BJNE007202124" -->
@@ -2084,10 +2080,10 @@ Ist eine Ordnungswidrigkeit nach § 69 Absatz 1 bis 6 oder eine Straftat nach §
 
 eingezogen werden. § 23 des Gesetzes über Ordnungswidrigkeiten und § 74a des Strafgesetzbuches sind anzuwenden.
 
-<!-- norm id="BJNE007401360" -->
+<!-- norm id="BJNE007402119" -->
 ### § 73 Befugnisse der Zollbehörden
 
-Die zuständigen Verwaltungsbehörden und die Staatsanwaltschaft können im Rahmen ihrer Zuständigkeit zur Aufklärung von Straftaten oder Ordnungswidrigkeiten nach diesem Gesetz Ermittlungen auch durch die Hauptzollämter oder die Behörden des Zollfahndungsdienstes und deren Beamte vornehmen lassen. § 21 Absatz 2 bis 4 des Außenwirtschaftsgesetzes gilt entsprechend.
+Die zuständigen Verwaltungsbehörden und die Staatsanwaltschaft können im Rahmen ihrer Zuständigkeit zur Aufklärung von Straftaten oder Ordnungswidrigkeiten nach diesem Gesetz Ermittlungen auch durch die Behörden der Zollverwaltung und deren Beamte vornehmen lassen. § 21 Absatz 2 bis 4 des Außenwirtschaftsgesetzes gilt entsprechend.
 
 <!-- gliederung id="BJNG001900000" ebene="1" -->
 ## Kapitel 11 Übergangs- und Überleitungsvorschrift

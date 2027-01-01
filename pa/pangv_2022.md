@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 3 G v. 19.10.2026 I Nr. 314
 ausfertigung: '2021-11-12'
 quelle: https://www.gesetze-im-internet.de/pangv_2022/
 doknr: BJNR492110021
-builddate: '20261119215532'
+builddate: '20261231220306'
 ---
 
 # Preisangabenverordnung (PAngV)
@@ -312,10 +312,10 @@ Die §§ 16 und 17 sind auf Verträge entsprechend anzuwenden, durch die ein Unt
 <!-- gliederung id="BJNG000500000" ebene="1" -->
 ## Abschnitt 5 Ordnungswidrigkeiten
 
-<!-- norm id="BJNE002101128" -->
+<!-- norm id="BJNE002102128" -->
 ### § 20 Ordnungswidrigkeiten
 
-Ordnungswidrig im Sinne des § 3 Absatz 1 Satz 1 Nummer 2 des Wirtschaftsstrafgesetzes 1954 handelt, wer vorsätzlich oder fahrlässig
+Ordnungswidrig im Sinne des § 3 Absatz 1 des Preisangabengesetzes handelt, wer vorsätzlich oder fahrlässig
 
 - 1\. entgegen § 1 Absatz 3 Satz 1 Nummer 2, § 3 Absatz 1, auch in Verbindung mit Absatz 2 Satz 1 oder Absatz 3, entgegen § 4 Absatz 1 Satz 1 oder Absatz 2, § 6 Absatz 1 oder 2, § 7 Satz 1, § 10 Absatz 1 Satz 1, auch in Verbindung mit Satz 2, entgegen § 10 Absatz 2, 3 oder 4, § 11 Absatz 1, auch in Verbindung mit Absatz 3, entgegen § 13 Absatz 1 Satz 1 oder Absatz 4, § 14 Absatz 1, 2 oder 3, § 15 Absatz 1 Satz 1, § 17 Absatz 2 Satz 1, auch in Verbindung mit Absatz 3, oder entgegen § 18 eine Angabe oder Auszeichnung nicht, nicht richtig oder nicht vollständig macht,
 - 2\. entgegen § 12 Absatz 2 Satz 4, auch in Verbindung mit § 10 Absatz 5, ein Preisverzeichnis nicht, nicht richtig oder nicht vollständig bereithält,

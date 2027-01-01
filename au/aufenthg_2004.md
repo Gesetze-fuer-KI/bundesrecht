@@ -7,7 +7,7 @@ stand: zuletzt geändert durch Art. 23 Abs. 11 G v. 21.12.2026 I Nr. 432
 ausfertigung: '2004-07-30'
 quelle: https://www.gesetze-im-internet.de/aufenthg_2004/
 doknr: BJNR195010004
-builddate: '20261230215607'
+builddate: '20261231220230'
 ---
 
 # Gesetz über den Aufenthalt, die Erwerbstätigkeit und die Integration von Ausländern im Bundesgebiet (AufenthG)
@@ -2979,10 +2979,10 @@ Die Daten der in Satz 1 genannten Personen werden nach Kennzeichnung durch die B
 
 (9) Die Daten nach Absatz 2 Satz 2 werden berichtigt, wenn sie in der Antiterrordatei berichtigt werden. Sie werden gelöscht, wenn die Voraussetzungen ihrer Speicherung nach Absatz 2 Satz 1 entfallen sind oder die Daten in der Antiterrordatei gelöscht wurden. Für die Prüfung des weiteren Vorliegens der Voraussetzungen für die Speicherung der Daten nach Absatz 2 Satz 2 gilt § 11 Absatz 4 des Antiterrordateigesetzes entsprechend.
 
-<!-- norm id="BJNE014609311" -->
+<!-- norm id="BJNE014610311" -->
 #### § 73 Sonstige Beteiligungserfordernisse im Visumverfahren, im Registrier- und Asylverfahren und bei der Erteilung von Aufenthaltstiteln; Prüfung von Personen
 
-(1) Daten, die im Visumverfahren von der deutschen Auslandsvertretung oder von der für die Entgegennahme des Visumantrags zuständigen Auslandsvertretung eines anderen Schengen-Staates zur visumantragstellenden Person, zum Einlader und zu Personen, die durch Abgabe einer Verpflichtungserklärung oder in anderer Weise die Sicherung des Lebensunterhalts garantieren, oder zu sonstigen Referenzpersonen im Inland erhoben werden, können über das Bundesverwaltungsamt zur Feststellung von Versagungsgründen nach § 5 Absatz 4, § 27 Absatz 3a oder zur Prüfung von sonstigen Sicherheitsbedenken an den Bundesnachrichtendienst, das Bundesamt für Verfassungsschutz, den Militärischen Abschirmdienst, das Bundeskriminalamt, die Bundespolizei und das Zollkriminalamt übermittelt werden. Das Verfahren nach § 21 des Ausländerzentralregistergesetzes bleibt unberührt. In den Fällen des § 14 Abs. 2 kann die jeweilige mit der polizeilichen Kontrolle des grenzüberschreitenden Verkehrs beauftragte Behörde die im Visumverfahren erhobenen Daten an die in Satz 1 genannten Behörden übermitteln.
+(1) Daten, die im Visumverfahren von der deutschen Auslandsvertretung oder von der für die Entgegennahme des Visumantrags zuständigen Auslandsvertretung eines anderen Schengen-Staates zur visumantragstellenden Person, zum Einlader und zu Personen, die durch Abgabe einer Verpflichtungserklärung oder in anderer Weise die Sicherung des Lebensunterhalts garantieren, oder zu sonstigen Referenzpersonen im Inland erhoben werden, können über das Bundesverwaltungsamt zur Feststellung von Versagungsgründen nach § 5 Absatz 4, § 27 Absatz 3a oder zur Prüfung von sonstigen Sicherheitsbedenken an den Bundesnachrichtendienst, das Bundesamt für Verfassungsschutz, den Militärischen Abschirmdienst, das Bundeskriminalamt, die Bundespolizei und die Generalzolldirektion übermittelt werden. Das Verfahren nach § 21 des Ausländerzentralregistergesetzes bleibt unberührt. In den Fällen des § 14 Abs. 2 kann die jeweilige mit der polizeilichen Kontrolle des grenzüberschreitenden Verkehrs beauftragte Behörde die im Visumverfahren erhobenen Daten an die in Satz 1 genannten Behörden übermitteln.
 
 (1a) Daten, die zur Sicherung, Feststellung und Überprüfung der Identität nach § 16 Absatz 1 Satz 1 des Asylgesetzes und nach § 49 zu Personen nach § 2 Absatz 1a und 2 Nummer 1 des AZR-Gesetzes erhoben werden oder bereits gespeichert wurden, können über das Bundesverwaltungsamt
 
@@ -2992,7 +2992,7 @@ Die Daten der in Satz 1 genannten Personen werden nach Kennzeichnung durch die B
 - 4\. zur Prüfung des Vorliegens einer Bedrohung für die innere Sicherheit gemäß Artikel 16 Absatz 4 Unterabsatz 1 und 2, gemäß Artikel 67 Absatz 8 der Verordnung (EU) 2024/1351 oder
 - 5\. zur Prüfung von sonstigen Sicherheitsbedenken
 
-an den Bundesnachrichtendienst, das Bundesamt für Verfassungsschutz, den Militärischen Abschirmdienst, das Bundeskriminalamt, die Bundespolizei und das Zollkriminalamt übermittelt werden. Die in Satz 1 genannten Daten können über das Bundesverwaltungsamt zur Feststellung der in Satz 1 genannten Versagungsgründe oder zur Prüfung sonstiger Sicherheitsbedenken auch für die Prüfung, ob die Voraussetzungen für einen Entzug nach Artikel 65 der Verordnung (EU) 2024/1348 oder einen Widerruf oder eine Rücknahme nach § 73b des Asylgesetzes vorliegen, an die in Satz 1 genannten Sicherheitsbehörden und Nachrichtendienste übermittelt werden. Ebenso können Daten, die zur Sicherung, Feststellung und Überprüfung der Identität
+an den Bundesnachrichtendienst, das Bundesamt für Verfassungsschutz, den Militärischen Abschirmdienst, das Bundeskriminalamt, die Bundespolizei und die Generalzolldirektion übermittelt werden. Die in Satz 1 genannten Daten können über das Bundesverwaltungsamt zur Feststellung der in Satz 1 genannten Versagungsgründe oder zur Prüfung sonstiger Sicherheitsbedenken auch für die Prüfung, ob die Voraussetzungen für einen Entzug nach Artikel 65 der Verordnung (EU) 2024/1348 oder einen Widerruf oder eine Rücknahme nach § 73b des Asylgesetzes vorliegen, an die in Satz 1 genannten Sicherheitsbehörden und Nachrichtendienste übermittelt werden. Ebenso können Daten, die zur Sicherung, Feststellung und Überprüfung der Identität
 
 - 1\. nach § 16 Absatz 1 Satz 1 des Asylgesetzes, § 49 Absatz 5 Nummer 5, Absatz 8 und 9 erhoben oder nach den Artikeln 39, 41 und 49 der Verordnung (EU) 2024/1351 von einem anderen Mitgliedstaat an die Bundesrepublik Deutschland übermittelt wurden zu Personen, für die ein Aufnahmegesuch oder eine Wiederaufnahmemitteilung eines anderen Mitgliedstaates an die Bundesrepublik Deutschland nach der Verordnung (EU) 2024/1351 gestellt wurde,
 - 2\. nach § 49 Absatz 5 Nummer 6 zu Personen erhoben wurden, die für ein Aufnahmeverfahren nach § 23 oder die Gewährung von vorübergehendem Schutz nach § 24 vorgeschlagen und von dem Bundesamt für Migration und Flüchtlinge in die Prüfung über die Erteilung einer Aufnahmezusage einbezogen wurden, oder
@@ -3000,7 +3000,7 @@ an den Bundesnachrichtendienst, das Bundesamt für Verfassungsschutz, den Milit�
 
 über das Bundesverwaltungsamt zur Feststellung von Versagungsgründen oder zur Prüfung sonstiger Sicherheitsbedenken an die in Satz 1 benannten Behörden übermittelt werden. Zusammen mit den Daten nach Satz 1 können zu den dort genannten Personen dem Bundeskriminalamt für die Erfüllung seiner gesetzlichen Aufgaben die Daten nach § 3 Absatz 1 Nummer 1 und 3 des AZR-Gesetzes, Angaben zum Zuzug oder Fortzug und zum aufenthaltsrechtlichen Status sowie Daten nach § 3 Absatz 2 Nummer 6 und 9 des AZR-Gesetzes übermittelt werden. Zu den Zwecken nach den Sätzen 1 bis 3 ist auch ein Abgleich mit weiteren Datenbeständen beim Bundesverwaltungsamt zulässig.
 
-(2) Die Ausländerbehörden können zur Feststellung von Versagungsgründen gemäß § 5 Abs. 4 oder zur Prüfung von sonstigen Sicherheitsbedenken vor der Erteilung oder Verlängerung eines Aufenthaltstitels oder einer Duldung oder Aufenthaltsgestattung die bei ihnen gespeicherten personenbezogenen Daten zu den betroffenen Personen über das Bundesverwaltungsamt an den Bundesnachrichtendienst, das Bundesamt für Verfassungsschutz, den Militärischen Abschirmdienst, das Bundeskriminalamt, die Bundespolizei und das Zollkriminalamt sowie an das Landesamt für Verfassungsschutz und das Landeskriminalamt oder die zuständigen Behörden der Polizei übermitteln. Das Bundesamt für Verfassungsschutz kann bei Übermittlungen an die Landesämter für Verfassungsschutz technische Unterstützung leisten.
+(2) Die Ausländerbehörden können zur Feststellung von Versagungsgründen gemäß § 5 Abs. 4 oder zur Prüfung von sonstigen Sicherheitsbedenken vor der Erteilung oder Verlängerung eines Aufenthaltstitels oder einer Duldung oder Aufenthaltsgestattung die bei ihnen gespeicherten personenbezogenen Daten zu den betroffenen Personen über das Bundesverwaltungsamt an den Bundesnachrichtendienst, das Bundesamt für Verfassungsschutz, den Militärischen Abschirmdienst, das Bundeskriminalamt, die Bundespolizei und die Generalzolldirektion sowie an das Landesamt für Verfassungsschutz und das Landeskriminalamt oder die zuständigen Behörden der Polizei übermitteln. Das Bundesamt für Verfassungsschutz kann bei Übermittlungen an die Landesämter für Verfassungsschutz technische Unterstützung leisten.
 
 (3) Die in den Absätzen 1 und 2 genannten Sicherheitsbehörden und Nachrichtendienste teilen dem Bundesverwaltungsamt unverzüglich mit, ob Versagungsgründe nach § 5 Abs. 4 oder sonstige Sicherheitsbedenken vorliegen; bei der Übermittlung von Mitteilungen der Landesämter für Verfassungsschutz zu Anfragen der Ausländerbehörden nach Absatz 2 kann das Bundesamt für Verfassungsschutz technische Unterstützung leisten. Die deutschen Auslandsvertretungen und Ausländerbehörden übermitteln den in Satz 1 genannten Sicherheitsbehörden und Nachrichtendiensten unverzüglich die Gültigkeitsdauer der erteilten und verlängerten Aufenthaltstitel; werden den in Satz 1 genannten Behörden während des Gültigkeitszeitraums des Aufenthaltstitels Versagungsgründe nach § 5 Abs. 4 oder sonstige Sicherheitsbedenken bekannt, teilen sie dies der zuständigen Ausländerbehörde oder der zuständigen Auslandsvertretung unverzüglich mit. Die in Satz 1 genannten Behörden dürfen die übermittelten Daten verarbeiten, soweit dies zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist. Übermittlungsregelungen nach anderen Gesetzen bleiben unberührt.
 
@@ -3026,19 +3026,19 @@ vorliegen. Das Bundesverwaltungsamt stellt den für das Asylverfahren, den für 
 
 (7) Die Absätze 5 und 6 gelten bei Verfahren zur Einreise und zur Aufnahme nach § 7 Absatz 1 Satz 3 und § 22 entsprechend, wenn auf Grund tatsächlicher Anhaltspunkte zu erwarten ist, dass aus dem Herkunftsland im Rahmen des jeweiligen Verfahrens Personen in das Bundesgebiet einreisen, bei denen Ausschlussgründe im Sinne des Artikels 6 Absatz 1 Unterabsatz 1 Buchstabe b und c der Verordnung (EU) 2024/1350 vorliegen. Die Entscheidung über die Durchführung einer persönlichen Anhörung nach Satz 1 ergeht im Einvernehmen zwischen dem Bundesministerium des Innern und dem Auswärtigen Amt.
 
-<!-- norm id="BJNE015801311" -->
+<!-- norm id="BJNE015802311" -->
 #### § 73a Unterrichtung über die Erteilung von Visa
 
-(1) Unterrichtungen der anderen Schengen-Staaten über erteilte Visa gemäß Artikel 31 der Verordnung (EG) Nr. 810/2009 können über die zuständige Stelle an den Bundesnachrichtendienst, das Bundesamt für Verfassungsschutz, den Militärischen Abschirmdienst, das Bundeskriminalamt und das Zollkriminalamt zur Prüfung übermittelt werden, ob der Einreise und dem Aufenthalt des Visuminhabers die in § 5 Absatz 4 genannten Gründe oder sonstige Sicherheitsbedenken entgegenstehen. Unterrichtungen der deutschen Auslandsvertretungen über erteilte Visa, deren Erteilung nicht bereits eine Datenübermittlung gemäß § 73 Absatz 1 vorangegangen ist, können zu dem in Satz 1 genannten Zweck über die zuständige Stelle an die in Satz 1 genannten Behörden übermittelt werden; Daten zu anderen Personen als dem Visuminhaber werden nicht übermittelt. § 73 Absatz 3 Satz 3 und 4 gilt entsprechend.
+(1) Unterrichtungen der anderen Schengen-Staaten über erteilte Visa gemäß Artikel 31 der Verordnung (EG) Nr. 810/2009 können über die zuständige Stelle an den Bundesnachrichtendienst, das Bundesamt für Verfassungsschutz, den Militärischen Abschirmdienst, das Bundeskriminalamt und die Generalzolldirektion zur Prüfung übermittelt werden, ob der Einreise und dem Aufenthalt des Visuminhabers die in § 5 Absatz 4 genannten Gründe oder sonstige Sicherheitsbedenken entgegenstehen. Unterrichtungen der deutschen Auslandsvertretungen über erteilte Visa, deren Erteilung nicht bereits eine Datenübermittlung gemäß § 73 Absatz 1 vorangegangen ist, können zu dem in Satz 1 genannten Zweck über die zuständige Stelle an die in Satz 1 genannten Behörden übermittelt werden; Daten zu anderen Personen als dem Visuminhaber werden nicht übermittelt. § 73 Absatz 3 Satz 3 und 4 gilt entsprechend.
 
 (2) Das Bundesministerium des Innern, für Bau und Heimat bestimmt im Benehmen mit dem Auswärtigen Amt und unter Berücksichtigung der aktuellen Sicherheitslage durch allgemeine Verwaltungsvorschrift, in welchen Fällen gegenüber Staatsangehörigen bestimmter Staaten sowie Angehörigen von in sonstiger Weise bestimmten Personengruppen von der Ermächtigung des Absatzes 1 Gebrauch gemacht wird.
 
-<!-- norm id="BJNE017401311" -->
+<!-- norm id="BJNE017402311" -->
 #### § 73b Überprüfung der Zuverlässigkeit von im Visumverfahren tätigen Personen und Organisationen
 
 (1) Das Auswärtige Amt überprüft die Zuverlässigkeit von Personen auf Sicherheitsbedenken, denen im Visumverfahren die Erfüllung einer oder mehrerer Aufgaben, insbesondere die Erfassung der biometrischen Identifikatoren, anvertraut ist oder werden soll und die weder entsandte oder im Inland beschäftigte Angehörige des Auswärtigen Dienstes noch Beschäftigte des Bundesamts für Auswärtige Angelegenheiten sind (Betroffene). Anlassbezogen und in regelmäßigen Abständen unterzieht das Auswärtige Amt die Zuverlässigkeit des in Satz 1 genannten Personenkreises einer Wiederholungsprüfung. Die Überprüfung der Zuverlässigkeit erfolgt nach vorheriger schriftlicher Zustimmung des Betroffenen.
 
-(2) Zur Überprüfung der Zuverlässigkeit erhebt die deutsche Auslandsvertretung Namen, Vornamen, Geburtsnamen und sonstige Namen, Geschlecht, Geburtsdatum und -ort, Staatsangehörigkeit, Wohnsitz und Angaben zum Identitätsdokument (insbesondere Art und Nummer) des Betroffenen und übermittelt diese über das Auswärtige Amt zur Prüfung von Sicherheitsbedenken an die Polizeivollzugs- und Verfassungsschutzbehörden des Bundes, den Bundesnachrichtendienst, den Militärischen Abschirmdienst, das Bundeskriminalamt und das Zollkriminalamt. Die in Satz 1 genannten Sicherheitsbehörden und Nachrichtendienste teilen dem Auswärtigen Amt unverzüglich mit, ob Sicherheitsbedenken vorliegen.
+(2) Zur Überprüfung der Zuverlässigkeit erhebt die deutsche Auslandsvertretung Namen, Vornamen, Geburtsnamen und sonstige Namen, Geschlecht, Geburtsdatum und -ort, Staatsangehörigkeit, Wohnsitz und Angaben zum Identitätsdokument (insbesondere Art und Nummer) des Betroffenen und übermittelt diese über das Auswärtige Amt zur Prüfung von Sicherheitsbedenken an die Polizeivollzugs- und Verfassungsschutzbehörden des Bundes, den Bundesnachrichtendienst, den Militärischen Abschirmdienst, das Bundeskriminalamt und die Generalzolldirektion. Die in Satz 1 genannten Sicherheitsbehörden und Nachrichtendienste teilen dem Auswärtigen Amt unverzüglich mit, ob Sicherheitsbedenken vorliegen.
 
 (3) Die in Absatz 2 genannten Sicherheitsbehörden und Nachrichtendienste dürfen die übermittelten Daten nach den für sie geltenden Gesetzen für andere Zwecke verarbeiten, soweit dies zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist. Übermittlungsregelungen nach anderen Gesetzen bleiben unberührt.
 
@@ -4158,7 +4158,7 @@ Ausschlüsse nach Satz 1 können bis zur nachgewiesenen Wiederherstellung der Zu
 <!-- gliederung id="BJNG002401310" ebene="1" -->
 ## Kapitel 10 Verordnungsermächtigungen; Übergangs- und Schlussvorschriften
 
-<!-- norm id="BJNE010821311" -->
+<!-- norm id="BJNE010822311" -->
 ### § 99 Verordnungsermächtigung
 
 (1) Das Bundesministerium des Innern und für Heimat wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates
@@ -4209,7 +4209,7 @@ Ausschlüsse nach Satz 1 können bis zur nachgewiesenen Wiederherstellung der Zu
   - d) Sozial- und Jugendämter,
   - e) Justiz-, Polizei- und Ordnungsbehörden sowie Maßregelvollzugseinrichtungen,
   - f) Bundesagentur für Arbeit,
-  - g) Finanz- und Hauptzollämter,
+  - g) Finanzämter und Zolldirektionen,
   - h) Gewerbebehörden,
   - i) Auslandsvertretungen und
   - j) Träger der Grundsicherung für Arbeitsuchende

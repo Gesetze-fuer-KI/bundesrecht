@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 24 Abs. 4 G v. 21.12.2026 I Nr. 432
 ausfertigung: '1969-07-11'
 quelle: https://www.gesetze-im-internet.de/krwaffkontrgdv_3/
 doknr: BJNR008410969
-builddate: '20261229215517'
+builddate: '20261231220049'
 ---
 
 # Dritte Verordnung zur Durchführung des Gesetzes über die Kontrolle von Kriegswaffen (KrWaffKontrGDV 3)
@@ -26,12 +26,12 @@ Quelle: <https://www.gesetze-im-internet.de/krwaffkontrgdv_3/>
 
 Auf Grund des § 23 des Gesetzes über die Kontrolle von Kriegswaffen vom 20. April 1961 (Bundesgesetzbl. I S. 444), geändert durch das Einführungsgesetz zum Gesetz über Ordnungswidrigkeiten vom 24. Mai 1968 (Bundesgesetzbl. I S. 503), in Verbindung mit § 36 Abs. 3 des Gesetzes über Ordnungswidrigkeiten vom 24. Mai 1968 (Bundesgesetzbl. I S. 481) wird verordnet:
 
-<!-- norm id="BJNE000207377" -->
+<!-- norm id="BJNE000208125" -->
 ## § 1
 
 (1) Die Zuständigkeit des Bundesministeriums für Wirtschaft und Energie zur Verfolgung und Ahndung von Ordnungswidrigkeiten nach dem Gesetz über die Kontrolle von Kriegswaffen wird dem Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA) übertragen.
 
-(2) Die Zuständigkeit des Bundesministeriums der Finanzen zur Verfolgung und Ahndung von Ordnungswidrigkeiten nach dem Gesetz über die Kontrolle von Kriegswaffen wird den örtlich zuständigen Hauptzollämtern übertragen.
+(2) Die Zuständigkeit des Bundesministeriums der Finanzen zur Verfolgung und Ahndung von Ordnungswidrigkeiten nach dem Gesetz über die Kontrolle von Kriegswaffen wird den örtlich zuständigen Zolldirektionen übertragen.
 
 <!-- norm id="BJNE000300314" -->
 ## § 2

@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 3 V v. 21.10.2019 I 1514
 ausfertigung: '2009-09-06'
 quelle: https://www.gesetze-im-internet.de/zollkostv/
 doknr: BJNR300100009
-builddate: '20261229215646'
+builddate: '20261231220259'
 ---
 
 # Zollkostenverordnung (ZollKostV)
@@ -63,7 +63,7 @@ Von den Behörden der Bundeszollverwaltung und den Behörden, denen die Wahrnehm
 
 wenn die jeweilige Dauer der kostenpflichtigen Amtshandlungen oder des kostenpflichtigen Teils der Amtshandlungen eine Viertelstunde nicht übersteigt.
 
-<!-- norm id="BJNE000504123" -->
+<!-- norm id="BJNE000505123" -->
 ## § 3 Gebührensätze
 
 (1) Die Gebühren für Amtshandlungen nach § 2 Absatz 1 werden als feste Sätze nach dem Zeitaufwand bestimmt, der zu ihrer Durchführung erforderlich ist (Stunden- oder Monatsgebühren).
@@ -72,25 +72,25 @@ wenn die jeweilige Dauer der kostenpflichtigen Amtshandlungen oder des kostenpfl
 
 |  |  |
 |---|---|
-| 1. für die Begleitung und die Bewachung im<br>Sinne des § 2 Absatz 1 Nummer 6 und 7 | 55 Euro, |
-| 2. für andere Amtshandlungen im Sinne<br>des § 2 Absatz 1 | 68 Euro. |
+| 1. für die Begleitung und die Bewachung im<br>Sinne des § 2 Absatz 1 Nummer 6 und 7 | 73 Euro, |
+| 2. für andere Amtshandlungen im Sinne<br>des § 2 Absatz 1 | 86 Euro. |
 
 (3) Die Monatsgebühr beträgt:
 
 |  |  |
 |---|---|
-| 1. für Beamtinnen und für Beamte der Laufbahngruppe<br>des einfachen Dienstes | 7 646 Euro, |
-| 2. für Beamtinnen und für Beamte der Laufbahngruppe<br>des mittleren Dienstes | 8 526 Euro, |
-| 3. für Beamtinnen und für Beamte der Laufbahngruppe<br>des gehobenen Dienstes | 10 249 Euro. |
+| 1. für Beamtinnen und für Beamte der Laufbahngruppe<br>des einfachen Dienstes | 9 967 Euro, |
+| 2. für Beamtinnen und für Beamte der Laufbahngruppe<br>des mittleren Dienstes | 10 938 Euro, |
+| 3. für Beamtinnen und für Beamte der Laufbahngruppe<br>des gehobenen Dienstes | 12 976 Euro. |
 
-<!-- norm id="BJNE000604123" -->
+<!-- norm id="BJNE000605123" -->
 ## § 4 Gebührenberechnung
 
 (1) Die in Form von Stundengebühren zu erhebenden Kosten sind für jede Beamtin und jeden Beamten nach der Dauer ihrer oder seiner Beteiligung an der kostenpflichtigen Amtshandlung nach § 2 Absatz 1 zu berechnen. Mehrere kostenpflichtige Amtshandlungen, die unmittelbar nacheinander durch dieselben Beamtinnen oder dieselben Beamten für dieselben Kostenschuldner vorgenommen werden, gelten für die Berechnung der Kosten als eine Amtshandlung. Unterliegen kostenpflichtige Amtshandlungen für denselben Kostenschuldner verschiedenen Gebührensätzen nach § 3 Absatz 2, so wird die Dauer der nach dem höheren Gebührensatz kostenpflichtigen Amtshandlung auf die nächste Viertelstunde aufgerundet. Die für den restlichen Teil der Gesamtdauer zu erhebenden Gebühren werden nach dem niedrigeren Satz erhoben. Zur kostenpflichtigen Amtshandlung zählen auch Wartezeiten. Für jede angefangene Viertelstunde ist ein Viertel des Stundensatzes zu berechnen.
 
 (2) Zur Abgeltung der Kosten für die An- und Abfahrt zur kostenpflichtigen Amtshandlung und für sonstige Nebenkosten wird für jede Beamtin oder jeden Beamten, die oder der an einer kostenpflichtigen Amtshandlung außerhalb des Amtsplatzes oder der Amtsstelle beteiligt ist, neben der Stundengebühr eine Grundgebühr in Höhe der Stundengebühr für eine volle Arbeitsstunde erhoben. Mit Rücksicht auf örtliche Verhältnisse kann das örtlich zuständige Hauptzollamt zur Anpassung an den tatsächlichen Aufwand für bestimmte Bereiche die Grundgebühr bis zum dreifachen der Stundengebühr erhöhen oder bis auf eine halbe Stundengebühr ermäßigen. Die Grundgebühr entfällt, wenn für den Kostenschuldner unmittelbar vor oder nach der kostenpflichtigen Amtshandlung eine kostenfreie Amtshandlung vorgenommen wurde, die auch ohne die kostenpflichtige Amtshandlung stattfinden musste. Werden bei einer kostenpflichtigen Amtshandlung mehrere Beamtinnen oder mehrere Beamte nacheinander eingesetzt, so wird die Grundgebühr für jeden Zeitraum von acht Stunden nur einmal erhoben.
 
-(3) Für die Abfertigung von Massensendungen durch vereinfachte Zollanmeldungen oder durch Anschreibung in der Buchführung des Anmelders außerhalb der Öffnungszeiten der Grenzzollstellen wird an Stelle der Stundengebühr nach Absatz 1 eine ermäßigte Gebühr von 9 Euro erhoben.
+(3) Für die Abfertigung von Massensendungen durch vereinfachte Zollanmeldungen oder durch Anschreibung in der Buchführung des Anmelders außerhalb der Öffnungszeiten der Grenzzollstellen wird an Stelle der Stundengebühr nach Absatz 1 eine ermäßigte Gebühr von 12 Euro erhoben.
 
 (4) Sind für die Vornahmen der in § 2 Absatz 1 bezeichneten kostenpflichtigen Amtshandlungen Beamtinnen und Beamte ständig erforderlich, werden Monatsgebühren erhoben.
 
@@ -166,15 +166,15 @@ wenn die jeweilige Dauer der kostenpflichtigen Amtshandlungen oder des kostenpfl
 
 (3) Bei Anwendung des Verfahrens nach Artikel 26 der Verordnung (EU) Nr. 608/2013 werden ausschließlich Gebühren für eine Kleinsendung nach Nummer 2 der Anlage 2 zu dieser Verordnung erhoben.
 
-<!-- norm id="BJNE001201123" -->
+<!-- norm id="BJNE001202123" -->
 ## § 10 Verbundener Kostenbescheid
 
-Die Zollbehörde kann die in einem Monat für einen Kostenschuldner entstandenen Kosten zu einem Kostenbescheid verbinden, soweit der auf die einzelne kostenpflichtige Amtshandlung entfallende Betrag einen Wert von 5 Euro erreicht.
+Die Zollbehörde kann die in einem Monat für einen Kostenschuldner entstandenen Kosten zu einem Kostenbescheid verbinden, soweit der auf die einzelne kostenpflichtige Amtshandlung entfallende Betrag einen Wert von 10 Euro erreicht.
 
-<!-- norm id="BJNE001300000" -->
+<!-- norm id="BJNE001301123" -->
 ## § 11 Absehen von der Kostenerhebung
 
-Von der Erhebung der Kosten ist abzusehen, wenn diese im Einzelfall weniger als 5 Euro betragen.
+Von der Erhebung der Kosten ist abzusehen, wenn diese im Einzelfall weniger als 10 Euro betragen.
 
 <!-- norm id="BJNE001404123" -->
 ## § 12 Übergangsregelung
@@ -183,7 +183,7 @@ Von der Erhebung der Kosten ist abzusehen, wenn diese im Einzelfall weniger als 
 
 (2) Für Amtshandlungen nach § 9 Absatz 1, die vor dem 1. Dezember 2021 angeordnet wurden, sind die Gebührensätze dieser Verordnung in der am 30. November 2021 geltenden Fassung anzuwenden.
 
-<!-- norm id="BJNE001505123" -->
+<!-- norm id="BJNE001506123" -->
 ## Anlage 1 (zu § 6 Absatz 1)Gebührentarif für Untersuchungen
 
 **Inhalt**
@@ -203,8 +203,8 @@ Von der Erhebung der Kosten ist abzusehen, wenn diese im Einzelfall weniger als 
 
 |  |  |
 |---|---|
-| a) für Beamtinnen und für Beamte des höheren Dienstes und vergleichbare Angestellte | 97 Euro, |
-| b) für sonstige Bedienstete | 64 Euro. |
+| a) für Beamtinnen und für Beamte des höheren Dienstes und vergleichbare Angestellte | 118 Euro, |
+| b) für sonstige Bedienstete | 85 Euro. |
 
 Für jede angefangene Viertelstunde ist ein Viertel des Stundensatzes zu berechnen.
 
@@ -484,11 +484,8 @@ Für jede angefangene Viertelstunde ist ein Viertel des Stundensatzes zu berechn
 | F.11 | 96,00 | Walk-Konuspenetration nach ISO 2137* |
 | F.12 | 72,00 | Konuspenetration nach ISO 2137* |
 | F.13 |  | Bestimmung des Farb- und Markierstoffs im Zusammenhang mit der Heizölkennzeichnung |
-| F.13.1 | 83,00 | Spektralphotometrische Bestimmung des Markierstoff-2-Gehalts |
-| F.13.2 | 59,00 | Spektralphotometrische Bestimmung des Rotfarbstoffgehalts |
-| F.13.3 | nZ +<br>Grundgebühr<br>40,00 | Bestimmung des Markierstoff-2- und Rotfarbstoffgehalts mittels Hochdruckflüssigkeitschromatographie; DIN 51430 |
-| F.13.4 | nZ +<br>Grundgebühr<br>40,00 | Bestimmung des Markierstoff-2-Gehalts mittels Hochdruckflüssigkeitschromatographien (Anlage 3 EnergieStV) |
-| F.13.5 | nZ +<br>Grundgebühr<br>40,00 | Bestimmung des Rotfarbstoffgehalts mittels Hochdruckflüssigkeitschromatographien (Anlage 2 EnergieStV) |
+| F.13.1 | nZ + Grundgebühr<br>60,00 | Bestimmung von n-Butylphenylether mittels zweidimensionaler Gaschromatographie mit massenselektivem Detektor |
+| F.13.2 | nZ + Grundgebühr<br>40,00 | Bestimmung des Farbstoffgehalts mittels Hochdruckflüssigkeitschromatographie |
 | F.14 | nZ | Mineralöluntersuchungen, anderweit nicht genannt |
 
 <!-- norm id="BJNE001600118" -->

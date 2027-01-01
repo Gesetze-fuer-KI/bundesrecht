@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 3 G v. 22.6.2026 I Nr. 192
 ausfertigung: '1897-03-24'
 quelle: https://www.gesetze-im-internet.de/gbo/
 doknr: BJNR001390897
-builddate: '20261229215503'
+builddate: '20261231220006'
 ---
 
 # Grundbuchordnung (GBO)
@@ -158,7 +158,7 @@ Werden die Grundbücher von verschiedenen Grundbuchämtern geführt, so ist das 
 
 Eine Eintragung in das Grundbuch ist nicht aus dem Grunde unwirksam, weil derjenige, der sie bewirkt hat, von der Mitwirkung kraft Gesetzes ausgeschlossen ist.
 
-<!-- norm id="BJNE002107125" -->
+<!-- norm id="BJNE002108131" -->
 ### § 12
 
 (1) Die Einsicht des Grundbuchs ist jedem gestattet, der ein berechtigtes Interesse darlegt. Das gleiche gilt von Urkunden, auf die im Grundbuch zur Ergänzung einer Eintragung Bezug genommen ist, sowie von den noch nicht erledigten Eintragungsanträgen.
@@ -170,7 +170,7 @@ Eine Eintragung in das Grundbuch ist nicht aus dem Grunde unwirksam, weil derjen
 - 1\. über die Absätze 1 und 2 hinaus die Einsicht in sonstige sich auf das Grundbuch beziehende Dokumente gestattet ist und Abschriften hiervon gefordert werden können;
 - 2\. bei Behörden von der Darlegung des berechtigten Interesses abgesehen werden kann, ebenso bei solchen Personen, bei denen es auf Grund ihres Amtes oder ihrer Tätigkeit gerechtfertigt ist.
 
-(4) Über Einsichten in Grundbücher und Grundakten sowie über die Erteilung von Abschriften aus Grundbüchern und Grundakten ist ein Protokoll zu führen. Dem Eigentümer des betroffenen Grundstücks oder dem Inhaber eines grundstücksgleichen Rechts ist auf Verlangen Auskunft aus diesem Protokoll zu geben, es sei denn, die Bekanntgabe würde den Erfolg strafrechtlicher Ermittlungen oder die Aufgabenwahrnehmung einer Verfassungsschutzbehörde, des Bundesnachrichtendienstes, des Militärischen Abschirmdienstes, der Zentralstelle für Sanktionsdurchsetzung oder die Zentralstelle für Finanztransaktionsuntersuchungen gefährden. Das Protokoll kann nach Ablauf von zwei Jahren vernichtet werden. Einer Protokollierung bedarf es nicht, wenn die Einsicht oder Abschrift dem Auskunftsberechtigten nach Satz 2 gewährt wird.
+(4) Über Einsichten in Grundbücher und Grundakten sowie über die Erteilung von Abschriften aus Grundbüchern und Grundakten ist ein Protokoll zu führen. Dem Eigentümer des betroffenen Grundstücks oder dem Inhaber eines grundstücksgleichen Rechts ist auf Verlangen Auskunft aus diesem Protokoll zu geben, es sei denn, die Bekanntgabe würde den Erfolg strafrechtlicher Ermittlungen oder die Aufgabenwahrnehmung einer Verfassungsschutzbehörde, des Bundesnachrichtendienstes, des Militärischen Abschirmdienstes, der Generalzolldirektion, soweit sie Aufgaben nach dem Sanktionsdurchsetzungsgesetz wahrnimmt, oder der Zentralstelle für Finanztransaktionsuntersuchungen gefährden. Das Protokoll kann nach Ablauf von zwei Jahren vernichtet werden. Einer Protokollierung bedarf es nicht, wenn die Einsicht oder Abschrift dem Auskunftsberechtigten nach Satz 2 gewährt wird.
 
 > **Fußnote**
 >
@@ -1128,7 +1128,7 @@ Sie können diese Ermächtigungen durch Rechtsverordnung auf die Landesjustizver
 
 Die Einsicht in das maschinell geführte Grundbuch kann auch bei einem anderen als dem Grundbuchamt gewährt werden, das dieses Grundbuch führt. Über die Gestattung der Einsicht entscheidet das Grundbuchamt, bei dem die Einsicht begehrt wird.
 
-<!-- norm id="BJNE016108125" -->
+<!-- norm id="BJNE016109131" -->
 ### § 133
 
 (1) Die Einrichtung eines automatisierten Verfahrens, das die Übermittlung der Daten aus dem maschinell geführten Grundbuch durch Abruf ermöglicht, ist zulässig, sofern sichergestellt ist, daß
@@ -1148,7 +1148,7 @@ Satz 3 Nummer 1 gilt nicht für die Erteilung der Genehmigung für Notare.
 
 (4) Im automatisierten Abrufverfahren nach Absatz 1 können auch Anträge auf Auskunft aus dem Grundbuch (Einsichtnahme und Erteilung von Abschriften) nach § 12 und den diese Vorschriften ausführenden Bestimmungen maschinell bearbeitet werden. Absatz 2 Satz 1 und 3 gilt entsprechend. Die maschinelle Bearbeitung ist nur zulässig, wenn der Eigentümer des Grundstücks, bei Erbbau- und Gebäudegrundbüchern der Inhaber des Erbbaurechts oder Gebäudeeigentums, zustimmt oder die Zwangsvollstreckung in das Grundstück, Erbbaurecht oder Gebäudeeigentum betrieben werden soll und die abrufende Person oder Stelle das Vorliegen dieser Umstände durch Verwendung entsprechender elektronischer Zeichen versichert.
 
-(5) Dem Eigentümer des Grundstücks oder dem Inhaber eines grundstücksgleichen Rechts ist jederzeit Auskunft aus einem über die Abrufe zu führenden Protokoll zu geben, soweit nicht die Bekanntgabe den Erfolg strafrechtlicher Ermittlungen oder die Aufgabenwahrnehmung einer Verfassungsschutzbehörde, des Bundesnachrichtendienstes, des Militärischen Abschirmdienstes oder der Zentralstelle für Sanktionsdurchsetzung gefährden würde; dieses Protokoll kann nach Ablauf von zwei Jahren vernichtet werden.
+(5) Dem Eigentümer des Grundstücks oder dem Inhaber eines grundstücksgleichen Rechts ist jederzeit Auskunft aus einem über die Abrufe zu führenden Protokoll zu geben, soweit nicht die Bekanntgabe den Erfolg strafrechtlicher Ermittlungen oder die Aufgabenwahrnehmung einer Verfassungsschutzbehörde, des Bundesnachrichtendienstes, des Militärischen Abschirmdienstes, der Generalzolldirektion, soweit sie Aufgaben nach dem Sanktionsdurchsetzungsgesetz wahrnimmt, oder der Zentralstelle für Finanztransaktionsuntersuchungen gefährden würde; dieses Protokoll kann nach Ablauf von zwei Jahren vernichtet werden.
 
 (6) Genehmigungen nach Absatz 2 gelten in Ansehung der Voraussetzungen nach den Absätzen 1 und 2 Satz 3 Nr. 1 und 2 im gesamten Land, dessen Behörden sie erteilt haben. Sobald die technischen Voraussetzungen dafür gegeben sind, gelten sie auch im übrigen Bundesgebiet. Das Bundesministerium der Justiz und für Verbraucherschutz stellt durch Rechtsverordnung mit Zustimmung des Bundesrates fest, wann und in welchen Teilen des Bundesgebiets diese Voraussetzungen gegeben sind. Anstelle der Genehmigungen können auch öffentlich-rechtliche Verträge oder Verwaltungsvereinbarungen geschlossen werden. Die Sätze 1 und 2 gelten entsprechend.
 

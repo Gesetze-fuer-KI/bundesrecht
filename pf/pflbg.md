@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 5 G v. 22.12.2025 I Nr. 371
 ausfertigung: '2017-07-17'
 quelle: https://www.gesetze-im-internet.de/pflbg/
 doknr: BJNR258110017
-builddate: '20260826215503'
+builddate: '20261231220248'
 ---
 
 # Gesetz über die Pflegeberufe (PflBG)
@@ -210,7 +210,7 @@ Personen mit einer Erlaubnis nach § 1 sind zur eigenverantwortlichen Heilkundea
 
 (2) Die Pflegeschule überprüft anhand des von den Auszubildenden schriftlich oder elektronisch zu führenden Ausbildungsnachweises, ob die praktische Ausbildung gemäß dem Ausbildungsplan durchgeführt wird. Die an der praktischen Ausbildung beteiligten Einrichtungen unterstützen die Pflegeschule bei der Durchführung der von dieser zu leistenden Praxisbegleitung.
 
-<!-- norm id="BJNE001200000" -->
+<!-- norm id="BJNE001201130" -->
 #### § 11 Voraussetzungen für den Zugang zur Ausbildung
 
 (1) Voraussetzung für den Zugang zu der Ausbildung zur Pflegefachfrau oder zum Pflegefachmann ist
@@ -218,20 +218,19 @@ Personen mit einer Erlaubnis nach § 1 sind zur eigenverantwortlichen Heilkundea
 - 1\. der mittlere Schulabschluss oder ein anderer als gleichwertig anerkannter Abschluss oder
 - 2\. der Hauptschulabschluss oder ein anderer als gleichwertig anerkannter Abschluss, zusammen mit dem Nachweis
   - a) einer erfolgreich abgeschlossenen Berufsausbildung von mindestens zweijähriger Dauer,
-  - b) einer erfolgreich abgeschlossenen landesrechtlich geregelten Assistenz- oder Helferausbildung in der Pflege von mindestens einjähriger Dauer, die die von der Arbeits- und Sozialministerkonferenz 2012 und von der Gesundheitsministerkonferenz 2013 als Mindestanforderungen beschlossenen „Eckpunkte für die in Länderzuständigkeit liegenden Ausbildungen zu Assistenz- und Helferberufen in der Pflege“ (BAnz AT 17.02.2016 B3) erfüllt,
-  - c) einer bis zum 31. Dezember 2019 begonnenen, erfolgreich abgeschlossenen landesrechtlich geregelten Ausbildung in der Krankenpflegehilfe oder Altenpflegehilfe von mindestens einjähriger Dauer oder
-  - d) einer auf der Grundlage des Krankenpflegegesetzes vom 4. Juni 1985 (BGBl. I S. 893), das durch Artikel 18 des Gesetzes vom 16. Juli 2003 (BGBl. I S. 1442) aufgehoben worden ist, erteilten Erlaubnis als Krankenpflegehelferin oder Krankenpflegehelfer,
+  - b) einer erfolgreich abgeschlossenen Ausbildung nach dem Pflegefachassistenzgesetz oder einer Ausbildung nach § 50 des Pflegefachassistenzgesetzes oder
+  - c) einer auf der Grundlage des Krankenpflegegesetzes vom 4. Juni 1985 (BGBl. I S. 893), das durch Artikel 18 des Gesetzes vom 16. Juli 2003 (BGBl. I S. 1442) aufgehoben worden ist, erteilten Erlaubnis als Krankenpflegehelferin oder Krankenpflegehelfer,
   oder
 - 3\. der erfolgreiche Abschluss einer sonstigen zehnjährigen allgemeinen Schulbildung.
 
 (2) § 2 Nummer 2 bis 4 findet entsprechende Anwendung.
 
-<!-- norm id="BJNE001300000" -->
+<!-- norm id="BJNE001301130" -->
 #### § 12 Anrechnung gleichwertiger Ausbildungen
 
 (1) Die zuständige Behörde kann auf Antrag eine andere erfolgreich abgeschlossene Ausbildung oder erfolgreich abgeschlossene Teile einer Ausbildung im Umfang ihrer Gleichwertigkeit bis zu zwei Dritteln der Dauer einer Ausbildung nach § 6 Absatz 1 Satz 1 anrechnen. Das Erreichen des Ausbildungsziels darf durch die Anrechnung nicht gefährdet werden.
 
-(2) Ausbildungen, die die von der Arbeits- und Sozialministerkonferenz 2012 und von der Gesundheitsministerkonferenz 2013 als Mindestanforderungen beschlossenen „Eckpunkte für die in Länderzuständigkeit liegenden Ausbildungen zu Assistenz- und Helferberufen in der Pflege“ (BAnz AT 17.02.2016 B3) erfüllen, sind auf Antrag auf ein Drittel der Dauer der Ausbildung nach § 6 Absatz 1 Satz 1 anzurechnen.
+(2) Ausbildungen nach dem Pflegefachassistenzgesetz sind auf Antrag auf ein Drittel der Dauer der Ausbildung nach § 6 Absatz 1 Satz 1 anzurechnen.
 
 <!-- norm id="BJNE001400000" -->
 #### § 13 Anrechnung von Fehlzeiten
@@ -431,10 +430,10 @@ Wird die oder der Auszubildende im Anschluss an das Ausbildungsverhältnis besch
 >
 > (+++ § 24: Zur Nichtanwendung vgl. § 25 +++)
 
-<!-- norm id="BJNE002600000" -->
+<!-- norm id="BJNE002601130" -->
 #### § 25 Ausschluss der Geltung von Vorschriften dieses Abschnitts
 
-Die §§ 16 bis 24 finden keine Anwendung auf Auszubildende, die Diakonissen, Diakonieschwestern oder Mitglieder geistlicher Gemeinschaften sind.
+Die §§ 16 bis 24 finden keine Anwendung auf Auszubildende, die Diakonissen, Diakonieschwestern oder Mitglieder geistlicher Gemeinschaften sind, auf Soldatinnen und Soldaten der Bundeswehr sowie auf Beschäftigte, die die Ausbildung im Rahmen eines bei der Bundeswehr bestehenden Dienst- oder Arbeitsverhältnisses absolvieren.
 
 <!-- gliederung id="BJNG000700000" ebene="2" -->
 ### Abschnitt 3 Finanzierung der beruflichen Ausbildung in der Pflege
@@ -579,14 +578,14 @@ Schätzungen nach § 30 Absatz 5 und § 31 Absatz 5 stehen den bei der Ermittlun
 
 Rechtsverordnungen nach Satz 3 sind dem Bundestag zuzuleiten. Die Zuleitung erfolgt vor der Zuleitung an den Bundesrat. Die Rechtsverordnungen können durch Beschluss des Bundestages geändert oder abgelehnt werden. Der Beschluss des Bundestages wird der Bundesregierung zugeleitet. Hat sich der Bundestag nach Ablauf von drei Sitzungswochen seit Eingang der Rechtsverordnung nicht mit ihr befasst, so wird die unveränderte Rechtsverordnung dem Bundesrat zugeleitet.
 
-<!-- norm id="BJNE003502130" -->
+<!-- norm id="BJNE003503130" -->
 #### § 34 Ausgleichszuweisungen
 
 (1) Die Ausgleichszuweisungen erfolgen an den Träger der praktischen Ausbildung und an die Pflegeschule in monatlichen Beiträgen entsprechend dem nach § 29 festgesetzten Ausbildungsbudget durch die zuständige Stelle. Die Ausgleichszuweisungen sind zweckgebunden für die Ausbildung zu verwenden. Bestehen begründete Zweifel an der zweckgebundenen Verwendung der Ausgleichszuweisungen oder an der Geeignetheit einer Einrichtung im Sinne des § 7 Absatz 5, kann die Ausgleichszuweisung vorläufig bis zur Entscheidung über die Geeignetheit ausgesetzt werden. Die Verpflichtungen des Trägers der praktischen Ausbildung bleiben unberührt. Abweichungen zwischen der Zahl der Ausbildungsplätze, die der Meldung nach § 30 Absatz 4 oder der Budgetvereinbarung nach § 31 zugrunde gelegt worden ist, und der tatsächlichen Anzahl der Ausbildungsplätze teilt der Träger der praktischen Ausbildung der zuständigen Stelle mit; er beziffert die aufgrund der Abweichung anfallenden Mehr- oder Minderausgaben. Minderausgaben sind bei den monatlichen Ausgleichszuweisungen vollständig zu berücksichtigen; Mehrausgaben sind zu berücksichtigen, soweit die Liquiditätsreserve dies zulässt. Entsprechende Mitteilungspflichten haben die Pflegeschulen.
 
 (2) Der Träger der praktischen Ausbildung hat die in den Ausgleichszuweisungen enthaltenen Kosten der übrigen Kooperationspartner und im Falle des § 31 Absatz 1 Satz 2 der Pflegeschulen auf Grundlage der Kooperationsverträge und im Falle von Individualbudgets nach § 31 unter Berücksichtigung der vereinbarten Ausbildungsbudgets an diese weiterzuleiten.
 
-(3) Die Pflegeschule stellt Auszubildenden, soweit sie nach § 81 des Dritten Buches Sozialgesetzbuch oder nach § 16 des Zweiten Buches Sozialgesetzbuch in Verbindung mit § 81 des Dritten Buches Sozialgesetzbuch gefördert werden, unbeschadet von § 24 Absatz 3 Nummer 1 zweite Alternative, Lehrgangskosten in angemessener Höhe in Rechnung. Die Leistungen für Lehrgangskosten sind gemäß § 83 Absatz 2 Satz 1 des Dritten Buches Sozialgesetzbuch an die Pflegeschule als Träger der Maßnahme auszuzahlen. Leistungen zur Finanzierung der Ausbildung, wie beispielsweise Fördermittel nach dem Dritten Kapitel des Dritten Buches Sozialgesetzbuch, sind vom Auszahlungsberechtigten anzugeben und werden, soweit sie nicht bereits im Rahmen des Ausbildungsbudgets nach § 29 Absatz 4 berücksichtigt worden sind, mit der Ausgleichszuweisung verrechnet.
+(3) Die Pflegeschule stellt Auszubildenden, soweit sie nach den §§ 81 oder 82 des Dritten Buches Sozialgesetzbuch gefördert werden, unbeschadet von § 24 Absatz 3 Nummer 1 zweite Alternative, Lehrgangskosten in angemessener Höhe in Rechnung. Die Leistungen für Lehrgangskosten sind gemäß § 83 Absatz 2 Satz 1 des Dritten Buches Sozialgesetzbuch an die Pflegeschule als Träger der Maßnahme auszuzahlen. Leistungen zur Finanzierung der Ausbildung, wie beispielsweise Fördermittel nach dem Dritten Kapitel des Dritten Buches Sozialgesetzbuch, sind vom Auszahlungsberechtigten anzugeben und werden, soweit sie nicht bereits im Rahmen des Ausbildungsbudgets nach § 29 Absatz 4 berücksichtigt worden sind, mit der Ausgleichszuweisung verrechnet.
 
 (4) Ein Anspruch auf Ausgleichszuweisungen besteht nur, soweit bezüglich der begünstigten ausbildenden Einrichtung ein rechtskräftiger Umlagebescheid nach § 33 Absatz 3 Satz 3 oder nach § 33 Absatz 4 Satz 2 besteht. Erfolgt eine Kostenschätzung nach § 30 Absatz 5 oder nach § 31 Absatz 5 ist die Ausgleichszuweisung auf diese Kostenschätzung begrenzt, auch wenn die erforderlichen Angaben nach § 30 Absatz 4 Satz 1 bis 3 oder nach § 31 Absatz 4 Satz 1 und 2 der zuständigen Stelle nachträglich mitgeteilt werden. Bis zum Vorliegen aller erforderlichen Angaben wird die Ausgleichszuweisung ausgesetzt. § 34 Absatz 6 erster Teilsatz gilt entsprechend.
 
@@ -720,7 +719,7 @@ werden die Kosten der Ausbildungsvergütung und des praktischen Teils der hochsc
 <!-- gliederung id="BJNG001000000" ebene="2" -->
 ### Abschnitt 1 Außerhalb des Geltungsbereichs des Gesetzes erworbene Berufsabschlüsse
 
-<!-- norm id="BJNE004101360" -->
+<!-- norm id="BJNE004102130" -->
 #### § 40 Gleichwertigkeit und Anerkennung von Ausbildungen
 
 (1) Eine außerhalb des Geltungsbereichs dieses Gesetzes und außerhalb eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz erworbene abgeschlossene Ausbildung erfüllt die Voraussetzungen des § 2 Nummer 1, wenn die Gleichwertigkeit des Ausbildungsstandes gegeben ist.
@@ -732,7 +731,7 @@ werden die Kosten der Ausbildungsvergütung und des praktischen Teils der hochsc
 
 die antragstellende Person diese Unterschiede nicht durch Kenntnisse und Fähigkeiten ausgleichen kann, die sie im Rahmen ihrer tatsächlichen und rechtmäßigen Ausübung des Berufs der Pflegefachfrau oder des Pflegefachmanns, der Gesundheits- und Kinderkrankenpflegerin oder des Gesundheits- und Kinderkrankenpflegers oder der Altenpflegerin oder des Altenpflegers in Voll- oder Teilzeit oder durch lebenslanges Lernen erworben hat, sofern die durch lebenslanges Lernen erworbenen Kenntnisse und Fähigkeiten von einer dafür in dem jeweiligen Staat zuständigen Stelle formell als gültig anerkannt wurden; dabei ist nicht entscheidend, in welchem Staat diese Kenntnisse und Fähigkeiten erworben worden sind. Themenbereiche oder Bereiche der praktischen Ausbildung unterscheiden sich wesentlich, wenn die nachgewiesene Ausbildung der antragstellenden Person wesentliche inhaltliche Abweichungen hinsichtlich der Kenntnisse und Fähigkeiten aufweist, die eine wesentliche Voraussetzung für die Ausübung des Berufs der Pflegefachfrau oder des Pflegefachmanns, der Gesundheits- und Kinderkrankenpflegerin oder des Gesundheits- und Kinderkrankenpflegers oder der Altenpflegerin oder des Altenpflegers in Deutschland sind; Satz 2 letzter Teilsatz gilt entsprechend.
 
-(3) Ist die Gleichwertigkeit des Ausbildungsstandes nach Absatz 2 nicht gegeben oder kann sie nur mit unangemessenem zeitlichen oder sachlichen Aufwand festgestellt werden, weil die erforderlichen Unterlagen und Nachweise aus Gründen, die nicht in der antragstellenden Person liegen, von dieser nicht vorgelegt werden können, ist ein gleichwertiger Kenntnisstand nachzuweisen. Dieser Nachweis wird durch eine Kenntnisprüfung, die sich auf den Inhalt der staatlichen Abschlussprüfung erstreckt, oder einen höchstens dreijährigen Anpassungslehrgang erbracht, der mit einer Prüfung über den Inhalt des Anpassungslehrgangs abschließt. Die antragstellende Person hat das Recht, zwischen der Kenntnisprüfung und dem Anpassungslehrgang zu wählen. Die zuständige Behörde soll bei der Prüfung der Gleichwertigkeit des Ausbildungsstandes vorhandene Informationen über die Berufsqualifikation der antragstellenden Person, insbesondere in Form von Mustergutachten der Gutachtenstelle für Gesundheitsberufe, berücksichtigen.
+(3) Ist die Gleichwertigkeit des Ausbildungsstandes nach Absatz 2 nicht gegeben oder kann sie nur mit unangemessenem zeitlichen oder sachlichen Aufwand festgestellt werden, weil die erforderlichen Unterlagen und Nachweise aus Gründen, die nicht in der antragstellenden Person liegen, von dieser nicht vorgelegt werden können, ist ein gleichwertiger Kenntnisstand nachzuweisen. Dieser Nachweis wird durch eine Kenntnisprüfung, die sich auf den Inhalt der staatlichen Abschlussprüfung erstreckt, oder einen höchstens dreijährigen Anpassungslehrgang erbracht, der mit einer Prüfung über den Inhalt des Anpassungslehrgangs abschließt. Die antragstellende Person hat das Recht, zwischen der Kenntnisprüfung und dem Anpassungslehrgang zu wählen. Die zuständige Behörde soll bei der Prüfung der Gleichwertigkeit des Ausbildungsstandes vorhandene Informationen über die Berufsqualifikation der antragstellenden Person, insbesondere in Form von Mustergutachten der Gutachtenstelle für Gesundheitsberufe, berücksichtigen. Die zuständige Behörde kann auf Antrag ergänzend zur Prüfung der Gleichwertigkeit des Ausbildungsstandes nach Absatz 2 die Prüfung der Gleichwertigkeit des Ausbildungsstandes nach § 25 des Pflegefachassistenzgesetzes durchführen; das Pflegefachassistenzgesetz bleibt unberührt.
 
 (3a) Verzichtet die antragstellende Person endgültig auf die Prüfung der Gleichwertigkeit des Ausbildungsstandes durch die zuständige Stelle, ist ein gleichwertiger Kenntnisstand nachzuweisen. Absatz 3 Satz 2 und 3 gelten entsprechend. Die antragstellende Person ist über die Rechtsfolgen des Verzichts nach Satz 1 und die Wahlmöglichkeiten nach Absatz 3 Satz 3 aufzuklären.
 
@@ -1013,13 +1012,13 @@ Das Bundesinstitut für Berufsbildung übernimmt die Aufgabe der Beratung und In
 <!-- gliederung id="BJNG001400000" ebene="2" -->
 ### Abschnitt 5 Statistik und Verordnungsermächtigung
 
-<!-- norm id="BJNE005602360" -->
+<!-- norm id="BJNE005603130" -->
 #### § 55 Statistik; Verordnungsermächtigung
 
 (1) Das Bundesministerium für Familie, Senioren, Frauen und Jugend und das Bundesministerium für Gesundheit werden ermächtigt, für Zwecke dieses Gesetzes, gemeinsam durch Rechtsverordnung mit Zustimmung des Bundesrates jährliche Erhebungen über die bei der zuständigen Stelle nach § 26 Absatz 4 zur Erfüllung der Aufgaben nach Teil 2 Abschnitt 3, auch in Verbindung mit § 39a Absatz 3 oder § 59 Absatz 1, jeweils vorliegenden Daten als Bundesstatistik anzuordnen und das Verfahren zur Ermittlung und Erhebung der Daten nach § 62 zu regeln. Die Statistik kann folgende Sachverhalte umfassen:
 
 - 1\. die Träger der praktischen Ausbildung, die Träger des praktischen Teils der hochschulischen Pflegeausbildung, die jeweils weiteren an der Ausbildung beteiligten Einrichtungen sowie die Pflegeschulen,
-- 2\. die in der beruflichen oder hochschulischen Ausbildung befindlichen Personen nach Geschlecht, Geburtsjahr, Beginn und Ende der Ausbildung, Grund der Beendigung der Ausbildung, Weiterbildung oder Umschulung,
+- 2\. die in der beruflichen oder hochschulischen Ausbildung befindlichen Personen nach Geschlecht, Geburtsjahr, Staatsangehörigkeit, Vorbildung, Beginn und Ende der Ausbildung, Grund der Beendigung der Ausbildung, Weiterbildung oder Umschulung,
 - 3\. die Ausbildungsvergütungen.
 
 Auskunftspflichtig sind die zuständigen Stellen gegenüber den statistischen Ämtern der Länder.

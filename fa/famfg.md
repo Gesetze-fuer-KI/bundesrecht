@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 10 G v. 22.10.2026 I Nr. 321
 ausfertigung: '2008-12-17'
 quelle: https://www.gesetze-im-internet.de/famfg/
 doknr: BJNR258700008
-builddate: '20261222215604'
+builddate: '20261231220250'
 ---
 
 # Gesetz über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit (FamFG)
@@ -174,7 +174,7 @@ Im Termin können die Beteiligten mit Beiständen erscheinen. Beistand kann sein
 
 (7) Über die Akteneinsicht entscheidet das Gericht, bei Kollegialgerichten der Vorsitzende.
 
-<!-- norm id="BJNE001519131" -->
+<!-- norm id="BJNE001520131" -->
 #### § 14 Elektronische Akte; elektronisches Dokument; Verordnungsermächtigung
 
 (1) Die Gerichtsakten werden elektronisch geführt. § 298a Absatz 2 der Zivilprozessordnung gilt entsprechend. Die Bundesregierung und die Landesregierungen bestimmen jeweils für ihren Bereich durch Rechtsverordnung die organisatorischen und dem Stand der Technik entsprechenden technischen Rahmenbedingungen für die Bildung, Führung und Aufbewahrung der elektronischen Akten einschließlich der einzuhaltenden Anforderungen der Barrierefreiheit. Die Landesregierungen können die Ermächtigung nach Satz 3 durch Rechtsverordnung auf die für die Zivilgerichtsbarkeit zuständigen obersten Landesbehörden übertragen. Die Rechtsverordnung der Bundesregierung bedarf nicht der Zustimmung des Bundesrates.

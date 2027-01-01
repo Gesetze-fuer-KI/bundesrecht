@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 1 G v. 25.11.2025 I Nr. 281
 ausfertigung: '1961-03-10'
 quelle: https://www.gesetze-im-internet.de/uzwg/
 doknr: BJNR001650961
-builddate: '20261229215503'
+builddate: '20261231220007'
 ---
 
 # Gesetz über den unmittelbaren Zwang bei Ausübung öffentlicher Gewalt durch Vollzugsbeamte des Bundes (UZwG)
@@ -59,13 +59,13 @@ Soweit rechtmäßig unmittelbarer Zwang bei Ausübung öffentlicher Gewalt angew
 
 Wird unmittelbarer Zwang angewendet, ist Verletzten, soweit es nötig ist und die Lage es zuläßt, Beistand zu leisten und ärztliche Hilfe zu verschaffen.
 
-<!-- norm id="BJNE001005130" -->
+<!-- norm id="BJNE001006131" -->
 ### § 6 Vollzugsbeamte des Bundes
 
 Vollzugsbeamte des Bundes nach diesem Gesetz sind
 
 - 1\. die Polizeivollzugsbeamten des Bundes (§ 1 des Bundespolizeibeamtengesetzes vom 19. Juli 1960 - Bundesgesetzbl. I S. 569);
-- 2\. die Beamten des Zollgrenzdienstes (Grenzaufsichtsdienst und Grenzabfertigungsdienst), des Zollfahndungsdienstes, des Bewachungs- und Begleitungsdienstes und die übrigen Beamten der Bundesfinanzbehörden, die mit Vollzugsaufgaben betraut sind;
+- 2\. die mit Vollzugsaufgaben betrauten Beamten der Zollverwaltung und der übrigen Bundesfinanzbehörden;
 - 3\. (weggefallen)
 - 4\. die Beamten der Wasserstraßen- und Schifffahrtsverwaltung des Bundes mit strom- und schifffahrtspolizeilichen Befugnissen;
 - 5\. (weggefallen)
@@ -97,13 +97,13 @@ Wer im Gewahrsam von Vollzugsbeamten ist, darf gefesselt werden, wenn
 - 2\. er zu fliehen versucht oder wenn bei Würdigung aller Tatsachen, besonders der persönlichen Verhältnisse und der Umstände, die einer Flucht entgegenstehen, zu befürchten ist, daß er sich aus dem Gewahrsam befreien wird;
 - 3\. Selbstmordgefahr besteht.
 
-<!-- norm id="BJNE001306116" -->
+<!-- norm id="BJNE001307131" -->
 ### § 9 Zum Gebrauch von Schußwaffen Berechtigte
 
 Bei Anwendung unmittelbaren Zwanges ist der Gebrauch von Schußwaffen nur gestattet
 
 - 1\. den Polizeivollzugsbeamten des Bundes (§ 1 des Bundespolizeibeamtengesetzes vom 19. Juli 1960 - Bundesgesetzbl. I S. 569);
-- 2\. den Beamten des Grenzaufsichtsdienstes und denen des Grenzabfertigungsdienstes, wenn sie Grenzaufsichtsdienst verrichten, des Zollfahndungsdienstes und des Bewachungs- und Begleitungsdienstes;
+- 2\. den Beamten der Zollverwaltung, die mit der Wahrnehmung der Aufgaben nach § 1 des Zollverwaltungsgesetzes, nach dem Schwarzarbeitsbekämpfungsgesetz, dem Zollkriminalitätsbekämpfungsgesetz oder dem Sanktionsdurchsetzungsgesetz betraut sind;
 - 3\. (weggefallen)
 - 4\. den Beamten der Wasserstraßen- und Schifffahrtsverwaltung des Bundes mit strom- und schifffahrtspolizeilichen Befugnissen nach näherer Anweisung des Bundesministeriums für Verkehr und digitale Infrastruktur;
 - 5\. (weggefallen)

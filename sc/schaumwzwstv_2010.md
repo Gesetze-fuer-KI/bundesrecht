@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 8 G v. 24.10.2022 I 1838
 ausfertigung: '2009-10-05'
 quelle: https://www.gesetze-im-internet.de/schaumwzwstv_2010/
 doknr: BJNR330200009
-builddate: '20261229215648'
+builddate: '20261231220302'
 ---
 
 # Verordnung zur Durchführung des Schaumwein- und Zwischenerzeugnissteuergesetzes (SchaumwZwStV)
@@ -535,7 +535,7 @@ verwendet werden.
 
 (2) Das Hauptzollamt überprüft die Steueranmeldung nach Absatz 1. Art und Umfang der Überprüfung richten sich nach den Umständen des Einzelfalls sowie nach einheitlichen Prüfungskriterien, die von der Generalzolldirektion zur Sicherstellung der Gleichmäßigkeit, Gesetzesmäßigkeit und Verhältnismäßigkeit der Besteuerung durch eine Verfahrensanweisung vorgegeben werden. Das Hauptzollamt kann von dem Steuerschuldner weitere Angaben oder zusätzliche Unterlagen verlangen. Für die einheitlichen Prüfungskriterien gilt § 88 Absatz 3 Satz 3 der Abgabenordnung entsprechend.
 
-<!-- norm id="BJNE006800123" -->
+<!-- norm id="BJNE006801123" -->
 ### § 30a Herstellung von Schaumwein außerhalb eines Steuerlagers
 
 (1) Wer Schaumwein ohne Erlaubnis als Steuerlagerinhaber zu gewerblichen Zwecken herstellt oder herstellen will, hat dies vor dem geplanten Betriebsbeginn beim Hauptzollamt schriftlich in doppelter Ausfertigung anzumelden. Dabei ist anzugeben:
@@ -546,7 +546,7 @@ verwendet werden.
 
 Auf Verlangen des Hauptzollamts hat der Anmeldepflichtige weitere Angaben zu machen oder zusätzliche Unterlagen vorzulegen, wenn diese Angaben oder diese Unterlagen zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheinen. Das Hauptzollamt kann auf Angaben nach Satz 2 verzichten, wenn Steuerbelange dadurch nicht beeinträchtigt werden.
 
-(2) Der Hersteller ist verpflichtet, über den hergestellten Schaumwein Aufzeichnungen zu führen. Das Hauptzollamt kann dazu Anordnungen treffen. Es kann weitere Aufzeichnungen verlangen, wenn diese zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheinen.
+(2) Der Hersteller ist verpflichtet, über den hergestellten Schaumwein Aufzeichnungen zu führen. Das Hauptzollamt kann dazu Anordnungen treffen. Sie kann weitere Aufzeichnungen verlangen, wenn diese zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheinen.
 
 (3) Der Anmeldepflichtige hat dem Hauptzollamt unverzüglich schriftlich anzuzeigen:
 

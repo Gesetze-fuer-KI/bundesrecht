@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 25 G v. 18.12.2025 I Nr. 347
 ausfertigung: '2022-07-20'
 quelle: https://www.gesetze-im-internet.de/enfg/
 doknr: BJNR127200022
-builddate: '20261228215537'
+builddate: '20261231220207'
 ---
 
 # Gesetz zur Finanzierung der Energiewende im Stromsektor durch Zahlungen des Bundes und Erhebung von Umlagen (EnFG)
@@ -42,10 +42,10 @@ Quelle: <https://www.gesetze-im-internet.de/enfg/>
 <!-- gliederung id="BJNG000100000" ebene="1" -->
 ## Teil 1 Allgemeine Bestimmungen
 
-<!-- norm id="BJNE000201311" -->
+<!-- norm id="BJNE000202128" -->
 ### § 1 Zweck des Gesetzes
 
-(1) Dieses Gesetz dient der Finanzierung der nach dem Erneuerbare-Energien-Gesetz und dem Kraft-Wärme-Kopplungsgesetz sowie im Zusammenhang mit der Offshore-Netzanbindung entstehenden Ausgaben der Netzbetreiber. Zu diesem Zweck regelt dieses Gesetz
+Dieses Gesetz dient der Finanzierung der nach dem Erneuerbare-Energien-Gesetz und dem Kraft-Wärme-Kopplungsgesetz sowie im Zusammenhang mit der Offshore-Netzanbindung entstehenden Ausgaben der Netzbetreiber. Zu diesem Zweck regelt dieses Gesetz
 
 - 1\. die Ermittlung des EEG-Finanzierungsbedarfs und des KWKG-Finanzierungsbedarfs,
 - 2\. den Ausgleich des EEG-Finanzierungsbedarfs durch Zahlungen der Bundesrepublik Deutschland,
@@ -53,9 +53,7 @@ Quelle: <https://www.gesetze-im-internet.de/enfg/>
 - 4\. die Verringerung oder Begrenzung von Umlagen bei ihrer Erhebung und
 - 5\. den weiteren Ausgleichsmechanismus.
 
-(2) Dieses Gesetz dient zudem der vorübergehenden anteiligen Finanzierung der Übertragungsnetzkosten für das Jahr 2023, soweit das Bankkonto nach § 26 Absatz 1 Satz 1 des Strompreisbremsegesetzes keine ausreichenden Mittel zur Deckung des Finanzierungsbedarfs aufweisen sollte. Dazu regelt dieses Gesetz, dass die auf dem Bankkonto nach § 47 für die Finanzierung der Aufgaben nach dem Erneuerbare-Energien-Gesetz zur Verfügung stehenden Mittel bis zu einem Betrag, den die Bundesrepublik Deutschland auf Grund des Bescheides vom 9. Oktober 2020 als Zuschuss zur Absenkung der EEG-Umlage geleistet hat, auch für die vorübergehende anteilige Finanzierung der Übertragungsnetzkosten für das Jahr 2023 verwendet werden dürfen.
-
-<!-- norm id="BJNE000302128" -->
+<!-- norm id="BJNE000303128" -->
 ### § 2 Begriffsbestimmungen
 
 Im Sinn dieses Gesetzes sind oder ist
@@ -87,10 +85,10 @@ Im Sinn dieses Gesetzes sind oder ist
 - 17\. „Umlagen“ die KWKG-Umlage und die Offshore-Netzumlage,
 - 18\. „ungeförderter Strom“ Strom,
   - a) für den keine Zahlung in Anspruch genommen wird
-    - aa) nach § 19 oder § 50 des Erneuerbare-Energien-Gesetzes,
-    - bb) nach einer Bestimmung, die den in Doppelbuchstabe aa genannten Bestimmungen in früheren Fassungen des Erneuerbare-Energien-Gesetzes entspricht, oder
-    - cc) nach dem Kraft-Wärme-Kopplungsgesetz oder
-  - b) der außerhalb des Bundesgebiets erzeugt worden ist und die Vorgaben des Artikels 19 Absatz 7 und 9 der Richtlinie (EU) 2018/2001 erfüllt,
+    - aa) nach den §§ 19 oder 50 des Erneuerbare-Energien-Gesetzes, wobei der Strom der sonstigen Direktvermarktung nach § 21a des Erneuerbare-Energien-Gesetzes zugeordnet ist,
+    - bb) nach einer Bestimmung, die den in Doppelbuchstabe aa genannten Bestimmungen in früheren Fassungen des Erneuerbare-Energien-Gesetzes entspricht, wobei der Strom der sonstigen Direktvermarktung nach § 21a des Erneuerbare-Energien-Gesetzes zugeordnet ist, oder
+    - cc) nach dem Kraft-Wärme-Kopplungsgesetz, oder
+  - b) der außerhalb des Bundesgebiets erzeugt worden ist und die Vorgaben des Artikels 19 Absatz 7 und 9 der Richtlinie (EU) 2018/2001 in der Fassung vom 13. Juni 2024 erfüllt und für den keine Zahlungen aufgrund einer grenzüberschreitenden Ausschreibung nach § 5 Absatz 2 Satz 3 des Erneuerbare-Energien-Gesetzes geleistet worden sind,
 - 19\. „Unternehmen“ jeder Rechtsträger, der einen nach Art und Umfang in kaufmännischer Weise eingerichteten Geschäftsbetrieb unter Beteiligung am allgemeinen wirtschaftlichen Verkehr nachhaltig mit eigener Gewinnerzielungsabsicht betreibt,
 - 20\. „Unternehmen in Schwierigkeiten“ Unternehmen in Schwierigkeiten im Sinn der Mitteilung der Kommission – Leitlinien für staatliche Beihilfen zur Rettung und Umstrukturierung nichtfinanzieller Unternehmen in Schwierigkeiten (ABl. C 249 vom 31.7.2014, S. 1),
 - 21\. „Verteilernetzbetreiber“ Betreiber von Elektrizitätsverteilernetzen im Sinn des § 3 Nummer 9 des Energiewirtschaftsgesetzes,
@@ -122,10 +120,10 @@ Ist die Notwendigkeit oder die Höhe einzelner Positionen bei der Ermittlung des
 <!-- gliederung id="BJNG000300000" ebene="1" -->
 ## Teil 3 Ausgleich durch Zahlungen des Bundes
 
-<!-- norm id="BJNE000702128" -->
+<!-- norm id="BJNE000703128" -->
 ### § 6 Ausgleichsanspruch
 
-(1) Wenn der Saldo des EEG-Kontos zum Ablauf des 31. Dezember eines jeden Kalenderjahres negativ ist, haben die Übertragungsnetzbetreiber gegen die Bundesrepublik Deutschland einen Anspruch auf Ausgleich in Höhe des Betrages, der dem negativen Saldo entspricht. Wenn der Saldo des EEG-Kontos zum Ablauf des 31. Dezember eines jeden Kalenderjahres positiv ist, hat die Bundesrepublik Deutschland einen Anspruch gegen die Übertragungsnetzbetreiber auf Ausgleich in Höhe des Betrages, der dem positiven Saldo entspricht, höchstens jedoch in Höhe der Summe der Zahlungen, die die Bundesrepublik Deutschland zur Deckung des EEG-Finanzierungsbedarfs nach diesem Gesetz oder vor dem 1. Januar 2023 zur Absenkung der EEG-Umlage nach § 3 Absatz 3 Nummer 3a der Erneuerbare-Energien-Verordnung in der am 31. Dezember 2022 geltenden Fassung an die Übertragungsnetzbetreiber geleistet hat und die noch nicht zurückgezahlt wurde. Von dem Anspruch nach Satz 1 sind die Kosten für die Anschlussförderung von Güllekleinanlagen nach Abschnitt 3a der Erneuerbare-Energien-Verordnung ausgenommen; diese Kosten werden nach Maßgabe des § 8 ausgeglichen.
+(1) Wenn der Saldo des EEG-Kontos zum Ablauf des 31. Dezember eines jeden Kalenderjahres negativ ist, haben die Übertragungsnetzbetreiber gegen die Bundesrepublik Deutschland einen Anspruch auf Ausgleich in Höhe des Betrages, der dem negativen Saldo entspricht. Wenn der Saldo des EEG-Kontos zum Ablauf des 31. Dezember eines jeden Kalenderjahres positiv ist, hat die Bundesrepublik Deutschland einen Anspruch gegen die Übertragungsnetzbetreiber auf Ausgleich in Höhe des Betrages, der dem positiven Saldo entspricht, höchstens jedoch in Höhe der Summe der Zahlungen, die die Bundesrepublik Deutschland zur Deckung des EEG-Finanzierungsbedarfs nach diesem Gesetz oder vor dem 1. Januar 2023 zur Absenkung der EEG-Umlage nach § 3 Absatz 3 Nummer 3a der Erneuerbare-Energien-Verordnung in der am 31. Dezember 2022 geltenden Fassung an die Übertragungsnetzbetreiber geleistet hat und die noch nicht zurückgezahlt wurde. Zur Erfüllung von Zahlungsansprüchen im Zusammenhang mit Ausgaben im Sinn der Anlage 1 gelten vorrangig Mittel der Übertragungsnetzbetreiber als eingesetzt, die nicht aus Bundeszuschüssen stammen. Von dem Anspruch nach Satz 1 sind die Kosten für die Anschlussförderung von Güllekleinanlagen nach Abschnitt 3a der Erneuerbare-Energien-Verordnung ausgenommen; diese Kosten werden nach Maßgabe des § 8 ausgeglichen.
 
 (2) Die Übertragungsnetzbetreiber übermitteln der Bundesnetzagentur und dem Bundesministerium für Wirtschaft und Energie bis zum 31. März eines Kalenderjahres für das jeweils vorangegangene Kalenderjahr eine gemeinsame und von einem Prüfer geprüfte Kontoabrechnung für den sich nach Absatz 1 Satz 1 oder 2 ergebenden Anspruch. Die Bundesnetzagentur prüft die Höhe der Kontoabrechnung auf Plausibilität und teilt das Ergebnis der Prüfung den Übertragungsnetzbetreibern und dem Bundesministerium für Wirtschaft und Energie innerhalb von vier Wochen nach Zugang der Kontoabrechnung mit. § 62 dieses Gesetzes und § 85 des Erneuerbare-Energien-Gesetzes bleiben unberührt.
 
@@ -138,10 +136,10 @@ Ist die Notwendigkeit oder die Höhe einzelner Positionen bei der Ermittlung des
 > (+++ § 6: Zur Anwendung vgl. § 66 Abs. 9 +++)  
 > (+++ § 6 Abs. 3 Satz 2 und 3: Zur Anwendung vgl. § 8 Satz 3 +++)
 
-<!-- norm id="BJNE000801128" -->
+<!-- norm id="BJNE000802128" -->
 ### § 7 Abschlagszahlungen
 
-(1) Auf den zu erwartenden Anspruch nach § 6 Absatz 1 Satz 1 oder 2 können bereits während des anspruchsgegenständlichen Kalenderjahres angemessene Abschlagszahlungen verlangt werden. Abschlagszahlungen können auch einen negativen Wert annehmen. Auch unterjährige Wechsel zwischen positiven und negativen Abschlagszahlungen sind möglich.
+(1) Auf den zu erwartenden Anspruch nach § 6 Absatz 1 Satz 1 oder 2 können bereits während des anspruchsgegenständlichen Kalenderjahres angemessene Abschlagszahlungen verlangt werden; dabei sind Zahlungen des Bundes oder der Übertragungsnetzbetreiber nach diesem Absatz nicht zu berücksichtigen. Auch unterjährige Wechsel zwischen positiven und negativen Abschlagszahlungen sind möglich.
 
 (2) Unbeschadet von Absatz 3 sollen die Abschlagszahlungen nach Absatz 1 insgesamt dem für dieses Kalenderjahr veröffentlichten EEG-Finanzierungsbedarf entsprechen. Sofern sich die Fälligkeit der Abschlagszahlungen nicht aus dem öffentlich-rechtlichen Vertrag nach § 9 Absatz 1 Satz 2 Nummer 1 ergibt, sind die Abschlagszahlungen jeweils zum 10. eines Kalendermonats zu leisten. Die Übertragungsnetzbetreiber übermitteln dem Bundesministerium für Wirtschaft und Energie bis zum Ablauf des 15. November eines jeden Kalenderjahres einen Vorschlag für die kalendermonatliche Gewichtung der Abschlagszahlungen für das jeweils folgende Kalenderjahr. Der Vorschlag bedarf der Zustimmung des Bundesministeriums für Wirtschaft und Energie. Die Zustimmung soll bis zum Ablauf des 30. November eines jeden Kalenderjahres in Textform erteilt werden, sofern keine wesentlichen Gründe entgegenstehen. Die Abschlagszahlungen sind erfüllbar, sobald und soweit das Bundesministerium für Wirtschaft und Energie seine Zustimmung zu der kalendermonatlichen Gewichtung der Abschlagszahlungen erteilt hat.
 
@@ -158,10 +156,10 @@ Ist die Notwendigkeit oder die Höhe einzelner Positionen bei der Ermittlung des
 
 Die Übertragungsnetzbetreiber haben gegen die Bundesrepublik Deutschland einen Anspruch auf Ausgleich der Kosten für die Anschlussförderung von Güllekleinanlagen nach Abschnitt 3a der Erneuerbare-Energien-Verordnung für ein Kalenderjahr. Der Anspruch wird am 31. Dezember des jeweils folgenden Kalenderjahres fällig. § 6 Absatz 3 Satz 2 und 3 sind entsprechend anzuwenden.
 
-<!-- norm id="BJNE001001128" -->
+<!-- norm id="BJNE001002128" -->
 ### § 9 Öffentlich-rechtliche Verträge
 
-(1) Nähere Bestimmungen zu den Zahlungen der Bundesrepublik Deutschland nach den §§ 6 bis 8 werden in öffentlich-rechtlichen Verträgen zwischen den Übertragungsnetzbetreibern und der Bundesrepublik Deutschland geregelt. Die Bundesrepublik Deutschland wird vertreten
+(1) Nähere Bestimmungen zu den Zahlungen nach den §§ 6 bis 8 werden in öffentlich-rechtlichen Verträgen zwischen den Übertragungsnetzbetreibern und der Bundesrepublik Deutschland geregelt. Die Bundesrepublik Deutschland wird vertreten
 
 - 1\. bei dem Vertrag für die Zahlungen nach den §§ 6 und 7 durch das Bundesministerium für Wirtschaft und Energie und
 - 2\. bei dem Vertrag für die Zahlungen nach § 8 durch das Bundesministerium für Landwirtschaft, Ernährung und Heimat.
@@ -206,12 +204,12 @@ Die Erhebung der Umlagen erfolgt in den Fällen der Sätze 1 und 2 Nummer 1 gege
 
 (3) Schienenbahnen und Verkehrsunternehmen mit elektrisch betriebenen Bussen im Linienverkehr, deren nach § 37 oder § 38 begrenzte Verbrauchsstellen sich in den Netzen mehrerer Netzbetreiber befinden, können durch Erklärung gegenüber den Übertragungsnetzbetreibern bestimmen, dass die Erhebung der Umlagen an den betroffenen Abnahmestellen durch die Übertragungsnetzbetreiber nach Absatz 2 erfolgt. Die Erklärung muss spätestens bis zum 30. Juni eines Jahres erfolgen. Die Erhebung der Umlagen durch die Übertragungsnetzbetreiber erfolgt ab dem auf die Erklärung folgenden Kalenderjahr. Den betroffenen Verteilernetzbetreibern muss eine Abschrift der Erklärung unverzüglich von der Schienenbahn oder dem Verkehrsunternehmen übermittelt werden.
 
-<!-- norm id="BJNE001400000" -->
+<!-- norm id="BJNE001401128" -->
 #### § 13 Ausgleich von Finanzierungsbedarfen zwischen Verteilernetzbetreibern und Übertragungsnetzbetreibern
 
 (1) Die Übertragungsnetzbetreiber müssen ihren nachgelagerten Verteilernetzbetreibern erstatten:
 
-- 1\. die nach § 6 Absatz 5, § 19, § 38d oder § 50 des Erneuerbare-Energien-Gesetzes geleisteten Zahlungen abzüglich der Rückzahlungen nach § 26 Absatz 1 Satz 3, § 36h Absatz 2 und § 46 Absatz 1 des Erneuerbare-Energien-Gesetzes,
+- 1\. die nach § 6 Absatz 5, § 19, § 38d oder § 50 des Erneuerbare-Energien-Gesetzes geleisteten Zahlungen abzüglich der Rückzahlungen nach § 26 Absatz 2 Satz 5, § 36h Absatz 2 und § 46 Absatz 1 des Erneuerbare-Energien-Gesetzes,
 - 2\. die nach Maßgabe des Abschnitts 2 des Kraft-Wärme-Kopplungsgesetzes geleisteten Zahlungen und
 - 3\. die geleisteten Zahlungen abzüglich der Rückzahlungen nach den Bestimmungen früherer Fassungen des Erneuerbare-Energien-Gesetzes oder des Kraft-Wärme-Kopplungsgesetzes, die den in den Nummern 1 und 2 genannten Bestimmungen entsprechen.
 
@@ -223,22 +221,23 @@ Als geleistete Zahlungen im Sinn des Satzes 1 gelten auch Forderungen eines Anla
 
 (4) Ist die Notwendigkeit oder die Höhe einzelner Positionen nach Absatz 1 oder Absatz 2 streitig, trifft die Beweislast die Verteilernetzbetreiber.
 
-<!-- norm id="BJNE001500000" -->
+<!-- norm id="BJNE001501128" -->
 #### § 14 Ausgleich zwischen Übertragungsnetzbetreibern und Verteilernetzbetreibern
 
 Die Übertragungsnetzbetreiber haben einen finanziellen Anspruch auf Belastungsausgleich gegen die ihnen unmittelbar oder mittelbar nachgelagerten Netzbetreiber in Höhe von deren Einnahmen aus:
 
 - 1\. der Summe der nach diesem Teil zu vereinnahmenden Umlagen auf Basis der tatsächlichen Netzentnahmen einschließlich etwaiger Verzugszinsen,
 - 2\. etwaigen Erlösen oder vermiedenen Aufwendungen aus der Verwertung des kaufmännisch abgenommenen KWK-Stroms nach § 4 Absatz 2 Satz 4 des Kraft-Wärme-Kopplungsgesetzes,
-- 3\. Zahlungen nach § 52 und § 55b des Erneuerbare-Energien-Gesetzes und
-- 4\. den sonstigen Einnahmen im Zusammenhang mit den Aufgaben nach dem Erneuerbare-Energien-Gesetz und dem Kraft-Wärme-Kopplungsgesetz sowie der auf Grund dieser Gesetze erlassenen Rechtsverordnungen.
+- 3\. Zahlungen nach § 21e Absatz 2, den §§ 52, 53a und 55b des Erneuerbare-Energien-Gesetzes,
+- 4\. Zahlungen nach § 21d Absatz 1 des Erneuerbare-Energien-Gesetzes und
+- 5\. den sonstigen Einnahmen im Zusammenhang mit den Aufgaben nach dem Erneuerbare-Energien-Gesetz und dem Kraft-Wärme-Kopplungsgesetz sowie den aufgrund dieser Gesetze erlassenen Rechtsverordnungen.
 
 Als vereinnahmte Umlagen und sonstige Einnahmen im Sinn des Satzes 1 gelten auch Forderungen auf Zahlung von Umlagen, die durch Aufrechnung erloschen sind.
 
-<!-- norm id="BJNE001601128" -->
+<!-- norm id="BJNE001602128" -->
 #### § 15 Ausgleich zwischen Übertragungsnetzbetreibern
 
-Die Übertragungsnetzbetreiber und Betreiber von Übertragungsnetzen im Sinn von § 3 Nummer 16 des Energiewirtschaftsgesetzes haben untereinander einen finanziellen Anspruch auf Belastungsausgleich, wenn sie jeweils bezogen auf die im Bereich ihrer Regelzone erhobenen Umlagen und die nach den öffentlich-rechtlichen Verträgen nach § 9 jeweils erhaltenen Zahlungen der Bundesrepublik Deutschland höhere Zahlungen nach den in § 13 Absatz 1 Satz 1 genannten Bestimmungen oder nach § 13 oder höhere Offshore-Anbindungskosten zu leisten hatten, als es dem Durchschnitt aller Übertragungsnetzbetreiber entspricht.
+Die Übertragungsnetzbetreiber und Betreiber von Übertragungsnetzen im Sinn von § 3 Nummer 16 des Energiewirtschaftsgesetzes haben untereinander einen finanziellen Anspruch auf Belastungsausgleich, wenn sie jeweils bezogen auf die im Bereich ihrer Regelzone erhobenen Umlagen, die vereinnahmten Zahlungen nach § 14 Satz 1 Nummer 4 oder unmittelbar nach § 21d Absatz 1 des Erneuerbare-Energien-Gesetzes vereinnahmten Zahlungen und die nach den öffentlich-rechtlichen Verträgen nach § 9 jeweils erhaltenen Zahlungen der Bundesrepublik Deutschland höhere Zahlungen nach den in § 13 Absatz 1 Satz 1 genannten Bestimmungen oder nach § 13 oder höhere Offshore-Anbindungskosten oder höhere Zahlungen nach den öffentlich-rechtlichen Verträgen nach § 9 zu leisten hatten, als es dem Durchschnitt aller Übertragungsnetzbetreiber entspricht.
 
 <!-- norm id="BJNE001700000" -->
 #### § 16 Abschlagszahlungen
@@ -280,7 +279,7 @@ Einwände gegen Forderungen nach diesem Teil berechtigen zum Zahlungsaufschub od
 >
 > (+++ § 19 Abs. 3 Satz 2: Zur Anwendung vgl. § 20 Abs. 1 Nr. 7 Satz 3 +++)
 
-<!-- norm id="BJNE002102128" -->
+<!-- norm id="BJNE002103128" -->
 #### § 20 Nachträgliche Korrekturen
 
 (1) Bei der jeweils nächsten Abrechnung sind Änderungen der abzurechnenden Strommenge oder der Zahlungsansprüche zu berücksichtigen, die sich aus folgenden Gründen ergeben:
@@ -290,7 +289,7 @@ Einwände gegen Forderungen nach diesem Teil berechtigen zum Zahlungsaufschub od
 - 3\. aus dem Ergebnis eines zwischen den Verfahrensparteien durchgeführten Verfahrens bei der Clearingstelle nach § 81 Absatz 4 Satz 1 Nummer 1 oder Nummer 2 des Erneuerbare-Energien-Gesetzes oder § 32a Absatz 4 Satz 1 Nummer 1 oder Nummer 2 des Kraft-Wärme-Kopplungsgesetzes,
 - 4\. aus einer Entscheidung der Bundesnetzagentur nach § 62 dieses Gesetzes, § 85 des Erneuerbare-Energien-Gesetzes oder § 31b des Kraft-Wärme-Kopplungsgesetzes,
 - 5\. aus einem vollstreckbaren Titel, der erst nach der Abrechnung nach § 15 ergangen ist,
-- 6\. aus einer nach § 26 Absatz 2 des Erneuerbare-Energien-Gesetzes zu einem späteren Zeitpunkt fällig gewordenen Zahlung oder
+- 6\. aus einer nach § 26 Absatz 1 des Erneuerbare-Energien-Gesetzes zu einem späteren Zeitpunkt fällig gewordenen Zahlung oder
 - 7\. aus der unstreitigen Korrektur fehlerhafter oder unvollständiger Angaben. Für die Differenz aus den Änderungen der zwischen den Verteilernetzbetreibern und dem jeweils vorgelagerten Übertragungsnetzbetreiber abzurechnenden Strommenge nach Satz 1 sind zwischen den Verteilernetzbetreibern und dem jeweils vorgelagerten Übertragungsnetzbetreiber bei der jeweils nächsten Abrechnung für jeden Energieträger Ausgleichszahlungen zu leisten. § 19 Absatz 3 Satz 2 ist entsprechend anzuwenden.
 
 (2) Ergeben sich durch die Verbrauchsabrechnungen der Netzbetreiber gegenüber den Netznutzern Abweichungen gegenüber den Strommengen, die einer Endabrechnung nach § 19 zugrunde liegen, sind diese Änderungen bei der jeweils nächsten Abrechnung zu berücksichtigen.
@@ -369,13 +368,13 @@ Ausschließlich für die Zwecke des Satzes 1 ist Erdgas in dem Umfang als Kuppel
 
 (weggefallen)
 
-<!-- gliederung id="BJNG000700000" ebene="2" -->
-### Abschnitt 3 Herstellung von Grünem Wasserstoff
+<!-- gliederung id="BJNG000701128" ebene="2" -->
+### Abschnitt 3 Herstellung von grünem Wasserstoff
 
-<!-- norm id="BJNE002600000" -->
-#### § 25 Umlagebefreiung bei der Herstellung von Grünem Wasserstoff
+<!-- norm id="BJNE002601128" -->
+#### § 25 Umlagebefreiung bei der Herstellung von grünem Wasserstoff
 
-(1) Der Anspruch auf Zahlung der Umlagen verringert sich auf null für die Netzentnahme von Strom, der zur Herstellung von Grünem Wasserstoff unabhängig von dessen Verwendungszweck in einer Einrichtung zur Herstellung von Grünem Wasserstoff verbraucht wird, die über einen eigenen Zählpunkt mit dem Netz verbunden ist. Satz 1 ist nicht in einem Kalenderjahr anzuwenden, in dem der Strom von einem Unternehmen oder einem selbständigen Teil eines Unternehmens verbraucht wird und die Umlagen für dieses Unternehmen oder diesen selbständigen Teil eines Unternehmens nach Abschnitt 4 dieses Gesetzes begrenzt sind.
+(1) Der Anspruch auf Zahlung der Umlagen verringert sich auf null für die Netzentnahme von Strom, der zur Herstellung von grünem Wasserstoff unabhängig von dessen Verwendungszweck in einer Einrichtung zur Herstellung von grünem Wasserstoff verbraucht wird, die über einen eigenen Zählpunkt mit dem Netz verbunden ist. Satz 1 ist nicht in einem Kalenderjahr anzuwenden, in dem der Strom von einem Unternehmen oder einem selbständigen Teil eines Unternehmens verbraucht wird und die Umlagen für dieses Unternehmen oder diesen selbständigen Teil eines Unternehmens nach Abschnitt 4 dieses Gesetzes begrenzt sind.
 
 (2) Absatz 1 ist nur auf Einrichtungen anzuwenden, die vor dem 1. Januar 2030 in Betrieb genommen wurden.
 
@@ -384,10 +383,10 @@ Ausschließlich für die Zwecke des Satzes 1 ist Erdgas in dem Umfang als Kuppel
 - 1\. die ein Unternehmen in Schwierigkeiten sind oder
 - 2\. gegen die offene Rückforderungsansprüche aufgrund eines Beschlusses der Europäischen Kommission zur Feststellung der Unzulässigkeit einer Beihilfe und ihrer Unvereinbarkeit mit dem europäischen Binnenmarkt bestehen.
 
-<!-- norm id="BJNE002700000" -->
-#### § 26 Anforderungen an Grünen Wasserstoff
+<!-- norm id="BJNE002701128" -->
+#### § 26 Anforderungen an den grünen Wasserstoff
 
-Die Anforderungen an Grünen Wasserstoff werden in einer Rechtsverordnung nach § 93 des Erneuerbare-Energien-Gesetzes festgelegt.
+Die Anforderungen an grünen Wasserstoff werden in einer Rechtsverordnung festgelegt.
 
 <!-- norm id="BJNE002801128" -->
 #### § 27 (weggefallen)
@@ -481,29 +480,28 @@ Die Umlagen werden an den Abnahmestellen, an denen das Unternehmen einer Branche
 >
 > (+++ § 34: Zur Anwendung vgl. § 34 +++)
 
-<!-- norm id="BJNE003302128" -->
+<!-- norm id="BJNE003303128" -->
 ##### § 32 Nachweisführung
 
 Die Nachweisführung erfolgt
 
 - 1\. für die Voraussetzungen nach § 30 Nummer 1 und nach § 31 sowie die Bruttowertschöpfung durch
-  - a) die Stromlieferungsverträge und die Stromrechnungen für das letzte abgeschlossene Geschäftsjahr,
-  - b) die Angabe der jeweils im letzten abgeschlossenen Geschäftsjahr aus dem Netz bezogenen und selbst verbrauchten sowie weitergeleiteten Strommengen,
-  - c) den Prüfungsvermerk eines Prüfers, wenn eine Begrenzung der Umlagen nach § 31 Nummer 3 begehrt wird; dabei ist eine Aufstellung mit folgenden Angaben zu prüfen und dem Prüfungsvermerk beizufügen:
+  - a) die Angabe der jeweils im letzten abgeschlossenen Geschäftsjahr aus dem Netz bezogenen und selbst verbrauchten sowie weitergeleiteten Strommengen,
+  - b) den Prüfungsvermerk eines Prüfers, wenn eine Begrenzung der Umlagen nach § 31 Nummer 3 begehrt wird; dabei ist eine Aufstellung mit folgenden Angaben zu prüfen und dem Prüfungsvermerk beizufügen:
     - aa) Angaben zum Betriebszweck und zu der Betriebstätigkeit des Unternehmens und
     - bb) sämtliche Bestandteile der Bruttowertschöpfung auf Grundlage der nach den Vorgaben des Handelsgesetzbuchs geprüften Jahresabschlüsse für die letzten drei abgeschlossenen Geschäftsjahre;
     auf die Prüfung sind § 319 Absatz 2 bis 4, § 319b Absatz 1, § 320 Absatz 2 und § 323 des Handelsgesetzbuchs entsprechend anzuwenden; in dem Prüfungsvermerk ist darzulegen, dass die dem Prüfungsvermerk beigefügte Aufstellung mit hinreichender Sicherheit frei von wesentlichen Falschangaben und Abweichungen ist; bei der Prüfung der Bruttowertschöpfung ist eine Wesentlichkeitsschwelle von 5 Prozent ausreichend,
-  - d) den Nachweis über die Klassifizierung des Unternehmens durch die statistischen Ämter der Länder in Anwendung der Klassifikation der Wirtschaftszweige des Statistischen Bundesamtes, Ausgabe 2008, und die Einwilligung des Unternehmens, dass sich das Bundesamt für Wirtschaft und Ausfuhrkontrolle von den statistischen Ämtern der Länder die Klassifizierung des bei ihnen registrierten Unternehmens und seiner Betriebsstätten übermitteln lassen kann,
-  - e) im Fall der Deckung des Stromverbrauchs durch erneuerbare Energien in besonderer Weise zusätzlich
+  - c) den Nachweis über die Klassifizierung des Unternehmens durch die statistischen Ämter der Länder in Anwendung der Klassifikation der Wirtschaftszweige des Statistischen Bundesamtes, in der Ausgabe 2008 oder in der Ausgabe 2025, und die Einwilligung des Unternehmens, dass sich das Bundesamt für Wirtschaft und Ausfuhrkontrolle von den statistischen Ämtern der Länder die Klassifizierung des bei ihnen registrierten Unternehmens und seiner Betriebsstätten übermitteln lassen kann,
+  - d) im Fall der Deckung des Stromverbrauchs durch erneuerbare Energien in besonderer Weise zusätzlich
     - aa) im Fall des Verbrauchs von aus dem Netz entnommenem Strom durch den Nachweis der Entwertung von Herkunftsnachweisen für erneuerbare Energien nach § 30 der Herkunfts- und Regionalnachweis-Durchführungsverordnung oder
     - bb) im Fall des Verbrauchs von Strom, der nicht aus dem Netz entnommen wurde, durch den Nachweis der zeitgleichen Erzeugung von Strom aus erneuerbaren Energien bezogen auf jedes 15-Minuten-Intervall; eine mess- und eichrechtskonforme Messung der Ist-Erzeugung und des Ist-Verbrauchs bezogen auf jedes 15-Minuten-Intervall ist zur Erfüllung der Anforderung nach diesem Doppelbuchstaben nur erforderlich, wenn nicht schon anderweitig sichergestellt ist, dass Strom höchstens bis zur Höhe der tatsächlichen Erzeugung aus erneuerbaren Energien bezogen auf jedes 15-Minuten-Intervall als Verbrauch der Abnahmestelle in Ansatz gebracht wird,
 - 2\. für die Voraussetzungen nach § 30 Nummer 2 durch die Angabe, dass das Unternehmen zum Ende der Antragsfrist nach § 40 Absatz 1 über ein gültiges DIN-EN-ISO-50001-Zertifikat, einen gültigen Eintragungs- oder Verlängerungsbescheid der EMAS-Registrierungsstelle über die Eintragung in das EMAS-Register oder einen gültigen Nachweis über den Betrieb eines Energiemanagementsystems entsprechend DIN EN ISO 50005 oder über die Mitgliedschaft in einem angemeldeten Energieeffizienz- und Klimaschutznetzwerk verfügt,
 - 3\. für die Voraussetzungen nach § 30 Nummer 3:
-  - a) für Buchstabe a Doppelbuchstabe aa durch eine Eigenerklärung, dass das Unternehmen alle wirtschaftlich durchführbaren Maßnahmen umgesetzt hat, verbunden mit der Aufstellung der durchgeführten Maßnahmen; der Inhalt dieser Eigenerklärung bedarf der Bestätigung einer prüfungsbefugten Stelle,
-  - b) für Buchstabe a Doppelbuchstabe bb durch eine Eigenerklärung, dass der Bericht des Energiemanagementsystems keine wirtschaftlich durchführbaren Maßnahmen empfohlen hat, verbunden mit dem Bericht des Energiemanagementsystems; der Inhalt dieser Eigenerklärung bedarf der Bestätigung einer prüfungsbefugten Stelle,
-  - c) für Buchstabe a Doppelbuchstabe cc durch eine Eigenerklärung, dass das Unternehmen Investitionen in dem erforderlichen Umfang getätigt hat und dass diese Investitionen nicht oder nicht in dem geltend gemachten Umfang zur Erfüllung der Voraussetzungen einer anderen Beihilfe als der Begrenzung nach § 29 geltend gemacht werden, verbunden mit der Aufstellung der durchgeführten Maßnahmen einschließlich des jeweiligen Investitionsvolumens, mit dem Bericht des Energiemanagementsystems und im Fall einer erheblichen Unterbrechung des Produktionsablaufs durch die umzusetzenden Maßnahmen zusätzlich mit der Auftragsbestätigung des beauftragten Dritten; der Inhalt dieser Eigenerklärung bedarf der Bestätigung einer prüfungsbefugten Stelle,
-  - d) für Buchstabe b durch einen Nachweis nach Nummer 1 Buchstabe e und
-  - e) für Buchstabe c durch eine Eigenerklärung, dass das Unternehmen Investitionen in dem erforderlichen Umfang getätigt hat und dass diese Investitionen nicht oder nicht in dem geltend gemachten Umfang zur Erfüllung der Voraussetzungen einer anderen Beihilfe als der Begrenzung nach § 29 geltend gemacht werden, verbunden mit der Aufstellung der durchgeführten Maßnahmen einschließlich des jeweiligen Investitionsvolumens sowie der durch die Durchführung der Maßnahmen verringerten Treibhausgasemissionen und im Fall einer erheblichen Unterbrechung des Produktionsablaufs durch die umzusetzenden Maßnahmen zusätzlich mit der Auftragsbestätigung des beauftragten Dritten; der Inhalt dieser Eigenerklärung bedarf der Bestätigung einer prüfungsbefugten Stelle.
+  - a) für § 30 Nummer 3 Buchstabe a Doppelbuchstabe aa durch eine Eigenerklärung, dass das Unternehmen alle wirtschaftlich durchführbaren Maßnahmen umgesetzt hat, verbunden mit der Aufstellung der durchgeführten Maßnahmen; der Inhalt dieser Eigenerklärung bedarf der Bestätigung einer prüfungsbefugten Stelle,
+  - b) für § 30 Nummer 3 Buchstabe a Doppelbuchstabe bb durch eine Eigenerklärung, dass im Energiemanagementsystem keine wirtschaftlich durchführbaren Maßnahmen konkret identifiziert worden sind; der Inhalt dieser Eigenerklärung bedarf der Bestätigung einer prüfungsbefugten Stelle,
+  - c) für § 30 Nummer 3 Buchstabe a Doppelbuchstabe cc durch eine Eigenerklärung, dass das Unternehmen Investitionen in dem erforderlichen Umfang getätigt hat und dass diese Investitionen nicht oder nicht in dem geltend gemachten Umfang zur Erfüllung der Voraussetzungen einer anderen Beihilfe als der Begrenzung nach § 29 geltend gemacht werden, verbunden mit der Aufstellung der durchgeführten Maßnahmen einschließlich des jeweiligen Investitionsvolumens und im Fall einer erheblichen Unterbrechung des Produktionsablaufs durch die umzusetzenden Maßnahmen zusätzlich mit der Auftragsbestätigung des beauftragten Dritten; der Inhalt dieser Eigenerklärung bedarf der Bestätigung einer prüfungsbefugten Stelle,
+  - d) für § 30 Nummer 3 Buchstabe b durch einen Nachweis nach Nummer 1 Buchstabe d und
+  - e) für § 30 Nummer 3 Buchstabe c durch eine Eigenerklärung, dass das Unternehmen Investitionen in dem erforderlichen Umfang getätigt hat und dass diese Investitionen nicht oder nicht in dem geltend gemachten Umfang zur Erfüllung der Voraussetzungen einer anderen Beihilfe als der Begrenzung nach § 29 geltend gemacht werden, verbunden mit der Aufstellung der durchgeführten Maßnahmen einschließlich des jeweiligen Investitionsvolumens sowie der durch die Durchführung der Maßnahmen verringerten Treibhausgasemissionen und im Fall einer erheblichen Unterbrechung des Produktionsablaufs durch die umzusetzenden Maßnahmen zusätzlich mit der Auftragsbestätigung des beauftragten Dritten; der Inhalt dieser Eigenerklärung bedarf der Bestätigung einer prüfungsbefugten Stelle.
 
 > **Fußnote**
 >
@@ -569,7 +567,7 @@ Nach Vollendung des ersten abgeschlossenen Geschäftsjahres erfolgt eine nachtr�
 <!-- gliederung id="BJNG001200000" ebene="3" -->
 #### Unterabschnitt 4 Verkehr
 
-<!-- norm id="BJNE003801128" -->
+<!-- norm id="BJNE003802128" -->
 ##### § 37 Schienenbahnen
 
 (1) Bei einer Schienenbahn erfolgt die Begrenzung der Umlagen nur, wenn sie nachweist, dass im letzten abgeschlossenen Geschäftsjahr die an der betreffenden Abnahmestelle selbst verbrauchte Strommenge unmittelbar für den Fahrbetrieb im Schienenbahnverkehr verbraucht wurde und mehr als 1 Gigawattstunde unter Ausschluss der rückgespeisten Energie betrug.
@@ -591,7 +589,7 @@ Die Begrenzungsentscheidung ergeht unter Vorbehalt der Nachprüfung. Sie kann au
 
 (5) Unbeschadet der Absätze 3 und 4 ist § 33 Satz 1 entsprechend anzuwenden.
 
-(6) § 32 Nummer 1 Buchstabe a und b ist entsprechend anzuwenden.
+(6) § 32 Nummer 1 Buchstabe a ist entsprechend anzuwenden.
 
 (7) Im Sinn dieses Paragrafen ist
 
@@ -602,7 +600,7 @@ Die Begrenzungsentscheidung ergeht unter Vorbehalt der Nachprüfung. Sie kann au
 >
 > (+++ § 37 Abs. 4: Zur Anwendung vgl. § 39 Abs. 3 +++)
 
-<!-- norm id="BJNE003901128" -->
+<!-- norm id="BJNE003902128" -->
 ##### § 38 Verkehrsunternehmen mit elektrisch betriebenen Bussen im Linienverkehr
 
 (1) Bei einem Verkehrsunternehmen mit elektrisch betriebenen Bussen im Linienverkehr werden die Umlagen auf 20 Prozent begrenzt, wenn es nachweist, dass im letzten abgeschlossenen Geschäftsjahr die an der betreffenden Abnahmestelle selbst verbrauchte Strommenge unmittelbar für den Fahrbetrieb elektrisch betriebener Busse im Linienverkehr verbraucht wurde und unter Ausschluss der in das Netz rückgespeisten Energie mindestens 100 Megawattstunden betrug. Die Begrenzung nach Satz 1 erfolgt nur, soweit diese Begrenzung und alle sonstigen Beihilfen, die dem Unternehmen aufgrund der Verordnung (EU) 2023/2831 in der Fassung vom 13. Dezember 2023 in dem Antragsjahr und in den beiden dem Antragsjahr vorangegangenen Steuerjahren gewährt worden sind, den Betrag von 300 000 Euro nicht überschreiten. Als dem Unternehmen gewährte Beihilfen im Sinn dieses Absatzes gelten alle Beihilfen, die dem Unternehmen im Sinn des Artikels 2 der Verordnung (EU) 2023/2831 in der Fassung vom 13. Dezember 2023 gewährt werden.
@@ -622,7 +620,7 @@ Die Begrenzungsentscheidung ergeht unter Vorbehalt der Nachprüfung. Sie kann au
 
 (4) Unbeschadet der Absätze 2 und 3 ist § 33 Satz 1 entsprechend anzuwenden.
 
-(5) § 32 Nummer 1 Buchstabe a und b ist entsprechend anzuwenden. Die Nachweisführung für die Voraussetzungen nach Absatz 1 Satz 2 erfolgt durch eine Eigenerklärung, in der das Unternehmen
+(5) § 32 Nummer 1 Buchstabe a ist entsprechend anzuwenden. Die Nachweisführung für die Voraussetzungen nach Absatz 1 Satz 2 erfolgt durch eine Eigenerklärung, in der das Unternehmen
 
 - 1\. sämtliche Beihilfen angibt, die ihm aufgrund der Verordnung (EU) 2023/2831 in der Fassung vom 13. Dezember 2023 in den beiden dem Antragsjahr vorangegangenen Steuerjahren und im Antragsjahr bis zur Antragstellung gewährt worden sind,
 - 2\. sich verpflichtet, ab der Antragstellung und bis zum Ende des Jahres, in dem der Begrenzungsbescheid ergeht, keine sonstigen Beihilfen aufgrund der Verordnung (EU) 2023/2831 in der Fassung vom 13. Dezember 2023 in Anspruch zu nehmen, die den zulässigen Gesamtbetrag aller Beihilfen aufgrund dieser Verordnung von 300 000 Euro übersteigen würden, und
@@ -637,7 +635,7 @@ Die Begrenzungsentscheidung ergeht unter Vorbehalt der Nachprüfung. Sie kann au
 - 5\. „Linienverkehr“ Linienverkehr nach § 42 des Personenbeförderungsgesetzes,
 - 6\. „Verkehrsunternehmen mit elektrisch betriebenen Bussen im Linienverkehr“ Unternehmen, die in einem genehmigten Linienverkehr Busse einsetzen.
 
-<!-- norm id="BJNE004000000" -->
+<!-- norm id="BJNE004001128" -->
 ##### § 39 Landstromanlagen
 
 (1) Bei einer Landstromanlage erfolgt die Begrenzung der Umlagen auf 20 Prozent, wenn sie nachweist, dass
@@ -646,11 +644,9 @@ Die Begrenzungsentscheidung ergeht unter Vorbehalt der Nachprüfung. Sie kann au
 - 2\. die Belieferung eines Seeschiffes an dem Liegeplatz nicht dauerhaft für einen längeren Zeitraum angelegt ist und
 - 3\. im letzten Kalenderjahr die Strommenge, die die Landstromanlage an Seeschiffe geliefert hat und die auf den Seeschiffen verbraucht worden ist, mehr als 100 Megawattstunden betragen hat.
 
-(2) § 32 Nummer 1 Buchstabe a ist entsprechend anzuwenden.
+(2) Für Landstromanlagen, die erstmals Strom an Seeschiffe liefern, ist § 37 Absatz 4 entsprechend anzuwenden.
 
-(3) Für Landstromanlagen, die erstmals Strom an Seeschiffe liefern, ist § 37 Absatz 4 entsprechend anzuwenden.
-
-(4) Im Sinn dieses Paragrafen ist
+(3) Im Sinn dieses Paragrafen ist
 
 - 1\. „Landstromanlage“ jeder Rechtsträger, der die Gesamtheit der technischen Infrastruktur betreibt, die sich in einem räumlich zusammengehörigen Gebiet an demselben Entnahmepunkt in oder an einem Hafen befindet und mit der Seeschiffe den Strom für ihr Bordnetz von Land aus beziehen können; sie muss als Abnahmestelle über eigene Stromzähler am Entnahmepunkt, Eigenversorgungsanlagen und Übergabepunkte verfügen; neben den erforderlichen elektrotechnischen Komponenten gehören hierzu auch die Einhausung, die Verteiler- und Übergabeeinrichtungen und der Anschluss an das öffentliche Stromnetz,
 - 2\. „Seeschiff“ von einer Klassifikationsgesellschaft als Seeschiff zugelassenes betriebenes Fahrzeug mit Ausnahme der privaten nichtgewerblichen Schiffe.
@@ -658,7 +654,7 @@ Die Begrenzungsentscheidung ergeht unter Vorbehalt der Nachprüfung. Sie kann au
 <!-- gliederung id="BJNG001300000" ebene="3" -->
 #### Unterabschnitt 5 Verfahren
 
-<!-- norm id="BJNE004102128" -->
+<!-- norm id="BJNE004103128" -->
 ##### § 40 Antragstellung und Entscheidungswirkung
 
 (1) Der Antrag nach § 29 ist jeweils bis zum 30. Juni eines Jahres für das folgende Kalenderjahr zu stellen. Abweichend von Satz 1 können bis zum 30. September eines Jahres für das folgende Kalenderjahr gestellt werden:
@@ -671,9 +667,9 @@ Die Begrenzungsentscheidung ergeht unter Vorbehalt der Nachprüfung. Sie kann au
 
 Anträge nach § 36 für die Begrenzung im Jahr der erstmaligen Stromentnahme zu Produktionszwecken sind bis zum 30. September desselben Jahres zu stellen.
 
-(2) Wird eine Begrenzung nach § 31 Nummer 3 beantragt, ist dem Antrag nach Absatz 1 der Prüfungsvermerk nach § 32 Nummer 1 Buchstabe c beizufügen; für diese Beifügung ist die Frist nach Absatz 1 Satz 1 eine materielle Ausschlussfrist. Einem Antrag nach Absatz 1 müssen die übrigen in den §§ 30 bis 34, 36, 37, 38 oder 39 genannten Unterlagen beigefügt werden.
+(2) Wird eine Begrenzung nach § 31 Nummer 3 beantragt, ist dem Antrag nach Absatz 1 der Prüfungsvermerk nach § 32 Nummer 1 Buchstabe b beizufügen; für diese Beifügung ist die Frist nach Absatz 1 Satz 1 eine materielle Ausschlussfrist. Einem Antrag nach Absatz 1 müssen die übrigen in den §§ 30 bis 34, 36, 37, 38 oder 39 genannten Unterlagen beigefügt werden.
 
-(3) Wenn die Übertragungsnetzbetreiber nach § 11 veröffentlicht haben, dass sie im folgenden Kalenderjahr eine Umlage erheben werden, die sie im laufenden Kalenderjahr nicht erhoben haben, können Anträge nach diesem Abschnitt abweichend von den Absätzen 1 und 2 auch noch innerhalb von zwei Monaten nach der Veröffentlichung der Übertragungsnetzbetreiber gestellt werden. Für die Beifügung des Prüfungsvermerks nach § 32 Nummer 1 Buchstabe c ist die Frist nach Satz 1 keine materielle Ausschlussfrist.
+(3) Wenn die Übertragungsnetzbetreiber nach § 11 veröffentlicht haben, dass sie im folgenden Kalenderjahr eine Umlage erheben werden, die sie im laufenden Kalenderjahr nicht erhoben haben, können Anträge nach diesem Abschnitt abweichend von den Absätzen 1 und 2 auch noch innerhalb von zwei Monaten nach der Veröffentlichung der Übertragungsnetzbetreiber gestellt werden. Für die Beifügung des Prüfungsvermerks nach § 32 Nummer 1 Buchstabe b ist die Frist nach Satz 1 keine materielle Ausschlussfrist.
 
 (4) Der Antrag muss elektronisch über das vom Bundesamt für Wirtschaft und Ausfuhrkontrolle eingerichtete Portal gestellt werden. Das Bundesamt für Wirtschaft und Ausfuhrkontrolle wird ermächtigt, Ausnahmen von der Pflicht zur elektronischen Antragstellung nach Satz 1 durch Allgemeinverfügung, die im Bundesanzeiger bekannt zu machen ist, verbindlich festzulegen.
 
@@ -732,7 +728,7 @@ Stromverbräuche einer anderen Person sind den Stromverbräuchen des Letztverbra
   - a) in den Räumlichkeiten, auf dem Grundstück oder dem Betriebsgelände des Letztverbrauchers und
   - b) im Fall einer gewerblichen Nutzung zur Erbringung einer Leistung der anderen Person gegenüber dem Letztverbraucher oder des Letztverbrauchers gegenüber der anderen Person.
 
-<!-- norm id="BJNE004700000" -->
+<!-- norm id="BJNE004701128" -->
 #### § 46 Messung und Schätzung
 
 (1) Strommengen, für die Umlagen zu zahlen sind, sind durch mess- und eichrechtskonforme Messeinrichtungen zu erfassen. Wenn für Strommengen nur anteilige oder keine Umlagen zu zahlen sind, sind diese Strommengen von Strommengen, die einer Pflicht zur Zahlung einer Umlage in anderer Höhe unterliegen, durch mess- und eichrechtskonforme Messeinrichtungen abzugrenzen.
@@ -760,9 +756,8 @@ Sind die nach Satz 1 Nummer 3 und 4 zu tätigenden Angaben nach den Umständen d
 (6) Ausschließlich für die Zwecke des Antragsverfahrens nach Abschnitt 4 dieses Teils sind die Absätze 1 bis 5 sowie § 45 für den zu erbringenden Nachweis der aus dem Netz entnommenen und selbst verbrauchten Strommengen mit der Maßgabe entsprechend anzuwenden, dass
 
 - 1\. nach Absatz 1 Satz 2 auch durch den Antragsteller selbst verbrauchte Strommengen von an Dritte weitergeleiteten Strommengen abzugrenzen sind,
-- 2\. es nach Absatz 2 Nummer 1 keiner Abgrenzung bedarf, wenn die gesamte Strommenge vom Antragsteller nicht als Selbstverbrauch geltend gemacht wird,
-- 3\. die Angaben nach Absatz 4 dem Bundesamt für Wirtschaft und Ausfuhrkontrolle mitgeteilt werden müssen und
-- 4\. eine Schätzung nach § 104 Absatz 10 des Erneuerbare-Energien-Gesetzes in der am 31. Dezember 2022 geltenden Fassung nicht unter der Bedingung der Einhaltung von § 62b des Erneuerbare-Energien-Gesetzes in der am 31. Dezember 2022 geltenden Fassung ab dem 1. Januar 2022 steht und auch für Strommengen erfolgen kann, die nach dem 31. Dezember 2016 oder in dem Fall, dass das Geschäftsjahr vom Kalenderjahr abweicht, in dem letzten abgeschlossenen Geschäftsjahr vor der Antragstellung, in jedem Fall aber vor dem 1. Januar 2023 verbraucht wurden.
+- 2\. es nach Absatz 2 Nummer 1 keiner Abgrenzung bedarf, wenn die gesamte Strommenge vom Antragsteller nicht als Selbstverbrauch geltend gemacht wird, und
+- 3\. die Angaben nach Absatz 4 dem Bundesamt für Wirtschaft und Ausfuhrkontrolle mitgeteilt werden müssen.
 
 > **Fußnote**
 >
@@ -775,14 +770,14 @@ Sind die nach Satz 1 Nummer 3 und 4 zu tätigenden Angaben nach den Umständen d
 <!-- gliederung id="BJNG001600000" ebene="2" -->
 ### Abschnitt 1 Kontoführung und gesonderte Buchführung
 
-<!-- norm id="BJNE004801311" -->
+<!-- norm id="BJNE004802128" -->
 #### § 47 Kontoführung und gesonderte Buchführung der Übertragungsnetzbetreiber
 
 (1) Die Übertragungsnetzbetreiber müssen jeweils ein separates Bankkonto für die Aufgaben nach dem Erneuerbare-Energien-Gesetz und dem Kraft-Wärme-Kopplungsgesetz einschließlich der Zahlungen nach diesem Gesetz führen. Sämtliche zahlungswirksamen Einnahmen und Ausgaben nach Anlage 1 und den Teilen 3 und 4 sind über dieses Bankkonto abzuwickeln.
 
 (2) Die Einnahmen und Ausgaben nach Anlage 1 und den Teilen 3 und 4 sind von den Einnahmen und Ausgaben der sonstigen Tätigkeitsbereiche des Übertragungsnetzbetreibers eindeutig abzugrenzen. Hierzu ist eine gesonderte Buchführung einzurichten. Diese muss es ermöglichen, diejenigen Einnahmen und Ausgaben nach Anlage 1, bei denen es sich um nicht zahlungswirksame Kosten handelt, nachvollziehbar abzuleiten. Zu den nicht zahlungswirksamen Kosten zählen insbesondere Abschreibungen für Infrastruktur der Informationstechnologie und Zuführungen zu Pensionsrückstellungen.
 
-(3) Die Übertragungsnetzbetreiber dürfen die Mittel auf ihrem separaten Bankkonto für die Aufgaben nach dem Erneuerbare-Energien-Gesetz nach Absatz 1 Satz 1, die die Bundesrepublik Deutschland auf Grund des Bescheides vom 9. Oktober 2020 als Zuschuss zur Absenkung der EEG-Umlage geleistet hat, auf das Konto nach § 26 Absatz 1 Satz 1 des Strompreisbremsegesetzes umbuchen und zum Zweck der Vorfinanzierung des Zuschusses zur anteiligen Finanzierung der Übertragungsnetzkosten des Kalenderjahres 2023 nach Maßgabe des § 24b des Energiewirtschaftsgesetzes verwenden. Die Übertragungsnetzbetreiber müssen diese auf das separate Bankkonto für die Aufgaben nach dem Erneuerbare-Energien-Gesetz nach Absatz 1 Satz 1 zurückbuchen, sobald sie für die Vorfinanzierung nach Satz 1 nicht mehr erforderlich sind oder für Zwecke des Erneuerbare-Energien-Gesetzes benötigt werden.
+(3) (weggefallen)
 
 > **Fußnote**
 >
@@ -801,7 +796,7 @@ Die Verteilernetzbetreiber müssen für Zahlungen nach dem Erneuerbare-Energien-
 
 Betreiber von Stromerzeugungsanlagen, Netzbetreiber, Letztverbraucher, Netznutzer und Elektrizitätsversorgungsunternehmen müssen einander die für den Ausgleich nach Teil 4 erforderlichen Angaben, insbesondere die in den §§ 50 bis 52 genannten Angaben, unverzüglich zur Verfügung stellen, soweit in den nachfolgenden Bestimmungen keine abweichenden Fristen bestimmt sind. § 20 ist entsprechend anzuwenden.
 
-<!-- norm id="BJNE005101128" -->
+<!-- norm id="BJNE005102128" -->
 #### § 50 Verteilernetzbetreiber
 
 Verteilernetzbetreiber müssen ihrem vorgelagerten Übertragungsnetzbetreiber übermitteln:
@@ -812,12 +807,13 @@ Verteilernetzbetreiber müssen ihrem vorgelagerten Übertragungsnetzbetreiber ü
     - bb) die Bereitstellung von installierter Leistung nach § 50 in der für die jeweilige Anlage geltenden Fassung des Erneuerbare-Energien-Gesetzes,
     - cc) KWK-Strom aus Anlagen nach den §§ 6, 8a, 8b, 9 und 35 des Kraft-Wärme-Kopplungsgesetzes oder nach den Bestimmungen früherer Fassungen des Kraft-Wärme-Kopplungsgesetzes, die den genannten Bestimmungen entsprechen,
     - dd) die Boni nach den §§ 7a bis 7c des Kraft-Wärme-Kopplungsgesetzes,
-  - b) die Höhe der vermiedenen Netzentgelte nach § 13 Absatz 2,
-  - c) die Höhe der Erlöse oder vermiedenen Aufwendungen aus der Verwertung des nach § 4 Absatz 2 Satz 4 des Kraft-Wärme-Kopplungsgesetzes kaufmännisch abgenommenen KWK-Stroms,
-  - d) die umlagenpflichtigen Netzentnahmen und der jeweils anzuwendende Umlagensatz,
-  - e) die Höhe der Einnahmen aus Zahlungen nach den §§ 52 und 55b des Erneuerbare-Energien-Gesetzes,
-  - f) die Höhe der durch Aufrechnung erloschenen Forderungen sowie
-  - g) die sonstigen für den Ausgleich nach Teil 4 erforderlichen Angaben,
+  - b) die Höhe der Einnahmen aus Zahlungen nach § 21d Absatz 1 des Erneuerbare-Energien-Gesetzes,
+  - c) die Höhe der vermiedenen Netzentgelte nach § 13 Absatz 2,
+  - d) die Höhe der Erlöse oder vermiedenen Aufwendungen aus der Verwertung des nach § 4 Absatz 2 Satz 4 des Kraft-Wärme-Kopplungsgesetzes kaufmännisch abgenommenen KWK-Stroms,
+  - e) die umlagenpflichtigen Netzentnahmen und der jeweils anzuwendende Umlagensatz,
+  - f) die Höhe der Einnahmen aus Zahlungen nach § 21e Absatz 2, den §§ 52, 53a und 55b des Erneuerbare-Energien-Gesetzes,
+  - g) die Höhe der durch Aufrechnung erloschenen Forderungen sowie
+  - h) die sonstigen für den Ausgleich nach Teil 4 erforderlichen Angaben,
 - 2\. bis zum 31. Mai eines Jahres
   - a) einzeln sowie zusammengefasst die Endabrechnungen für die Zahlungen nach dem Erneuerbare-Energien-Gesetz und dem Kraft-Wärme-Kopplungsgesetz für das jeweils vorangegangene Kalenderjahr für jede Anlage im Sinn des § 3 Nummer 1 des Erneuerbare-Energien-Gesetzes, wobei § 24 Absatz 3 des Erneuerbare-Energien-Gesetzes entsprechend anzuwenden ist, und jede KWK-Anlage im Sinn des § 2 Nummer 14 des Kraft-Wärme-Kopplungsgesetzes unter Angabe insbesondere, soweit einschlägig,
     - aa) der Nummern im Register,
@@ -834,7 +830,7 @@ Verteilernetzbetreiber müssen ihrem vorgelagerten Übertragungsnetzbetreiber ü
   - e) die prognostizierten umlagenpflichtigen Netzentnahmen aus ihrem Netz, für die sie zur Umlageerhebung berechtigt sind, und
   - f) die sonstigen für die Prognose der Umlagenhöhen und der monatlichen Abschlagszahlungen erforderlichen Angaben.
 
-<!-- norm id="BJNE005202128" -->
+<!-- norm id="BJNE005203128" -->
 #### § 51 Übertragungsnetzbetreiber
 
 (1) Die Übertragungsnetzbetreiber müssen auf ihrer gemeinsamen Internetseite veröffentlichen:
@@ -846,11 +842,11 @@ Verteilernetzbetreiber müssen ihrem vorgelagerten Übertragungsnetzbetreiber ü
     - aa) nach § 12 Absatz 1 unmittelbar von den Übertragungsnetzbetreibern bei der Berechnung der Netzentgelte als jeweils eigenständiger Aufschlag auf die Netzentnahme erhoben werden,
     - bb) nach § 12 Absatz 2 oder Absatz 3 unmittelbar von den Übertragungsnetzbetreibern als eigenständige Umlage erhoben werden,
   - c) zusammengefasst für jeden Verteilernetzbetreiber
-    - aa) die Endabrechnungen nach § 50 Nummer 2 Buchstabe a sowie die Zahlungen nach § 13 Absatz 1 und
+    - aa) die Endabrechnungen nach § 50 Nummer 2 Buchstabe a sowie die Zahlungen nach § 13 Absatz 1 und § 14 Satz 1 Nummer 4 und
     - bb) die Endabrechnungen nach § 50 Nummer 2 Buchstabe b und
 - 3\. bis zum 25. Oktober eines Kalenderjahres
   - a) die Ermittlung des EEG-Finanzierungsbedarfs, der voraussichtlichen Höhe eines Anspruchs nach § 6 Absatz 1 Satz 1 oder 2 für das laufende Kalenderjahr, des KWKG-Finanzierungsbedarfs und der Offshore-Anbindungskosten und
-  - b) den Wert des Abzugs für Strom aus ausgeförderten Anlagen nach § 53 Absatz 4 des Erneuerbare-Energien-Gesetzes für das folgende Kalenderjahr.
+  - b) den Wert des Abzugs nach § 53 Absatz 3 des Erneuerbare-Energien-Gesetzes für das folgende Kalenderjahr.
 
 (2) Bei der Veröffentlichung nach Absatz 1 Nummer 3 Buchstabe a sind die Datengrundlagen, Annahmen, Rechenwege, Berechnungen und Endwerte, die in die Ermittlung der jeweiligen Angaben nach Absatz 1 Nummer 3 Buchstabe a eingeflossen sind, anzugeben.
 
@@ -872,7 +868,7 @@ Für die Bestimmung der installierten Leistung nach Satz 1 Nummer 1 sind mehrere
 
 (8) Die nach den Absätzen 1 bis 3 veröffentlichten Angaben dürfen zu kommerziellen und nichtkommerziellen Zwecken verwendet werden.
 
-<!-- norm id="BJNE005301128" -->
+<!-- norm id="BJNE005302128" -->
 #### § 52 Netznutzer
 
 (1) Netznutzer, die für eine Netzentnahme eine Verringerung der Umlagen nach diesem Gesetz in Anspruch nehmen wollen, müssen dem zur Erhebung der Umlagen berechtigten Netzbetreiber unverzüglich folgende Angaben mitteilen:
@@ -893,19 +889,19 @@ Satz 1 ist nicht anzuwenden, wenn die Angaben bereits übermittelt worden sind o
 
 (2a) Erfolgt die Erhebung der Umlagen auf die Netzentnahme für das jeweilige Kalenderjahr nach § 12 Absatz 2 oder Absatz 3 durch einen Übertragungsnetzbetreiber, ist das nach Teil 4 Abschnitt 4 begünstigte oder antragstellende Unternehmen selbst zur Mitteilung der Angaben nach den Absätzen 1 und 2 an den Übertragungsnetzbetreiber verpflichtet. Die Frist nach Absatz 2 fällt in den Fällen des Satzes 1 auf den 31. Mai des Kalenderjahres.
 
-(3) Netznutzer, die für eine Netzentnahme zur Herstellung von Grünem Wasserstoff eine Verringerung der Umlagen in Anspruch nehmen wollen, müssen im Rahmen der Mitteilung nach Absatz 2 durch Vorlage eines Prüfungsvermerks eines Prüfers nachweisen:
+(3) Netznutzer, die für eine Netzentnahme zur Herstellung von grünem Wasserstoff eine Verringerung der Umlagen in Anspruch nehmen wollen, müssen im Rahmen der Mitteilung nach Absatz 2 durch Vorlage eines Prüfungsvermerks eines Prüfers nachweisen:
 
-- 1\. den maximalen Stromverbrauch in der Einrichtung zur Herstellung von Grünem Wasserstoff im Auslegungszustand während einer Betriebsstunde unter normalen Einsatzbedingungen der maximalen Leistungsaufnahme der Einrichtung zur Herstellung von Grünem Wasserstoff,
-- 2\. die in dem betreffenden Kalenderjahr in der Einrichtung zur Herstellung von Grünem Wasserstoff verbrauchte Netzentnahmemenge und
+- 1\. den maximalen Stromverbrauch in der Einrichtung zur Herstellung von grünem Wasserstoff im Auslegungszustand während einer Betriebsstunde unter normalen Einsatzbedingungen der maximalen Leistungsaufnahme der Einrichtung zur Herstellung von grünem Wasserstoff,
+- 2\. die in dem betreffenden Kalenderjahr in der Einrichtung zur Herstellung von grünem Wasserstoff verbrauchte Netzentnahmemenge und
 - 3\. die Tatsache, dass für das betreffende Kalenderjahr die Umlagen für Strom, der von dem Betreiber der Einrichtung selbst verbraucht wurde, nicht nach Teil 4 Abschnitt 4 dieses Gesetzes begrenzt sind.
 
-<!-- norm id="BJNE005401128" -->
+<!-- norm id="BJNE005402128" -->
 #### § 53 Verstoß gegen Mitteilungspflichten
 
 (1) Der nach Teil 4 verringerte Anspruch auf Zahlung der Umlagen erhöht sich auf 100 Prozent, soweit die folgenden Mitteilungspflichten nicht oder nicht rechtzeitig erfüllt worden sind:
 
-- 1\. die Mitteilungspflichten nach § 52 Absatz 1 Nummer 2 und 3,
-- 2\. die Mitteilungspflicht nach § 52 Absatz 1 Nummer 4, soweit sie sich auf die Angaben nach § 52 Absatz 1 Nummer 2 und 3 bezieht, und
+- 1\. die Mitteilungspflichten nach § 52 Absatz 1 Satz 1 Nummer 2 und 3,
+- 2\. die Mitteilungspflicht nach § 52 Absatz 1 Satz 1 Nummer 4, soweit sie sich auf die Angaben nach § 52 Absatz 1 Satz 1 Nummer 2 und 3 bezieht, und
 - 3\. die Mitteilungspflichten nach § 52 Absatz 2, 2a und 3.
 
 (2) Der nach Teil 4 verringerte Anspruch auf Zahlung der Umlagen erhöht sich für das jeweilige Kalenderjahr um 20 Prozentpunkte, soweit die folgenden Mitteilungspflichten nicht spätestens bis zum 31. März des Jahres erfüllt werden, das auf das Kalenderjahr folgt, in dem diese Mitteilungspflicht unverzüglich zu erfüllen gewesen wäre:
@@ -996,27 +992,26 @@ Die Behörden der Zollverwaltung sind verpflichtet, dem Bundesamt für Wirtschaf
 
 (5) Die Übertragungsnetzbetreiber müssen die Angaben nach § 51 Absatz 1 Nummer 4 und Absatz 2 bis zum 25. Oktober der Bundesnetzagentur übermitteln.
 
-<!-- norm id="BJNE006100000" -->
+<!-- norm id="BJNE006101128" -->
 #### § 60 Vorausschau des EEG-Finanzierungsbedarfs
 
-(1) Die Übertragungsnetzbetreiber müssen bis zum 25. Oktober eines Kalenderjahres eine Vorausschau für die zu leistenden Zahlungen für den Ausbau der erneuerbaren Energien in den folgenden fünf Kalenderjahren erstellen und veröffentlichen. Diese Vorausschau muss mindestens eine Prognose der Entwicklung
+(1) Die Übertragungsnetzbetreiber müssen bis zum 25. Oktober eines Kalenderjahres eine Vorausschau für die zu leistenden Zahlungen für den Ausbau der erneuerbaren Energien in den folgenden fünf Kalenderjahren erstellen und veröffentlichen. Diese Vorausschau muss mindestens eine Prognose der Entwicklung enthalten zu
 
-- 1\. der an die Anlagenbetreiber zu leistenden Zahlungen nach dem Erneuerbare-Energien-Gesetz und
-- 2\. der Höhe der vermiedenen Netzentgelte nach § 18 der Stromnetzentgeltverordnung
-
-enthalten.
+- 1\. der Höhe der an die Anlagenbetreiber zu leistenden Zahlungen nach dem Erneuerbare-Energien-Gesetz,
+- 2\. der Höhe der zu vereinnahmenden Zahlungen nach § 21d Absatz 1 des Erneuerbare-Energien-Gesetzes und
+- 3\. der Höhe der vermiedenen Netzentgelte nach § 18 der Stromnetzentgeltverordnung.
 
 (2) § 74 Absatz 2 und 3 des Erneuerbare-Energien-Gesetzes ist entsprechend anzuwenden.
 
-<!-- norm id="BJNE006200000" -->
+<!-- norm id="BJNE006201128" -->
 #### § 61 Schätzungsbefugnis
 
-Werden erforderliche Angaben nach diesem Teil nicht oder nicht fristgerecht den Übertragungsnetzbetreibern mitgeteilt oder bestehen begründete Zweifel an ihrer Richtigkeit, dürfen die Übertragungsnetzbetreiber die Daten für die Ermittlung und Erhebung der Umlagen schätzen. Die Schätzung entbindet die Mitteilungsverpflichteten nicht von ihrer Mitteilungspflicht. Satz 1 ist entsprechend auf Verteilernetzbetreiber anzuwenden, soweit die Mitteilung nach diesem Teil ihnen gegenüber erfolgen muss. Die Schätzung hat in sachgerechter und in einer für einen nicht sachverständigen Dritten jederzeit nachvollziehbaren und nachprüfbaren Weise zu erfolgen. Sie hat in früheren Kalenderjahren mitgeteilte Daten angemessen zu berücksichtigen und Sicherheitszuschläge oder Sicherheitsabschläge zugunsten der Umlagenkonten vorsehen.
+Werden erforderliche Angaben nach diesem Teil nicht oder nicht fristgerecht den Übertragungsnetzbetreibern mitgeteilt oder bestehen begründete Zweifel an ihrer Richtigkeit, dürfen die Übertragungsnetzbetreiber die Daten für die Ermittlung und Erhebung der Umlagen und des Anspruchs nach § 14 Satz 1 Nummer 4 schätzen. Die Schätzung entbindet die Mitteilungsverpflichteten nicht von ihrer Mitteilungspflicht. Satz 1 ist entsprechend auf Verteilernetzbetreiber anzuwenden, soweit die Mitteilung nach diesem Teil ihnen gegenüber erfolgen muss. Die Schätzung hat in sachgerechter und in einer für einen nicht sachverständigen Dritten jederzeit nachvollziehbaren und nachprüfbaren Weise zu erfolgen. Sie hat in früheren Kalenderjahren mitgeteilte Daten angemessen zu berücksichtigen und Sicherheitszuschläge oder Sicherheitsabschläge zugunsten der Umlagenkonten und des EEG-Kontos vorzusehen.
 
 <!-- gliederung id="BJNG001800000" ebene="1" -->
 ## Teil 6 Rechtsschutz und behördliches Verfahren
 
-<!-- norm id="BJNE006301128" -->
+<!-- norm id="BJNE006302128" -->
 ### § 62 Aufsicht durch die Bundesnetzagentur
 
 (1) Die Bundesnetzagentur hat die Aufgabe, zu überwachen, dass
@@ -1041,7 +1036,7 @@ Werden erforderliche Angaben nach diesem Teil nicht oder nicht fristgerecht den 
   - b) zu dem Nachweis der Netzeinspeisung,
   - c) zu den Mindestanforderungen, die erfüllt sein müssen, um eine mess- und eichrechtskonforme Erfassung oder Abgrenzung der relevanten Strommengen sicherzustellen, und
   - d) zu den Bedingungen für eine Anwendung von § 21 Absatz 4a für den Fall, dass die Inbetriebnahme des Stromspeichers oder ein Wechsel in die Pauschaloption nach § 19 Absatz 3c des Erneuerbare-Energien-Gesetzes während des laufenden Kalenderjahres erfolgt,
-- 2\. im Anwendungsbereich des § 25 dazu, welche Verbrauchsgeräte als Einrichtungen zur Herstellung von Grünem Wasserstoff anzusehen sind.
+- 2\. im Anwendungsbereich des § 25 dazu, welche Verbrauchsgeräte als Einrichtungen zur Herstellung von grünem Wasserstoff anzusehen sind.
 
 (3) Für die Wahrnehmung der Aufgaben der Bundesnetzagentur nach diesem Gesetz und den auf Grund dieses Gesetzes erlassenen Rechtsverordnungen sind die Bestimmungen des Teils 8 des Energiewirtschaftsgesetzes mit Ausnahme von § 69 Absatz 1 Satz 2 und Absatz 10, der §§ 91 und 95 bis 101 sowie des Abschnitts 6 entsprechend anzuwenden. Die Befugnisse nach Satz 1 gelten gegenüber Personen, die keine Unternehmen sind, entsprechend.
 
@@ -1080,33 +1075,15 @@ Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, durch Rechts
 
 Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates Branchen in die Anlage 2 aufzunehmen oder aus dieser herauszunehmen, sobald und soweit dies für die Angleichung an Beschlüsse der Europäischen Kommission erforderlich ist.
 
-<!-- norm id="BJNE006803128" -->
-### § 66 Allgemeine Übergangsbestimmungen
+<!-- norm id="BJNE006804128" -->
+### § 66 Allgemeine Übergangsbestimmung
 
-(1) Soweit sich aus den nachfolgenden Bestimmungen nichts anderes ergibt, sind die Bestimmungen des Erneuerbare-Energien-Gesetzes, des Kraft-Wärme-Kopplungsgesetzes, des Energiewirtschaftsgesetzes, der Erneuerbare-Energien-Verordnung und der Erneuerbare-Energien-Ausführungsverordnung in den am 31. Dezember 2022 geltenden Fassungen anzuwenden für Strom, der vor dem 1. Januar 2023
+Im Anwendungsbereich dieses Gesetzes sind die Bestimmungen des Erneuerbare-Energien-Gesetzes, des Kraft-Wärme-Kopplungsgesetzes, des Energiewirtschaftsgesetzes, der Erneuerbare-Energien-Verordnung und der Erneuerbare-Energien-Ausführungsverordnung jeweils in den am 31. Dezember 2022 geltenden Fassungen anzuwenden für Strom, der vor dem 1. Januar 2023
 
 - 1\. an einen Letztverbraucher geliefert wurde oder
 - 2\. verbraucht und nicht von einem Elektrizitätsversorgungsunternehmen geliefert wurde.
 
-(2) Soweit nach diesem Gesetz Kontoführungs-, Mitteilungs- oder Veröffentlichungspflichten zu erfüllen sind, die über die Kontoführungs-, Rechnungslegungs-, Mitteilungs- oder Veröffentlichungspflichten des Erneuerbare-Energien-Gesetzes, des Kraft-Wärme-Kopplungsgesetzes, des Energiewirtschaftsgesetzes, der Erneuerbare-Energien-Verordnung oder der Erneuerbare-Energien-Ausführungsverordnung in den am 31. Dezember 2022 geltenden Fassungen hinausgehen, sind diese Pflichten ab dem 1. Januar 2024 verbindlich umzusetzen. Die §§ 49 und 56 bleiben unberührt.
-
-(3) Bis zur Einrichtung der Konten nach Teil 5 Abschnitt 1 anfallende Einnahmen und Ausgaben nach Anlage 1 und Teil 4 dieses Gesetzes sind nach der Einrichtung unverzüglich valutagerecht auf die Konten zu überführen.
-
-(4) Teil 3 ist mit Ausnahme von § 7 auch auf das Kalenderjahr 2022 entsprechend anzuwenden, wobei der auszugleichende Differenzbetrag nach § 6 Absatz 1 insoweit der Saldo der Bankkonten nach § 47 Absatz 1 Satz 1 am 31. Dezember 2022 ist. Wenn nach § 6 Absatz 1 in Verbindung mit Satz 1 ein Anspruch der Bundesrepublik Deutschland gegen die Übertragungsnetzbetreiber für das Kalenderjahr 2022 besteht, kann der Anteil des Zahlungsanspruchs, der sich auf Mittel bezieht, die von der Bundesrepublik Deutschland aufgrund ihres Bescheides vom 9. Oktober 2020 als Zuschuss zur Senkung der EEG-Umlage geleistet worden sind, bis zum 31. Dezember 2023 gestundet werden, um als anteilige Vorfinanzierung der Übertragungsnetzkosten des Kalenderjahres 2023 nach Maßgabe des § 47 Absatz 3 in Verbindung mit § 24b des Energiewirtschaftsgesetzes verwendet zu werden. Unbeschadet der allgemeinen Bestimmungen nach Anlage 1 ist der gestundete Betrag während der Dauer der Stundung nicht zu verzinsen.
-
-(5) Die Abschlagszahlungen auf den Anspruch nach § 6 Absatz 1 sollen im Kalenderjahr 2023 abweichend von § 7 Absatz 2 Satz 1 so bemessen werden, dass sie in diesem Jahr insgesamt dem für dieses Jahr in dem Bescheid nach § 3 Absatz 3a Satz 2 der Erneuerbare-Energien-Verordnung in der am 31. Dezember 2022 geltenden Fassung entsprechen.
-
-(6) Abweichend von § 52 Absatz 1 müssen dem zur Erhebung der Umlagen berechtigten Netzbetreiber Angaben über die Verringerung der Umlagen nicht vor der Auflösung des beihilferechtlichen Genehmigungsvorbehalts nach § 68 für die in Anspruch genommene Verringerung mitgeteilt werden.
-
-(7) Bei der Ermittlung des EEG-Finanzierungsbedarfs für das Jahr 2026 ist § 4 Nummer 1 in Verbindung mit Anlage 1 in der am 22. Dezember 2025 geltenden Fassung mit der Maßgabe anzuwenden, dass der Differenzbetrag nach Anlage 1 Nummer 1.1.2 nachträglich nicht berücksichtigt wird.
-
-(8) § 7 Absatz 2 Satz 4 und 6 ist entsprechend anzuwenden auf die Gewichtung der kalendermonatlichen Abschlagszahlungen der Bundesrepublik Deutschland an die Übertragungsnetzbetreiber für das Kalenderjahr 2026, die die Übertragungsnetzbetreiber auf der Grundlage der Bestimmungen des öffentlich-rechtlichen Vertrags nach § 9 Absatz 1 Satz 2 Nummer 1 bis zum Ablauf des 22. Dezember 2025 an das Bundesministerium für Wirtschaft und Energie übermittelt haben.
-
-(9) § 6 ist auf die Ermittlung des Ausgleichsanspruchs für das Jahr 2025 anzuwenden.
-
-(10) Zum Ablauf des 22. Dezember 2025 bereits bestehende Regelungen des öffentlich-rechtlichen Vertrags nach § 9 Absatz 1 Satz 2 Nummer 1 zur Aufrechnung, sind ab dem 23. Dezember 2025 nicht mehr anzuwenden.
-
-<!-- norm id="BJNE006902128" -->
+<!-- norm id="BJNE006903128" -->
 ### § 67 Übergangs- und Härtefallbestimmungen zur Besonderen Ausgleichsregelung
 
 (1) Abweichend von § 66 Absatz 1 sind die Bestimmungen des Erneuerbare-Energien-Gesetzes, des Kraft-Wärme-Kopplungsgesetzes und § 17f des Energiewirtschaftsgesetzes in der am 31. Dezember 2022 geltenden Fassung auch anzuwenden auf Strom, der nach dem 31. Dezember 2022 und vor dem 1. Januar 2024 an eine vom Bundesamt für Wirtschaft und Ausfuhrkontrolle nach den §§ 63 bis 68 des Erneuerbare-Energien-Gesetzes in der am 31. Dezember 2022 geltenden Fassung begrenzte Abnahmestelle geliefert oder verbraucht wurde. Satz 1 ist für die Begrenzung der KWKG-Umlage nach § 27c des Kraft-Wärme-Kopplungsgesetzes und der Offshore-Netzumlage nach § 17f Absatz 5 Satz 2 des Energiewirtschaftsgesetzes in den am 31. Dezember 2022 geltenden Fassungen für Schienenbahnen entsprechend anzuwenden mit der Maßgabe, dass die Abnahmestelle nicht vom Bundesamt für Wirtschaft und Ausfuhrkontrolle begrenzt sein muss.
@@ -1122,25 +1099,29 @@ Die Begrenzung erfolgt
 - 2\. für das Jahr 2027 auf 55 Prozent der Umlagen oder höchstens 2,5 Prozent der Bruttowertschöpfung im Sinn des § 35 Absatz 1 Nummer 2 und
 - 3\. für das Jahr 2028 auf 80 Prozent der Umlagen oder höchstens 3,5 Prozent der Bruttowertschöpfung im Sinn des § 35 Absatz 1 Nummer 2.
 
-Bei Unternehmen, die ihren Stromverbrauch in besonderer Weise aus erneuerbaren Energien decken, erfolgt die Begrenzung für die Jahre 2027 und 2028 entsprechend den Werten aus Satz 2 Nummer 1. Anträge nach diesem Absatz sind für das Begrenzungsjahr 2024 abweichend von § 40 bis zum 30. September 2023 zu stellen.
+Bei Unternehmen, die ihren Stromverbrauch in besonderer Weise aus erneuerbaren Energien decken, erfolgt die Begrenzung für die Jahre 2027 und 2028 entsprechend den Werten aus Satz 2 Nummer 1.
 
 (3) Abweichend von § 30 Nummer 3 Buchstabe a Doppelbuchstabe cc beträgt der aufzuwendende Betrag
 
 - 1\. 50 Prozent des nach diesem Gesetz für das zweite dem Antragsjahr vorangegangene Jahr gewährten Begrenzungsbetrags im Antragsjahr 2023 und
 - 2\. 80 Prozent des nach diesem Gesetz für das zweite dem Antragsjahr vorangegangene Jahr gewährten Begrenzungsbetrags im Antragsjahr 2024.
 
-(4) In den Antragsjahren 2023 bis 2025 sind § 30 Nummer 3 Buchstabe a Doppelbuchstabe cc unter Berücksichtigung von Absatz 3 und § 30 Nummer 3 Buchstabe c auf Antrag mit der Maßgabe anzuwenden, dass der aufzuwendende Betrag der jeweilige Anteil des aufgrund der Prognosedaten nach § 29 Absatz 2 anzunehmenden Begrenzungsbetrags ist. Abweichend von § 32 Nummer 3 Buchstabe c und e erfolgt der Nachweis durch Abgabe einer Eigenerklärung, dass das Unternehmen die Investition nach Satz 1 tätigen wird. Hat das Unternehmen die Investition nach Satz 1 zum Ablauf des vierten auf die Eigenerklärung folgenden Antragsjahres nicht getätigt, wird die aufgrund der Eigenerklärung gewährte Begrenzung mit Wirkung für die Vergangenheit aufgehoben.
+(4) In den Antragsjahren 2023 bis 2025 sind § 30 Nummer 3 Buchstabe a Doppelbuchstabe cc unter Berücksichtigung von Absatz 3 und § 30 Nummer 3 Buchstabe c auf Antrag mit der Maßgabe anzuwenden, dass der aufzuwendende Betrag der jeweilige Anteil des aufgrund der Prognosedaten nach § 29 Absatz 2 anzunehmenden Begrenzungsbetrags, jedoch höchstens der tatsächlich gewährte Begrenzungsbetrag, ist. Abweichend von § 32 Nummer 3 Buchstabe c und e erfolgt der Nachweis durch Abgabe einer Eigenerklärung, dass das Unternehmen die Investition nach Satz 1 tätigen wird. Hat das Unternehmen die Investition nach Satz 1 zum Ablauf des vierten auf die Eigenerklärung folgenden Antragsjahres nicht oder nicht in dem erforderlichen Umfang getätigt, wird die aufgrund der Eigenerklärung gewährte Begrenzung mit Wirkung für die Vergangenheit im prozentualen Umfang der Nichterfüllung aufgehoben.
 
 (5) In den Antragsjahren 2023 bis 2025 gilt eine Maßnahme abweichend von § 2 Nummer 22 als wirtschaftlich durchführbar,
 
 - 1\. die bei der Wirtschaftlichkeitsbetrachtung im Rahmen des Energiemanagementsystems nach höchstens 60 Prozent der vorgesehenen Nutzungsdauer einen positiven Kapitalwert aufweist oder
 - 2\. die in einem vor dem 1. Januar 2023 eingeführten Energiemanagementsystem, bei dem die wirtschaftliche Durchführbarkeit einer Maßnahme auf Basis der Amortisationszeitmethode bewertet wurde, mit einer Amortisationsdauer von weniger als 60 Prozent der vorgesehenen Nutzungsdauer ausgewiesen ist.
 
-<!-- norm id="BJNE007104128" -->
+(6) Für das Antragsjahr 2027 ist § 2 Nummer 18 in der am 31. Dezember 2026 geltenden Fassung anzuwenden.
+
+(7) § 32 Nummer 1 Buchstabe d in der ab 1. Januar 2027 geltenden Fassung ist bereits für Anträge des Antragsjahres 2026 anzuwenden.
+
+<!-- norm id="BJNE007105128" -->
 ### Anlage 1 (zu § 2)Ermittlung des EEG-Finanzierungsbedarfs und des KWKG-Finanzierungsbedarfs
 
 - 1\. **EEG-Finanzierungsbedarf und KWKG-Finanzierungsbedarf**
-  - 1\.1 Der EEG-Finanzierungsbedarf wird transparent ermittelt aus dem Differenzbetrag zwischen den prognostizierten Einnahmen der Übertragungsnetzbetreiber nach den Nummern 2.3, 4.1, 4.3 und 4.4 und den prognostizierten Ausgaben der Übertragungsnetzbetreiber nach den Nummern 3 und 5.1 bis 5.10 für das jeweils folgende Kalenderjahr.
+  - 1\.1 Der EEG-Finanzierungsbedarf wird transparent ermittelt aus dem Differenzbetrag zwischen den prognostizierten Einnahmen der Übertragungsnetzbetreiber nach den Nummern 2.3, 4.1, 4.3, 4.4, 4.5, 4.10 und 4.11 und den prognostizierten Ausgaben der Übertragungsnetzbetreiber nach den Nummern 3, 5.1 bis 5.9 und 5.11 für das jeweils folgende Kalenderjahr.
   - 1\.2 Der KWKG-Finanzierungsbedarf wird transparent ermittelt aus
     - 1\.2.1 dem Differenzbetrag zwischen den prognostizierten Einnahmen der Übertragungsnetzbetreiber nach den Nummern 2.3 und 6.1 und den prognostizierten Ausgaben der Übertragungsnetzbetreiber nach den Nummern 3 und 7 für das jeweils folgende Kalenderjahr und
     - 1\.2.2 dem Differenzbetrag zwischen den tatsächlichen Einnahmen der Übertragungsnetzbetreiber nach den Nummern 2 und 6 und den tatsächlichen Ausgaben der Übertragungsnetzbetreiber nach den Nummern 3 und 7 zum Zeitpunkt der Ermittlung zuzüglich der prognostizierten weiteren Einnahmen und Ausgaben, die nach der Ermittlung des KWKG-Finanzierungsbedarfs bis zum 31. Dezember des laufenden Kalenderjahres nach diesen Nummern erwartet werden.
@@ -1148,12 +1129,12 @@ Bei Unternehmen, die ihren Stromverbrauch in besonderer Weise aus erneuerbaren E
 - 2\. **Allgemeine Einnahmen** Allgemeine Einnahmen sind
   - 2\.1 Zahlungen von Umlagen; dies umfasst auch Zahlungen der EEG-Umlage nach dem Erneuerbare-Energien-Gesetz in den vor dem 1. Januar 2023 geltenden Fassungen,
   - 2\.2 positive Differenzbeträge zwischen der jeweiligen Umlage in der vereinnahmten Höhe und der zulässigen Höhe sowie darauf nach Nummer 12 Satz 1 entfallende Zinsen,
-  - 2\.3 Erlöse aus Rückforderungsansprüchen entsprechend den Vorgaben nach § 18 Absatz 1 oder auf Grund von nachträglichen Korrekturen nach § 20 und aus Zahlungsansprüchen der Übertragungsnetzbetreiber nach § 19 Absatz 2 und
+  - 2\.3 Erlöse aus Rückforderungsansprüchen entsprechend den Vorgaben nach § 18 Absatz 1 oder auf Grund von nachträglichen Korrekturen nach § 20 und aus Zahlungsansprüchen der Übertragungsnetzbetreiber nach § 19 Absatz 2 und 3 und
   - 2\.4 positive Differenzbeträge aus Zinsen nach Nummer 12.
 - 3\. **Allgemeine Ausgaben** Allgemeine Ausgaben sind
   - 3\.1 negative Differenzbeträge zwischen der jeweiligen Umlage in der vereinnahmten Höhe und der zulässigen Höhe sowie darauf nach Nummer 12 Satz 1 entfallende Zinsen,
   - 3\.2 Zahlungen auf Grund von nachträglichen Korrekturen nach § 20,
-  - 3\.3 Rückzahlungen der Übertragungsnetzbetreiber nach § 19 Absatz 2,
+  - 3\.3 Zahlungen der Übertragungsnetzbetreiber nach § 19 Absatz 2 und 3,
   - 3\.4 negative Differenzbeträge aus Zinsen nach Nummer 12 und
   - 3\.5 folgende Positionen, soweit sie jeweils zur Erfüllung der Aufgaben nach dem Erneuerbare-Energien-Gesetz oder dem Kraft-Wärme-Kopplungsgesetz oder diesem Gesetz erforderlich sind:
     - 3\.5.1 notwendige Kosten für die Börsenzulassung und Handelsanbindung,
@@ -1165,15 +1146,16 @@ Bei Unternehmen, die ihren Stromverbrauch in besonderer Weise aus erneuerbaren E
     - 3\.5.7 notwendige Zahlungen für die Bereitstellung von Kreditlinien zur Finanzierung von Differenzbeträgen im Sinn von Nummer 12 Satz 1.
 - 4\. **Besondere Einnahmen bei der Förderung erneuerbarer Energien** Besondere Einnahmen bei der Ermittlung des EEG-Finanzierungsbedarfs sind
   - 4\.1 Erlöse aus der Vermarktung nach § 2 der Erneuerbare-Energien-Verordnung,
-  - 4\.2 Zahlungen der Bundesrepublik Deutschland an die Übertragungsnetzbetreiber nach den §§ 6 und 7 sowie § 3 Absatz 3 Nummer 3a der Erneuerbare-Energien-Verordnung in der am 31. Dezember 2022 geltenden Fassung,
+  - 4\.2 Zahlungen der Bundesrepublik Deutschland an die Übertragungsnetzbetreiber nach den §§ 6 und 7,
   - 4\.3 Zahlungen der Bundesrepublik Deutschland an die Übertragungsnetzbetreiber zur Finanzierung der Anschlussförderung von Güllekleinanlagen nach Abschnitt 3a der Erneuerbare-Energien-Verordnung,
   - 4\.4 Zahlungen nach § 13 Absatz 2, soweit die Saldierung nach § 13 Absatz 3 für den Übertragungsnetzbetreiber einen positiven Saldo ergeben hat,
   - 4\.5 Erlöse aus der Abrechnung der Ausgleichsenergie für den EEG-Bilanzkreis nach § 11 der Stromnetzzugangsverordnung,
   - 4\.6 Erlöse auf Grund einer Rechtsverordnung nach dem Erneuerbare-Energien-Gesetz oder dem Windenergie-auf-See-Gesetz, die in der Rechtsverordnung als Einnahmen im Sinn dieser Anlage benannt werden,
   - 4\.7 Zahlungen nach § 55 des Erneuerbare-Energien-Gesetzes und § 82 des Windenergie-auf-See-Gesetzes,
   - 4\.8 Zahlungen nach § 38d Absatz 5 des Erneuerbare-Energien-Gesetzes,
-  - 4\.9 Zahlungen nach den §§ 52 und 55b des Erneuerbare-Energien-Gesetzes und
-  - 4\.10 Rückzahlungen der nach Nummer 5.9 geleisteten Zahlungen auf das Bankkonto nach § 47 Absatz 1 Satz 1 für die Aufgaben nach dem Erneuerbare-Energien-Gesetz.
+  - 4\.9 Zahlungen nach § 21e Absatz 2, den §§ 52, 53a und 55b des Erneuerbare-Energien-Gesetzes,
+  - 4\.10 Zahlungen nach § 21d Absatz 1 des Erneuerbare-Energien-Gesetzes und
+  - 4\.11 Zahlungen, die in Übereinstimmung mit einer völkerrechtlichen Vereinbarung nach § 5 Absatz 3 Nummer 1 des Erneuerbare-Energien-Gesetzes aus einem anderen Staat eingehen.
 - 5\. **Besondere Ausgaben bei der Förderung erneuerbarer Energien** Besondere Ausgaben bei der Ermittlung des EEG-Finanzierungsbedarfs sind
   - 5\.1 Zahlungen nach den §§ 19 und 50 des Erneuerbare-Energien-Gesetzes und nach den entsprechenden Bestimmungen in früheren Fassungen des Erneuerbare-Energien-Gesetzes, soweit diese Bestimmungen übergangsweise nach § 100 des Erneuerbare-Energien-Gesetzes oder nach § 12a der Erneuerbare-Energien-Verordnung fortgelten,
   - 5\.2 Ausgaben auf Grund einer Rechtsverordnung nach dem Erneuerbare-Energien-Gesetz oder dem Windenergie-auf-See-Gesetz, die in der Rechtsverordnung als Ausgaben im Sinn dieser Anlage benannt werden,
@@ -1183,9 +1165,9 @@ Bei Unternehmen, die ihren Stromverbrauch in besonderer Weise aus erneuerbaren E
   - 5\.6 geleistete Erstattungen nach § 6 Absatz 5 oder § 38d Absatz 6 des Erneuerbare-Energien-Gesetzes,
   - 5\.7 Bonuszahlungen nach § 4 Absatz 5 bis 7 der Erneuerbare-Energien-Verordnung,
   - 5\.8 die an die Bundesnetzagentur erstatteten Sachmittel für den Betrieb, die Erhaltung und die Weiterentwicklung des Registers nach § 111e Absatz 7 des Energiewirtschaftsgesetzes,
-  - 5\.9 Zahlungen von dem Bankkonto für die Aufgaben nach dem Erneuerbare-Energien-Gesetz nach § 47 Absatz 1 Satz 1 auf das Konto nach § 26 Absatz 1 Satz 1 des Strompreisbremsegesetzes zur Vorfinanzierung des Zuschusses zur anteiligen Finanzierung der Übertragungsnetzkosten nach § 24b des Energiewirtschaftsgesetzes,
-  - 5\.10 die aufgrund von § 49d Absatz 5 Satz 1 des Energiewirtschaftsgesetzes an den Betreiber des Registers im Sinne von § 49d Absatz 1 Satz 1 des Energiewirtschaftsgesetzes erstatteten Personal- und Sachmittel, die für den Betrieb, die Erhaltung und die Weiterentwicklung dieses Registers erforderlich sind und
-  - 5\.11 Zahlungen der Übertragungsnetzbetreiber an die Bundesrepublik Deutschland nach den §§ 6 und 7.
+  - 5\.9 die aufgrund von § 49d Absatz 5 Satz 1 des Energiewirtschaftsgesetzes an den Betreiber des Registers im Sinn von § 49d Absatz 1 Satz 1 des Energiewirtschaftsgesetzes erstatteten Personal- und Sachmittel, die für den Betrieb, die Erhaltung und die Weiterentwicklung dieses Registers erforderlich sind,
+  - 5\.10 Zahlungen der Übertragungsnetzbetreiber an die Bundesrepublik Deutschland nach den §§ 6 und 7 und
+  - 5\.11 Zahlungen, die in Übereinstimmung mit einer völkerrechtlichen Vereinbarung nach § 5 Absatz 3 Nummer 1 des Erneuerbare-Energien-Gesetzes in einen anderen Staat geleistet werden.
 - 6\. **Besondere Einnahmen bei der Förderung der Kraft-Wärme-Kopplung** Besondere Einnahmen bei der Ermittlung des KWKG-Finanzierungsbedarfs sind
   - 6\.1 nach § 14 weitergereichte Erlöse oder Aufwendungen aus der Verwertung des kaufmännisch abgenommenen KWK-Stroms nach § 4 Absatz 2 Satz 4 des Kraft-Wärme-Kopplungsgesetzes und
   - 6\.2 Zahlungen nach § 21 der KWK-Ausschreibungsverordnung.
@@ -1196,11 +1178,11 @@ Bei Unternehmen, die ihren Stromverbrauch in besonderer Weise aus erneuerbaren E
   - 7\.4 Zahlungen nach den entsprechenden Bestimmungen in früheren Fassungen des Kraft-Wärme-Kopplungsgesetzes, soweit diese Bestimmungen übergangsweise nach § 35 des Kraft-Wärme-Kopplungsgesetzes fortgelten.
 - 8\. **Ausgabennachweis** Bevor bei der Ermittlung des EEG-Finanzierungsbedarfs oder des KWKG-Finanzierungsbedarfs Ausgaben nach den Nummern 3.5.5, 3.5.6 und 3.5.7 angesetzt werden, ist der Bundesnetzagentur rechtzeitig die Richtigkeit und Notwendigkeit dieser Positionen nachzuweisen. § 54 ist entsprechend anzuwenden. Die Nachweispflicht umfasst insbesondere die Übermittlung der den Ausgaben zugrunde liegenden Verträge einschließlich aller für die wirtschaftliche Bewertung wesentlichen Angaben. Zu den wesentlichen Angaben zählen insbesondere die Kreditlinie, die Zinssatzhöhe, die Konditionen der Bereitstellungsprovision, der Anwendungsbereich, die Laufzeit, die Zeiten und Höhe der Inanspruchnahme, Kündigungsregelungen und Sicherheiten. Es ist sicherzustellen und nachzuweisen, dass die geltend gemachten Verträge ausschließlich der Verzinsung und Finanzierung von Differenzbeträgen nach Nummer 12 Satz 1 dienen. Auf Aufforderung der Bundesnetzagentur hat der Übertragungsnetzbetreiber seine sonstigen Vertragsbeziehungen, die der Verzinsung oder Finanzierung dienen, einschließlich der für die wirtschaftliche Bewertung wesentlichen Angaben nachzuweisen und die entsprechenden Verträge vorzulegen.
 - 9\. **Abgrenzung von Einnahmen und Ausgaben**
-  - 9\.1 Bei der Ermittlung des EEG-Finanzierungsbedarfs sind die Einnahmen und Ausgaben für die Vermarktung des nach § 19 Absatz 1 Nummer 2 in Verbindung mit § 21 Absatz 1 Satz 1 Nummer 4 des Erneuerbare-Energien-Gesetzes vergüteten Stroms aus ausgeförderten Anlagen einschließlich der Zahlungen für diesen Strom eindeutig von den sonstigen Einnahmen und Ausgaben nach den Nummern 2, 3, 4 und 5 abzugrenzen. Die eindeutige Abgrenzung nach Satz 1 ist durch eine gesonderte Buchführung zu gewährleisten.
+  - 9\.1 Bei der Ermittlung des EEG-Finanzierungsbedarfs sind die Einnahmen und Ausgaben für die Vermarktung von Strom aus Anlagen, die der Netzbetreiberabnahme in der Variante der Marktwertdurchleitung zugeordnet sind, einschließlich der Zahlungen für diesen Strom eindeutig von den sonstigen Einnahmen und Ausgaben nach den Nummern 2, 3, 4 und 5 abzugrenzen. Die eindeutige Abgrenzung nach Satz 1 ist durch eine gesonderte Buchführung zu gewährleisten.
   - 9\.2 Die nach Nummer 9.1 abgegrenzten Einnahmen und Ausgaben dürfen bei der Ermittlung des EEG-Finanzierungsbedarfs nicht berücksichtigt werden.
-  - 9\.3 Bei der Ermittlung des EEG-Finanzierungsbedarfs ermitteln die Übertragungsnetzbetreiber den Wert des Abzugs für Strom aus ausgeförderten Anlagen nach § 53 Absatz 4 des Erneuerbare-Energien-Gesetzes in entsprechender Anwendung der Bestimmungen nach dieser Anlage. Dabei ist der Wert des Abzugs so zu bestimmen, dass sich die nach Nummer 9.2 bei der Ermittlung des EEG-Finanzierungsbedarfs nicht berücksichtigten Einnahmen und Ausgaben und der Differenzbetrag der tatsächlichen nach Nummer 9.1 abgegrenzten Einnahmen und Ausgaben ausgleichen. Der Wert des Abzugs darf keinen negativen Wert annehmen.
+  - 9\.3 Bei der Ermittlung des EEG-Finanzierungsbedarfs ermitteln die Übertragungsnetzbetreiber den Wert des Abzugs nach § 53 Absatz 3 des Erneuerbare-Energien-Gesetzes in entsprechender Anwendung der Bestimmungen nach dieser Anlage. Dabei ist der Wert des Abzugs so zu bestimmen, dass sich die nach Nummer 9.2 bei der Ermittlung des EEG-Finanzierungsbedarfs nicht berücksichtigten Einnahmen und Ausgaben und der Differenzbetrag der tatsächlichen nach Nummer 9.1 abgegrenzten Einnahmen und Ausgaben ausgleichen. Der Wert des Abzugs darf keinen negativen Wert annehmen.
   - 9\.4 Soweit der Jahresmarktwert für ausgeförderte Anlagen im Sinn des § 3 Nummer 3a des Erneuerbare-Energien-Gesetzes 10 Cent pro Kilowattstunde übersteigt, müssen die Übertragungsnetzbetreiber die darüber hinausgehenden Einnahmen aus der Vermarktung des Stroms aus diesen Anlagen zum Ausgleich des EEG-Finanzierungsbedarfs verwenden; die Nummern 9.1 bis 9.3 sind insoweit nicht anzuwenden.
-  - 9\.5 Einnahmen und Ausgaben, die bereits im Rahmen der Bestimmung der Erlösobergrenzen nach § 4 Absatz 2 der Anreizregulierungsverordnung oder einer späteren Änderung der Erlösobergrenzen Berücksichtigung gefunden haben, sind bei der Ermittlung des EEG-Finanzierungsbedarfs und des KWKG-Finanzierungsbedarfs nicht anzusetzen. Hiervon ausgenommen sind Einnahmen und Ausgaben, soweit sie auf Grund des Erneuerbare-Energien-Gesetzes, des Kraft-Wärme-Kopplungsgesetzes, des Strompreisbremsegesetzes in Verbindung mit § 24b des Energiewirtschaftsgesetzes oder dieses Gesetzes zusätzlich entstehen. Zusätzliche Einnahmen und Ausgaben im Sinn des Satzes 2 sind gegenüber der Bundesnetzagentur nachzuweisen.
+  - 9\.5 Einnahmen und Ausgaben, die bereits im Rahmen der Bestimmung der Erlösobergrenzen nach § 4 Absatz 2 der Anreizregulierungsverordnung oder einer späteren Änderung der Erlösobergrenzen Berücksichtigung gefunden haben, sind bei der Ermittlung des EEG-Finanzierungsbedarfs und des KWKG-Finanzierungsbedarfs nicht anzusetzen. Hiervon ausgenommen sind Einnahmen und Ausgaben, soweit sie auf Grund des Erneuerbare-Energien-Gesetzes, des Kraft-Wärme-Kopplungsgesetzes oder dieses Gesetzes zusätzlich entstehen. Zusätzliche Einnahmen und Ausgaben im Sinn des Satzes 2 sind gegenüber der Bundesnetzagentur nachzuweisen.
   - 9\.6 Soweit die Entscheidung der Bundesnetzagentur eine anderweitige Abhilfemaßnahme für die Berücksichtigung der Differenzbeträge nach den Nummern 2.2 und 3.1 vorsieht, sind diese Differenzbeträge nicht als Einnahmen und Ausgaben im Sinn der Nummern 2.2 und 3.1 zu berücksichtigen und nicht nach Nummer 12 zu verzinsen. Soweit die Entscheidung der Bundesnetzagentur anschließend geändert oder aufgehoben wird, sind Differenzbeträge zwischen Zahlungen nach Teil 3 oder der Umlage in der vereinnahmten Höhe einschließlich ihrer Verzinsung nach Nummer 12 und der nach bestandskräftiger Entscheidung maßgeblichen Höhe als Einnahmen und Ausgaben im Sinn der Nummern 2.2 und 3.1 zu berücksichtigen. Satz 2 ist auch anzuwenden auf die EEG-Umlage nach dem Erneuerbare-Energien-Gesetz in den vor dem 1. Januar 2023 geltenden Fassungen.
 - 10\. **Liquiditätsreserve für EEG-Finanzierungsbedarf** Die Übertragungsnetzbetreiber können bei der Ermittlung des EEG-Finanzierungsbedarfs hinsichtlich der Prognose der Einnahmen und Ausgaben nach Nummer 1.1 zusätzlich eine Liquiditätsreserve vorsehen. Sehen die Übertragungsnetzbetreiber eine Liquiditätsreserve nach Satz 1 vor, werden die nach Nummer 9.1 abgegrenzten Einnahmen und Ausgaben bei der Ermittlung des Differenzbetrages nach Nummer 1.1 nicht berücksichtigt. Die Liquiditätsreserve darf 10 Prozent des Differenzbetrages nach Nummer 1.1 nicht überschreiten.
 - 11\. **Anforderungen an Prognosen** Die Prognosen für den EEG-Finanzierungsbedarf sind nach dem Stand von Wissenschaft und Technik zu erstellen. Für die Prognose der Einnahmen nach Nummer 4.1 ist, soweit sie für den EEG-Finanzierungsbedarf berücksichtigt werden, der Durchschnitt der täglichen Abrechnungspreise für das 24-Stunden-Jahresprodukt für die deutsche Preiszone an einer Strombörse für das folgende Kalenderjahr zugrunde zu legen. Maßgeblich ist dabei der Handelszeitraum vom 16. Juni bis zum 15. September des laufenden Kalenderjahres. Wenn ein Abrechnungspreis für das Jahresprodukt nach Satz 2 an mehreren Strombörsen vorliegt, ist der Durchschnitt des täglichen Abrechnungspreises an diesen Strombörsen für das Produkt, gewichtet nach dem täglichen Handelsvolumen für das Produkt, für die deutsche Preiszone als täglicher Abrechnungspreis zugrunde zu legen. Bei der Ermittlung des täglichen Abrechnungspreises nach Satz 4 sind nur Produkte von Strombörsen zu berücksichtigen, die die Übertragungsnetzbetreiber kennen oder kennen müssen und deren tägliche Abrechnungspreise und tägliches Handelsvolumen von den Übertragungsnetzbetreibern mit angemessenem Aufwand abgerufen werden können.

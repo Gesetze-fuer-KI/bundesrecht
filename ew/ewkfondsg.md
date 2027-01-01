@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 5 G v. 13.7.2026 I Nr. 207
 ausfertigung: '2023-05-11'
 quelle: https://www.gesetze-im-internet.de/ewkfondsg/
 doknr: BJNR07C0B0023
-builddate: '20261116220003'
+builddate: '20261231220138'
 ---
 
 # Gesetz über den Einwegkunststofffonds (EWKFondsG)
@@ -164,7 +164,7 @@ Die Angaben nach Satz 1 Nummer 1 bis 4 entfallen, wenn der Hersteller einer Nutz
 
 (5) Hersteller können Dritte mit der Erfüllung ihrer Pflichten beauftragen; § 22 Satz 2 und 3 des Kreislaufwirtschaftsgesetzes gilt entsprechend. Satz 1 gilt nicht für die Registrierung nach § 7 Absatz 1 und die jährliche Meldung nach § 11 Absatz 1.
 
-<!-- norm id="BJNE001102130" -->
+<!-- norm id="BJNE001103130" -->
 ### § 11 Jährliche Meldung der Hersteller
 
 (1) Hersteller haben jährlich bis zum 15. Mai dem Umweltbundesamt die von ihnen im vorangegangenen Kalenderjahr erstmals auf dem Markt bereitgestellten oder verkauften Einwegkunststoffprodukte nach Anlage 1 gemäß den Sätzen 2 und 3, aufgeschlüsselt nach jeweiliger Art und Masse, in Kilogramm, zu melden. Die Meldung bedarf der Prüfung und Bestätigung durch einen registrierten Sachverständigen nach § 3 Absatz 16 des Verpackungsrecht-Durchführungsgesetzes oder einen nach § 56 Absatz 2 des Verpackungsrecht-Durchführungsgesetzes registrierten Wirtschaftsprüfer, Steuerberater oder vereidigten Buchprüfer. Die Bestätigung ist mit einer qualifizierten elektronischen Signatur gemäß Artikel 3 Nummer 12 der Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG (ABl. L 257 vom 28.8.2014, S. 73) zu versehen und vom Hersteller dem Umweltbundesamt zusammen mit der Meldung und dem Prüfbericht elektronisch zu übermitteln. Im Fall einer Bevollmächtigung nach § 10 Absatz 1 übermittelt das Umweltbundesamt die vom Hersteller getätigten Angaben unverzüglich dem Bevollmächtigten.
@@ -173,7 +173,7 @@ Die Angaben nach Satz 1 Nummer 1 bis 4 entfallen, wenn der Hersteller einer Nutz
 
 (3) Bei Vorliegen von Anhaltspunkten für eine Unrichtigkeit oder Unvollständigkeit der Meldung kann das Umweltbundesamt von dem Hersteller die Vorlage weiterer für die Prüfung im Einzelfall erforderlicher Unterlagen verlangen. Werden die Unterlagen nicht eingereicht oder sind die eingereichten Unterlagen nicht geeignet, um die Anhaltspunkte für eine Unrichtigkeit oder Unvollständigkeit zu widerlegen, gilt die Meldung nach Absatz 1 Satz 1 als nicht abgegeben.
 
-(4) Von der Pflicht nach Absatz 1 Satz 2 ist befreit, wer im vorangegangen Kalenderjahr insgesamt weniger als 100 Kilogramm Einwegkunststoffprodukte nach Anlage 1 oder ausschließlich bepfandete Getränkeflaschen nach § 46 des Verpackungsrecht-Durchführungsgesetzes erstmals auf dem Markt bereitgestellt oder verkauft hat. Das Umweltbundesamt kann in den Fällen des Satzes 1 jederzeit verlangen, dass eine Prüfung gemäß Absatz 1 Satz 2 durchzuführen und die Bestätigung gemäß Absatz 1 Satz 3 vorzulegen ist.
+(4) Von der Pflicht nach Absatz 1 Satz 2 ist befreit, wer im vorangegangen Kalenderjahr insgesamt weniger als 10 000 Kilogramm Einwegkunststoffprodukte nach Anlage 1 oder ausschließlich bepfandete Getränkeflaschen nach § 46 des Verpackungsrecht-Durchführungsgesetzes erstmals auf dem Markt bereitgestellt oder verkauft hat. Das Umweltbundesamt kann in den Fällen des Satzes 1 jederzeit verlangen, dass eine Prüfung gemäß Absatz 1 Satz 2 durchzuführen und die Bestätigung gemäß Absatz 1 Satz 3 vorzulegen ist.
 
 (5) Das Umweltbundesamt hat im Einvernehmen mit dem Bundeskartellamt Prüfleitlinien zu entwickeln, die von den registrierten Sachverständigen sowie den registrierten Wirtschaftsprüfern, Steuerberatern und vereidigten Buchprüfern bei Prüfungen im Rahmen dieses Gesetzes zu beachten sind. Verstöße gegen die Prüfleitlinien hat das Umweltbundesamt der Zentralen Stelle Verpackungsregister unverzüglich mitzuteilen und dabei vorhandene Beweisdokumente beizufügen.
 

@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 13 G v. 8.12.2025 I Nr. 318
 ausfertigung: '2004-05-05'
 quelle: https://www.gesetze-im-internet.de/jveg/
 doknr: BJNR077600004
-builddate: '20261229215550'
+builddate: '20261231220136'
 ---
 
 # Gesetz über die Vergütung von Sachverständigen, Dolmetscherinnen, Dolmetschern, Übersetzerinnen und Übersetzern sowie die Entschädigung von ehrenamtlichen Richterinnen, ehrenamtlichen Richtern, Zeuginnen, Zeugen und Dritten (JVEG)
@@ -579,12 +579,12 @@ Die §§ 4 und 9 sind in ihrer bis einschließlich 31. Dezember 2025 geltenden F
 | 411 | Untersuchung weiterer DNA-Marker, z. B. mtDNA, SNPs, Indels, DNA-Methylierung, sonstige komplexe genetische Merkmalsysteme:<br>je Probe .......... | bis zu<br>300,00 € |
 | 412 | Herstellung einer Probe für die genetische Analyse aus anderem Untersuchungsmaterial als Blut oder Mundschleimhautabstrichen einschließlich Durchführung des Tests auf Eignung und Dokumentation:<br>je Person .......... | bis zu<br>140,00 € |
 
-<!-- norm id="BJNE003005125" -->
+<!-- norm id="BJNE003006131" -->
 ### Anlage 3 (zu § 23 Absatz 1)
 
 | Nr. | Tätigkeit | Höhe |
 |---|---|---|
-| *Allgemeine Vorbemerkung:*<br>(1) Die Entschädigung nach dieser Anlage schließt alle mit der Erledigung des Ersuchens der Strafverfolgungsbehörde verbundenen Tätigkeiten des Telekommunikationsunternehmens sowie etwa anfallende sonstige Aufwendungen (§ 7 JVEG) ein.<br>(2) Für Leistungen, die die Strafverfolgungsbehörden über eine zentrale Kontaktstelle des Generalbundesanwalts, des Bundeskriminalamtes, der Bundespolizei oder des Zollkriminalamtes oder über entsprechende für ein Land oder für mehrere Länder zuständige Kontaktstellen anfordern und abrechnen, ermäßigen sich die Entschädigungsbeträge nach den Nummern 100, 101, 200 bis 202, 300 bis 308 und 400 bis 402 um 20 Prozent.<br>(3) Eine Entschädigung nach dieser Anlage wird auch dann gewährt, wenn das verpflichtete Telekommunikationsunternehmen zugleich Verletzter der verfahrensgegenständlichen Straftat ist. |  |  |
+| *Allgemeine Vorbemerkung:*<br>(1) Die Entschädigung nach dieser Anlage schließt alle mit der Erledigung des Ersuchens der Strafverfolgungsbehörde verbundenen Tätigkeiten des Telekommunikationsunternehmens sowie etwa anfallende sonstige Aufwendungen (§ 7 JVEG) ein.<br>(2) Für Leistungen, die die Strafverfolgungsbehörden über eine zentrale Kontaktstelle des Generalbundesanwalts, des Bundeskriminalamtes, der Bundespolizei oder der Generalzolldirektion oder über entsprechende für ein Land oder für mehrere Länder zuständige Kontaktstellen anfordern und abrechnen, ermäßigen sich die Entschädigungsbeträge nach den Nummern 100, 101, 200 bis 202, 300 bis 308 und 400 bis 402 um 20 Prozent.<br>(3) Eine Entschädigung nach dieser Anlage wird auch dann gewährt, wenn das verpflichtete Telekommunikationsunternehmen zugleich Verletzter der verfahrensgegenständlichen Straftat ist. |  |  |
 | ***Abschnitt 1 Überwachung der Telekommunikation*** |  |  |
 | *Vorbemerkung 1:*<br>(1) Die Vorschriften dieses Abschnitts gelten für die Heranziehung im Zusammenhang mit Funktionsprüfungen der Aufzeichnungs- und Auswertungseinrichtungen der berechtigten Stellen entsprechend.<br>(2) Leitungskosten werden nur entschädigt, wenn die betreffende Leitung innerhalb des Überwachungszeitraums mindestens einmal zur Übermittlung überwachter Telekommunikation an die Strafverfolgungsbehörde genutzt worden ist. Die Entschädigung erfolgt für den gesamten Überwachungszeitraum.<br>(3) Für die Überwachung eines Zugangs zu einem elektronischen Postfach oder eines Anschlusses ohne Internetzugang richtet sich die Entschädigung für die Leitungskosten nach den Nummern 102 bis 104. Für die Überwachung eines Internetzugangsanschlusses richtet sich die Entschädigung nach den Nummern 105 bis 107. Unter die Nummern 105 bis 107 fallen sowohl festnetzbezogene Internetzugangsanschlüsse als auch die zur Erbringung des Internetzugangsdienstes genutzten Mobilfunkanschlüsse sowie hierfür genutzte drahtlose Anschlüsse in lokalen Netzwerken.<br>(4) Auslandskopfüberwachungen werden gesondert entschädigt. |  |  |
 | 100 | Umsetzung einer Anordnung zur Überwachung der Telekommunikation, unabhängig von der Zahl der dem Anschluss zugeordneten Kennungen:<br>je Anschluss<br>Mit der Entschädigung ist auch der Aufwand für die Abschaltung der Maßnahme entgolten. | 95,00 € |

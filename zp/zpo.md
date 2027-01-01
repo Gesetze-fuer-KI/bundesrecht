@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 3 G v. 20.5.2026 I Nr. 152
 ausfertigung: '1950-09-12'
 quelle: https://www.gesetze-im-internet.de/zpo/
 doknr: BJNR005330950
-builddate: '20261223215504'
+builddate: '20261231220033'
 ---
 
 # Zivilprozessordnung (ZPO)
@@ -6948,7 +6948,7 @@ Die Versteigerung gepfändeter, von dem Boden noch nicht getrennter Früchte ist
 
 (3) Ist das angegangene Gericht nicht zuständig, gibt es die Sache auf Antrag des Gläubigers an das zuständige Gericht ab. Die Abgabe ist nicht bindend.
 
-<!-- norm id="BJNE103310126" -->
+<!-- norm id="BJNE103311126" -->
 ###### § 829 Pfändung einer Geldforderung; Verordnungsermächtigung
 
 (1) Soll eine Geldforderung gepfändet werden, so hat das Gericht dem Drittschuldner zu verbieten, an den Schuldner zu zahlen. Zugleich hat das Gericht an den Schuldner das Gebot zu erlassen, sich jeder Verfügung über die Forderung, insbesondere ihrer Einziehung, zu enthalten. Die Pfändung mehrerer Geldforderungen gegen verschiedene Drittschuldner soll auf Antrag des Gläubigers durch einheitlichen Beschluss ausgesprochen werden, soweit dies für Zwecke der Vollstreckung geboten erscheint und kein Grund zu der Annahme besteht, dass schutzwürdige Interessen der Drittschuldner entgegenstehen.
@@ -6958,6 +6958,8 @@ Die Versteigerung gepfändeter, von dem Boden noch nicht getrennter Früchte ist
 (3) Mit der Zustellung des Beschlusses an den Drittschuldner ist die Pfändung als bewirkt anzusehen.
 
 (4) Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Formulare für den Antrag auf Erlass eines Pfändungs- und Überweisungsbeschlusses einzuführen. Die Rechtsverordnung kann für diese Formulare besondere technische Rahmenbedingungen für die Übermittlung und die Eignung zur Bearbeitung bestimmen. Soweit nach Satz 1 Formulare eingeführt sind, muss sich der Antragsteller ihrer bedienen.
+
+(5) Wird der Antrag auf Erlass eines Pfändungs- und Überweisungsbeschlusses elektronisch bei Gericht eingereicht, können die einzelnen Formulare nach Absatz 4 im Dateiformat PDF oder als strukturierter maschinenlesbarer Datensatz im Dateiformat XML übermittelt werden. Wird dasselbe Formular im Dateiformat PDF und zugleich als strukturierter maschinenlesbarer Datensatz im Dateiformat XML übermittelt, so wird das Formular im Dateiformat XML der gerichtlichen Prüfung zugrunde gelegt. Im Übrigen bleiben die Vorschriften der Elektronischer-Rechtsverkehr-Verordnung unberührt.
 
 <!-- norm id="BJNE163905126" -->
 ###### § 829a Elektronischer Antrag auf Erlass eines Pfändungs- und Überweisungsbeschlusses

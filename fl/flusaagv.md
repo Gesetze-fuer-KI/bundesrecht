@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 1 V v. 18.12.2026 I Nr. 392a
 ausfertigung: '1989-09-28'
 quelle: https://www.gesetze-im-internet.de/flusaagv/
 doknr: BJNR018090989
-builddate: '20261221215513'
+builddate: '20261231220108'
 ---
 
 # Verordnung über die Erhebung von Kosten für die Inanspruchnahme von Diensten und Einrichtungen der Flugsicherung beim An- und Abflug (FSAAKV)
@@ -46,12 +46,12 @@ Auf Grund des § 32 Abs. 1 Satz 1 Nr. 14 und Satz 4 des Luftverkehrsgesetzes in 
 
 (3) An- und Abflug sowie wiederholte Durchstartanflüge gelten als eine einzige Inanspruchnahme. Zähleinheit des Gebührenbereichs 1 ist der Abflug. Zähleinheit des Gebührenbereichs 2 ist die Landung.
 
-<!-- norm id="BJNE000336119" -->
+<!-- norm id="BJNE000337119" -->
 ## § 2
 
-(1) Der Gebührensatz für eine Inanspruchnahme durch ein Luftfahrzeug im Gebührenbereich 1 beträgt ab 1. Januar 2026 365,18 Euro. Die Berechnung des Gebührensatzes für die Flughäfen des Gebührenbereichs 1 sowie der daraus resultierenden Gebühr richtet sich nach der Durchführungsverordnung (EU) 2019/317 der Kommission vom 11. Februar 2019 zur Festlegung eines Leistungssystems und einer Gebührenregelung für den einheitlichen europäischen Luftraum und zur Aufhebung der Durchführungsverordnungen (EU) Nr. 390/2013 und (EU) Nr. 391/2013 (ABl. L 56 vom 25.2.2019, S. 1).
+(1) Der Gebührensatz für eine Inanspruchnahme durch ein Luftfahrzeug im Gebührenbereich 1 beträgt ab 1. Januar 2027 319,56 Euro. Die Berechnung des Gebührensatzes für die Flughäfen des Gebührenbereichs 1 sowie der daraus resultierenden Gebühr richtet sich nach der Durchführungsverordnung (EU) 2019/317 der Kommission vom 11. Februar 2019 zur Festlegung eines Leistungssystems und einer Gebührenregelung für den einheitlichen europäischen Luftraum und zur Aufhebung der Durchführungsverordnungen (EU) Nr. 390/2013 und (EU) Nr. 391/2013 (ABl. L 56 vom 25.2.2019, S. 1).
 
-(2) Der Gebührensatz für eine Inanspruchnahme durch ein Luftfahrzeug im Gebührenbereich 2 beträgt ab 1. Januar 2026 365,18 Euro. Zur Ermittlung des Gebührensatzes wird die algebraische Differenz aus den durch das Bundesaufsichtsamt für Flugsicherung anerkannten geplanten Kosten für die Flugsicherung an den Flugplätzen des Gebührenbereichs 2 für das betreffende Kalenderjahr einerseits und den finanziellen Leistungen des Bundes zur Unterstützung der Erbringung von gebührenfinanzierten Flugsicherungsleistungen an den Flugplätzen des Gebührenbereichs 2 für das betreffende Kalenderjahr andererseits durch die gemäß Anhang VIII Nummer 2 der Durchführungsverordnung (EU) 2019/317 berechnete voraussichtliche Gesamtzahl der An- und Abflugdiensteinheiten für das betreffende Kalenderjahr geteilt. Die Gebühr für die einzelne Inanspruchnahme entspricht dem Produkt aus dem Gebührensatz nach Satz 1 und der An- und Abflugdiensteinheit gemäß Anhang VIII Nummer 2 der Durchführungsverordnung (EU) 2019/317 für diese Inanspruchnahme.
+(2) Der Gebührensatz für eine Inanspruchnahme durch ein Luftfahrzeug im Gebührenbereich 2 beträgt ab 1. Januar 2027 319,56 Euro. Zur Ermittlung des Gebührensatzes wird die algebraische Differenz aus den durch das Bundesaufsichtsamt für Flugsicherung anerkannten geplanten Kosten für die Flugsicherung an den Flugplätzen des Gebührenbereichs 2 für das betreffende Kalenderjahr einerseits und den finanziellen Leistungen des Bundes zur Unterstützung der Erbringung von gebührenfinanzierten Flugsicherungsleistungen an den Flugplätzen des Gebührenbereichs 2 für das betreffende Kalenderjahr andererseits durch die gemäß Anhang VIII Nummer 2 der Durchführungsverordnung (EU) 2019/317 berechnete voraussichtliche Gesamtzahl der An- und Abflugdiensteinheiten für das betreffende Kalenderjahr geteilt. Die Gebühr für die einzelne Inanspruchnahme entspricht dem Produkt aus dem Gebührensatz nach Satz 1 und der An- und Abflugdiensteinheit gemäß Anhang VIII Nummer 2 der Durchführungsverordnung (EU) 2019/317 für diese Inanspruchnahme.
 
 <!-- norm id="BJNE000402124" -->
 ## § 3

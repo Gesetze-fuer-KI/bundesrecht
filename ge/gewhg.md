@@ -6,7 +6,7 @@ kurztitel: Gewalthilfegesetz
 ausfertigung: '2025-02-24'
 quelle: https://www.gesetze-im-internet.de/gewhg/
 doknr: BJNR0390B0025
-builddate: '20260506175118'
+builddate: '20261231220128'
 ---
 
 # Gesetz zur Sicherung des Zugangs zu Schutz und Beratung bei geschlechtsspezifischer und häuslicher Gewalt (GewHG)
@@ -69,12 +69,14 @@ Quelle: <https://www.gesetze-im-internet.de/gewhg/>
 >
 > (+++ § 4 Abs. 1, 5 und 6: Tritt gem. Art. 6 Abs. 2 Satz 1 G v. 27.2.2025 I Nr. 57 am 1.1.2032 in Kraft +++)
 
-<!-- norm id="BJNE000500000" -->
-## § 5 (zukünftig in Kraft)
+<!-- norm id="BJNE000501000" -->
+## § 5 Sicherstellung von Schutz- und Beratungsangeboten durch die Länder
 
-> **Fußnote**
->
-> (+++ § 5: Tritt gem. Art. 6 Abs. 2 Satz 2 G v. 27.2.2025 I Nr. 57 am 1.1.2027 in Kraft +++)
+(1) Die Länder stellen ein Netz an ausreichenden, niedrigschwelligen, fachlichen sowie bedarfsgerechten Schutz- und Beratungsangeboten zur Gewährleistung der Ansprüche nach § 3 in angemessener geografischer Verteilung sicher. Schutz- und Beratungsangebote sollen unabhängig von der gesundheitlichen Verfassung, vom Wohnort, vom aufenthaltsrechtlichen Status oder Sprachkenntnissen zeitnah bereitstehen. Das Netz an Schutz- und Beratungsangeboten ist an den Bedarfen der gewaltbetroffenen Personen auszurichten. Hierbei sind insbesondere Behinderungen im Sinne von § 2 Absatz 1 Neuntes Buch Sozialgesetzbuch, Migrations- und Fluchtbiographien, Geschlecht und Geschlechtsidentität, die sexuelle Orientierung sowie die besonderen Bedarfe von Kindern zu berücksichtigen.
+
+(2) Die Länder stellen Informationen zu Schutz- und Beratungsangeboten bereit und unterstützen Betroffene, geeignete Angebote zu finden, soweit dies erforderlich ist. Die Länder stellen die landesweite und länderübergreifende Aufnahme in Schutzeinrichtungen sicher. Zur länderübergreifenden Aufnahme in Schutzeinrichtungen sollen die Länder, soweit erforderlich, Vereinbarungen schließen.
+
+(3) Die Träger der Einrichtungen, die zur Sicherstellung des Netzes an Schutz- und Beratungsangeboten nach Absatz 1 entsprechend der Entwicklungsplanung nach § 8 Absatz 1 und 2 erforderlich sind, haben Anspruch auf eine angemessene öffentliche Finanzierung.
 
 <!-- norm id="BJNE000600000" -->
 ## § 6 Vorgaben für Einrichtungen

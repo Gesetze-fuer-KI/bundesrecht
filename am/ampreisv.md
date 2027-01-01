@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 2 V v. 16.9.2026 I Nr. 266
 ausfertigung: '1980-11-14'
 quelle: https://www.gesetze-im-internet.de/ampreisv/
 doknr: BJNR021470980
-builddate: '20261109215514'
+builddate: '20261231220111'
 ---
 
 # Arzneimittelpreisverordnung (AMPreisV)
@@ -96,10 +96,10 @@ Im Fall von Satz 1 Nummer 1 bleibt § 129a des Fünften Buches Sozialgesetzbuch 
 | von 9,11 Euro bis 10,92 Euro | 1,64 Euro, |
 | von 44,47 Euro bis 55,58 Euro | 6,67 Euro. |
 
-<!-- norm id="BJNE000417130" -->
+<!-- norm id="BJNE001601130" -->
 ## § 3 Apothekenzuschläge für Fertigarzneimittel
 
-(1) Bei der Abgabe von Fertigarzneimitteln, die zur Anwendung bei Menschen bestimmt sind, durch die Apotheken sind zur Berechnung des Apothekenabgabepreises ein Festzuschlag bestehend aus einem prozentualen relativen Vergütungsanteil (relativer Anteil) in Höhe von 3 Prozent des Apothekeneinkaufspreises, einem festen Vergütungsanteil (Fixum) in Höhe von 9 Euro zuzüglich 21 Cent zur Förderung der Sicherstellung des Notdienstes zuzüglich 20 Cent zur Finanzierung zusätzlicher pharmazeutischer Dienstleistungen nach § 129 Absatz 5e des Fünften Buches Sozialgesetzbuch sowie die Umsatzsteuer zu erheben; bei der Abgabe von saisonalen Grippeimpfstoffen durch die Apotheken an Ärzte sind abweichend ein Zuschlag von 1 Euro je Einzeldosis, höchstens jedoch 75 Euro je Verordnungszeile, sowie die Umsatzsteuer zu erheben. Soweit Fertigarzneimittel, die zur Anwendung bei Menschen bestimmt sind, durch die Apotheken zur Anwendung bei Tieren abgegeben werden, dürfen zur Berechnung des Apothekenabgabepreises abweichend von Satz 1 höchstens ein Zuschlag von 3 Prozent zuzüglich 8,10 Euro sowie die Umsatzsteuer erhoben werden. Bei der Abgabe von Fertigarzneimitteln, die zur Anwendung bei Tieren bestimmt sind, durch die Apotheken dürfen zur Berechnung des Apothekenabgabepreises höchstens Zuschläge nach Absatz 3 oder 4 sowie die Umsatzsteuer erhoben werden.
+(1) Bei der Abgabe von Fertigarzneimitteln, die zur Anwendung bei Menschen bestimmt sind, durch die Apotheken sind zur Berechnung des Apothekenabgabepreises ein Festzuschlag bestehend aus einem prozentualen relativen Vergütungsanteil (relativer Anteil) in Höhe von 3 Prozent des Apothekeneinkaufspreises, einem festen Vergütungsanteil (Fixum) in Höhe von 9,50 Euro zuzüglich 41 Cent zur Förderung der Sicherstellung des Notdienstes sowie die Umsatzsteuer zu erheben; bei der Abgabe von saisonalen Grippeimpfstoffen durch die Apotheken an Ärzte sind abweichend ein Zuschlag von 1 Euro je Einzeldosis, höchstens jedoch 75 Euro je Verordnungszeile, sowie die Umsatzsteuer zu erheben. Soweit Fertigarzneimittel, die zur Anwendung bei Menschen bestimmt sind, durch die Apotheken zur Anwendung bei Tieren abgegeben werden, dürfen zur Berechnung des Apothekenabgabepreises abweichend von Satz 1 höchstens ein Zuschlag von 3 Prozent zuzüglich 8,10 Euro sowie die Umsatzsteuer erhoben werden. Bei der Abgabe von Fertigarzneimitteln, die zur Anwendung bei Tieren bestimmt sind, durch die Apotheken dürfen zur Berechnung des Apothekenabgabepreises höchstens Zuschläge nach Absatz 3 oder 4 sowie die Umsatzsteuer erhoben werden.
 
 (1a) Im Fall eines Austauschs eines verordneten Arzneimittels nach § 129 Absatz 2a Satz 1 oder Absatz 2b Satz 3 des Fünften Buches Sozialgesetzbuch durch die Apotheke ist je Austausch ein Zuschlag in Höhe von 50 Cent sowie die Umsatzsteuer zu erheben.
 

@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 1 G v. 17.7.2025 I Nr. 167
 ausfertigung: '2016-07-31'
 quelle: https://www.gesetze-im-internet.de/kgsg/
 doknr: BJNR191410016
-builddate: '20261229215625'
+builddate: '20261231220229'
 ---
 
 # Gesetz zum Schutz von Kulturgut (KGSG)
@@ -1194,10 +1194,10 @@ Ist eine Straftat nach § 83 oder eine Ordnungswidrigkeit nach § 84 Absatz 1 od
 
 (5) Eine Verwertung von Kulturgut, das die zuständige Behörde nach diesem Gesetz eingezogen hat, ist erst möglich, wenn die Voraussetzungen nach Absatz 2 abschließend geprüft sind.
 
-<!-- norm id="BJNE008800000" -->
+<!-- norm id="BJNE008801130" -->
 ### § 87 Aufgaben und Befugnisse der Zollbehörden
 
-(1) Die Staatsanwaltschaft kann bei Straftaten und Ordnungswidrigkeiten nach den §§ 83 und 84 Ermittlungen nach § 161 Absatz 1 Satz 1 der Strafprozessordnung in den Fällen des § 83 Absatz 1 Nummer 1, 2 oder 3 in Verbindung mit den Absätzen 4 und 6 sowie im Fall des § 83 Absatz 2 in Verbindung mit Absatz 4 auch durch die Hauptzollämter oder die Zollfahndungsämter vornehmen lassen. Die nach § 36 Absatz 1 Nummer 2 oder Absatz 2 des Gesetzes gegen Ordnungswidrigkeiten zuständige Verwaltungsbehörde kann in den Fällen des Satzes 1 Ermittlungen auch durch die Hauptzollämter oder die Zollfahndungsämter vornehmen lassen.
+(1) Die Staatsanwaltschaft kann bei Straftaten und Ordnungswidrigkeiten nach den §§ 83 und 84 Ermittlungen nach § 161 Absatz 1 Satz 1 der Strafprozessordnung in den Fällen des § 83 Absatz 1 Nummer 1, 2 oder 3 in Verbindung mit den Absätzen 4 und 6 sowie im Fall des § 83 Absatz 2 in Verbindung mit Absatz 4 auch durch die Zolldirektionen vornehmen lassen. Die nach § 36 Absatz 1 Nummer 2 oder Absatz 2 des Gesetzes gegen Ordnungswidrigkeiten zuständige Verwaltungsbehörde kann in den Fällen des Satzes 1 Ermittlungen auch durch die Zolldirektionen vornehmen lassen.
 
 (2) § 21 Absatz 3 des Außenwirtschaftsgesetzes vom 6. Juni 2013 (BGBl. I S. 1482), das durch Artikel 297 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist, ist entsprechend anzuwenden.
 

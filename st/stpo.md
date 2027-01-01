@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 360
 ausfertigung: '1950-09-12'
 quelle: https://www.gesetze-im-internet.de/stpo/
 doknr: BJNR006290950
-builddate: '20261230215511'
+builddate: '20261231220044'
 ---
 
 # Strafprozeßordnung (StPO)
@@ -536,8 +536,8 @@ War jemand ohne Verschulden verhindert, eine Frist einzuhalten, so ist ihm auf A
 
 (3) (weggefallen)
 
-<!-- norm id="BJNE075800125" -->
-#### § 48a Besonders schutzbedürftige Zeugen; Beschleunigungsgebot
+<!-- norm id="BJNE075801131" -->
+#### § 48a Besonders schutzbedürftige Zeugen; Hinweis auf psychosoziale Prozessbegleitung; Beschleunigungsgebot
 
 (1) Ist der Zeuge zugleich der Verletzte, so sind die ihn betreffenden Verhandlungen, Vernehmungen und sonstigen Untersuchungshandlungen stets unter Berücksichtigung seiner besonderen Schutzbedürftigkeit durchzuführen. Insbesondere ist zu prüfen,
 
@@ -545,9 +545,9 @@ War jemand ohne Verschulden verhindert, eine Frist einzuhalten, so ist ihm auf A
 - 2\. ob überwiegende schutzwürdige Interessen des Zeugen den Ausschluss der Öffentlichkeit nach § 171b Absatz 1 des Gerichtsverfassungsgesetzes erfordern und
 - 3\. inwieweit auf nicht unerlässliche Fragen zum persönlichen Lebensbereich des Zeugen nach § 68a Absatz 1 verzichtet werden kann.
 
-Dabei sind die persönlichen Verhältnisse des Zeugen sowie Art und Umstände der Straftat zu berücksichtigen.
+Dabei sind die persönlichen Verhältnisse des Zeugen sowie Art und Umstände der Straftat zu berücksichtigen. Liegen bei Vornahme der den Verletzten betreffenden Vernehmung, Verhandlung oder sonstigen Untersuchungshandlung Anhaltspunkte für einen Anspruch des Verletzten auf Beiordnung eines psychosozialen Prozessbegleiters nach § 406g Absatz 3 vor, so ist der Zeuge auf die Möglichkeit, die Beiordnung eines solchen zu beantragen, hinzuweisen.
 
-(2) Bei Taten zum Nachteil eines minderjährigen Verletzten müssen die ihn betreffenden Verhandlungen, Vernehmungen und sonstigen Untersuchungshandlungen besonders beschleunigt durchgeführt werden, soweit dies unter Berücksichtigung der persönlichen Verhältnisse des Zeugen sowie der Art und Umstände der Straftat zu seinem Schutz oder zur Vermeidung von Beweisverlusten geboten ist.
+(2) Bei Taten zum Nachteil eines minderjährigen Verletzten müssen die ihn betreffenden Verhandlungen, Vernehmungen und sonstigen Untersuchungshandlungen besonders beschleunigt durchgeführt werden, soweit dies unter Berücksichtigung der persönlichen Verhältnisse des Zeugen sowie der Art und Umstände der Straftat zu seinem Schutz oder zur Vermeidung von Beweisverlusten geboten ist. Die Beiordnung eines psychosozialen Prozessbegleiters nach § 406g Absatz 3 Satz 2 ist frühzeitig zu prüfen.
 
 <!-- norm id="BJNE009802311" -->
 #### § 49 Vernehmung des Bundespräsidenten
@@ -5213,7 +5213,7 @@ Die Zurücknahme der Privatklage und der Tod des Privatklägers sowie die Fortse
 <!-- gliederung id="BJNG003103125" ebene="2" -->
 ### Dritter Abschnitt Nebenklage
 
-<!-- norm id="BJNE051823131" -->
+<!-- norm id="BJNE051824131" -->
 #### § 395 Befugnis zum Anschluss als Nebenkläger
 
 (1) Der erhobenen öffentlichen Klage oder dem Antrag im Sicherungsverfahren kann sich mit der Nebenklage anschließen, wer verletzt ist durch eine rechtswidrige Tat nach
@@ -5232,7 +5232,7 @@ Die Zurücknahme der Privatklage und der Tod des Privatklägers sowie die Fortse
 - 1\. deren Kinder, Eltern, Geschwister, Ehegatten oder Lebenspartner durch eine rechtswidrige Tat getötet wurden oder
 - 2\. die durch einen Antrag auf gerichtliche Entscheidung (§ 172) die Erhebung der öffentlichen Klage herbeigeführt haben.
 
-(3) Wer durch eine andere rechtswidrige Tat, insbesondere nach den §§ 185 bis 189, 229, 244 Absatz 1 Nummer 3, Absatz 4, §§ 249 bis 255 und 316a des Strafgesetzbuches, verletzt ist, kann sich der erhobenen öffentlichen Klage mit der Nebenklage anschließen, wenn dies aus besonderen Gründen, insbesondere wegen der schweren Folgen der Tat, zur Wahrnehmung seiner Interessen geboten erscheint.
+(3) Wer durch eine andere rechtswidrige Tat, insbesondere nach § 130 Absatz 1, 2 und 5, den §§ 185 bis 189, 192a, 229, 241, 244 Absatz 1 Nummer 3, Absatz 4, den §§ 249 bis 255 und 316a des Strafgesetzbuches, verletzt ist, kann sich der erhobenen öffentlichen Klage mit der Nebenklage anschließen, wenn dies aus besonderen Gründen, insbesondere wegen der schweren Folgen der Tat, zur Wahrnehmung seiner Interessen geboten erscheint.
 
 (4) Der Anschluss ist in jeder Lage des Verfahrens zulässig. Er kann nach ergangenem Urteil auch zur Einlegung von Rechtsmitteln geschehen.
 
@@ -5256,7 +5256,7 @@ Die Zurücknahme der Privatklage und der Tod des Privatklägers sowie die Fortse
 
 (3) Ist der Nebenkläger der deutschen Sprache nicht mächtig, erhält er auf Antrag nach Maßgabe des § 187 Absatz 2 des Gerichtsverfassungsgesetzes eine Übersetzung schriftlicher Unterlagen, soweit dies zur Ausübung seiner strafprozessualen Rechte erforderlich ist.
 
-<!-- norm id="BJNE061720360" -->
+<!-- norm id="BJNE061721131" -->
 #### § 397a Bestellung eines Beistands; Prozesskostenhilfe
 
 (1) Dem Nebenkläger ist auf seinen Antrag ein Rechtsanwalt als Beistand zu bestellen, wenn er
@@ -5265,6 +5265,7 @@ Die Zurücknahme der Privatklage und der Tod des Privatklägers sowie die Fortse
 - 1a\. durch eine Straftat nach § 184j des Strafgesetzbuches verletzt ist und der Begehung dieser Straftat ein Verbrechen nach § 177 des Strafgesetzbuches oder ein besonders schwerer Fall eines Vergehens nach § 177 Absatz 6 des Strafgesetzbuches zugrunde liegt,
 - 2\. durch eine versuchte rechtswidrige Tat nach den §§ 211 und 212 des Strafgesetzbuches oder, sofern auch hier ein unmittelbarer Zusammenhang zwischen der verfahrensgegenständlichen Tat und der Rechtsgutverletzung besteht, nach den §§ 6 bis 8, 11 sowie 12 des Völkerstrafgesetzbuches, die sich gegen das Leben richtet, verletzt ist oder wenn er Angehöriger eines durch eine rechtswidrige Tat Getöteten (§ 395 Absatz 2 Nummer 1) ist,
 - 3\. durch ein Verbrechen nach den §§ 226, 226a, 234 bis 235, 238 bis 239b, 249, 250, 252, 255 und 316a des Strafgesetzbuches verletzt ist, das bei ihm zu schweren körperlichen oder seelischen Schäden geführt hat oder voraussichtlich führen wird,
+- 3a\. durch eine rechtswidrige Tat nach den §§ 223, 224 oder 238 des Strafgesetzbuches oder nach § 4 des Gewaltschutzgesetzes verletzt ist und die Tat innerhalb der Familie, in einer derzeitigen oder früheren Ehe oder Partnerschaft oder in häuslicher Gemeinschaft begangen wurde und der Verletzte erhebliche körperliche oder seelische Folgen durch die Tat erlitten hat, insbesondere weil aufgrund einer wiederholten Tatbegehung oder der Intensität der Tat die Folgen für den Verletzten besonders belastend sind oder weil sich der Verletzte angesichts familiärer Bindungen oder existentieller Abhängigkeiten in einer besonderen Ausnahmesituation befindet,
 - 4\. durch eine rechtswidrige Tat nach den §§ 174 bis 182, 184i bis 184k und 225 des Strafgesetzbuchs verletzt ist und er zur Zeit der Tat das 18. Lebensjahr noch nicht vollendet hatte oder seine Interessen selbst nicht ausreichend wahrnehmen kann,
 - 5\. durch eine rechtswidrige Tat nach den §§ 221, 226, 226a, 232 bis 235, 237, 238 Absatz 2 und 3, §§ 239a, 239b, 240 Absatz 4, §§ 249, 250, 252, 255 und 316a des Strafgesetzbuches verletzt ist und er bei Antragstellung das 18. Lebensjahr noch nicht vollendet hat oder seine Interessen selbst nicht ausreichend wahrnehmen kann oder
 - 6\. durch ein Verbrechen nach dem Völkerstrafgesetzbuch verletzt ist, das ihn nach § 395 Absatz 1 Nummer 4a zur Nebenklage berechtigt.
@@ -5433,16 +5434,18 @@ Die Mitteilung erfolgt durch die Stelle, welche die Entscheidung gegenüber dem 
 
 (2) Bei einer Vernehmung von Verletzten ist auf deren Antrag einer zur Vernehmung erschienenen Person ihres Vertrauens die Anwesenheit zu gestatten, es sei denn, dass dies den Untersuchungszweck gefährden könnte. Die Entscheidung trifft die die Vernehmung leitende Person; die Entscheidung ist nicht anfechtbar. Die Gründe einer Ablehnung sind aktenkundig zu machen.
 
-<!-- norm id="BJNE072003360" -->
+<!-- norm id="BJNE072004131" -->
 #### § 406g Psychosoziale Prozessbegleitung
 
-(1) Verletzte können sich des Beistands eines psychosozialen Prozessbegleiters bedienen. Dem psychosozialen Prozessbegleiter ist es gestattet, bei Vernehmungen des Verletzten und während der Hauptverhandlung gemeinsam mit dem Verletzten anwesend zu sein.
+(1) Verletzte können sich des Beistands eines psychosozialen Prozessbegleiters bedienen. Dem psychosozialen Prozessbegleiter ist es gestattet, bei Vernehmungen des Verletzten und während der Hauptverhandlung gemeinsam mit dem Verletzten anwesend zu sein. Der psychosoziale Prozessbegleiter ist vom Termin der Hauptverhandlung, vom Termin einer ermittlungsrichterlichen Vernehmung nach § 58a Absatz 1 und über den Ausgang des Verfahrens zu benachrichtigen, wenn seine Wahl dem Gericht angezeigt oder er dem Verletzten nach Absatz 3 beigeordnet wurde.
 
 (2) Die Grundsätze der psychosozialen Prozessbegleitung sowie die Anforderungen an die Qualifikation und die Vergütung des psychosozialen Prozessbegleiters richten sich nach dem Gesetz über die psychosoziale Prozessbegleitung im Strafverfahren vom 21. Dezember 2015 (BGBl. I S. 2525, 2529) in der jeweils geltenden Fassung.
 
-(3) Unter den in § 397a Absatz 1 Nummer 4 bis 6 bezeichneten Voraussetzungen ist dem Verletzten auf seinen Antrag ein psychosozialer Prozessbegleiter beizuordnen. Unter den in § 397a Absatz 1 Nummer 1 bis 3 bezeichneten Voraussetzungen kann dem Verletzten auf seinen Antrag ein psychosozialer Prozessbegleiter beigeordnet werden, wenn die besondere Schutzbedürftigkeit des Verletzten dies erfordert. Die Beiordnung ist für den Verletzten kostenfrei. Für die Beiordnung gilt § 142 Absatz 5 Satz 1 und 3 entsprechend. Im Vorverfahren entscheidet das nach § 162 zuständige Gericht.
+(3) Unter den in § 397a Absatz 1 Nummer 1 bis 6 bezeichneten Voraussetzungen ist dem Verletzten auf seinen Antrag ein psychosozialer Prozessbegleiter beizuordnen. Einem Verletzten, der nach Maßgabe des Satzes 1 einen Anspruch auf psychosoziale Prozessbegleitung hat und minderjährig ist oder seine Interessen selbst nicht ausreichend wahrnehmen kann, kann auch von Amts wegen ein psychosozialer Prozessbegleiter beigeordnet werden. Eine solche Beiordnung kann auch auf Anregung der Staatsanwaltschaft und soll nicht gegen den Willen des Verletzten erfolgen.
 
-(4) Einem nicht beigeordneten psychosozialen Prozessbegleiter kann die Anwesenheit bei einer Vernehmung des Verletzten untersagt werden, wenn dies den Untersuchungszweck gefährden könnte. Die Entscheidung trifft die die Vernehmung leitende Person; die Entscheidung ist nicht anfechtbar. Die Gründe einer Ablehnung sind aktenkundig zu machen.
+(4) Die Beiordnung eines psychosozialen Prozessbegleiters ist für den Verletzten kostenfrei. Für die Beiordnung gilt § 142 Absatz 5 Satz 1 und 3 entsprechend. Über die Beiordnung entscheidet nach Erhebung der öffentlichen Klage der Vorsitzende des mit der Sache befassten Gerichts; im Vorverfahren entscheidet das nach § 162 Absatz 1 zuständige Gericht.
+
+(5) Einem nicht beigeordneten psychosozialen Prozessbegleiter kann die Anwesenheit bei einer Vernehmung des Verletzten untersagt werden, wenn dies den Untersuchungszweck gefährden könnte. Die Entscheidung trifft die die Vernehmung leitende Person; die Entscheidung ist nicht anfechtbar. Die Gründe einer Ablehnung sind aktenkundig zu machen.
 
 <!-- norm id="BJNE062009360" -->
 #### § 406h Beistand des nebenklageberechtigten Verletzten
@@ -6803,7 +6806,7 @@ Dies gilt nicht für Dateisysteme, die nur vorübergehend vorgehalten und innerh
 <!-- gliederung id="BJNG004602311" ebene="2" -->
 ### Dritter Abschnitt Länderübergreifendes staatsanwaltschaftliches Verfahrensregister
 
-<!-- norm id="BJNE063418131" -->
+<!-- norm id="BJNE063419131" -->
 #### § 492 Zentrales staatsanwaltschaftliches Verfahrensregister
 
 (1) Das Bundesamt für Justiz (Registerbehörde) führt ein zentrales staatsanwaltschaftliches Verfahrensregister.
@@ -6818,7 +6821,7 @@ Dies gilt nicht für Dateisysteme, die nur vorübergehend vorgehalten und innerh
 
 einzutragen. Die Daten dürfen nur für Strafverfahren gespeichert und verändert werden.
 
-(3) Die Staatsanwaltschaften teilen die einzutragenden Daten der Registerbehörde zu dem in Absatz 2 Satz 2 genannten Zweck mit. Auskünfte aus dem Verfahrensregister dürfen nur Strafverfolgungsbehörden für Zwecke eines Strafverfahrens erteilt werden. Dem Bundeskriminalamt dürfen Auskünfte auch erteilt werden, soweit dies im Einzelfall zur Erfüllung seiner Aufgaben nach § 5 Absatz 1, § 6 Absatz 1 oder § 7 Absatz 1 und 2 des Bundeskriminalamtgesetzes erforderlich ist. § 5 Abs. 5 Satz 1 Nr. 2 des Waffengesetzes, § 8a Absatz 5 Satz 1 Nummer 2 des Sprengstoffgesetzes, § 7 Absatz 3 Satz 1 Nummer 3 des Luftsicherheitsgesetzes, § 12 Absatz 1 Nummer 2 des Sicherheitsüberprüfungsgesetzes oder eine entsprechende landesrechtliche Vorschrift und § 31 Absatz 4a Satz 1 des Geldwäschegesetzes bleiben unberührt; die Auskunft über die Eintragung wird insoweit im Einvernehmen mit der Staatsanwaltschaft, die die personenbezogenen Daten zur Eintragung in das Verfahrensregister mitgeteilt hat, erteilt, wenn hiervon eine Gefährdung des Untersuchungszwecks nicht zu besorgen ist.
+(3) Die Staatsanwaltschaften teilen die einzutragenden Daten der Registerbehörde zu dem in Absatz 2 Satz 2 genannten Zweck mit. Auskünfte aus dem Verfahrensregister dürfen nur Strafverfolgungsbehörden für Zwecke eines Strafverfahrens erteilt werden. Dem Bundeskriminalamt dürfen Auskünfte auch erteilt werden, soweit dies im Einzelfall zur Erfüllung seiner Aufgaben nach § 5 Absatz 1, § 6 Absatz 1 oder § 7 Absatz 1 und 2 des Bundeskriminalamtgesetzes erforderlich ist. § 5 Abs. 5 Satz 1 Nr. 2 des Waffengesetzes, § 8a Absatz 5 Satz 1 Nummer 2 des Sprengstoffgesetzes, § 7 Absatz 3 Satz 1 Nummer 3 des Luftsicherheitsgesetzes, § 12 Absatz 1 Nummer 2 des Sicherheitsüberprüfungsgesetzes oder eine entsprechende landesrechtliche Vorschrift, § 68 Absatz 4 Nummer 4 des Bundeskriminalamtgesetzes und § 31 Absatz 4a Satz 1 des Geldwäschegesetzes bleiben unberührt; die Auskunft über die Eintragung wird insoweit im Einvernehmen mit der Staatsanwaltschaft, die die personenbezogenen Daten zur Eintragung in das Verfahrensregister mitgeteilt hat, erteilt, wenn hiervon eine Gefährdung des Untersuchungszwecks nicht zu besorgen ist.
 
 (4) Die in Absatz 2 Satz 1 Nummer 1 und 2 und, wenn dies erforderlich ist, Nummer 3 und 4 genannten Daten dürfen nach Maßgabe des § 9 Absatz 1 des Bundesverfassungsschutzgesetzes, § 42 des MAD-Gesetzes und § 11 des BND-Gesetzes, auf Ersuchen auch an die Verfassungsschutzbehörden des Bundes und der Länder, den Militärischen Abschirmdienst und den Bundesnachrichtendienst übermittelt werden.
 

@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 15 G v. 18.12.2025 I Nr. 347
 ausfertigung: '2019-01-28'
 quelle: https://www.gesetze-im-internet.de/kapresv/
 doknr: BJNR005800019
-builddate: '20260506174808'
+builddate: '20261231220036'
 ---
 
 # Verordnung zur Regelung des Verfahrens der Beschaffung, des Einsatzes und der Abrechnung einer Kapazitätsreserve (KapResV)
@@ -194,10 +194,10 @@ Die Übertragungsnetzbetreiber dürfen in Abstimmung mit der Bundesnetzagentur d
 - 1\. nach § 32 des Kreditwesengesetzes oder nach dem Recht eines Mitgliedstaates der Europäischen Union eine Erlaubnis hat, Bankgeschäfte zu betreiben oder ohne Erlaubnis das Recht hat, Bankgeschäfte in einem Mitgliedstaat der Europäischen Union zu betreiben oder
 - 2\. nach § 8 Absatz 1 des Versicherungsaufsichtsgesetzes oder nach dem Recht eines Mitgliedstaates der Europäischen Union eine Erlaubnis zum Geschäftsbetrieb als Versicherungsunternehmen hat oder ohne Erlaubnis das Recht zum Geschäftsbetrieb als Versicherungsunternehmen in einem Mitgliedstaat der Europäischen Union hat.
 
-<!-- norm id="BJNE001301123" -->
+<!-- norm id="BJNE001302123" -->
 ### § 11 Bekanntmachung der Beschaffung
 
-(1) Die Übertragungsnetzbetreiber müssen die Beschaffung spätestens drei Monate vor dem Gebotstermin auf einer gemeinsamen Internetplattform bekannt machen.
+(1) Die Übertragungsnetzbetreiber müssen die Beschaffung spätestens zwei Monate vor dem Gebotstermin auf einer gemeinsamen Internetplattform bekannt machen.
 
 (2) Die Bekanntmachung muss folgende Angaben enthalten:
 

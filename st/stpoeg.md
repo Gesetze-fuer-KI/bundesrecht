@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 5 G v. 22.10.2026 I Nr. 321
 ausfertigung: '1877-02-01'
 quelle: https://www.gesetze-im-internet.de/stpoeg/
 doknr: BJNR003460877
-builddate: '20261109215504'
+builddate: '20261231220026'
 ---
 
 # Einführungsgesetz zur Strafprozeßordnung (StPOEG)
@@ -155,7 +155,7 @@ Auf am 1. August 2016 bereits anhängige Vollstreckungsverfahren ist § 463 Absa
 
 Das Gesetz zur Reform der strafrechtlichen Vermögensabschöpfung vom 13. April 2017 (BGBl. I S. 872) gilt nicht für Verfahren, in denen bis zum Inkrafttreten dieses Gesetzes im Urteil oder Strafbefehl festgestellt wurde, dass deshalb nicht auf Verfall erkannt wird, weil Ansprüche eines Verletzten im Sinne des § 73 Absatz 1 Satz 2 des Strafgesetzbuches entgegenstehen.
 
-<!-- norm id="BJNE001612131" -->
+<!-- norm id="BJNE001613131" -->
 ## § 15 Übergangsregelung zum Gesetz zur Einführung der elektronischen Akte in der Justiz und zur weiteren Förderung des elektronischen Rechtsverkehrs; Verordnungsermächtigung
 
 (1) Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von den §§ 32 bis 32f der Strafprozessordnung in Papierform erstellt, geführt und übermittelt werden. Akten, in denen Dokumente und Aktenteile enthalten sind, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis einschließlich 31. Dezember 2035 abweichend von den §§ 32 bis 32f der Strafprozessordnung in Papierform erstellt, geführt und übermittelt werden, wenn eine teilweise elektronische Aktenführung nur mit unverhältnismäßigem Aufwand möglich wäre. Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von den §§ 32 bis 32f der Strafprozessordnung in Papierform übermittelt werden. Die für die Handhabung von Verschlusssachen geltenden Geheimschutzvorschriften bleiben unberührt.

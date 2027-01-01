@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 1 G v. 21.12.2026 I Nr. 410
 ausfertigung: '1896-08-18'
 quelle: https://www.gesetze-im-internet.de/bgb/
 doknr: BJNR001950896
-builddate: '20261222215511'
+builddate: '20261231220014'
 ---
 
 # Bürgerliches Gesetzbuch (BGB)
@@ -555,12 +555,12 @@ Sinkt die Zahl der Vereinsmitglieder unter drei herab, so hat das Amtsgericht au
 
 (3) Die Eintragung gerichtlich bestellter Liquidatoren geschieht von Amts wegen.
 
-<!-- norm id="BJNE006804360" -->
+<!-- norm id="BJNE006805360" -->
 ###### § 77 Anmeldepflichtige und Form der Anmeldungen
 
-(1) Die Anmeldungen zum Vereinsregister sind von Mitgliedern des Vorstands sowie von den Liquidatoren, die insoweit zur Vertretung des Vereins berechtigt sind, mittels öffentlich beglaubigter Erklärung abzugeben. Die Erklärung kann in Urschrift oder in öffentlich beglaubigter Abschrift beim Gericht eingereicht werden.
+(1) Die Anmeldungen zum Vereinsregister sind von den Mitgliedern des Vorstands oder von den Liquidatoren, die insoweit zur Vertretung des Vereins berechtigt sind, mittels öffentlich beglaubigter Erklärung abzugeben. Die gleiche Form ist auch für eine Vollmacht zur Anmeldung erforderlich. Die Anmeldung und die Vollmachtsurkunde zur Anmeldung können in Urschrift oder in beglaubigter Abschrift beim Gericht eingereicht werden. Anstelle der Urschrift oder der beglaubigten Abschrift der Vollmachtsurkunde kann auch die Bescheinigung eines Notars nach § 21 Absatz 3 der Bundesnotarordnung eingereicht werden.
 
-(2) Die öffentliche Beglaubigung mittels Videokommunikation gemäß § 40a des Beurkundungsgesetzes ist zulässig.
+(2) Die öffentliche Beglaubigung der Anmeldung mittels Videokommunikation gemäß § 40a des Beurkundungsgesetzes ist zulässig.
 
 <!-- norm id="BJNE006903140" -->
 ###### § 78 Festsetzung von Zwangsgeld

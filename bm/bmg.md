@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 10 G v. 22.7.2026 I Nr. 222
 ausfertigung: '2013-05-03'
 quelle: https://www.gesetze-im-internet.de/bmg/
 doknr: BJNR108410013
-builddate: '20261229215600'
+builddate: '20261231220150'
 ---
 
 # Bundesmeldegesetz (BMG)
@@ -182,7 +182,7 @@ Schutzwürdige Interessen der betroffenen Person dürfen durch die Verarbeitung 
 >
 > (+++ Hinweis: Die Änderung d. Art. 6 Abs. 1 G v. 21.6.2019 I 846 durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 (Verschiebung d. Inkrafttretens zum 1.11.2020) ist nicht ausführbar, da Art. 5 d. G v. 21.6.2019 I 846 zum Zeitpunkt d. Inkrafttretens d. G v. 20.11.2019 I 1626 bereits mWv 1.11.2019 in Kraft getreten war +++)
 
-<!-- norm id="BJNE001205130" -->
+<!-- norm id="BJNE001206130" -->
 ### § 11 Auskunftsbeschränkungen
 
 (1) Das Recht auf Auskunft der betroffenen Person über die Kategorien der übermittelten Daten und über die Empfänger der Daten nach Artikel 15 Absatz 1 Buchstabe b und c der Verordnung (EU) 2016/679 besteht nicht, wenn
@@ -212,8 +212,8 @@ Auskunft über automatisierte Melderegisterauskünfte und über Datenübermittlu
 - 4\. den Verfassungsschutzbehörden des Bundes und der Länder,
 - 5\. dem Bundesnachrichtendienst,
 - 6\. dem Militärischen Abschirmdienst,
-- 7\. dem Zollfahndungsdienst,
-- 8\. den Hauptzollämtern oder
+- 7\. der Generalzolldirektion, soweit sie Aufgaben nach dem Zollkriminalitätsbekämpfungsgesetz wahrnimmt,
+- 8\. den Zolldirektionen oder
 - 9\. den Finanzbehörden, soweit sie strafverfolgend tätig sind.
 
 Dies gilt entsprechend für die Auskunft über den Empfänger der Daten, soweit sie an die in Satz 1 genannten Behörden übermittelt worden sind. Die Zustimmung darf nur unter den in den Absätzen 1 und 2 bezeichneten Voraussetzungen versagt werden.
@@ -558,7 +558,7 @@ Die nach § 30 Absatz 2 erhobenen Daten dürfen von den nach Landesrecht bestimm
 
 (6) Datenübermittlungen und Auskünfte zwischen den Meldebehörden sind gebührenfrei.
 
-<!-- norm id="BJNE003512130" -->
+<!-- norm id="BJNE003514130" -->
 #### § 34 Datenübermittlungen an andere öffentliche Stellen
 
 (1) Die Meldebehörde darf einer anderen öffentlichen Stelle im Sinne von § 2 Absatz 1 bis 3 und 4 Satz 2 des Bundesdatenschutzgesetzes im Inland aus dem Melderegister folgende Daten übermitteln, soweit dies zur Erfüllung einer öffentlichen Aufgabe erforderlich ist, die in ihrer Zuständigkeit oder in der Zuständigkeit des Empfängers liegt:
@@ -637,10 +637,10 @@ Den in Absatz 4 Satz 1 genannten Behörden darf die Meldebehörde darüber hinau
 - 6\. Verfassungsschutzbehörden,
 - 7\. Bundesnachrichtendienst,
 - 8\. Militärischer Abschirmdienst,
-- 9\. Zollfahndungsdienst,
-- 10\. Hauptzollämter,
-- 11\. Finanzbehörden, soweit sie strafverfolgend tätig sind,
-- 12\. Zentralstelle für Sanktionsdurchsetzung oder
+- 9\. Generalzolldirektion, soweit sie Aufgaben nach dem Zollkriminalitätsbekämpfungsgesetz oder dem Sanktionsdurchsetzungsgesetz wahrnimmt,
+- 10\. Zolldirektionen,
+- 11\. Finanzbehörden, soweit sie strafverfolgend tätig sind, oder
+- 12\. (weggefallen)
 - 13\. Bundesamt für Justiz, soweit es Aufgaben der Vollstreckungshilfe nach dem Rahmenbeschluss 2005/214/JI des Rates vom 24. Februar 2005 über die Anwendung des Grundsatzes der gegenseitigen Anerkennung von Geldstrafen und Geldbußen (ABl. L 76 vom 22.3.2005, S. 16), der durch den Rahmenbeschluss 2009/299/JI (ABl. L 81 vom 27.3.2009, S. 24) geändert worden ist, sowie Aufgaben des Strafnachrichtenaustausches nach dem Rahmenbeschluss 2009/315/JI des Rates vom 26. Februar 2009 über die Durchführung und den Inhalt des Austauschs von Informationen aus dem Strafregister zwischen den Mitgliedstaaten (ABl. L 93 vom 7.4.2009, S. 23) wahrnimmt.
 
 Die ersuchende Behörde hat den Namen und die Anschrift der betroffenen Person unter Hinweis auf den Anlass der Übermittlung aufzuzeichnen. Diese Aufzeichnungen sind aufzubewahren, durch technische und organisatorische Maßnahmen nach den Artikeln 24, 25 und 32 der Verordnung (EU) 2016/679 zu sichern und nach Ablauf des Kalenderjahres, das dem Jahr der Erstellung der Aufzeichnung folgt, zu vernichten. Satz 3 gilt nicht, wenn die Daten nach Satz 2 Bestandteil von Akten oder Dateisystemen geworden sind.

@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 14 G v. 21.12.2026 I Nr. 393
 ausfertigung: '1974-07-31'
 quelle: https://www.gesetze-im-internet.de/zvalg/
 doknr: BJNR016600974
-builddate: '20261221215512'
+builddate: '20261231220107'
 ---
 
 # Gesetz über die Errichtung einer Zusatzversorgungskasse für Arbeitnehmer in der Land- und Forstwirtschaft (ZVALG)
@@ -102,14 +102,14 @@ Durch Verwaltungsvereinbarung kann geregelt werden, dass die Sozialversicherung 
 
 Eine Ausgleichsleistung wird gewährt, wenn den landwirtschaftlichen Arbeitnehmern im Inland, die in der gesetzlichen Rentenversicherung versichert sind, sowie ihren Witwen und Witwern auf Grund tarifvertraglicher Vorschriften eine Anwartschaft oder ein Anspruch auf Beihilfe zu den Altersrenten, den Renten wegen Erwerbsunfähigkeit, den Renten wegen Erwerbsminderung oder den Renten wegen Todes aus der gesetzlichen Rentenversicherung gewährleistet ist oder nur deswegen nicht gewährleistet ist, weil eine Tarifgebundenheit nicht besteht; landwirtschaftliche Arbeitnehmer, deren Beschäftigungsverhältnis voraussichtlich nicht länger als sechs Monate dauert, können hiervon ausgenommen sein.
 
-<!-- norm id="BJNE001311308" -->
+<!-- norm id="BJNE001312126" -->
 ### § 12
 
 (1) Die Ausgleichsleistung erhält, wer
 
 - a) aus der gesetzlichen Rentenversicherung eine Altersrente, eine Erziehungsrente, eine Rente wegen Erwerbsminderung oder eine Rente wegen Erwerbsunfähigkeit erhält,
 - b) in den letzten 25 Jahren vor Beginn der Altersrente, der Erziehungsrente, der Rente wegen Erwerbsminderung oder der Rente wegen Erwerbsunfähigkeit mindestens 180 Kalendermonate eine Beschäftigung als landwirtschaftlicher Arbeitnehmer ausgeübt hat und
-- c) am 1. Juli 2010 das 50. Lebensjahr vollendet hatte.
+- c) am 31. Dezember 2015 das 50. Lebensjahr vollendet hatte.
 
 (2) Den Zeiten einer Beschäftigung als landwirtschaftlicher Arbeitnehmer nach Absatz 1 stehen gleich:
 

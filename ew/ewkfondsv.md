@@ -7,7 +7,7 @@ stand: Geändert durch Art. 1 V v. 24.11.2026 I Nr. 363
 ausfertigung: '2023-10-11'
 quelle: https://www.gesetze-im-internet.de/ewkfondsv/
 doknr: BJNR1120A0023
-builddate: '20261202215525'
+builddate: '20261231220152'
 ---
 
 # Verordnung über die Abgabesätze und das Punktesystem des Einwegkunststofffonds (EWKFondsV)
@@ -38,7 +38,7 @@ Auf Grund des § 14 Absatz 1 und des § 19 Absatz 2 des Einwegkunststofffondsges
 
 Diese Verordnung legt die Abgabesätze für die Einwegkunststoffabgabe und das Punktesystem für die Auszahlungen aus dem Einwegkunststofffonds fest.
 
-<!-- norm id="BJNE000300000" -->
+<!-- norm id="BJNE000301130" -->
 ## § 2 Abgabesätze für die Einwegkunststoffabgabe
 
 Für die Einwegkunststoffabgabe nach § 12 des Einwegkunststofffondsgesetzes gelten folgende Abgabesätze in Euro pro 1 Kilogramm:
@@ -51,7 +51,8 @@ Für die Einwegkunststoffabgabe nach § 12 des Einwegkunststofffondsgesetzes gel
 - 6\. leichte Kunststofftragetaschen 3,801,
 - 7\. Feuchttücher 0,061,
 - 8\. Luftballons 4,340,
-- 9\. Tabakprodukte mit Filtern und Filter für Tabakprodukte 8,972.
+- 9\. Tabakprodukte mit Filtern und Filter für Tabakprodukte 8,972,
+- 10\. Feuerwerkskörper 0,691.
 
 <!-- norm id="BJNE000400000" -->
 ## § 3 Punktesystem des Einwegkunststofffonds

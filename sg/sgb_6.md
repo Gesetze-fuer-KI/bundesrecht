@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 3 G v. 15.10.2026 I Nr. 307
 ausfertigung: '1989-12-18'
 quelle: https://www.gesetze-im-internet.de/sgb_6/
 doknr: BJNR122610989
-builddate: '20261230215551'
+builddate: '20261231220202'
 ---
 
 # Sozialgesetzbuch (SGB) Sechstes Buch (VI) - Gesetzliche Rentenversicherung - (Artikel 1 des Gesetzes v. 18. Dezember 1989, BGBl. I S. 2261, 1990 I S. 1337) (SGB 6)
@@ -75,7 +75,7 @@ Als Arbeitnehmer im Sinne des Satzes 1 Nr. 1, 2, 7 und 9 gelten
 - 2\. nicht Personen, die geringfügig beschäftigt sind,
 - 3\. für Gesellschafter auch die Arbeitnehmer der Gesellschaft.
 
-<!-- norm id="BJNE010642126" -->
+<!-- norm id="BJNE010643126" -->
 #### § 3 Sonstige Versicherte
 
 Versicherungspflichtig sind Personen in der Zeit,
@@ -89,7 +89,7 @@ Versicherungspflichtig sind Personen in der Zeit,
 - 3a\. für die sie von einem privaten Krankenversicherungsunternehmen, von einem Beihilfeträger des Bundes, von einem sonstigen öffentlich-rechtlichen Träger von Kosten in Krankheitsfällen auf Bundesebene, von dem Träger der Heilfürsorge im Bereich des Bundes, von dem Träger der truppenärztlichen Versorgung oder von einem öffentlich-rechtlichen Träger von Kosten in Krankheitsfällen auf Landesebene, soweit das Landesrecht dies vorsieht, Leistungen für den Ausfall von Arbeitseinkünften im Zusammenhang mit einer nach den §§ 8 und 8b des Transplantationsgesetzes erfolgenden Spende von Organen oder Geweben oder im Zusammenhang mit einer im Sinne von § 9 des Transfusionsgesetzes erfolgenden Spende von Blut zur Separation von Blutstammzellen oder anderen Blutbestandteilen beziehen, wenn sie im letzten Jahr vor Beginn dieser Zahlung zuletzt versicherungspflichtig waren; der Zeitraum von einem Jahr verlängert sich um Anrechnungszeiten wegen des Bezugs von Grundsicherungsgeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches,
 - 4\. für die sie Vorruhestandsgeld beziehen, wenn sie unmittelbar vor Beginn der Leistung versicherungspflichtig waren.
 
-Pflegepersonen, die für ihre Tätigkeit von dem oder den Pflegebedürftigen ein Arbeitsentgelt erhalten, das das dem Umfang der jeweiligen Pflegetätigkeit entsprechende Pflegegeld im Sinne des § 37 des Elften Buches nicht übersteigt, gelten als nicht erwerbsmäßig tätig; sie sind insoweit nicht nach § 1 Satz 1 Nr. 1 versicherungspflichtig. Nicht erwerbsmäßig tätige Pflegepersonen, die daneben regelmäßig mehr als 30 Stunden wöchentlich beschäftigt oder selbständig tätig sind, sind nicht nach Satz 1 Nr. 1a versicherungspflichtig. Wehrdienstleistende oder Zivildienstleistende, die für die Zeit ihres Dienstes Arbeitsentgelt weitererhalten oder Leistungen an Selbständige nach § 6 des Unterhaltssicherungsgesetzes erhalten, sind nicht nach Satz 1 Nr. 2 versicherungspflichtig; die Beschäftigung oder selbständige Tätigkeit gilt in diesen Fällen als nicht unterbrochen. Trifft eine Versicherungspflicht nach Satz 1 Nr. 3 im Rahmen von Leistungen zur Teilhabe am Arbeitsleben mit einer Versicherungspflicht nach § 1 Satz 1 Nr. 2 oder 3 zusammen, geht die Versicherungspflicht vor, nach der die höheren Beiträge zu zahlen sind. Die Versicherungspflicht nach Satz 1 Nummer 2b bis 4 erstreckt sich auch auf Personen, die ihren gewöhnlichen Aufenthalt im Ausland haben.
+Pflegepersonen, die für ihre Tätigkeit von dem oder den Pflegebedürftigen ein Arbeitsentgelt erhalten, das das dem Umfang der jeweiligen Pflegetätigkeit entsprechende Pflegegeld im Sinne des § 37 des Elften Buches nicht übersteigt, gelten als nicht erwerbsmäßig tätig; sie sind insoweit nicht nach § 1 Satz 1 Nr. 1 versicherungspflichtig. Nicht erwerbsmäßig tätige Pflegepersonen, die daneben regelmäßig mehr als 30 Stunden wöchentlich beschäftigt oder selbständig tätig sind, sind nicht nach Satz 1 Nr. 1a versicherungspflichtig. Nicht erwerbsmäßig tätige Pflegepersonen, die eine Rente wegen Alters beziehen, sind nach Ablauf des Monats, in dem sie die Regelaltersgrenze erreicht haben, nicht nach Satz 1 Nummer 1a versicherungspflichtig. Wehrdienstleistende oder Zivildienstleistende, die für die Zeit ihres Dienstes Arbeitsentgelt weitererhalten oder Leistungen an Selbständige nach § 6 des Unterhaltssicherungsgesetzes erhalten, sind nicht nach Satz 1 Nr. 2 versicherungspflichtig; die Beschäftigung oder selbständige Tätigkeit gilt in diesen Fällen als nicht unterbrochen. Trifft eine Versicherungspflicht nach Satz 1 Nr. 3 im Rahmen von Leistungen zur Teilhabe am Arbeitsleben mit einer Versicherungspflicht nach § 1 Satz 1 Nr. 2 oder 3 zusammen, geht die Versicherungspflicht vor, nach der die höheren Beiträge zu zahlen sind. Die Versicherungspflicht nach Satz 1 Nummer 2b bis 4 erstreckt sich auch auf Personen, die ihren gewöhnlichen Aufenthalt im Ausland haben.
 
 <!-- norm id="BJNE010712126" -->
 #### § 4 Versicherungspflicht auf Antrag
@@ -1214,7 +1214,7 @@ Die Anlage 1 ist entsprechend der Bestimmung der Entgelte gemäß Satz 1 zu änd
 <!-- gliederung id="BJNG002601308" ebene="4" -->
 ##### Dritter Titel Ermittlung der persönlichen Entgeltpunkte
 
-<!-- norm id="BJNE017411126" -->
+<!-- norm id="BJNE017412130" -->
 ###### § 70 Entgeltpunkte für Beitragszeiten
 
 (1) Für Beitragszeiten werden Entgeltpunkte ermittelt, indem die Beitragsbemessungsgrundlage durch das Durchschnittsentgelt (Anlage 1) für dasselbe Kalenderjahr geteilt wird. Für das Kalenderjahr des Rentenbeginns und für das davor liegende Kalenderjahr wird als Durchschnittsentgelt der Betrag zugrunde gelegt, der für diese Kalenderjahre vorläufig bestimmt ist.
@@ -1232,7 +1232,7 @@ Die Anlage 1 ist entsprechend der Bestimmung der Entgelte gemäß Satz 1 zu änd
 
 Die Summe der zusätzlich ermittelten und gutgeschriebenen Entgeltpunkte ist zusammen mit den für Beitragszeiten und Kindererziehungszeiten ermittelten Entgeltpunkten auf einen Wert von höchstens 0,0833 Entgeltpunkte begrenzt.
 
-(4) Ist für eine Rente wegen Alters die voraussichtliche beitragspflichtige Einnahme für den verbleibenden Zeitraum bis zum Beginn der Rente wegen Alters vom Rentenversicherungsträger errechnet worden (§ 194 Absatz 1 Satz 6, Abs. 2 Satz 2), sind für diese Rente Entgeltpunkte daraus wie aus der Beitragsbemessungsgrundlage zu ermitteln. Weicht die tatsächlich erzielte beitragspflichtige Einnahme von der durch den Rentenversicherungsträger errechneten voraussichtlichen beitragspflichtigen Einnahme ab, bleibt sie für diese Rente außer Betracht. Bei einer Beschäftigung im Übergangsbereich (§ 20 Absatz 2 des Vierten Buches) ab dem 1. Juli 2019 treten an die Stelle der voraussichtlichen beitragspflichtigen Einnahme nach Satz 1 das voraussichtliche Arbeitsentgelt und an die Stelle der tatsächlich erzielten beitragspflichtigen Einnahme nach Satz 2 das tatsächlich erzielte Arbeitsentgelt.
+(4) Ist für eine Rente wegen Alters die voraussichtliche beitragspflichtige Einnahme für den verbleibenden Zeitraum bis zum Beginn der Rente wegen Alters vom Rentenversicherungsträger errechnet worden (§ 194 Absatz 1 Satz 6, Abs. 2 Satz 2), sind für diese Rente Entgeltpunkte daraus wie aus der Beitragsbemessungsgrundlage zu ermitteln. Ergibt die tatsächlich erzielte beitragspflichtige Einnahme eine höhere Rente als die Rente mit der durch den Rentenversicherungsträger errechneten voraussichtlichen beitragspflichtigen Einnahme, wird die Rente neu festgestellt; im Übrigen bleibt die tatsächlich erzielte beitragspflichtige Einnahme für diese Rente außer Betracht. Bei einer Beschäftigung im Übergangsbereich (§ 20 Absatz 2 des Vierten Buches) ab dem 1. Juli 2019 treten an die Stelle der voraussichtlichen beitragspflichtigen Einnahme nach Satz 1 das voraussichtliche Arbeitsentgelt und an die Stelle der tatsächlich erzielten beitragspflichtigen Einnahme nach Satz 2 das tatsächlich erzielte Arbeitsentgelt.
 
 (5) Für Zeiten, für die Beiträge aufgrund der Vorschriften des Vierten Kapitels über die Nachzahlung gezahlt worden sind, werden Entgeltpunkte ermittelt, indem die Beitragsbemessungsgrundlage durch das Durchschnittsentgelt des Jahres geteilt wird, in dem die Beiträge gezahlt worden sind.
 
@@ -1770,7 +1770,7 @@ Die Einkommensanrechnung auf eine Hinterbliebenenrente aus der Unfallversicherun
 >
 > (+++ § 97 Abs. 3 Satz 1 u. 3: Zur Nichtanwendung vgl. § 314 Abs. 3 Satz 2 +++)
 
-<!-- norm id="BJNE066102130" -->
+<!-- norm id="BJNE066103130" -->
 ##### § 97a Einkommensanrechnung beim Zuschlag an Entgeltpunkten für langjährige Versicherung
 
 (1) Auf den Rentenanteil aus dem Zuschlag an Entgeltpunkten für langjährige Versicherung wird Einkommen des Berechtigten und seines Ehegatten angerechnet.
@@ -1788,7 +1788,7 @@ Als Einkommen nach Satz 1 Nummer 1 und 2 sind grundsätzlich die von den Träger
 - 3\. die in entsprechender Anwendung von § 18b Absatz 5 Satz 1 Nummer 5 des Vierten Buches gekürzten Leistungen nach § 22 Nummer 5 Satzteil vor Satz 2 sowie Satz 2 und 3 des Einkommensteuergesetzes sowie
 - 4\. das Einkommen nach Satz 1 Nummer 3
 
-des vorvergangenen Kalenderjahres zu berücksichtigen. Bei Anwendung von Satz 4 ist für Hinterbliebenenleistungen für die Bestimmung des maßgeblichen Kürzungsbetrages auf den Beginn der Leistung abzustellen, von der die Hinterbliebenenleistung abgeleitet wurde. Die Träger der Rentenversicherung sind an die übermittelten Festsetzungsdaten gebunden. Von dem Einkommen nach Satz 1 Nummer 1 und 2 sowie den Renten nach den Sätzen 4 und 5 ist der darin enthaltene Rentenanteil, der auf dem Zuschlag an Entgeltpunkten für langjährige Versicherung beruht, abzuziehen.
+des vorvergangenen Kalenderjahres zu berücksichtigen. Bei Anwendung von Satz 4 ist für Hinterbliebenenleistungen für die Bestimmung des maßgeblichen Kürzungsbetrages auf den Beginn der Leistung abzustellen, von der die Hinterbliebenenleistung abgeleitet wurde. Die Träger der Rentenversicherung sind an die übermittelten Festsetzungsdaten gebunden.
 
 (3) Als monatliches Einkommen gilt ein Zwölftel des Einkommens, das nach Absatz 2 zu berücksichtigen ist. Für Berechtigte mit Wohnsitz oder gewöhnlichem Aufenthalt im Inland, die vergleichbare ausländische Einkommen haben, gilt Absatz 2 sinngemäß. Berechtigte und deren Ehegatten mit Wohnsitz oder gewöhnlichem Aufenthalt im Ausland haben vergleichbare ausländische Einkommen durch geeignete Unterlagen gegenüber dem Träger der Rentenversicherung nachzuweisen; bei fehlendem Nachweis ist kein Rentenanteil aus dem Zuschlag an Entgeltpunkten für langjährige Versicherung zu zahlen.
 
@@ -2852,7 +2852,7 @@ Sie ist mit Leistungsträgern außerhalb des Geltungsbereichs dieses Gesetzbuchs
 
 (5) Hat der Versicherungsträger das Versicherungskonto geklärt oder hat der Versicherte innerhalb von sechs Kalendermonaten nach Versendung des Versicherungsverlaufs seinem Inhalt nicht widersprochen, stellt der Versicherungsträger die im Versicherungsverlauf enthaltenen und nicht bereits festgestellten Daten, die länger als sechs Kalenderjahre zurückliegen, durch Bescheid fest. Wurden im Feststellungsbescheid Zeiten einer schulischen Ausbildung über die Höchstdauer nach § 58 Absatz 1 Satz 1 Nummer 4 hinaus festgestellt, ist der Feststellungsbescheid insoweit durch einen neuen Feststellungsbescheid oder im Rentenbescheid mit Wirkung für die Vergangenheit aufzuheben; die Vorschriften zur Anhörung Beteiligter (§ 24 des Zehnten Buches), die Vorschriften zur Rücknahme eines rechtswidrigen nicht begünstigenden Verwaltungsaktes (§ 44 des Zehnten Buches) und die Vorschriften zur Rücknahme eines rechtswidrigen begünstigenden Verwaltungsaktes (§ 45 des Zehnten Buches) sind insoweit nicht anzuwenden. Bei Änderung der dem Feststellungsbescheid zugrunde liegenden Vorschriften ist der Feststellungsbescheid durch einen neuen Feststellungsbescheid oder im Rentenbescheid mit Wirkung für die Vergangenheit aufzuheben; die Vorschriften zur Anhörung Beteiligter (§ 24 des Zehnten Buches) und die Vorschriften zur Aufhebung eines Verwaltungsaktes mit Dauerwirkung bei Änderung der Verhältnisse (§ 48 des Zehnten Buches) sind insoweit nicht anzuwenden. Über die Anrechnung und Bewertung der im Versicherungsverlauf enthaltenen Daten wird erst bei Feststellung einer Leistung entschieden.
 
-<!-- norm id="BJNE025437130" -->
+<!-- norm id="BJNE025438126" -->
 #### § 150 Dateisysteme bei der Datenstelle
 
 (1) Bei der Datenstelle darf eine Stammsatzdatei geführt werden, soweit dies erforderlich ist, um
@@ -2904,9 +2904,10 @@ Das Identifikationsmerkmal des Arbeitnehmers oder der Arbeitnehmerin ist die Ver
 - 2\. gegenüber der Deutschen Rentenversicherung Bund, soweit diese als zentrale Stelle Aufgaben nach dem Einkommensteuergesetz durchführt,
 - 3\. gegenüber den Behörden der Zollverwaltung, soweit diese Aufgaben nach § 2 oder § 25 des Schwarzarbeitsbekämpfungsgesetzes durchführen oder Straftaten oder Ordnungswidrigkeiten verfolgen, die in Zusammenhang mit einem der in § 2 Absatz 1 des Schwarzarbeitsbekämpfungsgesetzes genannten Prüfgegenstände stehen,
 - 4\. gegenüber den Unternehmen der privaten Krankenversicherung, der Postbeamtenkrankenkasse, der Krankenversorgung der Bundesbahnbeamten, der Bundespolizei, den Landespolizeien, der Bundeswehr sowie den Trägern der freien Heilfürsorge, soweit diese Krankenversichertennummern nach § 290 in Verbindung mit § 362 Absatz 2 des Fünften Buches vergeben, und
-- 5\. gegenüber dem Bundesamt für Logistik und Mobilität, soweit dieses Aufgaben nach § 11 Absatz 2 Nummer 3 Buchstabe a des Güterkraftverkehrsgesetzes wahrnimmt.
+- 5\. gegenüber dem Bundesamt für Logistik und Mobilität, soweit dieses Aufgaben nach § 11 Absatz 2 Nummer 3 Buchstabe a des Güterkraftverkehrsgesetzes wahrnimmt,
+- 6\. gegenüber den Familienkassen, soweit die Daten zur Überprüfung der Ansprüche nach dem Zehnten Abschnitt des Einkommensteuergesetzes erforderlich sind.
 
-Für die Einrichtung eines automatisierten Verfahrens auf Abruf gegenüber den von Satz 1 Nummer 1 erfassten Stellen ist eine Genehmigung nach § 79 Absatz 1 des Zehnten Buches nicht erforderlich.
+Für die Einrichtung eines automatisierten Verfahrens auf Abruf gegenüber den von Satz 1 Nummer 1 und 6 erfassten Stellen ist eine Genehmigung nach § 79 Absatz 1 des Zehnten Buches nicht erforderlich.
 
 <!-- norm id="BJNE025506130" -->
 #### § 151 Auskünfte der Deutschen Post AG
@@ -3150,12 +3151,12 @@ Beitragspflichtige Einnahmen sind
 >
 > (+++ § 162 Nr. 3a: Zur Weiteranwendung in der bis zum 31.12.2019 geltenden Fassung vgl. § 276 F 2020-03-04 +++)
 
-<!-- norm id="BJNE060816126" -->
+<!-- norm id="BJNE060817130" -->
 ###### § 163 Sonderregelung für beitragspflichtige Einnahmen Beschäftigter
 
 (1) Für unständig Beschäftigte ist als beitragspflichtige Einnahmen ohne Rücksicht auf die Beschäftigungsdauer das innerhalb eines Kalendermonats erzielte Arbeitsentgelt bis zur Höhe der monatlichen Beitragsbemessungsgrenze zugrunde zu legen. Unständig ist die Beschäftigung, die auf weniger als eine Woche entweder nach der Natur der Sache befristet zu sein pflegt oder im Voraus durch den Arbeitsvertrag befristet ist. Bestanden innerhalb eines Kalendermonats mehrere unständige Beschäftigungen und übersteigt das Arbeitsentgelt insgesamt die monatliche Beitragsbemessungsgrenze, sind bei der Berechnung der Beiträge die einzelnen Arbeitsentgelte anteilmäßig nur zu berücksichtigen, soweit der Gesamtbetrag die monatliche Beitragsbemessungsgrenze nicht übersteigt. Soweit Versicherte oder Arbeitgeber dies beantragen, verteilt die zuständige Einzugsstelle die Beiträge nach den zu berücksichtigenden Arbeitsentgelten aus unständigen Beschäftigungen.
 
-(2) Für Seeleute gilt als beitragspflichtige Einnahme der Betrag, der nach dem Recht der gesetzlichen Unfallversicherung für die Beitragsberechnung maßgebend ist. § 215 Abs. 4 des Siebten Buches gilt entsprechend.
+(2) (weggefallen)
 
 (3) Bei Arbeitnehmern, die ehrenamtlich tätig sind und deren Arbeitsentgelt infolge der ehrenamtlichen Tätigkeit gemindert wird, gilt auch der Betrag zwischen dem tatsächlich erzielten Arbeitsentgelt und dem Arbeitsentgelt, das ohne die ehrenamtliche Tätigkeit erzielt worden wäre, höchstens bis zur Beitragsbemessungsgrenze als Arbeitsentgelt (Unterschiedsbetrag), wenn der Arbeitnehmer dies beim Arbeitgeber beantragt. Satz 1 gilt nur für ehrenamtliche Tätigkeiten für Körperschaften, Anstalten oder Stiftungen des öffentlichen Rechts, deren Verbände einschließlich der Spitzenverbände oder ihrer Arbeitsgemeinschaften, Parteien, Gewerkschaften sowie Körperschaften, Personenvereinigungen und Vermögensmassen, die wegen des ausschließlichen und unmittelbaren Dienstes für gemeinnützige, mildtätige oder kirchliche Zwecke von der Körperschaftsteuer befreit sind. Der Antrag kann nur für laufende und künftige Lohn- und Gehaltsabrechnungszeiträume gestellt werden.
 
@@ -3199,7 +3200,7 @@ Beitragspflichtige Einnahmen sind bei selbständig Tätigen abweichend von Satz 
 
 (3) Bei Selbständigen, die auf Antrag versicherungspflichtig sind, gelten als Arbeitseinkommen im Sinne von § 15 des Vierten Buches auch die Einnahmen, die steuerrechtlich als Einkommen aus abhängiger Beschäftigung behandelt werden.
 
-<!-- norm id="BJNE063618126" -->
+<!-- norm id="BJNE063619126" -->
 ###### § 166 Beitragspflichtige Einnahmen sonstiger Versicherter
 
 (1) Beitragspflichtige Einnahmen sind
@@ -3243,7 +3244,7 @@ Beitragspflichtige Einnahmen sind bei selbständig Tätigen abweichend von Satz 
   - b) 22,95 vom Hundert der Bezugsgröße, wenn die pflegebedürftige Person Kombinationsleistungen nach § 38 des Elften Buches bezieht,
   - c) 18,9 vom Hundert der Bezugsgröße, wenn die pflegebedürftige Person ausschließlich Pflegesachleistungen nach § 36 des Elften Buches bezieht.
 
-Üben mehrere nicht erwerbsmäßig tätige Pflegepersonen die Pflege gemeinsam aus (Mehrfachpflege), sind die beitragspflichtigen Einnahmen nach Satz 1 entsprechend dem nach § 44 Absatz 1 Satz 3 des Elften Buches festgestellten prozentualen Umfang der jeweiligen Pflegetätigkeit im Verhältnis zum Gesamtpflegeaufwand je pflegebedürftiger Person aufzuteilen. Werden mehrere Pflegebedürftige gepflegt, ergeben sich die beitragspflichtigen Einnahmen jeweils nach den Sätzen 1 und 2.
+Üben mehrere nicht erwerbsmäßig tätige Pflegepersonen die Pflege gemeinsam aus (Mehrfachpflege), sind die beitragspflichtigen Einnahmen nach Satz 1 entsprechend dem nach § 44 Absatz 1 Satz 4 des Elften Buches festgestellten prozentualen Umfang der jeweiligen Pflegetätigkeit im Verhältnis zum Gesamtpflegeaufwand je pflegebedürftiger Person aufzuteilen. Werden mehrere Pflegebedürftige gepflegt, ergeben sich die beitragspflichtigen Einnahmen jeweils nach den Sätzen 1 und 2.
 
 <!-- norm id="BJNE027106311" -->
 ###### § 167 Freiwillig Versicherte
@@ -3713,10 +3714,10 @@ Eine Meldung nach § 28a Abs. 1 bis 3 des Vierten Buches haben zu erstatten
 
 Anrechnungszeiten sowie Zeiten, die für die Anerkennung von Anrechnungszeiten erheblich sein können, sind für Versicherte durch die zuständige Krankenkasse, die Deutsche Rentenversicherung Knappschaft-Bahn-See, den zugelassenen kommunalen Träger nach § 6a des Zweiten Buches oder durch die Bundesagentur für Arbeit zu melden.
 
-<!-- norm id="BJNE029810130" -->
+<!-- norm id="BJNE029811130" -->
 ###### § 194 Gesonderte Meldung und Hochrechnung
 
-(1) Arbeitgeber haben auf Verlangen des Rentenantragstellers die beitragspflichtigen Einnahmen und bei einer Beschäftigung im Übergangsbereich (§ 20 Absatz 2 des Vierten Buches) ab dem 1. Juli 2019 zusätzlich das Arbeitsentgelt ohne Anwendung des § 163 Absatz 7 für abgelaufene Zeiträume frühestens drei Monate vor Rentenbeginn gesondert zu melden. Dies gilt entsprechend bei einem Auskunftsersuchen des Familiengerichts im Versorgungsausgleichsverfahren. Die Aufforderung zur Meldung nach Satz 1 erfolgt elektronisch durch den Träger der Rentenversicherung. Satz 3 gilt nicht für Einzelfälle, in denen ein elektronisches Meldeverfahren nicht wirtschaftlich durchzuführen ist. Die Ausnahmen bestimmt die Deutsche Rentenversicherung Bund in Grundsätzen; diese bedürfen der Genehmigung des Bundesministeriums für Arbeit und Soziales. Erfolgt eine Meldung nach Satz 1, errechnet der Rentenversicherungsträger bei Anträgen auf Altersrente die voraussichtlichen für die Rentenberechnung maßgeblichen Einnahmen für den verbleibenden Beschäftigungszeitraum bis zum Rentenbeginn für bis zu drei Monate nach den in den letzten zwölf Kalendermonaten gemeldeten beitragspflichtigen Einnahmen und bei Beschäftigungen im Übergangsbereich (§ 20 Absatz 2 des Vierten Buches) den gemeldeten Arbeitsentgelten ohne Anwendung des § 163 Absatz 7. Die weitere Meldepflicht nach § 28a des Vierten Buches bleibt unberührt.
+(1) Arbeitgeber haben die beitragspflichtigen Einnahmen und bei einer Beschäftigung im Übergangsbereich (§ 20 Absatz 2 des Vierten Buches) ab dem 1. Juli 2019 zusätzlich das Arbeitsentgelt ohne Anwendung des § 163 Absatz 7 für abgelaufene Zeiträume frühestens drei Monate vor Rentenbeginn gesondert zu melden. Dies gilt entsprechend bei einem Auskunftsersuchen des Familiengerichts im Versorgungsausgleichsverfahren. Die Aufforderung zur Meldung nach Satz 1 erfolgt elektronisch durch den Träger der Rentenversicherung. Satz 3 gilt nicht für Einzelfälle, in denen ein elektronisches Meldeverfahren nicht wirtschaftlich durchzuführen ist. Die Ausnahmen bestimmt die Deutsche Rentenversicherung Bund in Grundsätzen; diese bedürfen der Genehmigung des Bundesministeriums für Arbeit und Soziales. Erfolgt eine Meldung nach Satz 1, errechnet der Rentenversicherungsträger bei Anträgen auf Altersrente die voraussichtlichen für die Rentenberechnung maßgeblichen Einnahmen für den verbleibenden Beschäftigungszeitraum bis zum Rentenbeginn für bis zu drei Monate nach den in den letzten zwölf Kalendermonaten gemeldeten beitragspflichtigen Einnahmen und bei Beschäftigungen im Übergangsbereich (§ 20 Absatz 2 des Vierten Buches) den gemeldeten Arbeitsentgelten ohne Anwendung des § 163 Absatz 7. Die weitere Meldepflicht nach § 28a des Vierten Buches bleibt unberührt.
 
 (2) Eine gesonderte Meldung nach Absatz 1 Satz 1 und 2 haben auch die Leistungsträger über die beitragspflichtigen Einnahmen von Beziehern von Sozialleistungen, das Bundesministerium der Verteidigung oder die von ihm bestimmte Stelle über die beitragspflichtigen Einnahmen von Beziehern von Übergangsgebührnissen und die Pflegekassen sowie die privaten Versicherungsunternehmen über die beitragspflichtigen Einnahmen nicht erwerbsmäßig tätiger Pflegepersonen zu erstatten. Absatz 1 Satz 6 gilt entsprechend. Die Meldepflichten nach § 191 Satz 1 Nummer 2, den §§ 192b und 192c dieses Buches und nach § 44 Absatz 3 des Elften Buches bleiben unberührt.
 
@@ -5013,7 +5014,7 @@ Zeiten, für die für Arbeiter in der Zeit vom 1. Oktober 1921 und für Angestel
 
 (4) Die Beitragszeiten werden abweichend von den Vorschriften des Dritten Kapitels der knappschaftlichen Rentenversicherung zugeordnet, wenn für die versicherte Beschäftigung Beiträge nach einem Beitragssatz für bergbaulich Versicherte gezahlt worden sind. Zeiten der Versicherungspflicht von selbständig Tätigen im Beitrittsgebiet werden der allgemeinen Rentenversicherung zugeordnet.
 
-<!-- norm id="BJNE035409126" -->
+<!-- norm id="BJNE035410130" -->
 ##### § 249 Beitragszeiten wegen Kindererziehung
 
 (1) Die Kindererziehungszeit für ein vor dem 1. Januar 1992 geborenes Kind endet 30 Kalendermonate nach Ablauf des Monats der Geburt.
@@ -5028,12 +5029,13 @@ Zeiten, für die für Arbeiter in der Zeit vom 1. Oktober 1921 und für Angestel
 
 (6) Ist die Mutter vor dem 1. Januar 1986 gestorben, wird die Kindererziehungszeit insgesamt dem Vater zugeordnet.
 
-(7) Bei Folgerenten, die die Voraussetzungen nach § 88 Absatz 1 oder 2 erfüllen und für die ein Zuschlag an persönlichen Entgeltpunkten nach § 307d Absatz 1 Satz 1 zu berücksichtigen ist, endet die Kindererziehungszeit für ein vor dem 1. Januar 1992 geborenes Kind zwölf Kalendermonate nach Ablauf des Monats der Geburt. Die Kindererziehungszeit endet 24 Kalendermonate nach Ablauf des Monats der Geburt, wenn ausschließlich ein Zuschlag an persönlichen Entgeltpunkten nach § 307d Absatz 1 Satz 3 oder ein Zuschlag an persönlichen Entgeltpunkten nach § 307d Absatz 1a zu berücksichtigen ist. Eine Kindererziehungszeit wird für den maßgeblichen Zeitraum, für den ein Zuschlag an persönlichen Entgeltpunkten nach § 307d Absatz 5 berücksichtigt wurde, nicht angerechnet.
+(7) Bei Folgerenten, die die Voraussetzungen nach § 88 Absatz 1 oder 2 erfüllen und für die ein Zuschlag an persönlichen Entgeltpunkten nach § 307d Absatz 1 Satz 1 zu berücksichtigen ist, endet die Kindererziehungszeit für ein vor dem 1. Januar 1992 geborenes Kind zwölf Kalendermonate nach Ablauf des Monats der Geburt. Die Kindererziehungszeit endet 24 Kalendermonate nach Ablauf des Monats der Geburt, wenn ausschließlich ein Zuschlag an persönlichen Entgeltpunkten nach § 307d Absatz 1 Satz 3 oder Absatz 1a Satz 1 zu berücksichtigen ist. Die Kindererziehungszeit endet 30 Kalendermonate nach Ablauf des Monats der Geburt, wenn ausschließlich ein Zuschlag an persönlichen Entgeltpunkten nach § 307d Absatz 1 Satz 4, Absatz 1a Satz 3, Absatz 1b oder Absatz 1c zu berücksichtigen ist. Eine Kindererziehungszeit wird für den maßgeblichen Zeitraum, für den ein Zuschlag an persönlichen Entgeltpunkten nach § 307d Absatz 5 berücksichtigt wurde, nicht angerechnet.
 
 (8) Die Anrechnung einer Kindererziehungszeit nach Absatz 1 ist ausgeschlossen
 
 - 1\. ab dem 13. bis zum 24. Kalendermonat nach Ablauf des Monats der Geburt, wenn für die versicherte Person für dasselbe Kind ein Zuschlag an persönlichen Entgeltpunkten nach § 307d Absatz 1 Satz 1 zu berücksichtigen ist,
-- 2\. ab dem 25. bis zum 30. Kalendermonat nach Ablauf des Monats der Geburt, wenn für die versicherte Person für dasselbe Kind ein Zuschlag an persönlichen Entgeltpunkten nach § 307d Absatz 1 Satz 3 oder nach § 307d Absatz 1a zu berücksichtigen ist.
+- 2\. ab dem 25. bis zum 30. Kalendermonat nach Ablauf des Monats der Geburt, wenn für die versicherte Person für dasselbe Kind ein Zuschlag an persönlichen Entgeltpunkten nach § 307d Absatz 1 Satz 3 oder Absatz 1a Satz 1 zu berücksichtigen ist,
+- 3\. ab dem 31. bis zum 36. Kalendermonat nach Ablauf des Monats der Geburt, wenn für die versicherte Person für dasselbe Kind ein Zuschlag an persönlichen Entgeltpunkten nach § 307d Absatz 1 Satz 4, Absatz 1a Satz 3, Absatz 1b oder Absatz 1c zu berücksichtigen ist.
 
 Satz 1 gilt entsprechend, wenn für andere Versicherte oder Hinterbliebene für dasselbe Kind ein Zuschlag an persönlichen Entgeltpunkten für den maßgeblichen Zeitraum zu berücksichtigen ist oder zu berücksichtigen war.
 
@@ -6174,10 +6176,10 @@ Die jährlichen Ausgaben für Leistungen zur Teilhabe werden in der Zeit vom 1. 
 <!-- norm id="BJNE049304119" -->
 ###### § 287f (weggefallen)
 
-<!-- norm id="BJNE068002130" -->
+<!-- norm id="BJNE068003126" -->
 ###### § 287g Minderung des Erhöhungsbetrages des zusätzlichen Bundeszuschusses in den Jahren 2024 bis 2027
 
-Der Erhöhungsbetrag nach § 213 Absatz 4 wird in den Jahren 2024 bis 2027 jeweils um 1,2 Milliarden Euro gemindert. Bei der Feststellung der Veränderung der Erhöhungsbeträge nach § 213 Absatz 4 Satz 2 ist der Abzugsbetrag nach Satz 1 nicht zu berücksichtigen.
+Der Erhöhungsbetrag nach § 213 Absatz 4 wird in den Jahren 2024 bis 2026 jeweils um 1,2 Milliarden Euro und im Jahr 2027 um 4,2 Milliarden Euro gemindert. Bei der Feststellung der Veränderung der Erhöhungsbeträge nach § 213 Absatz 4 Satz 2 ist der Abzugsbetrag nach Satz 1 nicht zu berücksichtigen.
 
 <!-- norm id="BJNE068400130" -->
 ###### § 287h Bundesmittel und Mindestrücklage
@@ -6309,10 +6311,10 @@ die Geburt in den jeweiligen Herkunftsgebieten gleich.
 
 Hatte eine Mutter am 18. Mai 1990 ihren gewöhnlichen Aufenthalt im Beitrittsgebiet und bestand für sie am 31. Dezember 1991 ein Anspruch auf eine Altersrente oder Invalidenrente aufgrund des im Beitrittsgebiet geltenden Rechts, ist § 294 nicht anzuwenden. Bestand ein Anspruch auf eine solche Rente nicht, besteht Anspruch auf die Leistung für Kindererziehung bei Erfüllung der sonstigen Voraussetzungen auch, wenn die Mutter vor dem 1. Januar 1927 geboren ist.
 
-<!-- norm id="BJNE040106126" -->
+<!-- norm id="BJNE040107130" -->
 ##### § 295 Höhe der Leistung
 
-Monatliche Höhe der Leistung für Kindererziehung ist das 2,5-Fache des für die Berechnung von Renten jeweils maßgebenden aktuellen Rentenwerts.
+Monatliche Höhe der Leistung für Kindererziehung ist das Dreifache des für die Berechnung von Renten jeweils maßgebenden aktuellen Rentenwerts.
 
 <!-- norm id="BJNE040201308" -->
 ##### § 296 Beginn und Ende
@@ -6358,14 +6360,14 @@ Die Leistung für Kindererziehung bleibt als Einkommen unberücksichtigt, wenn b
 <!-- gliederung id="BJNG009501308" ebene="3" -->
 #### Erster Unterabschnitt Grundsatz
 
-<!-- norm id="BJNE040604308" -->
+<!-- norm id="BJNE040605130" -->
 ##### § 300 Grundsatz
 
 (1) Vorschriften dieses Gesetzbuchs sind von dem Zeitpunkt ihres Inkrafttretens an auf einen Sachverhalt oder Anspruch auch dann anzuwenden, wenn bereits vor diesem Zeitpunkt der Sachverhalt oder Anspruch bestanden hat.
 
 (2) Aufgehobene Vorschriften dieses Gesetzbuchs und durch dieses Gesetzbuch ersetzte Vorschriften sind auch nach dem Zeitpunkt ihrer Aufhebung noch auf den bis dahin bestehenden Anspruch anzuwenden, wenn der Anspruch bis zum Ablauf von drei Kalendermonaten nach der Aufhebung geltend gemacht wird.
 
-(3) Ist eine bereits vorher geleistete Rente neu festzustellen und sind dabei die persönlichen Entgeltpunkte neu zu ermitteln, sind die Vorschriften maßgebend, die bei erstmaliger Feststellung der Rente anzuwenden waren.
+(3) Ist eine bereits vorher geleistete Rente neu festzustellen und sind dabei die persönlichen Entgeltpunkte neu zu ermitteln, so sind die Vorschriften maßgebend, die bei erstmaliger Feststellung der Rente anzuwenden waren. Wäre bei der Neufeststellung das vor dem 1. Januar 1992 geltende Recht anzuwenden, so ist die Rente nicht neu festzustellen; die Vorschriften zur Rücknahme eines rechtswidrigen nicht begünstigenden Verwaltungsaktes (§ 44 des Zehnten Buches) und die Vorschriften zur Rücknahme eines rechtswidrigen begünstigenden Verwaltungsaktes (§ 45 des Zehnten Buches) sind nicht anzuwenden. Satz 2 gilt entsprechend, soweit in Sondervorschriften Neufeststellungen gesondert geregelt sind.
 
 (3a) (weggefallen)
 
@@ -6582,7 +6584,7 @@ zusammentrifft oder
 
 (3) Unterschreitet der Monatsbetrag der nach Absatz 1 neu berechneten Rente den Monatsbetrag der zuletzt vor der Neuberechnung gezahlten Rente, wird dieser solange weitergezahlt, bis die neu berechnete Rente den weiterzuzahlenden Betrag erreicht.
 
-<!-- norm id="BJNE055008124" -->
+<!-- norm id="BJNE055009130" -->
 ##### § 307d Zuschlag an persönlichen Entgeltpunkten für Kindererziehung
 
 (1) Bestand am 30. Juni 2014 Anspruch auf eine Rente, wird ab dem 1. Juli 2014 ein Zuschlag an persönlichen Entgeltpunkten für Kindererziehung für ein vor dem 1. Januar 1992 geborenes Kind berücksichtigt, wenn
@@ -6595,30 +6597,64 @@ Der Zuschlag beträgt für jedes Kind einen persönlichen Entgeltpunkt. Bestand 
 - 1\. in der Rente eine Berücksichtigungszeit wegen Kindererziehung für den 24. Kalendermonat nach Ablauf des Monats der Geburt angerechnet oder wegen § 57 Satz 2 nicht angerechnet wurde und
 - 2\. kein Anspruch nach den §§ 294 und 294a besteht.
 
+Bestand am 30. Juni 2014 Anspruch auf eine Rente, wird ab dem 1. Januar 2027 ein Zuschlag von 0,5 persönlichen Entgeltpunkten für ein vor dem 1. Januar 1992 geborenes Kind berücksichtigt, wenn
+
+- 1\. in der Rente eine Berücksichtigungszeit wegen Kindererziehung für den 30. Kalendermonat nach Ablauf des Monats der Geburt angerechnet oder wegen § 57 Satz 2 nicht angerechnet wurde und
+- 2\. kein Anspruch nach den §§ 294 und 294a besteht.
+
 Die Voraussetzungen des Satzes 3 Nummer 1 gelten als erfüllt, wenn
 
 - 1\. vor dem 1. Januar 1992 Anspruch auf eine Rente bestand, in der für dasselbe Kind ein Zuschlag nach Absatz 1 Satz 1 berücksichtigt wird, und
 - 2\. für dasselbe Kind eine Berücksichtigungszeit wegen Kindererziehung für den 24. Kalendermonat nach Ablauf des Monats der Geburt für andere Versicherte oder Hinterbliebene nicht angerechnet wird.
+
+Die Voraussetzungen des Satzes 4 Nummer 1 gelten als erfüllt, wenn
+
+- 1\. vor dem 1. Januar 1992 Anspruch auf eine Rente bestand, in der für dasselbe Kind ein Zuschlag nach Absatz 1 Satz 1 berücksichtigt wird, und
+- 2\. für dasselbe Kind eine Berücksichtigungszeit wegen Kindererziehung für den 30. Kalendermonat nach Ablauf des Monats der Geburt für andere Versicherte oder Hinterbliebene nicht angerechnet wird.
 
 (1a) Ist der Anspruch auf Rente nach dem 30. Juni 2014 und vor dem 1. Januar 2019 entstanden, wird ab dem 1. Januar 2019 ein Zuschlag an persönlichen Entgeltpunkten für Kindererziehung für ein vor dem 1. Januar 1992 geborenes Kind berücksichtigt, wenn
 
 - 1\. in der Rente eine Berücksichtigungszeit wegen Kindererziehung für den 24. Kalendermonat nach Ablauf des Monats der Geburt angerechnet wurde und
 - 2\. kein Anspruch nach den §§ 294 und 294a besteht.
 
+Der Zuschlag beträgt für jedes Kind 0,5 persönliche Entgeltpunkte. Ist der Anspruch auf Rente nach dem 30. Juni 2014 und vor dem 1. Januar 2019 entstanden, wird ab dem 1. Januar 2027 ein Zuschlag von 0,5 persönlichen Entgeltpunkten für ein vor dem 1. Januar 1992 geborenes Kind berücksichtigt, wenn
+
+- 1\. in der Rente eine Berücksichtigungszeit wegen Kindererziehung für den 30. Kalendermonat nach Ablauf des Monats der Geburt angerechnet oder wegen § 57 Satz 2 nicht angerechnet wurde und
+- 2\. kein Anspruch nach den §§ 294 und 294a besteht.
+
+(1b) Ist der Anspruch auf Rente nach dem 31. Dezember 2018 und vor dem 1. Januar 2027 entstanden, wird ab dem 1. Januar 2027 ein Zuschlag an persönlichen Entgeltpunkten für Kindererziehung für ein vor dem 1. Januar 1992 geborenes Kind berücksichtigt, wenn
+
+- 1\. in der Rente eine Berücksichtigungszeit wegen Kindererziehung für den 30. Kalendermonat nach Ablauf des Monats der Geburt angerechnet wurde und
+- 2\. kein Anspruch nach den §§ 294 und 294a besteht.
+
 Der Zuschlag beträgt für jedes Kind 0,5 persönliche Entgeltpunkte.
 
-(2) Ist die Kindererziehungszeit oder Berücksichtigungszeit wegen Kindererziehung nach Absatz 1 Satz 1 Nummer 1, Satz 3 Nummer 1 oder nach Absatz 1a Satz 1 Nummer 1 in der knappschaftlichen Rentenversicherung berücksichtigt worden, wird der Zuschlag an persönlichen Entgeltpunkten mit 0,75 vervielfältigt.
+(1c) Ist der Anspruch auf Rente nach dem 31. Dezember 2026 und vor dem 1. Januar 2028 entstanden, wird ab dem 1. Januar 2027, frühestens jedoch ab dem Rentenbeginn ein Zuschlag an persönlichen Entgeltpunkten für Kindererziehung für ein vor dem 1. Januar 1992 geborenes Kind berücksichtigt, wenn
 
-(3) Folgt auf eine Rente mit einem Zuschlag nach Absatz 1 oder nach Absatz 1a eine Rente, die die Voraussetzungen nach § 88 Absatz 1 oder 2 erfüllt, ist der Zuschlag an persönlichen Entgeltpunkten nach den Absätzen 1 bis 2 weiter zu berücksichtigen.
+- 1\. in der Rente eine Berücksichtigungszeit wegen Kindererziehung für den 30. Kalendermonat nach Ablauf des Monats der Geburt angerechnet wurde und
+- 2\. kein Anspruch nach den §§ 294 und 294a besteht.
+
+Der Zuschlag beträgt für jedes Kind 0,5 persönliche Entgeltpunkte.
+
+(2) Ist die Kindererziehungszeit oder Berücksichtigungszeit wegen Kindererziehung nach Absatz 1 Satz 1 Nummer 1, Satz 3 Nummer 1, Satz 4 Nummer 1, Absatz 1a Satz 1 Nummer 1, Satz 3 Nummer 1, Absatz 1b Satz 1 Nummer 1 oder Absatz 1c Satz 1 Nummer 1 in der knappschaftlichen Rentenversicherung berücksichtigt worden, wird der Zuschlag an persönlichen Entgeltpunkten mit 0,75 vervielfältigt.
+
+(3) Folgt auf eine Rente mit einem Zuschlag nach Absatz 1, 1a, 1b oder Absatz 1c eine Rente, die die Voraussetzungen nach § 88 Absatz 1 oder 2 erfüllt, ist der Zuschlag an persönlichen Entgeltpunkten nach den Absätzen 1 bis 2 weiter zu berücksichtigen.
 
 (4) Der Zuschlag nach Absatz 1 ist nicht zu berücksichtigen, wenn die Anrechnung von Kindererziehungszeiten nach § 56 Absatz 4 in der Fassung ab dem 1. Juli 2014 ganz oder teilweise ausgeschlossen ist.
 
-(5) Bestand am 31. Dezember 2018 Anspruch auf eine Rente und werden Zuschläge nach Absatz 1 oder nach Absatz 1a nicht berücksichtigt, wird auf Antrag ab dem 1. Januar 2019 für jeden Kalendermonat der Erziehung ein Zuschlag in Höhe von 0,0833 persönlichen Entgeltpunkten berücksichtigt, wenn
+(5) Bestand am 31. Dezember 2018 Anspruch auf eine Rente und werden Zuschläge nach Absatz 1 oder Absatz 1a nicht berücksichtigt, wird auf Antrag ab dem 1. Januar 2019 für jeden Kalendermonat der Erziehung ein Zuschlag in Höhe von 0,0833 persönlichen Entgeltpunkten berücksichtigt, wenn
 
 - 1\. nach dem zwölften Kalendermonat nach Ablauf des Monats der Geburt innerhalb des jeweils längstens anrechenbaren Zeitraums die Voraussetzungen zur Anerkennung einer Kindererziehungszeit nach den §§ 56 und 249 vorlagen und
-- 2\. für dasselbe Kind keine Kindererziehungszeiten oder Zuschläge nach Absatz 1 oder nach Absatz 1a für andere Versicherte oder Hinterbliebene für den maßgeblichen Zeitraum zu berücksichtigen sind.
+- 2\. für dasselbe Kind keine Kindererziehungszeiten oder Zuschläge nach Absatz 1 oder Absatz 1a für andere Versicherte oder Hinterbliebene für den maßgeblichen Zeitraum zu berücksichtigen sind.
+
+Bestand am 31. Dezember 2026 Anspruch auf eine Rente und werden Zuschläge nach Absatz 1, 1a oder Absatz 1b nicht berücksichtigt, wird auf Antrag für jeden Kalendermonat der Erziehung ab dem 1. Januar 2027 ein Zuschlag in Höhe von 0,0833 persönlichen Entgeltpunkten berücksichtigt, wenn
+
+- 1\. nach dem zwölften Kalendermonat nach Ablauf des Monats der Geburt innerhalb des jeweils längstens anrechenbaren Zeitraums die Voraussetzungen zur Anerkennung einer Kindererziehungszeit nach den §§ 56 und 249 vorlagen und
+- 2\. für dasselbe Kind keine Kindererziehungszeiten oder Zuschläge nach Absatz 1, 1a oder Absatz 1b für andere Versicherte oder Hinterbliebene für den maßgeblichen Zeitraum zu berücksichtigen sind.
 
 Sind die Kalendermonate der Erziehung der knappschaftlichen Rentenversicherung zuzuordnen, beträgt der Zuschlag für jeden Kalendermonat 0,0625 persönliche Entgeltpunkte. Absatz 3 gilt entsprechend. Sind für das Kind keine Berücksichtigungszeiten wegen Kindererziehung anerkannt worden, wird der Zuschlag bei dem Elternteil berücksichtigt, der das Kind überwiegend erzogen hat. Liegt eine überwiegende Erziehung durch einen Elternteil nicht vor, erfolgt die Zuordnung zur Mutter.
+
+(6) Ein Anspruch auf Prüfung des Zuschlags an Entgeltpunkten nach § 295, nach Absatz 1 Satz 4, Absatz 1a Satz 3, Absatz 1b, 1c sowie 5 Satz 2 besteht nicht vor Ablauf des 31. Dezember 2027.
 
 <!-- norm id="BJNE066500126" -->
 ##### § 307e Zuschlag an Entgeltpunkten für langjährige Versicherung bei Rentenbeginn in den Jahren 1992 bis 2020
@@ -6920,18 +6956,8 @@ wird diese in Höhe des um 6,84 vom Hundert erhöhten bisherigen Betrages weiter
 <!-- gliederung id="BJNG010102308" ebene="3" -->
 #### Siebter Unterabschnitt Leistungen an Berechtigte im Ausland
 
-<!-- norm id="BJNE042309377" -->
-##### § 317 Grundsatz
-
-(1) Bestand Anspruch auf Leistung einer Rente vor dem Zeitpunkt, von dem an geänderte Vorschriften über Leistungen an Berechtigte im Ausland gelten, wird die Rente allein aus Anlass der Rechtsänderung nicht neu berechnet. Dies gilt nicht, wenn dem Berechtigten die Rente aus Beitragszeiten im Beitrittsgebiet nicht oder nicht in vollem Umfang gezahlt werden konnte. Die Rente ist mindestens aus den bisherigen persönlichen Entgeltpunkten weiterzuleisten.
-
-(2) Eine Rente an einen Hinterbliebenen ist mindestens aus den persönlichen Entgeltpunkten des verstorbenen Versicherten zu leisten, aus denen seine Rente geleistet worden ist, wenn er am 31. Dezember 1991 Anspruch auf Leistung einer Rente ins Ausland hatte und diese Rente bis zu seinem Tode bezogen hat.
-
-(2a) Bestand am 31. Dezember 1991 Anspruch auf eine Rente und ist diese Rente aufgrund einer nach dem 31. Dezember 1991 eingetretenen Änderung in den Verhältnissen, die für die Anwendung der Vorschriften über Leistungen an Berechtigte im Ausland von Bedeutung sind, neu festzustellen, ist bei der Neufeststellung das am 1. Januar 1992 geltende Recht anzuwenden. Hierbei sind für Berechtigte mindestens die nach § 307 ermittelten persönlichen Entgeltpunkte in dem in § 114 Abs. 1 Satz 2 genannten Verhältnis zugrunde zu legen.
-
-(3) Bestand am 31. Dezember 1991 Anspruch auf eine Rente, bei der der Anspruch oder die Höhe von der Minderung der Erwerbsfähigkeit abhängig war, und wurde hierbei die jeweilige Arbeitsmarktlage berücksichtigt oder hätte sie berücksichtigt werden können, gilt dies auch weiterhin.
-
-(4) Berechtigte erhalten eine Rente wegen Berufsunfähigkeit nur, wenn sie auf diese Rente bereits für die Zeit, in der sie ihren gewöhnlichen Aufenthalt noch im Inland gehabt haben, einen Anspruch hatten.
+<!-- norm id="BJNE042310130" -->
+##### § 317 (weggefallen)
 
 <!-- norm id="BJNE042403119" -->
 ##### § 318 (weggefallen)
@@ -7004,7 +7030,7 @@ ergeben. Sie unterrichten die für die Verfolgung und Ahndung zuständigen Behö
 
 Die Träger der Rentenversicherung unterrichten die jeweils zuständigen Stellen, wenn sich konkrete Anhaltspunkte für Verstöße gegen das Bundestariftreuegesetz oder die Tariftreuegesetze der Länder ergeben. Die jeweils zuständigen Stellen können, sofern konkrete Anhaltspunkte für einen Verstoß vorliegen, bei den Trägern der Rentenversicherung anfragen, ob auch dort Erkenntnisse für Verstöße vorliegen. Zuständige Stellen sind die Prüfstelle Bundestariftreue bei der Deutschen Rentenversicherung Knappschaft-Bahn-See nach § 8 des Bundestariftreuegesetzes sowie die jeweils nach landesrechtlichen Bestimmungen zuständigen Stellen für die Prüfung der Einhaltung des jeweils nach landesgesetzlichen Regelungen normierten Tariftreueversprechens.
 
-<!-- norm id="BJNE042737126" -->
+<!-- norm id="BJNE042738126" -->
 ### Anlage 1 Durchschnittsentgelt in Euro/DM/RM
 
 (Fundstelle: BGBl. I 2002, 869 - 870,  
@@ -7145,14 +7171,15 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
 | 22 | 42 053 |  |
 | 23 | 44 732 |  |
 | 24 | 47 085 |  |
-| 25 |  | 50 493*) |
+| 25 | 49 147 |  |
 | 26 |  | 51 944*) |
+| 27 |  | 53 452*) |
 
 -----
 
 - *) vorläufiges Durchschnittsentgelt i. S. des § 69 Abs. 2 Satz 1 Nr. 2.
 
-<!-- norm id="BJNE042839126" -->
+<!-- norm id="BJNE042840126" -->
 ### Anlage 2 Jährliche Beitragsbemessungsgrenzen in Euro/DM/RM
 
 |  |  |  |  |
@@ -7253,6 +7280,7 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
 | 1.1.2024 - 31.12.2024 | 90 600 |  | 111 600 |
 | 1.1.2025 - 31.12.2025 | 96 600 |  | 118 800 |
 | 1.1.2026 - 31.12.2026 | 101 400 |  | 124 800 |
+| 1.1.2027 - 31.12.2027 | 106 200 |  | 130 800 |
 
 <!-- norm id="BJNE050937126" -->
 ### Anlage 2a Jährliche Beitragsbemessungsgrenzen des Beitrittsgebiets in Euro/DM

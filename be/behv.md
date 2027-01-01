@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 2 G v. 30.11.2026 I Nr. 359
 ausfertigung: '2020-12-17'
 quelle: https://www.gesetze-im-internet.de/behv/
 doknr: BJNR302600020
-builddate: '20261229215646'
+builddate: '20261231220300'
 ---
 
 # Verordnung zur Durchführung des Brennstoffemissionshandelsgesetzes (BEHV)
@@ -698,7 +698,7 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 | Nationalkonto | Eröffnung ohne Antrag durch die zuständige Behörde | Zuständige Behörde | Alle Vorgänge und Transaktionen gemäß den §§ 20, 22, 24 bis 34 mit Ausnahme von § 29 | entfällt |
 | Veräußerungskonto | Für den Verkauf zuständige Stelle | Für den Verkauf zuständige Stelle | Alle Vorgänge und Transaktionen gemäß den §§ 20 bis 27, 30 bis 32, 34 und 35 | Die Angaben gemäß den Anlagen 2, 3 und 5 |
 
-<!-- norm id="BJNE003801130" -->
+<!-- norm id="BJNE003802130" -->
 ### Anlage 2 (zu § 21 Absatz 1)Mit dem Antrag auf Kontoeröffnung zu übermittelnde Angaben
 
 - 1\. Name, bei natürlichen Personen zudem Vorname, Adressdaten und weitere Kontaktinformationen wie Telefonnummer und E-Mail-Adresse des Antragstellers,
@@ -707,8 +707,8 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 - 4\. Art, Gültigkeit und Nummer des Ausweisdokuments bei natürlichen Personen,
 - 5\. Umsatzsteuer-Identifikationsnummer des Antragstellers, soweit vorhanden,
 - 6\. Geschäftszweck bei juristischen Personen oder Personengesellschaften,
-- 7\. zuständiges Hauptzollamt, soweit vorhanden,
-- 8\. Unternehmensnummer und Registrierkennzeichen bei dem zuständigen Hauptzollamt, soweit vorhanden, und
+- 7\. zuständige Zolldirektion, soweit vorhanden,
+- 8\. Unternehmensnummer und Registrierkennzeichen bei der zuständigen Zolldirektion, soweit vorhanden, und
 - 9\. Angaben über Maßnahmen zur Geldwäscheprävention im Unternehmen des Antragstellers.
 
 <!-- norm id="BJNE003901130" -->

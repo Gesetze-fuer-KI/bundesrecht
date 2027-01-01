@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 5 G v. 21.12.2026 I Nr. 409
 ausfertigung: '2021-02-22'
 quelle: https://www.gesetze-im-internet.de/hdldlstatg/
 doknr: BJNR026610021
-builddate: '20261222215543'
+builddate: '20261231220125'
 ---
 
 # Gesetz über die Statistik im Handels- und Dienstleistungsbereich (HdlDlStatG)
@@ -211,14 +211,14 @@ Hilfsmerkmale sind:
 - 2\. Name und Kontaktdaten der Personen, die für Rückfragen zur Verfügung stehen,
 - 3\. für die konjunkturstatistischen Erhebungen, mit Ausnahme der Erhebungseinheiten der Wirtschaftszweige der Abteilung 47 in Abschnitt G und des Abschnitts I, zusätzlich Steuernummer der Erhebungseinheit und des Organträgers der Erhebungseinheit, bei Änderungen auch die bisherige Steuernummer.
 
-<!-- norm id="BJNE001100000" -->
+<!-- norm id="BJNE001101128" -->
 ### § 11 Auskunftspflicht
 
 (1) Für die Erhebungen besteht Auskunftspflicht. Auskunftspflichtig sind die Inhaber und Inhaberinnen oder Leiter und Leiterinnen der Erhebungseinheiten. Die Auskunftserteilung zu den Angaben nach § 10 Nummer 2 ist freiwillig.
 
 (2) Die Auskunftspflicht erstreckt sich bei erstmaliger Heranziehung bei den konjunkturstatistischen Erhebungen auch auf abgelaufene Berichtszeiträume des Kalenderjahres.
 
-(3) Für Erhebungseinheiten, deren Inhaber oder Inhaberinnen Existenzgründer oder Existenzgründerinnen sind, besteht im Kalenderjahr der Betriebseröffnung abweichend von Absatz 1 Satz 1 und 2 keine Auskunftspflicht. Zudem besteht in den beiden folgenden Kalenderjahren dann keine Auskunftspflicht, wenn die Erhebungseinheit im letzten abgeschlossenen Geschäftsjahr Umsätze in Höhe von weniger als 800 000 Euro erwirtschaftet hat. Gesellschaften können sich auf die Befreiung von der Auskunftspflicht berufen, wenn alle an der Gesellschaft Beteiligten Existenzgründer oder Existenzgründerinnen sind.
+(3) Für Erhebungseinheiten, deren Inhaber oder Inhaberinnen Existenzgründer oder Existenzgründerinnen sind, besteht im Kalenderjahr der Betriebseröffnung abweichend von Absatz 1 Satz 1 und 2 keine Auskunftspflicht. Zudem besteht in den drei folgenden Kalenderjahren dann keine Auskunftspflicht, wenn die Erhebungseinheit im letzten abgeschlossenen Geschäftsjahr Umsätze in Höhe von weniger als 1 000 000 Euro erwirtschaftet hat. Gesellschaften können sich auf die Befreiung von der Auskunftspflicht berufen, wenn alle an der Gesellschaft Beteiligten Existenzgründer oder Existenzgründerinnen sind.
 
 (4) Existenzgründer und Existenzgründerinnen im Sinne von Absatz 3 sind natürliche Personen, die aus abhängiger Beschäftigung oder aus der Nichtbeschäftigung heraus eine gewerbliche oder freiberufliche Tätigkeit aufnehmen in Form
 

@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 2 Abs. 20 G v. 20.12.2022 I 2752
 ausfertigung: '1972-07-24'
 quelle: https://www.gesetze-im-internet.de/tierschg/
 doknr: BJNR012770972
-builddate: '20261223215510'
+builddate: '20261231220101'
 ---
 
 # Tierschutzgesetz (TierSchG)
@@ -54,10 +54,10 @@ Wer ein Tier hält, betreut oder zu betreuen hat,
 - 2\. darf die Möglichkeit des Tieres zu artgemäßer Bewegung nicht so einschränken, dass ihm Schmerzen oder vermeidbare Leiden oder Schäden zugefügt werden,
 - 3\. muss über die für eine angemessene Ernährung, Pflege und verhaltensgerechte Unterbringung des Tieres erforderlichen Kenntnisse und Fähigkeiten verfügen.
 
-<!-- norm id="BJNE001512360" -->
+<!-- norm id="BJNE001513129" -->
 ### § 2a
 
-(1) Das Bundesministerium für Ernährung und Landwirtschaft (Bundesministerium) wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit es zum Schutz der Tiere erforderlich ist, die Anforderungen an die Haltung von Tieren nach § 2 näher zu bestimmen und dabei insbesondere Vorschriften zu erlassen über Anforderungen
+(1) Das Bundesministerium für Landwirtschaft, Ernährung und Heimat (Bundesministerium) wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit es zum Schutz der Tiere erforderlich ist, die Anforderungen an die Haltung von Tieren nach § 2 näher zu bestimmen und dabei insbesondere Vorschriften zu erlassen über Anforderungen
 
 - 1\. hinsichtlich der Bewegungsmöglichkeit oder der Gemeinschaftsbedürfnisse der Tiere,
 - 2\. an Räume, Käfige, andere Behältnisse und sonstige Einrichtungen zur Unterbringung von Tieren sowie an die Beschaffenheit von Anbinde-, Fütterungs- und Tränkvorrichtungen,
@@ -70,7 +70,7 @@ Wer ein Tier hält, betreut oder zu betreuen hat,
 
 (1b) Das Bundesministerium wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates, so weit es zum Schutz der Tiere erforderlich ist und sich eine Pflicht zur Kennzeichnung nicht aus § 11a Absatz 3 ergibt, Vorschriften zur Kennzeichnung von Tieren, insbesondere von Hunden und Katzen, sowie zur Art und Durchführung der Kennzeichnung zu erlassen.
 
-(2) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Verkehr und digitale Infrastruktur durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit es zum Schutz der Tiere erforderlich ist, ihre Beförderung zu regeln. Es kann hierbei insbesondere
+(2) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Verkehr durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit es zum Schutz der Tiere erforderlich ist, ihre Beförderung zu regeln. Es kann hierbei insbesondere
 
 - 1\. Anforderungen festlegen,
   - a) hinsichtlich der Transportfähigkeit von Tieren,
@@ -84,7 +84,7 @@ Wer ein Tier hält, betreut oder zu betreuen hat,
 - 6\. vorschreiben, dass, wer gewerbsmäßig Tiertransporte durchführt, einer Erlaubnis der zuständigen Behörde bedarf oder bei der zuständigen Behörde registriert sein muss, sowie die Voraussetzungen und das Verfahren bei der Erteilung der Erlaubnis und bei der Registrierung regeln,
 - 7\. vorschreiben, dass, wer Tiere während des Transports in einer Einrichtung oder einem Betrieb ernähren, pflegen oder unterbringen will, einer Erlaubnis der zuständigen Behörde bedarf, und die Voraussetzungen und das Verfahren der Erteilung der Erlaubnis regeln, soweit dies zur Durchführung von Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union erforderlich ist.
 
-(3) Des Einvernehmens des Bundesministeriums für Bildung und Forschung bedürfen Rechtsverordnungen
+(3) Des Einvernehmens des Bundesministeriums für Forschung, Technologie und Raumfahrt bedürfen Rechtsverordnungen
 
 - 1\. nach Absatz 1, soweit sie Anforderungen an die Haltung von Tieren festlegen, die zur Verwendung in Tierversuchen bestimmt sind oder deren Gewebe oder Organe dazu bestimmt sind, zu wissenschaftlichen Zwecken verwendet zu werden,
 - 2\. nach Absatz 2 Satz 1, soweit sie die Beförderung von Tieren regeln, die zur Verwendung in Tierversuchen bestimmt sind oder deren Gewebe oder Organe dazu bestimmt sind, zu wissenschaftlichen Zwecken verwendet zu werden.
@@ -144,7 +144,7 @@ Satz 1 Nummer 12 gilt nicht, wenn das Tier auf einer in Satz 1 Nummer 12 bezeich
 - 2\. die zuständige Behörde eine Ausnahmegenehmigung für ein Schlachten ohne Betäubung (Schächten) erteilt hat; sie darf die Ausnahmegenehmigung nur insoweit erteilen, als es erforderlich ist, den Bedürfnissen von Angehörigen bestimmter Religionsgemeinschaften im Geltungsbereich dieses Gesetzes zu entsprechen, denen zwingende Vorschriften ihrer Religionsgemeinschaft das Schächten vorschreiben oder den Genuss von Fleisch nicht geschächteter Tiere untersagen oder
 - 3\. dies als Ausnahme durch Rechtsverordnung nach § 4b Nr. 3 bestimmt ist.
 
-<!-- norm id="BJNE001910119" -->
+<!-- norm id="BJNE001911129" -->
 ### § 4b
 
 Das Bundesministerium wird ermächtigt, für die Zwecke der §§ 4 und 4a durch Rechtsverordnung mit Zustimmung des Bundesrates
@@ -160,10 +160,10 @@ Das Bundesministerium wird ermächtigt, für die Zwecke der §§ 4 und 4a durch 
 
 Rechtsverordnungen nach Satz 1 Nummer 1 Buchstabe b und d bedürfen,
 
-- 1\. soweit sie das Betäuben oder Töten mittels gefährlicher Stoffe oder Gemische im Sinne des Chemikaliengesetzes oder darauf bezogene Voraussetzungen für den Erwerb eines Sachkundenachweises betreffen, des Einvernehmens der Bundesministerien für Wirtschaft und Energie sowie für Umwelt, Naturschutz und nukleare Sicherheit,
-- 2\. soweit sie das Betäuben oder Töten von Tieren, die zur Verwendung in Tierversuchen bestimmt sind oder deren Gewebe oder Organe dazu bestimmt sind, zu wissenschaftlichen Zwecken verwendet zu werden, oder darauf bezogene Voraussetzungen für den Erwerb eines Sachkundenachweises betreffen, des Einvernehmens des Bundesministeriums für Bildung und Forschung.
+- 1\. soweit sie das Betäuben oder Töten mittels gefährlicher Stoffe oder Gemische im Sinne des Chemikaliengesetzes oder darauf bezogene Voraussetzungen für den Erwerb eines Sachkundenachweises betreffen, des Einvernehmens der Bundesministerien für Wirtschaft und Energie sowie für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit,
+- 2\. soweit sie das Betäuben oder Töten von Tieren, die zur Verwendung in Tierversuchen bestimmt sind oder deren Gewebe oder Organe dazu bestimmt sind, zu wissenschaftlichen Zwecken verwendet zu werden, oder darauf bezogene Voraussetzungen für den Erwerb eines Sachkundenachweises betreffen, des Einvernehmens des Bundesministeriums für Forschung, Technologie und Raumfahrt.
 
-<!-- norm id="BJNE006702119" -->
+<!-- norm id="BJNE006703129" -->
 ### § 4c
 
 (1) Es ist verboten, Küken von Haushühnern der Art Gallus gallus zu töten.
@@ -174,7 +174,7 @@ Rechtsverordnungen nach Satz 1 Nummer 1 Buchstabe b und d bedürfen,
   - a) nach tierseuchenrechtlichen Bestimmungen vorgeschrieben oder angeordnet worden ist oder
   - b) im Einzelfall aus Gründen des Tierschutzes erforderlich ist,
 - 2\. für nicht schlupffähige Küken,
-- 3\. für Stubenküken nach Artikel 1 Nummer 1 Buchstabe a der Verordnung (EG) Nr. 543/2008 der Kommission vom 16. Juni 2008 mit Durchführungsvorschriften zur Verordnung (EG) Nr. 1234/2007 des Rates hinsichtlich der Vermarktungsnormen für Geflügelfleisch (ABl. L 157 vom 17.6.2008, S. 46; L 8 vom 13.1.2009, S. 33), die zuletzt durch die Verordnung (EU) Nr. 519/2013 (ABl. L 158 vom 10.6.2013, S. 74) geändert worden ist, und
+- 3\. für Stubenküken nach Artikel 2 Satz 3 Nummer 1 Buchstabe a Ziffer iv der Delegierten Verordnung (EU) 2026/343 und
 - 4\. für Küken,
   - a) die zur Verwendung in Tierversuchen bestimmt sind oder
   - b) deren Gewebe oder Organe dazu bestimmt sind, zu wissenschaftlichen Zwecken verwendet zu werden.
@@ -183,6 +183,55 @@ Rechtsverordnungen nach Satz 1 Nummer 1 Buchstabe b und d bedürfen,
 
 - 1\. einen Eingriff an einem Hühnerei vorzunehmen, der den Tod des Hühnerembryos verursacht, oder
 - 2\. einen Abbruch des Brutvorgangs vorzunehmen, der den Tod des Hühnerembryos verursacht.
+
+<!-- norm id="BJNE006800129" -->
+### § 4d
+
+(1) Zur Feststellung von Verstößen durch die zuständige Behörde und zur Verhütung von künftigen Verstößen gegen tierschutzrechtliche Vorschriften, muss der Betreiber einer Schlachteinrichtung, in der warmblütige Tiere geschlachtet werden, auf eigene Kosten mittels offen sichtbarer, optisch-elektronischer Einrichtungen nach Maßgabe des Absatzes 3 Videoaufzeichnungen anfertigen.
+
+(2) Absatz 1 gilt nicht für Schlachteinrichtungen, die nach Artikel 17 Absatz 6 der Verordnung (EG) Nr. 1099/2009 keinen Tierschutzbeauftragten benennen müssen. In den Fällen des Satzes 1 kann die zuständige Behörde das Anfertigen von Videoaufzeichnungen anordnen, sofern tatsächliche Anhaltspunkte für Verstöße gegen tierschutzrechtliche Vorschriften in der jeweiligen Schlachteinrichtung vorliegen.
+
+(3) Videoaufzeichnungen nach Absatz 1 müssen die Tiere und die Personen, die jeweils mit den Tieren umgehen, in einer für den in Absatz 1 genannten Zweck geeigneten Weise während folgender Handlungen und Zeiträume erfassen:
+
+- 1\. bei der Entladung,
+- 2\. im Zeitraum zwischen der Beendigung der Entladung und
+  - a) dem Beginn der Betäubung oder
+  - b) dem Setzen des Entblutungsschnitts, sofern das Tier ohne Betäubung getötet wird,
+- 3\. bei der Betäubung,
+- 4\. beim Aufhängen nach der Betäubung,
+- 5\. beim Setzen des Entblutungsschnitts,
+- 6\. im Zeitraum der Entblutung und
+- 7\. beim
+  - a) Zurichten oder Brühen von Tieren, die durch Blutentzug nach vorangehender Betäubung getötet werden,
+  - b) Aufhängen von Tieren, die durch Blutentzug ohne vorangehende Betäubung getötet werden, oder
+  - c) ersten auf die Tötung folgenden Eingriff an Tieren, die ohne Blutentzug getötet werden.
+
+Die Videoaufzeichnungen müssen das Datum und die Uhrzeit der Aufzeichnung bei der Wiedergabe ständig gut lesbar anzeigen.
+
+(4) Der Betreiber einer Schlachteinrichtung hat die Videoaufzeichnungen nach Absatz 1 für die letzten 30 Tage, an denen Schlachtungen stattfanden, zuzüglich der Zeit der jeweiligen Entladung der Tiere, sofern sie nicht am Schlachttag erfolgte, zu speichern. Die Videoaufzeichnungen sind der zuständigen Behörde vom Betreiber der Schlachteinrichtung arbeitstäglich in einem üblichen Dateiformat nach Datum und gegebenenfalls Uhrzeit sortiert gemäß Satz 3 zum Abruf bereitzustellen. Die Bereitstellung nach Satz 2 hat für jede optisch-elektronische Einrichtung im Sinne von Absatz 1 Satz 1 separat und unter eindeutiger Angabe des Standorts der jeweiligen Einrichtung zu erfolgen.
+
+(5) Der Betreiber der Schlachteinrichtung hat die Abrufe der Videoaufzeichnungen durch die zuständige Behörde zu protokollieren, wobei hierbei durch ihn folgende Daten erfasst werden müssen:
+
+- 1\. die bei der Durchführung der Abrufe verwendeten Daten,
+- 2\. der Tag und die Uhrzeit der Abrufe,
+- 3\. die Bezeichnung der abrufenden Dienststelle und
+- 4\. die abgerufenen Daten.
+
+Die nach Satz 1 protokollierten Daten (Protokolldaten) dürfen nur für Zwecke der Datenschutzkontrolle verwendet werden.
+
+(6) Die Videoaufzeichnungen sowie die Protokolldaten sind durch geeignete Vorkehrungen gegen zweckfremde Verwendung und gegen sonstigen Missbrauch zu schützen. Nach Ablauf der Speicherfrist nach Absatz 4 Satz 1 sind die Videoaufzeichnungen durch den Betreiber der Schlachteinrichtung automatisiert zu löschen. Sechs Monate nach Ablauf der Speicherfrist nach Absatz 4 Satz 1 sind die Protokolldaten durch den Betreiber der Schlachteinrichtung automatisiert zu löschen.
+
+(7) Die zuständige Behörde ist zum Abruf der Videoaufzeichnungen bei der Schlachteinrichtung und deren Speicherung und Verwendung nur insoweit befugt, als dies zur Prüfung des Vorliegens möglicher Verstöße gegen tierschutzrechtliche Vorschriften erforderlich ist. Die zuständige Behörde hat die Videoaufzeichnungen stichprobenartig sowie anlassbezogen zu sichten. Wenn eine Speicherung durch die zuständige Behörde erfolgt, sind die gespeicherten Videoaufzeichnungen nach der Sichtung unverzüglich durch die Behörde zu löschen. Sofern sich durch die Sichtung Anhaltspunkte für Verstöße gegen tierschutzrechtliche Vorschriften ergeben, darf die zuständige Behörde die betroffenen Videoaufzeichnungen im Rahmen eines Verwaltungs-, Ordnungswidrigkeiten- oder Strafverfahrens weiterverarbeiten. Nach dem rechtskräftigen Abschluss eines Verfahrens nach Satz 4 sind die Videoaufzeichnungen mit Ablauf des Tages des Eintritts der Rechtskraft durch die zuständige Behörde zu löschen. Wird ein Verfahren nach Satz 4 von einer anderen Stelle als der zuständigen Behörde geführt, so hat diese Stelle der zuständigen Behörde unverzüglich den Eintritt der Rechtskraft mitzuteilen. Die zuständige Behörde hat die Videoaufzeichnung unverzüglich nach Erhalt der Mitteilung nach Satz 6 zu löschen.
+
+(8) Die zuständige Behörde hat Folgendes zu kontrollieren:
+
+- 1\. die Einhaltung der in Absatz 3 genannten Anforderungen, wenn die optisch-elektronischen Einrichtungen erstmals installiert wurden oder erhebliche Änderungen der Schlachteinrichtung in baulicher, technischer oder verfahrensmäßiger Hinsicht erfolgt sind, und
+- 2\. die tatsächliche Nutzbarkeit der nach Absatz 4 Satz 2 bereitgestellten Videoaufzeichnungen durch die zuständige Behörde in dem durch die Schlachteinrichtung bereitgestellten Format.
+
+(9) Das Bundesministerium wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates die näheren Einzelheiten für das Anfertigen von Videoaufzeichnungen nach Absatz 1 zu regeln. Insbesondere können in der Rechtsverordnung nach Satz 1 vorgeschrieben werden:
+
+- 1\. die technischen Anforderungen an die zu verwendenden optisch-elektronischen Einrichtungen und
+- 2\. die nach Absatz 3 durch die optisch-elektronischen Einrichtungen zu erfassenden Handlungen und Zeiträume entsprechend der unterschiedlichen Gegebenheiten in Schlachteinrichtungen für verschiedene Arten warmblütiger Tiere.
 
 <!-- gliederung id="BJNG000403377" ebene="1" -->
 ## Vierter Abschnitt Eingriffe an Tieren
@@ -288,7 +337,7 @@ Die Vorschriften dieses Abschnittes gelten nicht für Tierversuche nach § 7 Abs
 <!-- gliederung id="BJNG000503377" ebene="1" -->
 ## Fünfter Abschnitt Tierversuche
 
-<!-- norm id="BJNE006301119" -->
+<!-- norm id="BJNE006302129" -->
 ### § 7
 
 (1) Die Vorschriften dieses Abschnitts dienen dem Schutz von Tieren, die zur Verwendung in Tierversuchen bestimmt sind oder deren Gewebe oder Organe dazu bestimmt sind, zu wissenschaftlichen Zwecken verwendet zu werden. Dazu sind
@@ -328,9 +377,9 @@ soweit eine der in Satz 1 Nummer 1 bis 3 genannten Voraussetzungen vorliegt. Nic
 
 (2a) Zur Vermeidung von Doppel- oder Wiederholungsversuchen sind Daten aus Tierversuchen, die in nach Unionsrecht anerkannten Verfahren in anderen Mitgliedstaaten der Europäischen Union (Mitgliedstaaten) gewonnen wurden, anzuerkennen. Dies gilt nicht, wenn zum Schutz der öffentlichen Gesundheit, Sicherheit oder der Umwelt in Bezug auf die in Satz 1 genannten Daten weitere Tierversuche durchgeführt werden müssen.
 
-(3) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Bildung und Forschung durch Rechtsverordnung mit Zustimmung des Bundesrates die näheren Einzelheiten zu den Anforderungen nach Absatz 1 Satz 2 Nummer 2 zu regeln.
+(3) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Forschung, Technologie und Raumfahrt durch Rechtsverordnung mit Zustimmung des Bundesrates die näheren Einzelheiten zu den Anforderungen nach Absatz 1 Satz 2 Nummer 2 zu regeln.
 
-<!-- norm id="BJNE002309119" -->
+<!-- norm id="BJNE002310129" -->
 ### § 7a
 
 (1) Tierversuche dürfen nur durchgeführt werden, soweit sie zu einem der folgenden Zwecke unerlässlich sind:
@@ -374,14 +423,14 @@ Tierversuche zur Aus-, Fort- oder Weiterbildung nach Satz 1 Nummer 7 dürfen nur
   - a) an der Nachkommenschaft keine weiteren Beobachtungen mehr anzustellen sind und
   - b) nicht mehr erwartet wird, dass die Nachkommenschaft auf Grund der biotechnischen oder gentechnischen Veränderungen Schmerzen oder Leiden empfindet oder dauerhaft Schäden erleidet.
 
-(6) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Bildung und Forschung durch Rechtsverordnung mit Zustimmung des Bundesrates
+(6) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Forschung, Technologie und Raumfahrt durch Rechtsverordnung mit Zustimmung des Bundesrates
 
 - 1\. Vorschriften dieses Gesetzes oder
 - 2\. auf Grund dieses Gesetzes erlassene Rechtsverordnungen zur Durchführung, Genehmigung und Anzeige von Tierversuchen
 
 auf Versuche an Tieren in einem Entwicklungsstadium vor der Geburt oder dem Schlupf zu erstrecken, soweit dies zum Schutz dieser Tiere auf Grund ihrer Fähigkeit, Schmerzen oder Leiden zu empfinden oder Schäden zu erleiden, und zur Durchführung von Rechtsakten der Europäischen Union erforderlich ist.
 
-<!-- norm id="BJNE002407119" -->
+<!-- norm id="BJNE002408129" -->
 ### § 8
 
 (1) Wer Versuche an Wirbeltieren oder Kopffüßern durchführen will, bedarf der Genehmigung des Versuchsvorhabens durch die zuständige Behörde. Die Genehmigung eines Versuchsvorhabens ist nach Prüfung durch die zuständige Behörde zu erteilen, wenn
@@ -410,7 +459,7 @@ Die Prüfung durch die zuständige Behörde erfolgt mit der Detailliertheit, die
 
 (2) Wird die Genehmigung einer Hochschule oder anderen Einrichtung erteilt, so müssen die Personen, die die Tierversuche durchführen, bei der Einrichtung beschäftigt oder mit Zustimmung des verantwortlichen Leiters zur Benutzung der Einrichtung befugt sein.
 
-(3) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Bildung und Forschung durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften zu erlassen über
+(3) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Forschung, Technologie und Raumfahrt durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften zu erlassen über
 
 - 1\. die Form und den Inhalt des Antrags auf Erteilung einer Genehmigung nach Absatz 1 Satz 1 sowie die antragsberechtigten Personen,
 - 2\. das Genehmigungsverfahren einschließlich dessen Dauer,
@@ -419,11 +468,11 @@ Die Prüfung durch die zuständige Behörde erfolgt mit der Detailliertheit, die
 - 5\. die Befristung von Genehmigungen oder die Verlängerung der Geltungsdauer von Genehmigungen und
 - 6\. den Vorbehalt des Widerrufs von Genehmigungen.
 
-(4) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Bildung und Forschung durch Rechtsverordnung mit Zustimmung des Bundesrates vorzusehen, dass Tierversuche einer Einstufung hinsichtlich ihres Schweregrads nach Artikel 15 Absatz 1 der Richtlinie 2010/63/EU des Europäischen Parlaments und des Rates vom 22. September 2010 zum Schutz der für wissenschaftliche Zwecke verwendeten Tiere (ABl. L 276 vom 20.10.2010, S. 33) unterzogen werden, und dabei das Verfahren und den Inhalt der Einstufung sowie die diesbezüglichen Mitwirkungspflichten des Antragstellers zu regeln, soweit dies zur Durchführung von Rechtsakten der Europäischen Union erforderlich ist.
+(4) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Forschung, Technologie und Raumfahrt durch Rechtsverordnung mit Zustimmung des Bundesrates vorzusehen, dass Tierversuche einer Einstufung hinsichtlich ihres Schweregrads nach Artikel 15 Absatz 1 der Richtlinie 2010/63/EU in der Fassung vom 13. März 2024 unterzogen werden, und dabei das Verfahren und den Inhalt der Einstufung sowie die diesbezüglichen Mitwirkungspflichten des Antragstellers zu regeln, soweit dies zur Durchführung von Rechtsakten der Europäischen Union erforderlich ist.
 
-(5) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Bildung und Forschung durch Rechtsverordnung mit Zustimmung des Bundesrates vorzusehen, dass Versuchsvorhaben einer rückblickenden Bewertung durch die zuständige Behörde unterzogen werden, und dabei das Verfahren und den Inhalt der Bewertung sowie die diesbezüglichen Mitwirkungspflichten des Antragstellers zu regeln, soweit dies zur Verbesserung des Schutzes der Tiere in Tierversuchen und zur Durchführung von Rechtsakten der Europäischen Union erforderlich ist.
+(5) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Forschung, Technologie und Raumfahrt durch Rechtsverordnung mit Zustimmung des Bundesrates vorzusehen, dass Versuchsvorhaben einer rückblickenden Bewertung durch die zuständige Behörde unterzogen werden, und dabei das Verfahren und den Inhalt der Bewertung sowie die diesbezüglichen Mitwirkungspflichten des Antragstellers zu regeln, soweit dies zur Verbesserung des Schutzes der Tiere in Tierversuchen und zur Durchführung von Rechtsakten der Europäischen Union erforderlich ist.
 
-(6) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Bildung und Forschung durch Rechtsverordnung mit Zustimmung des Bundesrates vorzusehen, dass die zuständigen Behörden Zusammenfassungen zu genehmigten Versuchsvorhaben zum Zwecke der Veröffentlichung übermitteln, die Angaben über
+(6) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Forschung, Technologie und Raumfahrt durch Rechtsverordnung mit Zustimmung des Bundesrates vorzusehen, dass die zuständigen Behörden Zusammenfassungen zu genehmigten Versuchsvorhaben zum Zwecke der Veröffentlichung übermitteln, die Angaben über
 
 - 1\. die Ziele des Versuchsvorhabens einschließlich des zu erwartenden Nutzens,
 - 2\. die Anzahl, die Art und die zu erwartenden Schmerzen, Leiden und Schäden der zu verwendenden Tiere und
@@ -434,7 +483,7 @@ enthalten, und die Form der Zusammenfassungen sowie das Verfahren ihrer Veröffe
 - 1\. die Veröffentlichung der Zusammenfassungen durch das Bundesinstitut für Risikobewertung erfolgt und
 - 2\. das Bundesinstitut für Risikobewertung die Zusammenfassungen an die Europäische Kommission zum Zweck der Veröffentlichung weiterleitet.
 
-<!-- norm id="BJNE002506119" -->
+<!-- norm id="BJNE002507129" -->
 ### § 8a
 
 (1) Die Erteilung der Genehmigung erfolgt in einem vereinfachten Genehmigungsverfahren, wenn es sich bei dem Versuchsvorhaben nach § 8 Absatz 1 Satz 1 um ein Vorhaben handelt,
@@ -464,30 +513,30 @@ Führt der Antragsteller auf der Grundlage der Genehmigung nach Satz 2 ein Versu
 (2) Absatz 1 gilt nicht für Versuchsvorhaben,
 
 - 1\. in denen Primaten verwendet werden oder
-- 2\. die Tierversuche zum Gegenstand haben, die nach Maßgabe des Artikels 15 Absatz 1 in Verbindung mit Anhang VIII der Richtlinie 2010/63/EU als „schwer“ einzustufen sind.
+- 2\. die Tierversuche zum Gegenstand haben, die nach Maßgabe des Artikels 15 Absatz 1 in Verbindung mit Anhang VIII der Richtlinie 2010/63/EU in der Fassung vom 13. März 2024 als „schwer“ einzustufen sind.
 
 (3) Wer ein Versuchsvorhaben, in dem Zehnfußkrebse verwendet werden, durchführen will, hat das Versuchsvorhaben der zuständigen Behörde anzuzeigen.
 
-(4) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Bildung und Forschung durch Rechtsverordnung mit Zustimmung des Bundesrates vorzusehen, dass Versuche an anderen wirbellosen Tieren als Kopffüßern und Zehnfußkrebsen der zuständigen Behörde anzuzeigen sind, soweit diese Tiere über eine den Wirbeltieren entsprechende artspezifische Fähigkeit verfügen, unter den Versuchseinwirkungen zu leiden, und es zu ihrem Schutz erforderlich ist.
+(4) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Forschung, Technologie und Raumfahrt durch Rechtsverordnung mit Zustimmung des Bundesrates vorzusehen, dass Versuche an anderen wirbellosen Tieren als Kopffüßern und Zehnfußkrebsen der zuständigen Behörde anzuzeigen sind, soweit diese Tiere über eine den Wirbeltieren entsprechende artspezifische Fähigkeit verfügen, unter den Versuchseinwirkungen zu leiden, und es zu ihrem Schutz erforderlich ist.
 
-(5) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Bildung und Forschung durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften zu erlassen über
+(5) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Forschung, Technologie und Raumfahrt durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften zu erlassen über
 
 - 1\. die Form und den Inhalt der Anzeige nach Absatz 3,
 - 2\. das Verfahren der Anzeige nach Absatz 3 einschließlich der für die Anzeige geltenden Fristen,
 - 3\. den Zeitpunkt, ab dem oder bis zu dem die Durchführung angezeigter Versuchsvorhaben nach Absatz 3 zulässig ist, und
 - 4\. das Verfahren im Falle nachträglicher Änderungen der im Rahmen der Anzeige nach Absatz 3 mitgeteilten Sachverhalte.
 
-<!-- norm id="BJNE002708119" -->
+<!-- norm id="BJNE002709129" -->
 ### § 9
 
-(1) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Bildung und Forschung durch Rechtsverordnung mit Zustimmung des Bundesrates nähere Vorschriften über die Art und den Umfang der nach § 7 Absatz 1 Satz 4 erforderlichen Kenntnisse und Fähigkeiten der Personen, die Tierversuche planen oder durchführen, insbesondere der biologischen, tiermedizinischen, rechtlichen und ethischen Kenntnisse und der Fähigkeiten im Hinblick auf die Durchführung von Tierversuchen, zu erlassen sowie Anforderungen an den Nachweis und die Aufrechterhaltung der erforderlichen Kenntnisse und Fähigkeiten festzulegen; in der Rechtsverordnung kann auch vorgeschrieben werden, dass Aufzeichnungen über die Maßnahmen, die zum Zwecke der Aufrechterhaltung der Kenntnisse und Fähigkeiten ergriffen werden, zu machen, aufzubewahren und der zuständigen Behörde auf Verlangen vorzulegen sind.
+(1) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Forschung, Technologie und Raumfahrt durch Rechtsverordnung mit Zustimmung des Bundesrates nähere Vorschriften über die Art und den Umfang der nach § 7 Absatz 1 Satz 4 erforderlichen Kenntnisse und Fähigkeiten der Personen, die Tierversuche planen oder durchführen, insbesondere der biologischen, tiermedizinischen, rechtlichen und ethischen Kenntnisse und der Fähigkeiten im Hinblick auf die Durchführung von Tierversuchen, zu erlassen sowie Anforderungen an den Nachweis und die Aufrechterhaltung der erforderlichen Kenntnisse und Fähigkeiten festzulegen; in der Rechtsverordnung kann auch vorgeschrieben werden, dass Aufzeichnungen über die Maßnahmen, die zum Zwecke der Aufrechterhaltung der Kenntnisse und Fähigkeiten ergriffen werden, zu machen, aufzubewahren und der zuständigen Behörde auf Verlangen vorzulegen sind.
 
-(2) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Bildung und Forschung durch Rechtsverordnung mit Zustimmung des Bundesrates
+(2) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Forschung, Technologie und Raumfahrt durch Rechtsverordnung mit Zustimmung des Bundesrates
 
 - 1\. das Betäuben von Tieren, die in Tierversuchen verwendet werden, einschließlich der hierfür erforderlichen Kenntnisse und Fähigkeiten, oder die Anwendung schmerzlindernder Mittel oder Verfahren bei diesen Tieren vorzuschreiben und
 - 2\. die Gabe von Mitteln, die das Äußern von Schmerzen verhindern oder beeinträchtigen, zu verbieten oder zu beschränken.
 
-(3) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Bildung und Forschung und, soweit artenschutzrechtliche Belange berührt sind, dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit durch Rechtsverordnung mit Zustimmung des Bundesrates zur Durchführung von Rechtsakten der Europäischen Union Versuche
+(3) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Forschung, Technologie und Raumfahrt und, soweit artenschutzrechtliche Belange berührt sind, dem Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit durch Rechtsverordnung mit Zustimmung des Bundesrates zur Durchführung von Rechtsakten der Europäischen Union Versuche
 
 - 1\. an Primaten,
 - 2\. an Tieren bestimmter Herkunft,
@@ -495,19 +544,19 @@ Führt der Antragsteller auf der Grundlage der Genehmigung nach Satz 2 ein Versu
 
 zu verbieten oder zu beschränken, insbesondere von einer Genehmigung oder der Erfüllung weiterer, über § 8 Absatz 1 Satz 2 Nummer 2 bis 8 hinausgehender Anforderungen abhängig zu machen.
 
-(4) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Bildung und Forschung und, soweit artenschutzrechtliche Belange berührt sind, dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit durch Rechtsverordnung mit Zustimmung des Bundesrates Anforderungen an
+(4) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Forschung, Technologie und Raumfahrt und, soweit artenschutzrechtliche Belange berührt sind, dem Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit durch Rechtsverordnung mit Zustimmung des Bundesrates Anforderungen an
 
 - 1\. für die Durchführung von Tierversuchen bestimmte Räumlichkeiten, Anlagen und Gegenstände,
 - 2\. den Fang wildlebender Tiere zum Zwecke ihrer Verwendung in Tierversuchen einschließlich der anschließenden Behandlung der Tiere und der hierfür erforderlichen Kenntnisse und Fähigkeiten und
 - 3\. die erneute Verwendung von Tieren in Tierversuchen
 
-festzulegen. Das Bundesministerium wird ferner ermächtigt, im Einvernehmen mit dem Bundesministerium für Bildung und Forschung und, soweit artenschutzrechtliche Belange berührt sind, dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit durch Rechtsverordnung mit Zustimmung des Bundesrates die Behandlung eines in einem Tierversuch verwendeten Tieres nach Abschluss des Tierversuchs zu regeln und dabei
+festzulegen. Das Bundesministerium wird ferner ermächtigt, im Einvernehmen mit dem Bundesministerium für Forschung, Technologie und Raumfahrt und, soweit artenschutzrechtliche Belange berührt sind, dem Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit durch Rechtsverordnung mit Zustimmung des Bundesrates die Behandlung eines in einem Tierversuch verwendeten Tieres nach Abschluss des Tierversuchs zu regeln und dabei
 
 - 1\. vorzusehen, dass das Tier einem Tierarzt vorzustellen ist,
 - 2\. vorzusehen, dass das Tier unter bestimmten Voraussetzungen zu töten ist, und
 - 3\. Anforderungen an die weitere Haltung und medizinische Versorgung des Tieres festzulegen.
 
-(5) Über die Tierversuche sind Aufzeichnungen zu machen. Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Bildung und Forschung durch Rechtsverordnung mit Zustimmung des Bundesrates das Nähere über die Art und den Umfang der Aufzeichnungen nach Satz 1 zu regeln; es kann dabei vorschreiben, dass die Aufzeichnungen aufzubewahren und der zuständigen Behörde auf Verlangen vorzulegen sind.
+(5) Über die Tierversuche sind Aufzeichnungen zu machen. Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Forschung, Technologie und Raumfahrt durch Rechtsverordnung mit Zustimmung des Bundesrates das Nähere über die Art und den Umfang der Aufzeichnungen nach Satz 1 zu regeln; es kann dabei vorschreiben, dass die Aufzeichnungen aufzubewahren und der zuständigen Behörde auf Verlangen vorzulegen sind.
 
 (6) Der Leiter des Versuchsvorhabens oder im Falle seiner Verhinderung sein Stellvertreter haben die Einhaltung
 
@@ -516,12 +565,12 @@ festzulegen. Das Bundesministerium wird ferner ermächtigt, im Einvernehmen mit 
   - b) des § 7 Absatz 1 Satz 4 und
 - 2\. der Vorschriften der auf Grund der Absätze 1 bis 5 erlassenen Rechtsverordnungen
 
-sicherzustellen. Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Bildung und Forschung durch Rechtsverordnung mit Zustimmung des Bundesrates das Nähere zu der Verpflichtung nach Satz 1 zu regeln.
+sicherzustellen. Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Forschung, Technologie und Raumfahrt durch Rechtsverordnung mit Zustimmung des Bundesrates das Nähere zu der Verpflichtung nach Satz 1 zu regeln.
 
 <!-- gliederung id="BJNG000604360" ebene="1" -->
 ## Sechster Abschnitt Tierschutzbeauftragte
 
-<!-- norm id="BJNE002906119" -->
+<!-- norm id="BJNE002907129" -->
 ### § 10
 
 (1) Einrichtungen und Betriebe, in denen Wirbeltiere oder Kopffüßer,
@@ -529,14 +578,14 @@ sicherzustellen. Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem
 - 1\. die dazu bestimmt sind, in Tierversuchen verwendet zu werden, oder
 - 2\. deren Organe oder Gewebe dazu bestimmt sind, zu wissenschaftlichen Zwecken verwendet zu werden,
 
-gehalten oder verwendet werden, müssen über Tierschutzbeauftragte sowie, soweit dies in einer Rechtsverordnung, die das Bundesministerium im Einvernehmen mit dem Bundesministerium für Bildung und Forschung mit Zustimmung des Bundesrates erlassen hat, bestimmt ist, weitere Personen verfügen, die verpflichtet sind, in besonderem Maße auf den Schutz der Tiere zu achten. Satz 1 gilt auch für Einrichtungen und Betriebe, in denen die dort genannten Tiere gezüchtet oder zum Zwecke der Abgabe an Dritte gehalten werden. Einrichtungen und Betriebe,
+gehalten oder verwendet werden, müssen über Tierschutzbeauftragte sowie, soweit dies in einer Rechtsverordnung, die das Bundesministerium im Einvernehmen mit dem Bundesministerium für Forschung, Technologie und Raumfahrt mit Zustimmung des Bundesrates erlassen hat, bestimmt ist, weitere Personen verfügen, die verpflichtet sind, in besonderem Maße auf den Schutz der Tiere zu achten. Satz 1 gilt auch für Einrichtungen und Betriebe, in denen die dort genannten Tiere gezüchtet oder zum Zwecke der Abgabe an Dritte gehalten werden. Einrichtungen und Betriebe,
 
 - 1\. in denen Wirbeltiere nach § 4 Absatz 3 zu wissenschaftlichen Zwecken getötet werden oder
 - 2\. in denen Eingriffe nach § 6 Absatz 1 Satz 2 Nummer 4 vorgenommen werden,
 
 müssen ebenfalls über Tierschutzbeauftragte nach Satz 1 verfügen.
 
-(2) Die Tierschutzbeauftragten und die weiteren Personen nehmen ihre Aufgaben insbesondere durch Beratung der Einrichtung oder des Betriebes, für die oder für den sie tätig sind, und der dort beschäftigten Personen sowie durch die Abgabe von Stellungnahmen wahr. Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Bildung und Forschung durch Rechtsverordnung mit Zustimmung des Bundesrates das Nähere über die Tierschutzbeauftragten und weiteren Personen zu regeln und dabei Vorschriften über
+(2) Die Tierschutzbeauftragten und die weiteren Personen nehmen ihre Aufgaben insbesondere durch Beratung der Einrichtung oder des Betriebes, für die oder für den sie tätig sind, und der dort beschäftigten Personen sowie durch die Abgabe von Stellungnahmen wahr. Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Forschung, Technologie und Raumfahrt durch Rechtsverordnung mit Zustimmung des Bundesrates das Nähere über die Tierschutzbeauftragten und weiteren Personen zu regeln und dabei Vorschriften über
 
 - 1\. das Verfahren ihrer Bestellung,
 - 2\. ihre Sachkunde,
@@ -552,7 +601,7 @@ zu erlassen. Dabei kann das Bundesministerium
 <!-- gliederung id="BJNG000705360" ebene="1" -->
 ## Siebenter Abschnitt Zucht, Halten von Tieren, Handel mit Tieren
 
-<!-- norm id="BJNE003010119" -->
+<!-- norm id="BJNE003011129" -->
 ### § 11
 
 (1) Wer
@@ -584,7 +633,7 @@ will, bedarf der Erlaubnis der zuständigen Behörde. Für das Zurschaustellen v
 - 3\. den Inhalt der Erlaubnis, im Falle des Absatzes 1 Satz 1 Nummer 1 nur, soweit dies zur Durchführung von Rechtsakten der Europäischen Union erforderlich ist, sowie
 - 4\. das Verfahren im Falle nachträglicher Änderungen der für die Erlaubniserteilung wesentlichen Sachverhalte, einschließlich der Pflicht zur Anzeige solcher Änderungen,
 
-zu regeln. Rechtsverordnungen nach Satz 1 bedürfen, soweit sie das Züchten oder Halten von Tieren nach Absatz 1 Satz 1 Nummer 1 oder 2 betreffen, des Einvernehmens des Bundesministeriums für Bildung und Forschung.
+zu regeln. Rechtsverordnungen nach Satz 1 bedürfen, soweit sie das Züchten oder Halten von Tieren nach Absatz 1 Satz 1 Nummer 1 oder 2 betreffen, des Einvernehmens des Bundesministeriums für Forschung, Technologie und Raumfahrt.
 
 (3) In Rechtsverordnungen nach § 2a Absatz 1 oder § 4b können, soweit dies zur Durchführung von Rechtsakten der Europäischen Union erforderlich ist, über die dort genannten Anforderungen hinaus Anforderungen an die Haltung von Tieren nach Absatz 1 Satz 1 Nummer 1 oder an das Töten von Tieren nach Absatz 1 Satz 1 Nummer 1 vorgeschrieben werden, insbesondere
 
@@ -611,7 +660,7 @@ zu regeln.
 
 (8) Wer Nutztiere zu Erwerbszwecken hält, hat durch betriebliche Eigenkontrollen sicherzustellen, dass die Anforderungen des § 2 eingehalten werden. Insbesondere hat er zum Zwecke seiner Beurteilung, dass die Anforderungen des § 2 erfüllt sind, geeignete tierbezogene Merkmale (Tierschutzindikatoren) zu erheben und zu bewerten.
 
-<!-- norm id="BJNE003107119" -->
+<!-- norm id="BJNE003108129" -->
 ### § 11a
 
 (1) Wer
@@ -621,7 +670,7 @@ zu regeln.
 
 hat über die Herkunft und den Verbleib sowie im Falle von Hunden, Katzen und Primaten über die Haltung und Verwendung der Tiere Aufzeichnungen zu machen. Dies gilt nicht, soweit entsprechende Aufzeichnungspflichten auf Grund jagdrechtlicher oder naturschutzrechtlicher Vorschriften bestehen.
 
-(2) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Bildung und Forschung durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften über die Art, die Form und den Umfang der Aufzeichnungen nach Absatz 1 zu erlassen. Es kann dabei bestimmen, dass
+(2) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Forschung, Technologie und Raumfahrt durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften über die Art, die Form und den Umfang der Aufzeichnungen nach Absatz 1 zu erlassen. Es kann dabei bestimmen, dass
 
 - 1\. die Aufzeichnungen zu einem bestimmten Zeitpunkt vorzunehmen sind,
 - 2\. die Aufzeichnungen aufzubewahren und der zuständigen Behörde auf Verlangen vorzulegen sind,
@@ -633,7 +682,7 @@ hat über die Herkunft und den Verbleib sowie im Falle von Hunden, Katzen und Pr
 - 1\. die zur Verwendung in Tierversuchen bestimmt sind oder deren Gewebe oder Organe dazu bestimmt sind, zu wissenschaftlichen Zwecken verwendet zu werden, oder
 - 2\. die zur Verwendung zu einem der in § 6 Absatz 1 Satz 2 Nummer 4 genannten Zwecke bestimmt sind,
 
-züchtet, hat diese zum Zwecke der Feststellung der Identität des jeweiligen Tieres zu kennzeichnen. Sonstige Kennzeichnungspflichten bleiben unberührt. Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Bildung und Forschung durch Rechtsverordnung mit Zustimmung des Bundesrates
+züchtet, hat diese zum Zwecke der Feststellung der Identität des jeweiligen Tieres zu kennzeichnen. Sonstige Kennzeichnungspflichten bleiben unberührt. Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Forschung, Technologie und Raumfahrt durch Rechtsverordnung mit Zustimmung des Bundesrates
 
 - 1\. Vorschriften über die Art und Weise und den Zeitpunkt der Kennzeichnung nach Satz 1 zu erlassen und dabei vorzusehen, dass diese unter behördlicher Aufsicht vorzunehmen ist, und
 - 2\. vorzuschreiben, dass im Falle des Erwerbs von Hunden, Katzen oder Primaten zu den in Satz 1 Nummer 1 oder 2 genannten Zwecken der Erwerber zur Kennzeichnung nach Satz 1 verpflichtet ist und den Nachweis zu erbringen hat, dass es sich um für die genannten Zwecke gezüchtete Tiere handelt.
@@ -651,7 +700,7 @@ aus Drittländern nur mit Genehmigung der zuständigen Behörde eingeführt werd
 
 Sonstige Einfuhrvorschriften bleiben unberührt.
 
-(5) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Bildung und Forschung und, soweit artenschutzrechtliche Belange berührt sind, dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit durch Rechtsverordnung mit Zustimmung des Bundesrates bei Tieren, die zur Verwendung in Tierversuchen bestimmt waren oder deren Organe oder Gewebe dazu bestimmt waren, zu wissenschaftlichen Zwecken verwendet zu werden, bei denen diese Bestimmung jedoch entfallen ist, die dauerhafte Unterbringung außerhalb eines Betriebes oder einer Einrichtung nach § 10 Absatz 1 Satz 1 oder 2 oder die Freilassung solcher Tiere zu verbieten oder zu beschränken.
+(5) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Forschung, Technologie und Raumfahrt und, soweit artenschutzrechtliche Belange berührt sind, dem Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit durch Rechtsverordnung mit Zustimmung des Bundesrates bei Tieren, die zur Verwendung in Tierversuchen bestimmt waren oder deren Organe oder Gewebe dazu bestimmt waren, zu wissenschaftlichen Zwecken verwendet zu werden, bei denen diese Bestimmung jedoch entfallen ist, die dauerhafte Unterbringung außerhalb eines Betriebes oder einer Einrichtung nach § 10 Absatz 1 Satz 1 oder 2 oder die Freilassung solcher Tiere zu verbieten oder zu beschränken.
 
 <!-- norm id="BJNE003207360" -->
 ### § 11b
@@ -700,14 +749,14 @@ Eine Rechtsverordnung nach Satz 1 Nr. 1 bis 5 kann nicht erlassen werden, soweit
 <!-- gliederung id="BJNG000905360" ebene="1" -->
 ## Neunter Abschnnitt Sonstige Bestimmungen zum Schutz der Tiere
 
-<!-- norm id="BJNE003511119" -->
+<!-- norm id="BJNE003512129" -->
 ### § 13
 
 (1) Es ist verboten, zum Fangen, Fernhalten oder Verscheuchen von Wirbeltieren Vorrichtungen oder Stoffe anzuwenden, wenn damit die Gefahr vermeidbarer Schmerzen, Leiden oder Schäden für Wirbeltiere verbunden ist; dies gilt nicht für die Anwendung von Vorrichtungen oder Stoffen, die auf Grund anderer Rechtsvorschriften zugelassen sind. Vorschriften des Jagdrechts, des Naturschutzrechts, des Pflanzenschutzrechts und des Seuchenrechts bleiben unberührt.
 
 (2) Das Bundesministerium wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates zum Schutz des Wildes Maßnahmen anzuordnen, die das Wild vor vermeidbaren Schmerzen oder Schäden durch land- oder forstwirtschaftliche Arbeiten schützen.
 
-(3) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Energie und dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit es zum Schutz der Tiere erforderlich ist, das Halten von Tieren wildlebender Arten, den Handel mit solchen Tieren sowie ihre Einfuhr oder ihre Ausfuhr aus dem Inland in einen Staat, der der Europäischen Union nicht angehört (Ausfuhr), zu verbieten, zu beschränken oder von einer Genehmigung abhängig zu machen. Als Genehmigungsvoraussetzung kann insbesondere gefordert werden, dass der Antragsteller die für die jeweilige Tätigkeit erforderliche Zuverlässigkeit und die erforderlichen fachlichen Kenntnisse und Fähigkeiten besitzt und nachweist sowie dass eine den Anforderungen des § 2 entsprechende Ernährung, Pflege und Unterbringung der Tiere sichergestellt ist. In der Rechtsverordnung können ferner Anforderungen an den Nachweis der erforderlichen Zuverlässigkeit und der erforderlichen fachlichen Kenntnisse und Fähigkeiten nach Satz 2 festgelegt sowie das Verfahren des Nachweises geregelt werden.
+(3) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Energie und dem Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit es zum Schutz der Tiere erforderlich ist, das Halten von Tieren wildlebender Arten, den Handel mit solchen Tieren sowie ihre Einfuhr oder ihre Ausfuhr aus dem Inland in einen Staat, der der Europäischen Union nicht angehört (Ausfuhr), zu verbieten, zu beschränken oder von einer Genehmigung abhängig zu machen. Als Genehmigungsvoraussetzung kann insbesondere gefordert werden, dass der Antragsteller die für die jeweilige Tätigkeit erforderliche Zuverlässigkeit und die erforderlichen fachlichen Kenntnisse und Fähigkeiten besitzt und nachweist sowie dass eine den Anforderungen des § 2 entsprechende Ernährung, Pflege und Unterbringung der Tiere sichergestellt ist. In der Rechtsverordnung können ferner Anforderungen an den Nachweis der erforderlichen Zuverlässigkeit und der erforderlichen fachlichen Kenntnisse und Fähigkeiten nach Satz 2 festgelegt sowie das Verfahren des Nachweises geregelt werden.
 
 <!-- norm id="BJNE005905360" -->
 ### § 13a
@@ -768,7 +817,7 @@ werden. Eine Regelung nach Satz 3 Nummer 1 ist nur zulässig, soweit andere Maß
 
 (2) Das Bundesministerium der Finanzen regelt im Einvernehmen mit dem Bundesministerium durch Rechtsverordnung ohne Zustimmung des Bundesrates die Einzelheiten des Verfahrens nach Absatz 1. Es kann dabei insbesondere Pflichten zu Anzeigen, Anmeldungen, Auskünften und zur Leistung von Hilfsdiensten sowie zur Duldung der Einsichtnahme in Geschäftspapiere und sonstige Unterlagen und zur Duldung von Besichtigungen vorsehen.
 
-<!-- norm id="BJNE003707119" -->
+<!-- norm id="BJNE003708129" -->
 ### § 15
 
 (1) Die Durchführung dieses Gesetzes, der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen und der unmittelbar geltenden Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union im Anwendungsbereich dieses Gesetzes obliegt, vorbehaltlich des § 13a Abs. 3, auch in Verbindung mit einer Rechtsverordnung nach dessen Absatz 4, den nach Landesrecht zuständigen Behörden. Die nach Landesrecht zuständigen Behörden berufen jeweils eine oder mehrere Kommissionen zur Unterstützung der zuständigen Behörden bei
@@ -776,7 +825,7 @@ werden. Eine Regelung nach Satz 3 Nummer 1 ist nur zulässig, soweit andere Maß
 - 1\. der Entscheidung über die Genehmigung von Versuchsvorhaben und
 - 2\. der Bewertung angezeigter Änderungen genehmigter Versuchsvorhaben, soweit dies in einer Rechtsverordnung nach Absatz 4 vorgesehen ist.
 
-Die nach Satz 2 berufenen Kommissionen unterstützen die zuständigen Behörden in den in Artikel 38 Absatz 3 der Richtlinie 2010/63/EU genannten Bereichen.
+Die nach Satz 2 berufenen Kommissionen unterstützen die zuständigen Behörden in den in Artikel 38 Absatz 3 der Richtlinie 2010/63/EU in der Fassung vom 13. März 2024 genannten Bereichen.
 
 (2) Die zuständigen Behörden sollen im Rahmen der Durchführung dieses Gesetzes oder der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen den beamteten Tierarzt als Sachverständigen beteiligen.
 
@@ -785,9 +834,9 @@ Die nach Satz 2 berufenen Kommissionen unterstützen die zuständigen Behörden 
 - 1\. der Entscheidung über die Genehmigung von Versuchsvorhaben und
 - 2\. der Bewertung angezeigter Änderungen genehmigter Versuchsvorhaben, soweit dies in einer Rechtsverordnung nach Absatz 4 vorgesehen ist.
 
-Die nach Satz 2 berufene Kommission unterstützt die zuständigen Dienststellen in den in Artikel 38 Absatz 3 der Richtlinie 2010/63/EU genannten Bereichen.
+Die nach Satz 2 berufene Kommission unterstützt die zuständigen Dienststellen in den in Artikel 38 Absatz 3 der Richtlinie 2010/63/EU in der Fassung vom 13. März 2024 genannten Bereichen.
 
-(4) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Bildung und Forschung durch Rechtsverordnung mit Zustimmung des Bundesrates das Nähere zu den Kommissionen nach Absatz 1 Satz 2 und Absatz 3 Satz 2 im Hinblick auf
+(4) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Forschung, Technologie und Raumfahrt durch Rechtsverordnung mit Zustimmung des Bundesrates das Nähere zu den Kommissionen nach Absatz 1 Satz 2 und Absatz 3 Satz 2 im Hinblick auf
 
 - 1\. deren Zusammensetzung, einschließlich der Sachkunde der Mitglieder,
 - 2\. das Verfahren der Berufung der Mitglieder und
@@ -795,19 +844,19 @@ Die nach Satz 2 berufene Kommission unterstützt die zuständigen Dienststellen 
 
 zu regeln. Rechtsverordnungen, die das Nähere zu der Kommission nach Absatz 3 Satz 2 regeln, bedürfen ferner des Einvernehmens des Bundesministeriums der Verteidigung.
 
-(5) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Bildung und Forschung durch Rechtsverordnung mit Zustimmung des Bundesrates vorzusehen, dass die zuständigen Behörden dem Bundesministerium, dem Bundesamt für Verbraucherschutz und Lebensmittelsicherheit oder dem Bundesinstitut für Risikobewertung
+(5) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Forschung, Technologie und Raumfahrt durch Rechtsverordnung mit Zustimmung des Bundesrates vorzusehen, dass die zuständigen Behörden dem Bundesministerium, dem Bundesamt für Verbraucherschutz und Lebensmittelsicherheit oder dem Bundesinstitut für Risikobewertung
 
 - 1\. in Fällen von grundsätzlicher Bedeutung oder
-- 2\. in Fällen, in denen dies zur Durchführung des Artikels 43 oder 55 der Richtlinie 2010/63/EU erforderlich ist,
+- 2\. in Fällen, in denen dies zur Durchführung des Artikels 43 oder 55 der Richtlinie 2010/63/EU in der Fassung vom 13. März 2024 erforderlich ist,
 
 Angaben zu Entscheidungen der zuständigen Behörden über die Genehmigung von Versuchsvorhaben oder zu von den zuständigen Behörden genehmigten Versuchsvorhaben übermitteln, und dabei das Nähere über die Form und den Inhalt sowie das Verfahren der Übermittlung zu regeln. Personenbezogene Daten dürfen nicht übermittelt werden. Die Vorschriften zum Schutz des geistigen Eigentums und zum Schutz von Betriebs- und Geschäftsgeheimnissen bleiben unberührt.
 
-<!-- norm id="BJNE003805360" -->
+<!-- norm id="BJNE003806129" -->
 ### § 15a
 
-Das Bundesinstitut für Risikobewertung nimmt die Aufgaben nach Artikel 49 der Richtlinie 2010/63/EU wahr. Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Bildung und Forschung durch Rechtsverordnung mit Zustimmung des Bundesrates das Nähere über die Aufgaben nach Artikel 49 der Richtlinie 2010/63/EU, einschließlich der Befugnisse des Bundesinstitutes für Risikobewertung zum Verkehr mit den zuständigen Behörden anderer Mitgliedstaaten und der Europäischen Kommission, soweit dies zur Durchführung von Rechtsakten der Europäischen Union erforderlich ist, zu regeln.
+Das Bundesinstitut für Risikobewertung nimmt die Aufgaben nach Artikel 49 der Richtlinie 2010/63/EU in der Fassung vom 13. März 2024 wahr. Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Forschung, Technologie und Raumfahrt durch Rechtsverordnung mit Zustimmung des Bundesrates das Nähere über die Aufgaben nach Artikel 49 der Richtlinie 2010/63/EU in der Fassung vom 13. März 2024, einschließlich der Befugnisse des Bundesinstitutes für Risikobewertung zum Verkehr mit den zuständigen Behörden anderer Mitgliedstaaten und der Europäischen Kommission, soweit dies zur Durchführung von Rechtsakten der Europäischen Union erforderlich ist, zu regeln.
 
-<!-- norm id="BJNE003914119" -->
+<!-- norm id="BJNE003915129" -->
 ### § 16
 
 (1) Der Aufsicht durch die zuständige Behörde unterliegen
@@ -825,7 +874,7 @@ Das Bundesinstitut für Risikobewertung nimmt die Aufgaben nach Artikel 49 der R
 - 7\. Tierhaltungen, die auf Grund einer nach § 13 Abs. 3 erlassenen Rechtsverordnung einer Genehmigung bedürfen,
 - 8\. Hersteller, Einführer und Inverkehrbringer von Stalleinrichtungen oder beim Schlachten verwendeter Betäubungsgeräte oder Betäubungsanlagen, soweit diese Personen eine Zulassung oder Bauartzulassung beantragt haben.
 
-Die Einrichtungen nach Satz 1 Nummer 3 und die Einrichtungen und Betriebe nach § 11 Absatz 1 Satz 1 Nummer 1 und 2 werden regelmäßig und in angemessenem Umfang kontrolliert. Die Häufigkeit der Kontrollen wird auf der Grundlage einer Risikoanalyse bestimmt. Bei der Risikoanalyse sind die in Artikel 34 Absatz 2 der Richtlinie 2010/63/EU genannten Aspekte zu beachten. Bei Einrichtungen nach § 11 Absatz 1 Satz 1 Nummer 1, in denen Tiere in Tierversuchen verwendet werden, müssen jährlich mindestens bei einem Drittel dieser Einrichtungen Kontrollen durchgeführt werden. Werden in den Einrichtungen nach Satz 1 Nummer 3 und in den Einrichtungen und Betrieben nach § 11 Absatz 1 Satz 1 Nummer 1 und 2 Primaten gezüchtet, gehalten oder verwendet, so muss die Kontrolle mindestens jährlich erfolgen. Ein angemessener Teil der Kontrollen erfolgt unangekündigt. Die Aufzeichnungen über die Kontrollen und deren Ergebnisse sind ab dem Zeitpunkt der jeweiligen Aufzeichnung mindestens fünf Jahre aufzubewahren.
+Die Einrichtungen nach Satz 1 Nummer 3 und die Einrichtungen und Betriebe nach § 11 Absatz 1 Satz 1 Nummer 1 und 2 werden regelmäßig und in angemessenem Umfang kontrolliert. Die Häufigkeit der Kontrollen wird auf der Grundlage einer Risikoanalyse bestimmt. Bei der Risikoanalyse sind die in Artikel 34 Absatz 2 der Richtlinie 2010/63/EU in der Fassung vom 13. März 2024 genannten Aspekte zu beachten. Bei Einrichtungen nach § 11 Absatz 1 Satz 1 Nummer 1, in denen Tiere in Tierversuchen verwendet werden, müssen jährlich mindestens bei einem Drittel dieser Einrichtungen Kontrollen durchgeführt werden. Werden in den Einrichtungen nach Satz 1 Nummer 3 und in den Einrichtungen und Betrieben nach § 11 Absatz 1 Satz 1 Nummer 1 und 2 Primaten gezüchtet, gehalten oder verwendet, so muss die Kontrolle mindestens jährlich erfolgen. Ein angemessener Teil der Kontrollen erfolgt unangekündigt. Die Aufzeichnungen über die Kontrollen und deren Ergebnisse sind ab dem Zeitpunkt der jeweiligen Aufzeichnung mindestens fünf Jahre aufzubewahren.
 
 (1a) Wer nach § 11 Absatz 1 Satz 1 Nummer 4 und 8 Buchstabe d und nach Absatz 1 Nummer 6 Tiere an wechselnden Orten zur Schau stellt, hat jeden Ortswechsel spätestens beim Verlassen des bisherigen Aufenthaltsortes der zuständigen Behörde des beabsichtigten Aufenthaltsortes nach Maßgabe des Satzes 2 anzuzeigen. In der Anzeige sind anzugeben:
 
@@ -863,7 +912,7 @@ hat der zuständigen Behörde einen weisungsbefugten Verantwortlichen für die E
 - 3\. Einzelheiten der Duldungs-, Unterstützungs- und Vorlagepflichten und
 - 4\. Pflichten zur Aufzeichnung und zur Aufbewahrung von Unterlagen
 
-regeln. Rechtsverordnungen nach Satz 2 Nummer 4 bedürfen, soweit sich die Regelungen auf Tiere beziehen, die zur Verwendung in Tierversuchen bestimmt sind oder deren Gewebe oder Organe dazu bestimmt sind, zu wissenschaftlichen Zwecken verwendet zu werden, des Einvernehmens des Bundesministeriums für Bildung und Forschung.
+regeln. Rechtsverordnungen nach Satz 2 Nummer 4 bedürfen, soweit sich die Regelungen auf Tiere beziehen, die zur Verwendung in Tierversuchen bestimmt sind oder deren Gewebe oder Organe dazu bestimmt sind, zu wissenschaftlichen Zwecken verwendet zu werden, des Einvernehmens des Bundesministeriums für Forschung, Technologie und Raumfahrt.
 
 (6) Personenbezogene Daten dürfen nur erhoben oder verwendet werden, soweit die Erhebung oder Verwendung zur Erfüllung von Aufgaben erforderlich ist, die der verantwortlichen Stelle nach diesem Gesetz oder nach einer auf Grund dieses Gesetzes erlassenen Rechtsverordnung obliegen. Das Bundesministerium wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates die Einzelheiten der Datenerhebung und -verwendung zu regeln. Das Bundesministerium wird ferner ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates die Einrichtung und Führung von Registern zu regeln, aus denen die zuständigen Behörden die für die Überwachung von Betrieben nach § 11 Absatz 1 Satz 1 Nummer 8 Buchstabe d mit wechselnden Standorten erforderlichen personenbezogenen Daten automatisiert abrufen können. In den Registern dürfen nur folgende personenbezogene Daten gespeichert werden:
 
@@ -874,7 +923,7 @@ regeln. Rechtsverordnungen nach Satz 2 Nummer 4 bedürfen, soweit sich die Regel
 - 5\. auf Grund der Kontrolle erlassene vollziehbare Anordnungen und Maßnahmen des Verwaltungszwangs sowie die Angabe, inwieweit diesen nachgekommen worden ist und
 - 6\. die unanfechtbare Ablehnung eines Antrags auf Erteilung, die Rücknahme und der Widerruf einer Erlaubnis nach § 11 Absatz 1 Satz 1 Nummer 8 Buchstabe d.
 
-Im Übrigen bleiben die Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2), das Bundesdatenschutzgesetz und die Datenschutzgesetze der Länder in der jeweils geltenden Fassung unberührt.
+Im Übrigen bleiben die Verordnung (EU) 2016/679, das Bundesdatenschutzgesetz und die Datenschutzgesetze der Länder in der jeweils geltenden Fassung unberührt.
 
 (6a) Die nach Landesrecht für die Lebensmittelüberwachung, die Tierarzneimittelüberwachung und die für die Erhebung der Daten nach tierseuchenrechtlichen Vorschriften über den Verkehr mit Vieh für die Anzeige und die Registrierung Vieh haltender Betriebe zuständigen Behörden übermitteln der für die Überwachung nach § 15 Absatz 1 Satz 1 zuständigen Behörde auf Ersuchen die zu deren Aufgabenerfüllung erforderlichen Daten. Die Daten dürfen für die Dauer von drei Jahren aufbewahrt werden. Die Frist beginnt mit Ablauf desjenigen Jahres, in dem die Daten übermittelt worden sind. Nach Ablauf der Frist sind die Daten zu löschen. Fristen zur Aufbewahrung, die sich aus anderen Rechtsvorschriften ergeben, bleiben unberührt.
 
@@ -904,14 +953,14 @@ Im Übrigen bleiben die Verordnung (EU) 2016/679 des Europäischen Parlaments un
 
 (2) Das Bundesministerium wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates das Nähere über Zusammensetzung, Berufung der Mitglieder, Aufgaben und Geschäftsführung der Tierschutzkommission zu regeln.
 
-<!-- norm id="BJNE006004119" -->
+<!-- norm id="BJNE006005129" -->
 ### § 16c
 
 Das Bundesministerium wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates
 
 - 1\. Personen, Einrichtungen und Betriebe, die Tierversuche an Wirbeltieren oder Kopffüßern durchführen oder die Wirbeltiere zu den in § 4 Absatz 3 genannten Zwecken töten, sowie Einrichtungen und Betriebe, in denen Wirbeltiere oder Kopffüßer für die genannten Zwecke gezüchtet oder zur Abgabe an Dritte gehalten werden, zu verpflichten, der zuständigen Behörde in bestimmten, regelmäßigen Zeitabständen zu melden:
   - a) die Art, Herkunft und Zahl der in den Tierversuchen verwendeten Tiere,
-  - b) den Zweck und die Art der Tierversuche oder der sonstigen Verwendungen einschließlich des Schweregrades nach Artikel 15 Absatz 1 der Richtlinie 2010/63/EU und
+  - b) den Zweck und die Art der Tierversuche oder der sonstigen Verwendungen einschließlich des Schweregrades nach Artikel 15 Absatz 1 der Richtlinie 2010/63/EU in der Fassung vom 13. März 2024 und
   - c) die Art, Herkunft und Zahl der Tiere, einschließlich genetisch veränderter Tiere, die
     - aa) zur Verwendung in Tierversuchen nach § 7 Absatz 2 oder für wissenschaftliche Untersuchungen nach § 4 Absatz 3 gezüchtet und getötet worden sind und
     - bb) nicht in solchen Tierversuchen oder für solche wissenschaftlichen Untersuchungen verwendet worden sind, und
@@ -939,12 +988,12 @@ Die Bundesregierung erstattet dem Deutschen Bundestag alle vier Jahre einen Beri
 
 (3) Die zuständigen Behörden können, soweit dies zum Schutz der Tiere erforderlich oder durch Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union vorgeschrieben ist, Daten, die sie im Rahmen der Überwachung gewonnen haben, den zuständigen Behörden anderer Länder und anderer Mitgliedstaaten, dem Bundesministerium, dem Bundesamt für Verbraucherschutz und Lebensmittelsicherheit und der Kommission der Europäischen Gemeinschaft oder der Europäischen Union mitteilen.
 
-<!-- norm id="BJNE005507360" -->
+<!-- norm id="BJNE005508129" -->
 ### § 16g
 
 (1) Der Verkehr mit den zuständigen Behörden anderer Mitgliedstaaten und der Europäischen Kommission obliegt dem Bundesministerium. Es kann diese Befugnis durch Rechtsverordnung ohne Zustimmung des Bundesrates auf das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit und durch Rechtsverordnung mit Zustimmung des Bundesrates auf die zuständigen obersten Landesbehörden übertragen. Ferner kann es im Einzelfall im Benehmen mit der zuständigen obersten Landesbehörde dieser die Befugnis übertragen. Die obersten Landesbehörden können die Befugnis nach den Sätzen 2 und 3 auf andere Behörden übertragen.
 
-(2) Abweichend von Absatz 1 Satz 1 obliegt im Falle des Artikels 47 Absatz 5 der Richtlinie 2010/63/EU der Verkehr mit den zuständigen Behörden anderer Mitgliedstaaten und der Europäischen Kommission dem Bundesinstitut für Risikobewertung, soweit sich das Bundesministerium im Einzelfall nicht etwas anderes vorbehält.
+(2) Abweichend von Absatz 1 Satz 1 obliegt im Falle des Artikels 47 Absatz 5 der Richtlinie 2010/63/EU in der Fassung vom 13. März 2024 der Verkehr mit den zuständigen Behörden anderer Mitgliedstaaten und der Europäischen Kommission dem Bundesinstitut für Risikobewertung, soweit sich das Bundesministerium im Einzelfall nicht etwas anderes vorbehält.
 
 <!-- norm id="BJNE005703377" -->
 ### § 16h
@@ -976,7 +1025,7 @@ Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer
   - a) aus Rohheit erhebliche Schmerzen oder Leiden oder
   - b) länger anhaltende oder sich wiederholende erhebliche Schmerzen oder Leiden
 
-<!-- norm id="BJNE004517119" -->
+<!-- norm id="BJNE004518129" -->
 ### § 18
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
@@ -991,6 +1040,7 @@ Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer
 - 5a\. entgegen § 4 Absatz 3 Satz 2 einen Hund, eine Katze oder einen Primaten tötet,
 - 6\. entgegen § 4a Abs. 1 ein warmblütiges Tier schlachtet,
 - 6a\. entgegen § 4c Absatz 3 einen dort genannten Eingriff oder Abbruch vornimmt,
+- 6b\. entgegen § 4d Absatz 4 Satz 2 eine Videoaufzeichnung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig zum Abruf bereitstellt,
 - 7\. entgegen § 5 Abs. 1 Satz 1 einen Eingriff ohne Betäubung vornimmt oder, ohne Tierarzt zu sein, entgegen § 5 Abs. 1 Satz 2 eine Betäubung vornimmt,
 - 8\. einem Verbot nach § 6 Abs. 1 Satz 1 zuwiderhandelt oder entgegen § 6 Abs. 1 Satz 3 einen Eingriff vornimmt,
 - 9\. (weggefallen)
@@ -1077,16 +1127,16 @@ bezieht, können eingezogen werden.
 <!-- gliederung id="BJNG001206360" ebene="1" -->
 ## Zwölfter Abschnitt Übergangs- und Schlussvorschriften
 
-<!-- norm id="BJNE004809119" -->
+<!-- norm id="BJNE004810129" -->
 ### § 21
 
-(1) Längstens bis zum Ablauf des 31. Dezember 2020 ist abweichend von § 5 Absatz 1 Satz 1 eine Betäubung nicht erforderlich für das Kastrieren von unter acht Tage alten männlichen Schweinen, sofern kein von der normalen anatomischen Beschaffenheit abweichender Befund vorliegt. Ist eine Betäubung nach Satz 1 nicht erforderlich, gilt § 5 Absatz 1 Satz 6 mit der Maßgabe entsprechend, dass insbesondere schmerzstillende Tierarzneimittel anzuwenden sind.
+(1) § 4d ist ab dem 1. Januar 2028 anzuwenden.
 
 (1a) Bis zum 31. Mai 2019 wird dem Deutschen Bundestag eine Rechtsverordnung des Bundesministeriums nach § 6 Absatz 6 zugeleitet. Die Zuleitung an den Deutschen Bundestag erfolgt vor der Zuleitung an den Bundesrat. Die Rechtsverordnung kann durch Beschluss des Deutschen Bundestages geändert oder abgelehnt werden. Der Beschluss des Deutschen Bundestages wird dem Bundesministerium zugeleitet. Hat sich der Deutsche Bundestag nach Ablauf von drei Sitzungswochen seit Eingang der Rechtsverordnung nicht mit ihr befasst, so wird die unveränderte Rechtsverordnung dem Bundesrat zugeleitet. Soweit die Rechtsverordnung auf Grund des Beschlusses des Bundesrates geändert wird, bedarf es keiner erneuten Zuleitung an den Bundestag.
 
 (1b) Das Bundesministerium berichtet bis zum 30. Juni 2019 und dann mindestens alle sechs Monate dem zuständigen Fachausschuss des Deutschen Bundestages über die Umsetzungsfortschritte bei der Einführung alternativer Verfahren und Methoden zur betäubungslosen Ferkelkastration. Dabei soll das Bundesministerium unter anderem den Stand der arzneimittelrechtlichen Zulassung von Tierarzneimitteln für die Durchführung einer Betäubung bei der Ferkelkastration, den Stand der Technik bei Narkosegeräten, das entwickelte Schulungsmaterial und den Schulungserfolg darstellen.
 
-(2) Bis zum Ablauf des 31. Dezember 2018 ist abweichend von § 5 Absatz 1 Satz 1 eine Betäubung nicht erforderlich für die Kennzeichnung von Pferden durch Schenkelbrand.
+(2) (weggefallen)
 
 (3) (weggefallen)
 
@@ -1113,7 +1163,7 @@ Bis zum Erlass einer Rechtsverordnung nach § 11 Absatz 2 Satz 1 Nummer 1 ist im
 
 (6) § 11 Absatz 8 ist ab dem 1. Februar 2014 anzuwenden.
 
-(6a) Das Bundesministerium berichtet bis zum 31. März 2023 dem zuständigen Fachausschuss des Deutschen Bundestages über den Stand der Entwicklung von Verfahren und Methoden zur Geschlechtsbestimmung im Hühnerei vor dem siebten Bebrütungstag.
+(6a) (weggefallen)
 
 (7) Vorbehaltlich des Satzes 3 und des Absatzes 8 sind die §§ 5, 6, 7, 7a, 8, 8a, 9, 10, 11, 15, 16, 16a und 18 in der sich jeweils aus Artikel 1 des Gesetzes zur Änderung des Tierschutzgesetzes – Schutz von Versuchstieren – vom 18. Juni 2021 (BGBl. I S. 1828) ergebenden Fassung erst ab dem 1. Dezember 2021 anzuwenden. Bis zu dem in Satz 1 genannten Zeitpunkt sind die dort genannten am 25. Juni 2021 geltenden Vorschriften weiter anzuwenden. Soweit Vorschriften dieses Gesetzes zum Erlass von Rechtsverordnungen ermächtigen, sind abweichend von Satz 1 die dort genannten Vorschriften in der dort genannten Fassung zum Zweck des Erlasses von Rechtsverordnungen ab dem 26. Juni 2021 anzuwenden.
 

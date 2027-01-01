@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 10b G v. 14.12.2026 I Nr. 383
 ausfertigung: '1997-03-24'
 quelle: https://www.gesetze-im-internet.de/sgb_3/
 doknr: BJNR059500997
-builddate: '20261222215547'
+builddate: '20261231220131'
 ---
 
 # Sozialgesetzbuch (SGB) Drittes Buch (III) - Arbeitsförderung - (Artikel 1 des Gesetzes vom 24. März 1997, BGBl. I S. 594) (SGB 3)
@@ -880,7 +880,7 @@ Bei einer berufsvorbereitenden Bildungsmaßnahme werden dem Träger als Maßnahm
 - 2\. die angemessenen Sachkosten, einschließlich der Kosten für Lernmittel und Arbeitskleidung, und die angemessenen Verwaltungskosten sowie
 - 3\. erfolgsbezogene Pauschalen bei Vermittlung von Teilnehmenden in eine betriebliche Berufsausbildung im Sinne des § 57 Absatz 1.
 
-<!-- norm id="BJNE071010125" -->
+<!-- norm id="BJNE071011126" -->
 ##### § 54a Einstiegsqualifizierung
 
 (1) Arbeitgeber, die eine betriebliche Einstiegsqualifizierung durchführen, können durch Zuschüsse in Höhe der von ihnen mit der oder dem Auszubildenden vereinbarten Vergütung zuzüglich des pauschalierten Anteils am durchschnittlichen Gesamtsozialversicherungsbeitrag gefördert werden. Der Zuschuss zur Vergütung ist auf 276 Euro monatlich begrenzt. Die betriebliche Einstiegsqualifizierung dient der Vermittlung und Vertiefung von Grundlagen für den Erwerb beruflicher Handlungsfähigkeit. Soweit die betriebliche Einstiegsqualifizierung als Berufsausbildungsvorbereitung nach dem Berufsbildungsgesetz durchgeführt wird, gelten die §§ 68 bis 70 des Berufsbildungsgesetzes.
@@ -888,12 +888,12 @@ Bei einer berufsvorbereitenden Bildungsmaßnahme werden dem Träger als Maßnahm
 (2) Eine Einstiegsqualifizierung kann für die Dauer von vier bis längstens zwölf Monaten gefördert werden, wenn sie
 
 - 1\. auf der Grundlage eines Vertrags im Sinne des § 26 des Berufsbildungsgesetzes mit der oder dem Auszubildenden durchgeführt wird,
-- 2\. auf einen anerkannten Ausbildungsberuf im Sinne des § 4 Absatz 1 des Berufsbildungsgesetzes, § 25 Absatz 1 Satz 1 der Handwerksordnung, des Seearbeitsgesetzes, nach Teil 2 des Pflegeberufegesetzes oder des Altenpflegegesetzes vorbereitet und
+- 2\. auf einen anerkannten Ausbildungsberuf im Sinne des § 4 Absatz 1 des Berufsbildungsgesetzes, § 25 Absatz 1 Satz 1 der Handwerksordnung, des Seearbeitsgesetzes, nach Teil 2 des Pflegeberufegesetzes, nach Teil 2 des Pflegefachassistenzgesetzes oder des Altenpflegegesetzes vorbereitet und
 - 3\. in Vollzeit oder in Teilzeit von mindestens 20 Wochenstunden durchgeführt wird.
 
 Eine Einstiegsqualifizierung kann für Menschen mit Behinderungen im Sinne des § 19 auch gefördert werden, wenn sie auf eine Ausbildung nach den Ausbildungsregelungen des § 66 des Berufsbildungsgesetzes oder des § 42r der Handwerksordnung vorbereitet.
 
-(3) Der Abschluss des Vertrags ist der nach dem Berufsbildungsgesetz, im Fall der Vorbereitung auf einen nach Teil 2 des Pflegeberufegesetzes oder nach dem Altenpflegegesetz anerkannten Ausbildungsberuf der nach Landesrecht zuständigen Stelle anzuzeigen. Die vermittelten Fertigkeiten, Kenntnisse und Fähigkeiten sind vom Betrieb zu bescheinigen. Die zuständige Stelle stellt über die erfolgreich durchgeführte betriebliche Einstiegsqualifizierung ein Zertifikat aus.
+(3) Der Abschluss des Vertrags ist der nach dem Berufsbildungsgesetz, im Fall der Vorbereitung auf einen nach Teil 2 des Pflegeberufegesetzes, nach Teil 2 des Pflegefachassistenzgesetzes oder nach dem Altenpflegegesetz anerkannten Ausbildungsberuf der nach Landesrecht zuständigen Stelle anzuzeigen. Die vermittelten Fertigkeiten, Kenntnisse und Fähigkeiten sind vom Betrieb zu bescheinigen. Die zuständige Stelle stellt über die erfolgreich durchgeführte betriebliche Einstiegsqualifizierung ein Zertifikat aus.
 
 (4) Förderungsfähig sind
 
@@ -932,10 +932,10 @@ Die Bundesagentur wird ermächtigt, durch Anordnung das Nähere zu bestimmen
 
 (2) Auszubildende haben Anspruch auf Berufsausbildungsbeihilfe während einer berufsvorbereitenden Bildungsmaßnahme nach § 51. Teilnehmende an einer Vorphase nach § 74 Absatz 1 Satz 2 haben Anspruch auf Berufsausbildungsbeihilfe wie Auszubildende in einer berufsvorbereitenden Bildungsmaßnahme. Ausländerinnen und Ausländer, die eine Aufenthaltsgestattung nach dem Asylgesetz besitzen, sind in den Fällen der Sätze 1 und 2 nicht zum Bezug von Berufsausbildungsbeihilfe berechtigt.
 
-<!-- norm id="BJNE070303126" -->
+<!-- norm id="BJNE070305126" -->
 ##### § 57 Förderungsfähige Berufsausbildung
 
-(1) Eine Berufsausbildung ist förderungsfähig, wenn sie in einem nach dem Berufsbildungsgesetz, der Handwerksordnung oder dem Seearbeitsgesetz staatlich anerkannten Ausbildungsberuf betrieblich oder außerbetrieblich oder nach Teil 2, auch in Verbindung mit Teil 5, des Pflegeberufegesetzes oder dem Altenpflegegesetz betrieblich durchgeführt wird und der dafür vorgeschriebene Berufsausbildungsvertrag abgeschlossen worden ist.
+(1) Eine Berufsausbildung ist förderungsfähig, wenn sie in einem nach dem Berufsbildungsgesetz, der Handwerksordnung oder dem Seearbeitsgesetz staatlich anerkannten Ausbildungsberuf betrieblich oder außerbetrieblich oder nach Teil 2, auch in Verbindung mit Teil 5, des Pflegeberufegesetzes oder nach Teil 2 des Pflegefachassistenzgesetzes oder dem Altenpflegegesetz betrieblich durchgeführt wird und der dafür vorgeschriebene Berufsausbildungsvertrag abgeschlossen worden ist.
 
 (2) Förderungsfähig ist die erste Berufsausbildung. Eine zweite Berufsausbildung kann gefördert werden, wenn zu erwarten ist, dass eine berufliche Eingliederung dauerhaft auf andere Weise nicht erreicht werden kann und durch die zweite Berufsausbildung die berufliche Eingliederung erreicht wird.
 
@@ -2453,7 +2453,7 @@ Das Arbeitslosengeld beträgt
 
 des pauschalierten Nettoentgelts (Leistungsentgelt), das sich aus dem Bruttoentgelt ergibt, das die oder der Arbeitslose im Bemessungszeitraum erzielt hat (Bemessungsentgelt).
 
-<!-- norm id="BJNE028905119" -->
+<!-- norm id="BJNE028906119" -->
 ##### § 150 Bemessungszeitraum und Bemessungsrahmen
 
 (1) Der Bemessungszeitraum umfasst die beim Ausscheiden aus dem jeweiligen Beschäftigungsverhältnis abgerechneten Entgeltabrechnungszeiträume der versicherungspflichtigen Beschäftigungen im Bemessungsrahmen. Der Bemessungsrahmen umfasst ein Jahr; er endet mit dem letzten Tag des letzten Versicherungspflichtverhältnisses vor der Entstehung des Anspruchs.
@@ -2462,7 +2462,7 @@ des pauschalierten Nettoentgelts (Leistungsentgelt), das sich aus dem Bruttoentg
 
 - 1\. Zeiten einer Beschäftigung, neben der Übergangsgeld wegen einer Leistung zur Teilhabe am Arbeitsleben, Teilübergangsgeld oder Teilarbeitslosengeld geleistet worden ist,
 - 1a\. Zeiten einer Beschäftigung während einer Teilarbeitsunfähigkeit nach § 44c Absatz 1 Satz 1 des Fünften Buches oder Zeiten der stufenweisen Wiedereingliederung in das Erwerbsleben nach § 74 des Fünften Buches oder § 44 des Neunten Buches,
-- 2\. Zeiten einer Beschäftigung als Freiwillige oder Freiwilliger im Sinne des Jugendfreiwilligendienstegesetzes oder des Bundesfreiwilligendienstgesetzes, wenn sich die beitragspflichtige Einnahme nach § 344 Absatz 2 bestimmt,
+- 2\. Zeiten einer Beschäftigung als Freiwillige oder Freiwilliger im Sinne des Jugendfreiwilligendienstegesetzes oder des Bundesfreiwilligendienstgesetzes, wenn sich die beitragspflichtige Einnahme nach § 344 Absatz 1 bestimmt,
 - 3\. Zeiten, in denen Arbeitslose Elterngeld oder Erziehungsgeld bezogen oder nur wegen der Berücksichtigung von Einkommen nicht bezogen haben oder ein Kind unter drei Jahren betreut und erzogen haben, wenn wegen der Betreuung und Erziehung des Kindes das Arbeitsentgelt oder die durchschnittliche wöchentliche Arbeitszeit gemindert war,
 - 4\. Zeiten, in denen Arbeitslose eine Pflegezeit nach § 3 Absatz 1 Satz 1 des Pflegezeitgesetzes in Anspruch genommen haben sowie Zeiten einer Familienpflegezeit oder Nachpflegephase nach dem Familienpflegezeitgesetz, wenn wegen der Pflege das Arbeitsentgelt oder die durchschnittliche wöchentliche Arbeitszeit gemindert war; insoweit gilt § 151 Absatz 3 Nummer 2 nicht,
 - 5\. Zeiten, in denen die durchschnittliche regelmäßige wöchentliche Arbeitszeit auf Grund einer Teilzeitvereinbarung nicht nur vorübergehend auf weniger als 80 Prozent der durchschnittlichen regelmäßigen Arbeitszeit einer vergleichbaren Vollzeitbeschäftigung, mindestens um fünf Stunden wöchentlich, vermindert war, wenn die oder der Arbeitslose Beschäftigungen mit einer höheren Arbeitszeit innerhalb der letzten dreieinhalb Jahre vor der Entstehung des Anspruchs während eines sechs Monate umfassenden zusammenhängenden Zeitraums ausgeübt hat.
@@ -2828,7 +2828,7 @@ Nachdem das Insolvenzgeld beantragt worden ist, kann der Anspruch auf Insolvenzg
 <!-- gliederung id="BJNG056600777" ebene="2" -->
 ### Dritter Abschnitt Ergänzende Regelungen zur Sozialversicherung
 
-<!-- norm id="BJNE031202308" -->
+<!-- norm id="BJNE031203311" -->
 #### § 173 Übernahme und Erstattung von Beiträgen bei Befreiung von der Versicherungspflicht in der Rentenversicherung
 
 (1) Wer Arbeitslosengeld oder Übergangsgeld bezieht und von der Versicherungspflicht in der gesetzlichen Rentenversicherung befreit ist (§ 6 Absatz 1 Satz 1 Nummer 1, § 231 Absatz 1 und 2 des Sechsten Buches), hat Anspruch auf
@@ -2843,6 +2843,8 @@ Freiwillig an die gesetzliche Rentenversicherung gezahlte Beiträge werden nur b
 (3) Die von der Bundesagentur zu übernehmenden und zu erstattenden Beiträge sind auf die Höhe der Beiträge begrenzt, die die Bundesagentur ohne die Befreiung von der Versicherungspflicht in der gesetzlichen Rentenversicherung für die Dauer des Leistungsbezugs zu tragen hätte. Die Leistungsbezieherin oder der Leistungsbezieher kann bestimmen, ob vorrangig Beiträge übernommen oder erstattet werden sollen. Trifft die Leistungsbezieherin oder der Leistungsbezieher keine Bestimmung, sind die Beiträge in dem Verhältnis zu übernehmen und zu erstatten, in dem die von der Leistungsbezieherin oder dem Leistungsbezieher zu zahlenden oder freiwillig gezahlten Beiträge stehen.
 
 (4) Die Leistungsbezieherin oder der Leistungsbezieher wird insoweit von der Verpflichtung befreit, Beiträge an die Versicherungs- oder Versorgungseinrichtung oder an das Versicherungsunternehmen zu zahlen, als die Bundesagentur die Beitragszahlung für sie oder ihn übernommen hat.
+
+(5) In den Fällen des Absatzes 1 Satz 1 Nummer 1 erfolgt die Datenübermittlung zwischen der Bundesagentur für Arbeit und den berufsständischen Versorgungseinrichtungen durch Datenübertragung nach § 95 des Vierten Buches. Das Nähere zum Verfahren und den Datensätzen regeln Gemeinsame Grundsätze der Bundesagentur für Arbeit und der Arbeitsgemeinschaft der berufsständischen Versorgungseinrichtungen e. V., die vom Bundesministerium für Arbeit und Soziales zu genehmigen sind.
 
 <!-- norm id="BJNE031304126" -->
 #### § 174 Übernahme von Beiträgen bei Befreiung von der Versicherungspflicht in der Kranken- und Pflegeversicherung
@@ -3444,12 +3446,12 @@ es gilt das Bescheinigungsverfahren nach § 313a Absatz 1. Für die Bescheinigun
 
 (3) Die Absätze 1 und 2 gelten für Personen, die Kurzarbeitergeld oder Qualifizierungsgeld beziehen oder für die Kurzarbeitergeld oder Qualifizierungsgeld beantragt worden ist, entsprechend.
 
-<!-- norm id="BJNE074303360" -->
+<!-- norm id="BJNE074304119" -->
 ##### § 313a Bescheinigungsverfahren
 
 (1) Die Bescheinigungen nach § 312 Absatz 1, § 312a Absatz 1 und § 313 sind von dem Bescheinigungspflichtigen der Bundesagentur elektronisch unter den Voraussetzungen des § 108 Absatz 1 Satz 1 des Vierten Buches zu übermitteln; die Bundesagentur hat der Person, für die die Bescheinigung übermittelt worden ist, unverzüglich einen Nachweis über die übermittelten Daten zuzuleiten. Ist eine Bescheinigung nach § 313 für eine Beschäftigung oder selbständige Tätigkeit im privaten Haushalt zu erstellen, kann abweichend von Satz 1 erster Halbsatz das Formular genutzt werden, das im Fachportal der Bundesagentur zur Verfügung gestellt ist; hat der Bescheinigungspflichtige die Bescheinigung unmittelbar an die Bundesagentur übermittelt, hat er der Person, für die er die Bescheinigung erstellt hat, unverzüglich einen Nachweis über die übermittelten Daten zuzuleiten.
 
-(2) Sozialversicherungsträger haben die Bescheinigungen nach § 312 Absatz 3 elektronisch zu übermitteln; die Bundesagentur hat die Person, für die die Bescheinigung übermittelt worden ist, spätestens bei Erlass des Verwaltungsaktes über die übermittelten Daten zu informieren. Die übrigen Leistungsträger, Unternehmen und sonstigen Stellen haben für Bescheinigungen nach § 312 Absatz 3 das Formular zu nutzen, das im Fachportal der Bundesagentur zur Verfügung gestellt ist. Das Formular ist unverzüglich demjenigen zu übermitteln, der die Ausstellung verlangt hat.
+(2) Die Bescheinigungen nach § 312 Absatz 3 sind von den Sozialversicherungsträgern nach § 95c des Vierten Buches durch Datenübertragung zu übermitteln; die Bundesagentur hat die Person, für die die Bescheinigung übermittelt worden ist, spätestens bei Erlass des Verwaltungsaktes über die übermittelten Daten zu informieren. Die übrigen Leistungsträger, Unternehmen und sonstigen Stellen haben für Bescheinigungen nach § 312 Absatz 3 das Formular zu nutzen, das im Fachportal der Bundesagentur zur Verfügung gestellt ist. Das Formular ist unverzüglich demjenigen zu übermitteln, der die Ausstellung verlangt hat.
 
 <!-- norm id="BJNE045706311" -->
 ##### § 314 Insolvenzgeldbescheinigung
@@ -3820,16 +3822,14 @@ Beitragspflichtige Einnahme ist bei Personen, die beschäftigt sind, das Arbeits
 <!-- norm id="BJNE048801308" -->
 ##### § 343 (weggefallen)
 
-<!-- norm id="BJNE048913311" -->
+<!-- norm id="BJNE048914119" -->
 ##### § 344 Sonderregelungen für beitragspflichtige Einnahmen Beschäftigter
 
-(1) Für Seeleute gilt als beitragspflichtige Einnahme der Betrag, der nach dem Recht der gesetzlichen Unfallversicherung für die Beitragsberechnung maßgebend ist.
+(1) Für Personen, die unmittelbar nach einem Versicherungspflichtverhältnis einen Freiwilligendienst im Sinne des Jugendfreiwilligendienstegesetzes oder des Bundesfreiwilligendienstgesetzes leisten, gilt als beitragspflichtige Einnahme ein Arbeitsentgelt in Höhe der monatlichen Bezugsgröße. Dies gilt auch, wenn der Jugendfreiwilligendienst oder der Bundesfreiwilligendienst nach einer Unterbrechung, die sechs Monate nicht überschreitet, fortgesetzt wird.
 
-(2) Für Personen, die unmittelbar nach einem Versicherungspflichtverhältnis einen Freiwilligendienst im Sinne des Jugendfreiwilligendienstegesetzes oder des Bundesfreiwilligendienstgesetzes leisten, gilt als beitragspflichtige Einnahme ein Arbeitsentgelt in Höhe der monatlichen Bezugsgröße. Dies gilt auch, wenn der Jugendfreiwilligendienst oder der Bundesfreiwilligendienst nach einer Unterbrechung, die sechs Monate nicht überschreitet, fortgesetzt wird.
+(2) Für Menschen mit Behinderungen, die in einer anerkannten Werkstatt für behinderte Menschen oder Blindenwerkstätte beschäftigt sind, ist als beitragspflichtige Einnahme das tatsächlich erzielte Arbeitsentgelt, mindestens jedoch ein Betrag in Höhe von 20 Prozent der monatlichen Bezugsgröße zugrunde zu legen.
 
-(3) Für Menschen mit Behinderungen, die in einer anerkannten Werkstatt für behinderte Menschen oder Blindenwerkstätte beschäftigt sind, ist als beitragspflichtige Einnahme das tatsächlich erzielte Arbeitsentgelt, mindestens jedoch ein Betrag in Höhe von 20 Prozent der monatlichen Bezugsgröße zugrunde zu legen.
-
-(4) Bei Arbeitnehmerinnen und Arbeitnehmern, die gegen ein monatliches Arbeitsentgelt bis zum oberen Grenzbetrag des Übergangsbereichs (§ 20 Absatz 2 des Vierten Buches) mehr als geringfügig beschäftigt sind, gilt der Betrag der beitragspflichtigen Einnahme nach § 20 Absatz 2a Satz 1 des Vierten Buches entsprechend.
+(3) Bei Arbeitnehmerinnen und Arbeitnehmern, die gegen ein monatliches Arbeitsentgelt bis zum oberen Grenzbetrag des Übergangsbereichs (§ 20 Absatz 2 des Vierten Buches) mehr als geringfügig beschäftigt sind, gilt der Betrag der beitragspflichtigen Einnahme nach § 20 Absatz 2a Satz 1 des Vierten Buches entsprechend.
 
 <!-- norm id="BJNE049018119" -->
 ##### § 345 Beitragspflichtige Einnahmen sonstiger Versicherungspflichtiger
@@ -3885,12 +3885,12 @@ Abweichend von Satz 1 Nummer 2 gilt in Fällen des § 28a Absatz 1 Nummer 2 bis 
 <!-- gliederung id="BJNG010900000" ebene="3" -->
 #### Zweiter Unterabschnitt Verfahren
 
-<!-- norm id="BJNE049118311" -->
+<!-- norm id="BJNE049119119" -->
 ##### § 346 Beitragstragung bei Beschäftigten
 
 (1) Die Beiträge werden von den versicherungspflichtig Beschäftigten und den Arbeitgebern je zur Hälfte getragen. Arbeitgeber im Sinne der Vorschriften dieses Titels sind auch die Auftraggeber von Heimarbeiterinnen und Heimarbeitern sowie Träger außerbetrieblicher Ausbildung.
 
-(1a) Bei versicherungspflichtig Beschäftigten, deren beitragspflichtige Einnahme sich nach § 344 Absatz 4 bestimmt, werden die Beiträge abweichend von Absatz 1 Satz 1 getragen
+(1a) Bei versicherungspflichtig Beschäftigten, deren beitragspflichtige Einnahme sich nach § 344 Absatz 3 bestimmt, werden die Beiträge abweichend von Absatz 1 Satz 1 getragen
 
 - 1\. von den versicherungspflichtig Beschäftigten in Höhe der Hälfte des Betrages, der sich ergibt, wenn der Beitragssatz auf die nach Maßgabe von § 20 Absatz 2a Satz 6 des Vierten Buches ermittelte beitragspflichtige Einnahme angewendet wird,
 - 2\. im Übrigen von den Arbeitgebern.
@@ -4732,10 +4732,8 @@ Versicherungsfrei sind Personen in einer Beschäftigung, die im Rahmen des Bunde
 
 Arbeiten in Maßnahmen, die durch das Arbeitsmarktprogramm Flüchtlingsintegrationsmaßnahmen bereitgestellt werden, begründen kein Arbeitsverhältnis im Sinne des Arbeitsrechts und kein Beschäftigungsverhältnis im Sinne des Vierten Buches; die Vorschriften über den Arbeitsschutz und das Bundesurlaubsgesetz mit Ausnahme der Regelungen über das Urlaubsentgelt sind entsprechend anzuwenden. Für Schäden bei der Ausübung ihrer Tätigkeit haften die Teilnehmerinnen und Teilnehmer an den Maßnahmen wie Arbeitnehmerinnen und Arbeitnehmer.
 
-<!-- norm id="BJNE076705311" -->
-#### § 421b Erprobung einer zentralen Servicestelle für anerkennungssuchende Fachkräfte im Ausland
-
-Die Bundesagentur berät im Rahmen eines Modellvorhabens Personen, die sich nicht nur vorübergehend im Ausland aufhalten, zu den Möglichkeiten der Anerkennung ausländischer Berufsabschlüsse und damit im Zusammenhang stehenden aufenthaltsrechtlichen Fragen und begleitet sie bei der Durchführung der entsprechenden Verfahren. Das Modellvorhaben ist bis zum 31. Dezember 2026 befristet. § 363 Absatz 1 Satz 2 findet keine Anwendung.
+<!-- norm id="BJNE076703311" -->
+#### § 421b (weggefallen)
 
 <!-- norm id="BJNE077607311" -->
 #### § 421c Vorübergehende Sonderregelung im Zusammenhang mit Kurzarbeit
@@ -4964,12 +4962,12 @@ Ist der Anspruch auf Arbeitslosengeld vor dem 1. Januar 2010 entstanden, ist § 
 
 (7) § 421s in der am 31. März 2012 geltenden Fassung ist weiterhin anzuwenden auf Maßnahmen, über die die Bundesagentur vor dem 31. März 2012 Verträge mit Trägern geschlossen hat, bis zum Ende der Vertragslaufzeit; § 422 Absatz 1 Nummer 3 gilt insoweit nicht.
 
-<!-- norm id="BJNE074000308" -->
+<!-- norm id="BJNE074001119" -->
 #### § 444 Gesetz zu Änderungen im Bereich der geringfügigen Beschäftigung
 
 (1) Personen, die am 31. Dezember 2012 in einer mehr als geringfügigen Beschäftigung nach § 8 Absatz 1 Nummer 1 oder § 8a in Verbindung mit § 8 Absatz 1 Nummer 1 des Vierten Buches versicherungspflichtig waren, die die Merkmale einer geringfügigen Beschäftigung nach diesen Vorschriften in der ab dem 1. Januar 2013 geltenden Fassung erfüllt, bleiben in dieser Beschäftigung längstens bis zum 31. Dezember 2014 versicherungspflichtig, solange das Arbeitsentgelt 400 Euro monatlich übersteigt. Sie werden auf Antrag von der Versicherungspflicht befreit. Der Antrag ist bei der Agentur für Arbeit zu stellen. Die Befreiung wirkt vom 1. Januar 2013 an, wenn sie bis zum 31. März 2013 beantragt wird, im Übrigen von dem Beginn des Kalendermonats an, der auf den Monat folgt, in dem der Antrag gestellt worden ist. Die Befreiung ist auf diese Beschäftigung beschränkt.
 
-(2) Bei Anwendung des Absatzes 1 gilt § 276b Absatz 1 des Sechsten Buches und bei Anwendung des § 344 Absatz 4 gilt § 276b Absatz 2 des Sechsten Buches entsprechend.
+(2) Bei Anwendung des Absatzes 1 gilt § 276b Absatz 1 des Sechsten Buches und bei Anwendung des § 344 Absatz 3 gilt § 276b Absatz 2 des Sechsten Buches entsprechend.
 
 <!-- norm id="BJNE075300119" -->
 #### § 444a Gesetz zur Stärkung der beruflichen Weiterbildung und des Versicherungsschutzes in der Arbeitslosenversicherung

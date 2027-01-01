@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 3 G v. 1.6.2026 I Nr. 163
 ausfertigung: '2017-12-08'
 quelle: https://www.gesetze-im-internet.de/bimschv_38_2017/
 doknr: BJNR389200017
-builddate: '20261229215652'
+builddate: '20261231220304'
 ---
 
 # Achtunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes (38. BImSchV)
@@ -419,7 +419,7 @@ Die Daten nach Satz 1 sind erstmals für das Verpflichtungsjahr 2021 zu übermit
 <!-- gliederung id="BJNG000900000" ebene="1" -->
 ## Teil 5 Zuständigkeit
 
-<!-- norm id="BJNE002203130" -->
+<!-- norm id="BJNE002204130" -->
 ### § 20 Zuständige Stellen
 
 (1) Das Umweltbundesamt ist zuständig für
@@ -429,7 +429,7 @@ Die Daten nach Satz 1 sind erstmals für das Verpflichtungsjahr 2021 zu übermit
 - 3\. die Ausstellung von Bescheinigungen über die nach § 8 Absatz 2 mitgeteilte energetische Menge elektrischen Stroms und
 - 4\. die Bekanntgabe nach § 7 Absatz 2 und § 8 Absatz 3.
 
-(2) Das Hauptzollamt Frankfurt (Oder) ist zuständig für
+(2) Die Zolldirektion Frankfurt (Oder) ist zuständig für
 
 - 1\. eine Anrechnung von in Straßenfahrzeugen mit Elektroantrieb genutztem elektrischem Strom nach § 5 Absatz 1,
 - 2\. die Anrechnung von biogenem Flüssiggas nach § 12,
@@ -440,7 +440,7 @@ Die Daten nach Satz 1 sind erstmals für das Verpflichtungsjahr 2021 zu übermit
 - 7\. die Überwachung der Erfüllung des Mindestanteils an fortschrittlichen Kraftstoffen nach § 14 und
 - 8\. die Übermittlung der Daten nach § 16.
 
-(3) Zuständige Stelle im Sinne des § 37m Absatz 1 Satz 1 des Bundes-Immissionsschutzgesetzes ist das Hauptzollamt Frankfurt (Oder).
+(3) Zuständige Stelle im Sinne des § 37m Absatz 1 Satz 1 des Bundes-Immissionsschutzgesetzes ist die Zolldirektion Frankfurt (Oder).
 
 <!-- gliederung id="BJNG001000000" ebene="1" -->
 ## Teil 6 Übergangs- und Schlussbestimmungen

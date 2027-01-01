@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 11 G v. 25.9.2026 I Nr. 275
 ausfertigung: '2006-07-15'
 quelle: https://www.gesetze-im-internet.de/energiestg/
 doknr: BJNR153410006
-builddate: '20261229215613'
+builddate: '20261231220214'
 ---
 
 # Energiesteuergesetz (EnergieStG)
@@ -1440,7 +1440,7 @@ Eine weitere Steuerentlastung kann für diese Energieerzeugnisse nicht gewährt 
 <!-- norm id="BJNE005713123" -->
 ### § 55 (weggefallen)
 
-<!-- norm id="BJNE005805123" -->
+<!-- norm id="BJNE005806123" -->
 ### § 56 Steuerentlastung für den Öffentlichen Personennahverkehr
 
 (1) Eine Steuerentlastung wird auf Antrag gewährt für Benzine nach § 2 Abs. 1 Nr. 1, Gasöle nach § 2 Abs. 1 Nr. 4, Erdgas, Flüssiggase und gasförmige Kohlenwasserstoffe sowie ihnen nach § 2 Abs. 4 gleichgestellte Energieerzeugnisse, die nachweislich nach § 2 Abs. 1 Nr. 1, 4 oder Abs. 2 versteuert worden sind und die
@@ -1456,66 +1456,23 @@ verwendet worden sind, wenn in der Mehrzahl der Beförderungsfälle eines Verkeh
 - 1\.
   |  |  |
   |---|---|
-  | für 1 000 Liter Benzine nach § 2<br>Absatz 1 Nummer 1 oder für<br>1 000 Liter Gasöle nach § 2<br>Absatz 1 Nummer 4 | 54,02 EUR, |
-- 2\. für 1 000 kg Flüssiggase nach  
-  § 2 Absatz 2 Nummer 2
-  - a)
-    |  |  |
-    |---|---|
-    | bis zum 31. Dezember 2018 | 13,37 EUR, |
-  - b)
-    |  |  |
-    |---|---|
-    | vom 1. Januar 2019 bis zum<br>31. Dezember 2019 | 16,77 EUR, |
-  - c)
-    |  |  |
-    |---|---|
-    | vom 1. Januar 2020 bis zum<br>31. Dezember 2020 | 20,17 EUR, |
-  - d)
-    |  |  |
-    |---|---|
-    | vom 1. Januar 2021 bis zum<br>31. Dezember 2021 | 23,56 EUR, |
-  - e)
-    |  |  |
-    |---|---|
-    | vom 1. Januar 2022 bis zum<br>31. Dezember 2022 | 27,00 EUR, |
-  für 1 000 kg Flüssiggase nach § 2 Absatz 1 Nummer 8 Buchstabe a
-  - f)
-    |  |  |
-    |---|---|
-    | ab dem 1. Januar 2023 | 30,33 EUR, |
-- 3\. für 1 Megawattstunde Erdgas oder 1 Megawattstunde gasförmige Kohlenwasserstoffe nach § 2 Absatz 2 Nummer 1
-  - a)
-    |  |  |
-    |---|---|
-    | bis zum 31. Dezember 2023 | 1,00 EUR, |
-  - b)
-    |  |  |
-    |---|---|
-    | vom 1. Januar 2024 bis zum<br>31. Dezember 2024 | 1,32 EUR, |
-  - c)
-    |  |  |
-    |---|---|
-    | vom 1. Januar 2025 bis zum<br>31. Dezember 2025 | 1,64 EUR, |
-  - d)
-    |  |  |
-    |---|---|
-    | vom 1. Januar 2026 bis zum<br>31. Dezember 2026 | 1,97 EUR, |
-  - e)
-    |  |  |
-    |---|---|
-    | ab dem 1. Januar 2027 | 2,36 EUR. |
-  Satz 1 gilt für Energieerzeugnisse nach § 2 Absatz 4 sinngemäß.
+  | für 1 000 Liter Benzine nach § 2 Absatz 1 Nummer 1 oder für 1 000 Liter Gasöle<br>nach § 2 Absatz 1 Nummer 4 | 54,02 EUR, |
+- 2\.
+  |  |  |
+  |---|---|
+  | für 1 000 kg Flüssiggase nach § 2 Absatz 1 Nummer 8 Buchstabe a | 30,33 EUR, |
+- 3\.
+  |  |  |
+  |---|---|
+  | für 1 Megawattstunde Erdgas oder 1 Megawattstunde gasförmige Kohlenwasserstoffe<br>nach § 2 Absatz 1 Nummer 7 | 2,36 EUR. |
 
-(3) Eine Steuerentlastung wird nur gewährt, wenn der Entlastungsbetrag nach Absatz 2 mindestens 50 Euro im Kalenderjahr beträgt.
+Satz 1 gilt für Energieerzeugnisse nach § 2 Absatz 4 sinngemäß.
+
+(3) Eine Steuerentlastung wird nur gewährt, wenn der Entlastungsbetrag nach Absatz 2 mindestens 250 Euro im Kalenderjahr beträgt.
 
 (4) Entlastungsberechtigt ist derjenige, der die Energieerzeugnisse verwendet hat.
 
 (5) Die Steuerentlastung wird gewährt nach Maßgabe und bis zum Auslaufen der hierfür erforderlichen Freistellungsanzeige bei der Europäischen Kommission nach der Verordnung (EU) Nr. 651/2014. Das Auslaufen der Freistellungsanzeige ist vom Bundesministerium der Finanzen im Bundesgesetzblatt gesondert bekannt zu geben.
-
-> **Fußnote**
->
-> (+++ § 56: Zur Anwendung vgl. § 68 F 2022-05-24 u. F 2026-04-24 +++)
 
 <!-- norm id="BJNE008802123" -->
 ### § 57 Steuerentlastung für Betriebe der Land- und Forstwirtschaft

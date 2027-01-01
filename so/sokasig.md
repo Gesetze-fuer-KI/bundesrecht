@@ -6,7 +6,7 @@ kurztitel: Sozialkassenverfahrensicherungsgesetz
 ausfertigung: '2017-05-16'
 quelle: https://www.gesetze-im-internet.de/sokasig/
 doknr: BJNR121000017
-builddate: '20261229215605'
+builddate: '20261231220158'
 ---
 
 # Gesetz zur Sicherung der Sozialkassenverfahren im Baugewerbe (SokaSiG)
@@ -15512,7 +15512,7 @@ Für die Durchführung der Verfahren nach diesem Tarifvertrag gilt deutsches Rec
 
 Dieser Tarifvertrag tritt am 1. Januar 2010 in Kraft. Er kann mit einer Frist von sechs Monaten zum 31. Dezember, erstmals zum 31. Dezember 2010 gekündigt werden.
 
-<!-- norm id="BJNE005000000" -->
+<!-- norm id="BJNE005001131" -->
 ### Anlage 33 (zu § 7 Absatz 8)Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) vom 20. Dezember 1999, zuletzt geändert durch Tarifvertrag vom 5. Dezember 2007
 
 **§ 1**
@@ -16044,7 +16044,7 @@ Hat eine Kasse dem Arbeitgeber oder dem Arbeitnehmer gegenüber Leistungen erbra
 
 **Übermittlungspflicht**
 
-Die Kasse ist verpflichtet, der Bundesanstalt für Arbeit, deren Dienststellen und den Hauptzollämtern diejenigen Auskünfte zu erteilen, die zur Beurteilung der ordnungsgemäßen Teilnahme am Urlaubskassenverfahren benötigt werden.
+Die Kasse ist verpflichtet, der Bundesanstalt für Arbeit, deren Dienststellen und den Zolldirektionen diejenigen Auskünfte zu erteilen, die zur Beurteilung der ordnungsgemäßen Teilnahme am Urlaubskassenverfahren benötigt werden.
 
 **§ 31**
 
@@ -16082,7 +16082,7 @@ Für die Durchführung der Verfahren nach diesem Tarifvertrag gilt deutsches Rec
 
 Der Tarifvertrag tritt am 1. Januar 2000 in Kraft, § 7 Abs. 1 jedoch erst am 1. Juli 2000. Statt dessen gilt § 8 Abs. 1 des Tarifvertrages über das Sozialkassenverfahren im Baugewerbe (VTV) vom 12. November 1986 in der Fassung vom 26. Mai 1999, welcher im übrigen am 31. Dezember 1999 außer Kraft tritt. Der Tarifvertrag ist kündbar mit sechsmonatiger Frist zum 31. Dezember, erstmals zum 31. Dezember 2000.
 
-<!-- norm id="BJNE005100000" -->
+<!-- norm id="BJNE005101131" -->
 ### Anlage 34 (zu § 7 Absatz 9)Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) vom 20. Dezember 1999, zuletzt geändert durch Tarifvertrag vom 20. August 2007
 
 **§ 1**
@@ -16614,7 +16614,7 @@ Hat eine Kasse dem Arbeitgeber oder dem Arbeitnehmer gegenüber Leistungen erbra
 
 **Übermittlungspflicht**
 
-Die Kasse ist verpflichtet, der Bundesanstalt für Arbeit, deren Dienststellen und den Hauptzollämtern diejenigen Auskünfte zu erteilen, die zur Beurteilung der ordnungsgemäßen Teilnahme am Urlaubskassenverfahren benötigt werden.
+Die Kasse ist verpflichtet, der Bundesanstalt für Arbeit, deren Dienststellen und den Zolldirektionen diejenigen Auskünfte zu erteilen, die zur Beurteilung der ordnungsgemäßen Teilnahme am Urlaubskassenverfahren benötigt werden.
 
 **§ 31**
 
@@ -16652,7 +16652,7 @@ Für die Durchführung der Verfahren nach diesem Tarifvertrag gilt deutsches Rec
 
 Der Tarifvertrag tritt am 1. Januar 2000 in Kraft, § 7 Abs. 1 jedoch erst am 1. Juli 2000. Statt dessen gilt § 8 Abs. 1 des Tarifvertrages über das Sozialkassenverfahren im Baugewerbe (VTV) vom 12. November 1986 in der Fassung vom 26. Mai 1999, welcher im übrigen am 31. Dezember 1999 außer Kraft tritt. Der Tarifvertrag ist kündbar mit sechsmonatiger Frist zum 31. Dezember, erstmals zum 31. Dezember 2000.
 
-<!-- norm id="BJNE005200000" -->
+<!-- norm id="BJNE005201131" -->
 ### Anlage 35 (zu § 7 Absatz 10)Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) vom 20. Dezember 1999, zuletzt geändert durch Tarifvertrag vom 15. Dezember 2005
 
 **§ 1**
@@ -17192,7 +17192,7 @@ Hat eine Kasse dem Arbeitgeber oder dem Arbeitnehmer gegenüber Leistungen erbra
 
 **Übermittlungspflicht**
 
-Die Kasse ist verpflichtet, der Bundesanstalt für Arbeit, deren Dienststellen und den Hauptzollämtern diejenigen Auskünfte zu erteilen, die zur Beurteilung der ordnungsgemäßen Teilnahme am Urlaubskassenverfahren benötigt werden.
+Die Kasse ist verpflichtet, der Bundesanstalt für Arbeit, deren Dienststellen und den Zolldirektionen diejenigen Auskünfte zu erteilen, die zur Beurteilung der ordnungsgemäßen Teilnahme am Urlaubskassenverfahren benötigt werden.
 
 **§ 31**
 

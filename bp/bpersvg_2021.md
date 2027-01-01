@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 13 G v. 9.1.2026 I Nr. 7
 ausfertigung: '2021-06-09'
 quelle: https://www.gesetze-im-internet.de/bpersvg_2021/
 doknr: BJNR161410021
-builddate: '20261230215602'
+builddate: '20261231220216'
 ---
 
 # Bundespersonalvertretungsgesetz (BPersVG)
@@ -618,10 +618,10 @@ In Dienststellen mit mehr als 10 000 Beschäftigten ist für je angefangene weit
 
 (3) Für Beamtinnen und Beamte im Vorbereitungsdienst sowie Arbeitnehmerinnen und Arbeitnehmer in entsprechender Berufsausbildung gelten die Absätze 1 und 2 sowie die §§ 15 und 16 des Kündigungsschutzgesetzes nicht. Die Absätze 1 und 2 gelten ferner nicht bei der Versetzung oder Abordnung dieser Beschäftigten zu einer anderen Dienststelle im Anschluss an das Ausbildungsverhältnis. Die Mitgliedschaft der in Satz 1 bezeichneten Beschäftigten im Personalrat ruht unbeschadet des § 31, solange sie entsprechend den Erfordernissen ihrer Ausbildung zu einer anderen Dienststelle versetzt oder abgeordnet sind.
 
-<!-- norm id="BJNE005700000" -->
+<!-- norm id="BJNE005701130" -->
 ##### § 56 Besonderer Schutz der Auszubildenden
 
-(1) Beabsichtigt der Arbeitgeber, eine Beschäftigte oder einen Beschäftigten, die oder der in einem Berufsausbildungsverhältnis nach dem Berufsbildungsgesetz, dem Krankenpflegegesetz, dem Pflegeberufegesetz oder dem Hebammengesetz steht und die oder der Mitglied des Personalrats ist, nach erfolgreicher Beendigung des Berufsausbildungsverhältnisses nicht in ein Arbeitsverhältnis auf unbestimmte Zeit zu übernehmen, so hat er dies drei Monate vor Beendigung des Berufsausbildungsverhältnisses der betroffenen Person schriftlich mitzuteilen.
+(1) Beabsichtigt der Arbeitgeber, eine Beschäftigte oder einen Beschäftigten, die oder der in einem Berufsausbildungsverhältnis nach dem Berufsbildungsgesetz, dem Krankenpflegegesetz, dem Pflegeberufegesetz, dem Pflegefachassistenzgesetz oder dem Hebammengesetz steht und die oder der Mitglied des Personalrats ist, nach erfolgreicher Beendigung des Berufsausbildungsverhältnisses nicht in ein Arbeitsverhältnis auf unbestimmte Zeit zu übernehmen, so hat er dies drei Monate vor Beendigung des Berufsausbildungsverhältnisses der betroffenen Person schriftlich mitzuteilen.
 
 (2) Verlangt eine Auszubildende oder ein Auszubildender im Sinne des Absatzes 1, die oder der Mitglied des Personalrats ist, innerhalb der letzten drei Monate vor Beendigung des Berufsausbildungsverhältnisses schriftlich die Weiterbeschäftigung, so gilt im Anschluss an das erfolgreiche Berufsausbildungsverhältnis ein Arbeitsverhältnis auf unbestimmte Zeit als begründet.
 

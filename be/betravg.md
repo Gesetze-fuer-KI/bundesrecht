@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 9 Abs. 2 G v. 25.9.2026 I Nr. 275
 ausfertigung: '1974-12-19'
 quelle: https://www.gesetze-im-internet.de/betravg/
 doknr: BJNR036100974
-builddate: '20260930215531'
+builddate: '20261231220127'
 ---
 
 # Gesetz zur Verbesserung der betrieblichen Altersversorgung (BetrAVG)
@@ -212,10 +212,10 @@ Der Anspruch richtet sich gegen den Versorgungsträger, wenn die versicherungsf�
 <!-- gliederung id="BJNG000400314" ebene="2" -->
 ### Dritter Abschnitt Altersgrenze
 
-<!-- norm id="BJNE001604126" -->
+<!-- norm id="BJNE001605131" -->
 #### § 6 Vorzeitige Altersleistung
 
-Einem Arbeitnehmer, der die Altersrente aus der gesetzlichen Rentenversicherung als Vollrente in Anspruch nimmt, sind auf sein Verlangen nach Erfüllung der Wartezeit und sonstiger Leistungsvoraussetzungen Leistungen der betrieblichen Altersversorgung zu gewähren. Wird die Altersrente aus der gesetzlichen Rentenversicherung auf einen Teilbetrag beschränkt, können die Leistungen der betrieblichen Altersversorgung eingestellt werden. Der ausgeschiedene Arbeitnehmer ist verpflichtet, eine Beschränkung der Altersrente aus der gesetzlichen Rentenversicherung dem Arbeitgeber oder sonstigen Versorgungsträger unverzüglich anzuzeigen.
+Einem Arbeitnehmer, der die Altersrente aus der gesetzlichen Rentenversicherung in Anspruch nimmt, sind auf sein Verlangen nach Erfüllung der Wartezeit und sonstiger Leistungsvoraussetzungen Leistungen der betrieblichen Altersversorgung zu gewähren.
 
 <!-- gliederung id="BJNG000500314" ebene="2" -->
 ### Vierter Abschnitt Insolvenzsicherung

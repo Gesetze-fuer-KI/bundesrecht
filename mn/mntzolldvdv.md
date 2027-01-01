@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 24 Abs. 24 G v. 21.12.2026 I Nr. 432
 ausfertigung: '2017-05-15'
 quelle: https://www.gesetze-im-internet.de/mntzolldvdv/
 doknr: BJNR117910017
-builddate: '20261229215603'
+builddate: '20261231220155'
 ---
 
 # Verordnung über den Vorbereitungsdienst für den mittleren nichttechnischen Zolldienst des Bundes (MntZollDVDV)
@@ -46,14 +46,12 @@ Die Ausbildung vermittelt das fachtheoretische Wissen und die berufspraktischen 
 
 Der Vorbereitungsdienst dauert in der Regel zwei Jahre. Über eine Verkürzung oder Verlängerung des Vorbereitungsdienstes entscheiden die Einstellungsbehörden im Benehmen mit den Ausbildungsbehörden und der Generalzolldirektion.
 
-<!-- norm id="BJNE000501311" -->
+<!-- norm id="BJNE000502311" -->
 ### § 4 Einstellungsbehörden, Ausbildungsbehörden, Dienstaufsicht
 
-(1) Einstellungsbehörden sind die Behörden der Zollverwaltung, die vom Bundesministerium der Finanzen oder bei entsprechender Delegation auf die Generalzolldirektion von dieser als solche bestimmt worden sind. Sie sind für alle beamtenrechtlichen Entscheidungen zuständig, soweit diese Entscheidungen durch diese Verordnung nicht anderen Behörden übertragen werden.
+(1) Einstellungs- und Ausbildungsbehörden sind die Behörden der Zollverwaltung, die vom Bundesministerium der Finanzen oder bei entsprechender Delegation auf die Generalzolldirektion von dieser als solche bestimmt worden sind. Die Einstellungsbehörden sind für alle beamtenrechtlichen Entscheidungen zuständig, soweit diese Entscheidungen durch diese Verordnung nicht anderen Behörden übertragen werden.
 
-(2) Ausbildungsbehörden sind die Hauptzollämter, die vom Bundesministerium der Finanzen oder bei entsprechender Delegation auf die Generalzolldirektion von dieser als solche bestimmt worden sind.
-
-(3) Dienstvorgesetzte oder Dienstvorgesetzter der Auszubildenden ist die Leiterin oder der Leiter der Einstellungsbehörde. Daneben unterstehen die Auszubildenden auch der Dienstaufsicht der Leiterin oder des Leiters der Ausbildungsbehörde, in deren oder dessen Zuständigkeitsbereich sie sich zum jeweiligen Abschnitt der Ausbildung befinden.
+(2) Dienstvorgesetzte oder Dienstvorgesetzter der Auszubildenden ist die Leiterin oder der Leiter der Einstellungsbehörde. Daneben unterstehen die Auszubildenden auch der Dienstaufsicht der Leiterin oder des Leiters der Ausbildungsbehörde, in deren oder dessen Zuständigkeitsbereich sie sich zum jeweiligen Abschnitt der Ausbildung befinden.
 
 <!-- norm id="BJNE000600000" -->
 ### § 5 Nachteilsausgleich im Auswahlverfahren, bei Leistungstests und Prüfungen

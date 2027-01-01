@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 4 G v. 1.6.2026 I Nr. 163
 ausfertigung: '2007-01-29'
 quelle: https://www.gesetze-im-internet.de/bimschv_36/
 doknr: BJNR006010007
-builddate: '20261229215507'
+builddate: '20261231220038'
 ---
 
 # Sechsunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes (36. BImSchV)
@@ -68,10 +68,10 @@ Der Dritte hat der nach § 8 zuständigen Stelle die nach § 37c Absatz 1 Satz 4
 
 Die Verpflichtung nach § 37a Absatz 1 Satz 1 und 2 in Verbindung mit § 37a Absatz 4 des Bundes-Immissionsschutzgesetzes entsteht erst, wenn im Laufe eines Verpflichtungsjahres insgesamt mindestens 5 000 Liter Otto- und Dieselkraftstoffe, die nach § 2 Absatz 1 Nummer 1 und 4 des Energiesteuergesetzes zu versteuern sind, in Verkehr gebracht werden. Satz 1 gilt entsprechend, wenn ausschließlich Ottokraftstoff oder ausschließlich Dieselkraftstoff in Verkehr gebracht wird.
 
-<!-- norm id="BJNE001201116" -->
+<!-- norm id="BJNE001202130" -->
 ## § 8 Zuständige Stelle
 
-Zuständige Stelle im Sinne des § 37d Absatz 1 Satz 1 des Bundes-Immissionsschutzgesetzes ist das Hauptzollamt Frankfurt (Oder), soweit diese Verordnung nichts anderes bestimmt.
+Zuständige Stelle im Sinne des § 37d Absatz 1 Satz 1 des Bundes-Immissionsschutzgesetzes ist die Zolldirektion Frankfurt (Oder), soweit diese Verordnung nichts anderes bestimmt.
 
 <!-- norm id="BJNE001303130" -->
 ## § 9 Tierische Fette und Öle

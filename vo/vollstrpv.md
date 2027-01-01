@@ -7,7 +7,7 @@ stand: Geändert durch Art. 1 V v. 9.10.2026 I Nr. 305
 ausfertigung: '2014-12-04'
 quelle: https://www.gesetze-im-internet.de/vollstrpv/
 doknr: BJNR199600014
-builddate: '20261020215518'
+builddate: '20261231220234'
 ---
 
 # Verordnung über die Höhe und das Verfahren zur Erhebung einer Vollstreckungspauschale bei Inanspruchnahme von Behörden der Bundesfinanzverwaltung zur Vollstreckung öffentlich-rechtlicher Geldforderungen (VollstrPV)
@@ -27,10 +27,10 @@ Quelle: <https://www.gesetze-im-internet.de/vollstrpv/>
 
 Auf Grund des § 19a Absatz 3 des Verwaltungs-Vollstreckungsgesetzes, der durch Artikel 1 Nummer 3 des Gesetzes vom 25. November 2014 (BGBl. I S. 1770) eingefügt worden ist, verordnet das Bundesministerium der Finanzen im Einvernehmen mit dem Bundesministerium für Arbeit und Soziales und dem Bundesministerium für Gesundheit:
 
-<!-- norm id="BJNE000200000" -->
+<!-- norm id="BJNE000201131" -->
 ## § 1 Höhe, erstmalige Überprüfung und Berechnungszeitraum
 
-(1) Die Vollstreckungspauschale gemäß § 19a Absatz 1 des Verwaltungs-Vollstreckungsgesetzes beträgt 9 Euro.
+(1) Die Vollstreckungspauschale gemäß § 19a Absatz 1 des Verwaltungs-Vollstreckungsgesetzes beträgt 6 Euro.
 
 (2) Für die erstmalige Überprüfung der Höhe der Vollstreckungspauschale wird als Berechnungszeitraum die Zeitspanne zwischen dem 1. Juli 2014 und dem 31. Dezember 2016 bestimmt. Für jede weitere Überprüfung werden als Berechnungszeitraum im Sinne des § 19a Absatz 2 des Verwaltungs-Vollstreckungsgesetzes die letzten drei vorhergehenden Kalenderjahre zu Grunde gelegt.
 

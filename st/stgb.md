@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 1 G v. 21.12.2026 I Nr. 396
 ausfertigung: '1871-05-15'
 quelle: https://www.gesetze-im-internet.de/stgb/
 doknr: BJNR001270871
-builddate: '20261221215502'
+builddate: '20261231220004'
 ---
 
 # Strafgesetzbuch (StGB)
@@ -3473,7 +3473,7 @@ um die Bereitschaft anderer zu fördern oder zu wecken, eine solche Tat zu begeh
 
 (6) Gegenstände, auf die sich eine Straftat nach Absatz 3 bezieht, werden eingezogen. § 74a ist anzuwenden.
 
-<!-- norm id="BJNE034105123" -->
+<!-- norm id="BJNE034106129" -->
 #### § 177 Sexueller Übergriff; sexuelle Nötigung; Vergewaltigung
 
 (1) Wer gegen den erkennbaren Willen einer anderen Person sexuelle Handlungen an dieser Person vornimmt oder von ihr vornehmen lässt oder diese Person zur Vornahme oder Duldung sexueller Handlungen an oder von einem Dritten bestimmt, wird mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren bestraft.
@@ -3509,7 +3509,7 @@ um die Bereitschaft anderer zu fördern oder zu wecken, eine solche Tat zu begeh
 
 (8) Auf Freiheitsstrafe nicht unter fünf Jahren ist zu erkennen, wenn der Täter
 
-- 1\. bei der Tat eine Waffe oder ein anderes gefährliches Werkzeug verwendet oder
+- 1\. bei einer Tat nach den Absätzen 1 bis 7 eine Waffe oder ein anderes gefährliches Werkzeug oder Mittel verwendet oder
 - 2\. das Opfer
   - a) bei der Tat körperlich schwer misshandelt oder
   - b) durch die Tat in die Gefahr des Todes bringt.
@@ -4774,7 +4774,7 @@ Der Diebstahl und die Unterschlagung geringwertiger Sachen werden in den Fällen
 
 (2) In minder schweren Fällen ist die Strafe Freiheitsstrafe von sechs Monaten bis zu fünf Jahren.
 
-<!-- norm id="BJNE044003307" -->
+<!-- norm id="BJNE044004129" -->
 #### § 250 Schwerer Raub
 
 (1) Auf Freiheitsstrafe nicht unter drei Jahren ist zu erkennen, wenn
@@ -4787,7 +4787,7 @@ Der Diebstahl und die Unterschlagung geringwertiger Sachen werden in den Fällen
 
 (2) Auf Freiheitsstrafe nicht unter fünf Jahren ist zu erkennen, wenn der Täter oder ein anderer Beteiligter am Raub
 
-- 1\. bei der Tat eine Waffe oder ein anderes gefährliches Werkzeug verwendet,
+- 1\. bei der Tat eine Waffe oder ein anderes gefährliches Werkzeug oder Mittel verwendet,
 - 2\. in den Fällen des Absatzes 1 Nr. 2 eine Waffe bei sich führt oder
 - 3\. eine andere Person
   - a) bei der Tat körperlich schwer mißhandelt oder

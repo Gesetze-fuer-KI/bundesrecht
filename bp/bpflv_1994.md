@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 3c G v. 14.12.2026 I Nr. 383
 ausfertigung: '1994-09-26'
 quelle: https://www.gesetze-im-internet.de/bpflv_1994/
 doknr: BJNR275010994
-builddate: '20261217215530'
+builddate: '20261231220256'
 ---
 
 # Verordnung zur Regelung der Krankenhauspflegesätze (BPflV)
@@ -148,7 +148,7 @@ Die Ergebnisse des leistungsbezogenen Vergleichs sind grundsätzlich bundes- und
 
 (2) Die Krankenhäuser übermitteln die Daten nach Absatz 1 Satz 2 an das Institut für das Entgeltsystem im Krankenhaus. Dieses ermittelt die Ergebnisse des leistungsbezogenen Vergleichs nach Absatz 1 Satz 3 und stellt sie den Vertragsparteien nach § 11 und den Beteiligten nach § 18 Absatz 1 Satz 2 des Krankenhausfinanzierungsgesetzes zur Verfügung. Die Ergebnisse sind so rechtzeitig zu übermitteln, dass sie für die Vorklärung nach § 11 Absatz 5 genutzt werden können. Kommt das Krankenhaus seiner Übermittlungspflicht nach Satz 1 nicht, nicht vollständig oder nicht fristgerecht nach, übermitteln die anderen Vertragsparteien nach § 11 Absatz 1 Satz 1 die Daten nach Absatz 1 Satz 2 auf dessen Anforderung an das Institut für das Entgeltsystem im Krankenhaus.
 
-<!-- norm id="BJNE000810116" -->
+<!-- norm id="BJNE000811129" -->
 ### § 5 Vereinbarung von Zu- und Abschlägen
 
 (1) Die nach § 9 Absatz 1 Nummer 3 vereinbarten Regelungen für bundeseinheitliche Zu- und Abschläge nach § 17d Absatz 2 Satz 4 des Krankenhausfinanzierungsgesetzes sind für die Vertragsparteien nach § 11 verbindlich. Auf Antrag einer Vertragspartei ist zu prüfen, ob bei dem Krankenhaus die Voraussetzungen für einen Zu- oder Abschlag vorliegen. Wurde für einen Tatbestand ein bundeseinheitlicher Zu- oder Abschlagsbetrag festgelegt, der für die Zwecke der Abrechnung gegenüber den Patientinnen und Patienten oder den Kostenträgern auf eine krankenhausindividuelle Bezugsgröße umgerechnet werden muss, so vereinbaren die Vertragsparteien gemäß den bundeseinheitlichen Vereinbarungen den sich daraus ergebenden krankenhausindividuellen Abrechnungsbetrag oder -prozentsatz.
@@ -161,7 +161,7 @@ Die Ergebnisse des leistungsbezogenen Vergleichs sind grundsätzlich bundes- und
 
 (5) Für die Vereinbarung eines Abschlags wegen Nichteinhaltung der Verpflichtung zum Anschluss an die Telematikinfrastruktur nach § 341 Absatz 7 Satz 1 des Fünften Buches Sozialgesetzbuch gilt § 5 Absatz 3e des Krankenhausentgeltgesetzes entsprechend.
 
-(6) Für die Vereinbarung eines Zuschlags für das Speichern von Daten in einer elektronischen Patientenakte nach § 341 des Fünften Buches Sozialgesetzbuch gilt § 5 Absatz 3g des Krankenhausentgeltgesetzes entsprechend.
+(6) (weggefallen)
 
 (7) Die Vertragsparteien nach § 11 vereinbaren für die Zeit ab dem 1. Januar 2025 einen Abschlag in Höhe von bis zu 2 Prozent des Rechnungsbetrags für jeden voll- und teilstationären Fall, sofern ein Krankenhaus nicht sämtliche in § 19 Absatz 1 Satz 1 Nummer 2 bis 6 der Krankenhausstrukturfonds-Verordnung aufgezählten digitalen Dienste bereitstellt. Zu- und Abschläge nach den Absätzen 3 bis 5 und nach § 7 Satz 1 Nummer 3 und Satz 3 sind bei der Berechnung des Abschlags nicht zu berücksichtigen. Das Nähere zur Umsetzung des Abschlags regeln der Spitzenverband Bund der Krankenkassen und die Deutsche Krankenhausgesellschaft in der Vereinbarung nach § 377 Absatz 3 des Fünften Buches Sozialgesetzbuch. Dabei haben sie auch Regelungen zu vereinbaren, die die konkrete Höhe des Abschlags danach festlegen, wie viele der in § 19 Absatz 1 Satz 1 Nummer 2 bis 6 der Krankenhausstrukturfonds-Verordnung aufgezählten digitalen Dienste nicht bereitgestellt sind und wie oft die bereitgestellten Dienste tatsächlich genutzt werden.
 

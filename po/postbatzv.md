@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 1 V v. 16.12.2026 I Nr. 400
 ausfertigung: '2015-12-07'
 quelle: https://www.gesetze-im-internet.de/postbatzv/
 doknr: BJNR220410015
-builddate: '20261222215602'
+builddate: '20261231220238'
 ---
 
 # Verordnung über die Bewilligung von Altersteilzeit und die Gewährung eines Altersteilzeitzuschlags für die Beamtinnen und Beamten bei der Deutschen Post AG (PostBATZV)
@@ -49,12 +49,12 @@ Beamtinnen und Beamte, die unter Anerkennung des dienstlichen Interesses beurlau
 
 (4) Nach Absatz 1 gewährte Altersteilzeit wird auf die Quote nach § 93 Absatz 4 Satz 1 des Bundesbeamtengesetzes angerechnet. Die Ausschlusskriterien nach § 93 Absatz 4 Satz 2 des Bundesbeamtengesetzes sind auf die Bewilligung von Altersteilzeit nach Absatz 1 nicht anzuwenden.
 
-<!-- norm id="BJNE000201119" -->
+<!-- norm id="BJNE000202119" -->
 ## § 2 Post-Altersteilzeitzuschlag
 
 (1) Beamtinnen und Beamten, denen Altersteilzeit nach § 1 bewilligt worden ist, erhalten einen nicht ruhegehaltfähigen Zuschlag zur Besoldung (Post-Altersteilzeitzuschlag).
 
-(2) Der Post-Altersteilzeitzuschlag wird gewährt in Höhe des Unterschiedsbetrages zwischen der Nettobesoldung, die sich aus dem Umfang der Teilzeitbeschäftigung ergibt, und dem in Absatz 4 festgelegten Prozentsatz der Nettobesoldung, die nach der bisherigen Arbeitszeit, die für die Bemessung der ermäßigten Arbeitszeit während der Altersteilzeit zugrunde gelegt worden ist, den Beamtinnen und Beamten mit begrenzter Dienstfähigkeit (§ 45 des Bundesbeamtengesetzes) unter Berücksichtigung der Besoldung nach § 6a des Bundesbesoldungsgesetzes, zustehen würde. Zur Ermittlung dieser letztgenannten Nettobesoldung ist die Bruttobesoldung um die Lohnsteuer entsprechend der individuellen Steuerklasse (§§ 38a, 38b des Einkommensteuergesetzes), den Solidaritätszuschlag (§ 4 Satz 1 des Solidaritätszuschlaggesetzes 1995) und um einen Abzug in Höhe von 8 Prozent der Lohnsteuer zu vermindern; Freibeträge (§ 39a des Einkommensteuergesetzes) oder sonstige individuelle Merkmale werden nicht berücksichtigt.
+(2) Der Post-Altersteilzeitzuschlag wird gewährt in Höhe des Unterschiedsbetrages zwischen der Nettobesoldung, die sich aus dem Umfang der Teilzeitbeschäftigung ergibt, und dem in Absatz 4 festgelegten Prozentsatz der Nettobesoldung, die nach der bisherigen Arbeitszeit, die für die Bemessung der ermäßigten Arbeitszeit während der Altersteilzeit zugrunde gelegt worden ist, den Beamtinnen und Beamten mit begrenzter Dienstfähigkeit (§ 45 des Bundesbeamtengesetzes) unter Berücksichtigung der Besoldung nach § 6a des Bundesbesoldungsgesetzes, zustehen würde. Zur Ermittlung dieser letztgenannten Nettobesoldung ist die Bruttobesoldung um die Lohnsteuer entsprechend der individuellen Steuerklasse (§§ 38a und 38b des Einkommensteuergesetzes) und entsprechend der dem Arbeitgeber als Lohnsteuerabzugsmerkmal bereitgestellten Beiträge für eine private Krankenversicherung und für eine private Pflege-Pflichtversicherung (§ 10 Absatz 1 Nummer 3 Buchstabe a und b und § 39b Absatz 2 Nummer 3 Buchstabe d des Einkommensteuergesetzes), den Solidaritätszuschlag (§ 4 Satz 1 des Solidaritätszuschlaggesetzes 1995) und um einen Abzug in Höhe von 8 Prozent der Lohnsteuer zu vermindern; Freibeträge (§ 39a des Einkommensteuergesetzes) oder sonstige individuelle Merkmale werden nicht berücksichtigt.
 
 (3) Brutto- und Nettobesoldung im Sinne des Absatzes 2 sind
 

@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 425
 ausfertigung: '2016-10-13'
 quelle: https://www.gesetze-im-internet.de/windseeg/
 doknr: BJNR231000016
-builddate: '20261228215555'
+builddate: '20261231220242'
 ---
 
 # Gesetz zur Entwicklung und Förderung der Windenergie auf See (WindSeeG)
@@ -106,20 +106,20 @@ Das genaue Ausschreibungsvolumen und die Verteilung des Ausschreibungsvolumens a
 
 (4) Nicht zentral voruntersuchte Flächen werden ab dem Jahr 2023 jährlich zum Gebotstermin 1. Juni entsprechend den Festlegungen des Flächenentwicklungsplans ausgeschrieben.
 
-<!-- norm id="BJNE000406128" -->
+<!-- norm id="BJNE000407128" -->
 ### § 3 Begriffsbestimmungen
 
 Im Sinn dieses Gesetzes ist oder sind
 
 - 1\. „Beschleunigungsflächen“ Flächen, die für die Errichtung und den Betrieb von Windenergieanlagen auf See nach § 5 besonders geeignet sind, und solche nach § 8a,
-- 2\. „Cluster“ die im Bundesfachplan Offshore nach § 17a des Energiewirtschaftsgesetzes festgelegten Räume für Windenergieanlagen auf See,
-- 3\. „clusterinterne Kapazitätsknappheit“ die Überschreitung der Kapazität, die auf einer vorhandenen oder im bestätigten Offshore-Netzentwicklungsplan nach den §§ 17b und 17c des Energiewirtschaftsgesetzes vorgesehenen Offshore-Anbindungsleitung für die bestehenden Projekte in einem Cluster zur Verfügung steht; als clusterinterne Knappheit gilt es auch, wenn bei einer clusterübergreifenden Anbindung, die in dem vorbehaltlos bestätigten Offshore-Netzentwicklungsplan nach den §§ 17b und 17c des Energiewirtschaftsgesetzes vorgesehen ist, die Kapazität durch ein bestehendes Projekt aus einem anderen Cluster überschritten wird, das ausnahmsweise über eine solche clusterübergreifende Anbindung angeschlossen werden kann,
+- 2\. „Cluster“ die im Bundesfachplan Offshore festgelegten Räume für Windenergieanlagen auf See,
+- 3\. „clusterinterne Kapazitätsknappheit“ die Überschreitung der Kapazität, die auf einer vorhandenen oder im bestätigten Offshore-Netzentwicklungsplan vorgesehenen Offshore-Anbindungsleitung für die bestehenden Projekte in einem Cluster zur Verfügung steht; als clusterinterne Knappheit gilt es auch, wenn bei einer clusterübergreifenden Anbindung, die in dem vorbehaltlos bestätigten Offshore-Netzentwicklungsplan vorgesehen ist, die Kapazität durch ein bestehendes Projekt aus einem anderen Cluster überschritten wird, das ausnahmsweise über eine solche clusterübergreifende Anbindung angeschlossen werden kann,
 - 4\. „Gebiete“ Bereiche in der ausschließlichen Wirtschaftszone oder im Küstenmeer für die Errichtung und den Betrieb von Windenergieanlagen auf See, die an das Netz angeschlossen werden,
 - 5\. „Flächen“ Bereiche innerhalb von Gebieten, auf denen Windenergieanlagen auf See, die an das Netz angeschlossen werden, in räumlichem Zusammenhang errichtet werden sollen und für die deshalb eine gemeinsame Ausschreibung erfolgt,
 - 6\. „Offshore-Anbindungsleitungen“ Anbindungsleitungen von den Netzverknüpfungspunkten an Land zu
   - a) den Verknüpfungspunkten zur direkten Anbindung von Windenergieanlagen auf See an die Konverter- oder Umspannplattformen der Übertragungsnetzbetreiber oder
   - b) den Umspannanlagen der Betreiber von Windenergieanlagen auf See,
-  jeweils einschließlich der land- und seeseitig erforderlichen technischen und baulichen Nebeneinrichtungen, die unmittelbar und ausschließlich der Errichtung und dem Betrieb der Anbindungsleitungen im Sinne des § 17d Absatz 1 Satz 1 des Energiewirtschaftsgesetzes dienen,
+  jeweils einschließlich der land- und seeseitig erforderlichen technischen und baulichen Nebeneinrichtungen, die unmittelbar und ausschließlich der Errichtung und dem Betrieb der Anbindungsleitungen im Sinne des § 17g Absatz 1 Satz 1 des Energiewirtschaftsgesetzes dienen,
 - 7\. „Pilotwindenergieanlage auf See“ die jeweils ersten drei Windenergieanlagen auf See eines Typs, mit denen nachweislich eine wesentliche, weit über den Stand der Technik hinausgehende Innovation erprobt wird; die Innovation kann insbesondere die Generatorleistung, den Rotordurchmesser, die Nabenhöhe, den Turmtypen oder die Gründungsstruktur betreffen,
 - 8\. „sonstige Energiegewinnungsanlage“ jede Anlage zur Erzeugung von Strom auf See aus anderen erneuerbaren Energien als Wind, insbesondere aus Wasserkraft einschließlich der Wellen-, Gezeiten-, Salzgradienten- und Strömungsenergie, oder zur Erzeugung anderer Energieträger, insbesondere Gas, oder anderer Energieformen, insbesondere thermischer Energie,
 - 9\. „sonstige Energiegewinnungsbereiche“ Bereiche außerhalb von Gebieten, auf denen Windenergieanlagen auf See und sonstige Energiegewinnungsanlagen, die jeweils nicht an das Netz angeschlossen werden, in räumlichem Zusammenhang errichtet werden können,
@@ -149,7 +149,7 @@ Im Sinn dieses Gesetzes ist oder sind
 
 (3) Der Flächenentwicklungsplan kann für Windenergieanlagen auf See und sonstige Energiegewinnungsanlagen, die jeweils nicht an das Netz angeschlossen werden, Festlegungen mit dem Ziel treffen, die praktische Erprobung und Umsetzung von innovativen Konzepten für nicht an das Netz angeschlossene Energiegewinnung räumlich geordnet und flächensparsam zu ermöglichen. Der Flächenentwicklungsplan kann Festlegungen nach Satz 1 auch für Leitungen oder Kabel treffen, die Energie oder Energieträger aus Windenergieanlagen auf See oder sonstigen Energiegewinnungsanlagen aus sonstigen Energiegewinnungsbereichen abführen.
 
-<!-- norm id="BJNE000607128" -->
+<!-- norm id="BJNE000608128" -->
 #### § 5 Gegenstand des Flächenentwicklungsplans
 
 (1) Der Flächenentwicklungsplan enthält für den Zeitraum ab dem Jahr 2026 für die ausschließliche Wirtschaftszone und nach Maßgabe der folgenden Bestimmungen für das Küstenmeer Festlegungen über
@@ -166,7 +166,7 @@ Im Sinn dieses Gesetzes ist oder sind
 - 10\. Trassen oder Trassenkorridore für mögliche Verbindungen der in den Nummern 1, 2, 6, 7 und 9 genannten Anlagen, Trassen oder Trassenkorridore untereinander und
 - 11\. standardisierte Technikgrundsätze und Planungsgrundsätze.
 
-Darüber hinaus kann der Flächenentwicklungsplan wesentliche Zwischenschritte für den gemeinsamen Realisierungsfahrplan nach § 17d Absatz 2 des Energiewirtschaftsgesetzes vorgeben.
+Darüber hinaus kann der Flächenentwicklungsplan wesentliche Zwischenschritte für den gemeinsamen Realisierungsfahrplan nach § 17g Absatz 2 des Energiewirtschaftsgesetzes vorgeben.
 
 (2) Der Flächenentwicklungsplan kann
 
@@ -205,7 +205,7 @@ Besonders sensible Gebiete im Sinne von Satz 7 Nummer 1 sind das in der Anlage z
 - 4\. sie die Sicherheit der Landes- und Bündnisverteidigung beeinträchtigen oder
 - 5\. das Gebiet, die Fläche oder der sonstige Energiegewinnungsbereich nicht mit dem Schutzzweck einer nach § 57 des Bundesnaturschutzgesetzes erlassenen Schutzgebietsverordnung vereinbar sind; dabei sind Festlegungen zulässig, wenn sie nach § 34 Absatz 2 des Bundesnaturschutzgesetzes nicht zu erheblichen Beeinträchtigungen der für den Schutzzweck der jeweiligen Schutzgebietsverordnung maßgeblichen Bestandteile des Gebietes führen können oder wenn sie die Anforderungen nach § 34 Absatz 3 bis 5 des Bundesnaturschutzgesetzes erfüllen.
 
-Bei der Abwägung sind das überragende öffentliche Interesse an der Errichtung von Windenergieanlagen auf See und Offshore-Anbindungsleitungen und deren Bedeutung für die öffentliche Gesundheit und Sicherheit nach § 1 Absatz 3 sowie das nach § 4 des Wasserstoffbeschleunigungsgesetzes bestehende überragende öffentliche Interesse an der Errichtung oder dem Betrieb von Anlagen oder Leitungen nach § 2 Absatz 1 des Wasserstoffbeschleunigungsgesetzes und deren Bedeutung für die öffentliche Sicherheit zu berücksichtigen. Soweit das Gebiet oder die Fläche in einem vom Bundesfachplan Offshore nach § 17a des Energiewirtschaftsgesetzes festgelegten Cluster oder einem Vorrang-, Vorbehalts- oder Eignungsgebiet eines Raumordnungsplans nach § 17 Absatz 1 Satz 1 des Raumordnungsgesetzes liegt, muss die Zulässigkeit der Festlegungen nach Absatz 1 Nummer 1 und 2 nur geprüft werden, soweit zusätzliche oder andere erhebliche Gesichtspunkte erkennbar oder Aktualisierungen und Vertiefungen der Prüfung erforderlich sind. Zur Vermeidung von Mehrfachprüfungen ist bei der Festlegung des Untersuchungsrahmens im Rahmen der Strategischen Umweltprüfung zu bestimmen, auf welcher Stufe des mehrstufigen Planungs- und Zulassungsprozesses bestimmte Umweltauswirkungen schwerpunktmäßig zu prüfen sind. Dabei sind Art und Umfang der Umweltauswirkungen, fachliche Erfordernisse sowie Inhalt und Entscheidungsgegenstand des Flächenentwicklungsplans zu berücksichtigen. Die Umweltprüfung ist auf zusätzliche oder andere erhebliche Umweltauswirkungen sowie auf erforderliche Aktualisierungen und Vertiefungen zu beschränken. Für durch ein Land ausgewiesene Gebiete und Flächen im Küstenmeer stellt das Land sämtliche Informationen und Unterlagen einschließlich derjenigen, die für die Strategische Umweltprüfung erforderlich sind, zur Verfügung, die für die Prüfung benötigt werden, ob die Festlegung dieser Gebiete und Flächen zulässig ist.
+Bei der Abwägung sind das überragende öffentliche Interesse an der Errichtung von Windenergieanlagen auf See und Offshore-Anbindungsleitungen und deren Bedeutung für die öffentliche Gesundheit und Sicherheit nach § 1 Absatz 3 sowie das nach § 4 des Wasserstoffbeschleunigungsgesetzes bestehende überragende öffentliche Interesse an der Errichtung oder dem Betrieb von Anlagen oder Leitungen nach § 2 Absatz 1 des Wasserstoffbeschleunigungsgesetzes und deren Bedeutung für die öffentliche Sicherheit zu berücksichtigen. Soweit das Gebiet oder die Fläche in einem vom Bundesfachplan Offshore festgelegten Cluster oder einem Vorrang-, Vorbehalts- oder Eignungsgebiet eines Raumordnungsplans nach § 17 Absatz 1 Satz 1 des Raumordnungsgesetzes liegt, muss die Zulässigkeit der Festlegungen nach Absatz 1 Nummer 1 und 2 nur geprüft werden, soweit zusätzliche oder andere erhebliche Gesichtspunkte erkennbar oder Aktualisierungen und Vertiefungen der Prüfung erforderlich sind. Zur Vermeidung von Mehrfachprüfungen ist bei der Festlegung des Untersuchungsrahmens im Rahmen der Strategischen Umweltprüfung zu bestimmen, auf welcher Stufe des mehrstufigen Planungs- und Zulassungsprozesses bestimmte Umweltauswirkungen schwerpunktmäßig zu prüfen sind. Dabei sind Art und Umfang der Umweltauswirkungen, fachliche Erfordernisse sowie Inhalt und Entscheidungsgegenstand des Flächenentwicklungsplans zu berücksichtigen. Die Umweltprüfung ist auf zusätzliche oder andere erhebliche Umweltauswirkungen sowie auf erforderliche Aktualisierungen und Vertiefungen zu beschränken. Für durch ein Land ausgewiesene Gebiete und Flächen im Küstenmeer stellt das Land sämtliche Informationen und Unterlagen einschließlich derjenigen, die für die Strategische Umweltprüfung erforderlich sind, zur Verfügung, die für die Prüfung benötigt werden, ob die Festlegung dieser Gebiete und Flächen zulässig ist.
 
 (4) Im Flächenentwicklungsplan werden einzelne Flächen nach Absatz 1 Nummer 2 und gebietsübergreifend die zeitliche Reihenfolge, in der die Flächen zur Ausschreibung kommen sollen, mit dem Ziel festgelegt, dass ab dem Jahr 2026 Windenergieanlagen auf See auf diesen Flächen in Betrieb genommen und zeitgleich die zur Anbindung dieser Flächen jeweils erforderlichen Offshore-Anbindungsleitungen fertiggestellt werden sowie jeweils vorhandene Offshore-Anbindungsleitungen effizient genutzt und ausgelastet werden. Kriterien für die Festlegung der Flächen und die zeitliche Reihenfolge ihrer Ausschreibung sind insbesondere
 
@@ -253,13 +253,13 @@ Die Bundesnetzagentur prüft die Stellungnahme in Abstimmung mit dem Bundesamt f
 >
 > (+++ § 6: zur Anwendung vgl. § 8 Abs. 4 Satz 2 +++)
 
-<!-- norm id="BJNE000800000" -->
+<!-- norm id="BJNE000801128" -->
 #### § 7 Übergang vom Bundesfachplan Offshore und vom Offshore-Netzentwicklungsplan
 
 Für Festlegungen ab dem Jahr 2026 werden
 
-- 1\. die bisher im Bundesfachplan Offshore nach § 17a des Energiewirtschaftsgesetzes getroffenen Festlegungen durch die im Flächenentwicklungsplan nach § 5 getroffenen Festlegungen abgelöst und
-- 2\. die bisher im Offshore-Netzentwicklungsplan nach den §§ 17b und 17c des Energiewirtschaftsgesetzes getroffenen Festlegungen teilweise durch die im Flächenentwicklungsplan nach § 5 und teilweise durch die im Netzentwicklungsplan nach den §§ 12b und 12c des Energiewirtschaftsgesetzes getroffenen Festlegungen abgelöst.
+- 1\. die bisher im Bundesfachplan Offshore getroffenen Festlegungen durch die im Flächenentwicklungsplan nach § 5 getroffenen Festlegungen abgelöst und
+- 2\. die bisher im Offshore-Netzentwicklungsplan getroffenen Festlegungen teilweise durch die im Flächenentwicklungsplan nach § 5 und teilweise durch die im Netzentwicklungsplan nach den §§ 12b und 12c des Energiewirtschaftsgesetzes getroffenen Festlegungen abgelöst.
 
 <!-- norm id="BJNE000904128" -->
 #### § 8 Änderung und Fortschreibung des Flächenentwicklungsplans
@@ -387,10 +387,10 @@ Das Bundesministerium für Wirtschaft und Energie kann die Ermächtigung zum Erl
 
 (7) Lässt die Bundesnetzagentur die zentrale Voruntersuchung nach § 11 Absatz 1 durch eine andere Behörde im Auftrag wahrnehmen, übermittelt diese zum Abschluss des Verfahrens die Untersuchungsergebnisse und Unterlagen aus der zentralen Voruntersuchung und die festgestellte zu installierende Leistung nach Absatz 5 unverzüglich im Anschluss an die Bekanntmachung nach Absatz 5 an die Bundesnetzagentur, sofern die Eignung der Fläche festgestellt wurde. Die Übermittlung kann elektronisch erfolgen.
 
-<!-- norm id="BJNE001401119" -->
+<!-- norm id="BJNE001402128" -->
 #### § 13 Errichtung und Betrieb von Offshore-Anbindungsleitungen
 
-Die Errichtung und der Betrieb der Offshore-Anbindungsleitungen, die zur Anbindung der ausgeschriebenen Flächen erforderlich sind, sind nicht Gegenstand der Voruntersuchung; sie richten sich nach § 17d des Energiewirtschaftsgesetzes.
+Die Errichtung und der Betrieb der Offshore-Anbindungsleitungen, die zur Anbindung der ausgeschriebenen Flächen erforderlich sind, sind nicht Gegenstand der Voruntersuchung; sie richten sich nach § 17g des Energiewirtschaftsgesetzes.
 
 <!-- gliederung id="BJNG000500000" ebene="1" -->
 ## Teil 3 Ausschreibungen
@@ -398,7 +398,7 @@ Die Errichtung und der Betrieb der Offshore-Anbindungsleitungen, die zur Anbindu
 <!-- gliederung id="BJNG000600000" ebene="2" -->
 ### Abschnitt 1 Allgemeine Bestimmungen
 
-<!-- norm id="BJNE001501119" -->
+<!-- norm id="BJNE001502128" -->
 #### § 14 Wettbewerbliche Bestimmung des Zuschlagsberechtigten
 
 (1) Betreiber, die Windenergieanlagen auf See nach dem 31. Dezember 2020 in der ausschließlichen Wirtschaftszone und im Küstenmeer in Betrieb nehmen, haben für den Strom, der in diesen Anlagen erzeugt wird, einen Anspruch nach § 19 Absatz 1 des Erneuerbare-Energien-Gesetzes nur, solange und soweit für die jeweilige Windenergieanlage auf See ein von der Bundesnetzagentur nach den §§ 20, 21 oder 34 erteilter Zuschlag wirksam ist. Gleiches gilt für einen Zuschlag nach § 23 in der Fassung vom 10. Dezember 2020.
@@ -412,7 +412,7 @@ Die Zuordnung der Flächen für die Verteilung auf die Ausschreibungen nach Satz
 
 (3) Die Bundesnetzagentur kann Ausschreibungen nach Absatz 2 Satz 1 Nummer 1 nach Maßgabe einer Verwaltungsvereinbarung im Auftrag durch das Bundesamt für Seeschifffahrt und Hydrographie wahrnehmen lassen. In diesen Fällen nimmt das Bundesamt für Seeschifffahrt und Hydrographie die Aufgaben der für die Ausschreibung nach Absatz 2 Satz 1 Nummer 1 zuständigen Stelle im Sinn dieses Gesetzes wahr. Die Bundesnetzagentur macht eine Aufgabenwahrnehmung durch das Bundesamt für Seeschifffahrt und Hydrographie nach § 98 Nummer 2 bekannt.
 
-(4) Sofern bis zum Zeitpunkt der Bekanntmachung der Ausschreibung die Voraussetzungen vorliegen, um bereits erteilte Zuschläge nach § 82 Absatz 3 zu widerrufen oder Netzanbindungskapazitäten nach § 17d Absatz 6 Satz 3 des Energiewirtschaftsgesetzes in der vor dem 1. Januar 2017 geltenden Fassung zu entziehen, oder die auflösende Bedingung nach § 20 Absatz 1 Satz 2 oder § 54 Absatz 1 Satz 2 eingetreten ist, sollen die Bundesnetzagentur und das Bundesamt für Seeschifffahrt und Hydrographie nach gegenseitiger Abstimmung das Ausschreibungsvolumen erhöhen, wenn und soweit die Erreichung der Ausbauziele nach § 1 Absatz 2 andernfalls gefährdet ist. Dies ist auch auf Fälle anzuwenden, in denen die zentrale Voruntersuchung der Flächen, die nach dem Flächenentwicklungsplan in dem Kalenderjahr zur Ausschreibung kommen sollen, nicht rechtzeitig abgeschlossen ist. Bei der Auswahl der Flächen, die nach diesem Absatz ausnahmsweise abweichend vom Flächenentwicklungsplan zur Ausschreibung kommen, sind zu beachten
+(4) Sofern bis zum Zeitpunkt der Bekanntmachung der Ausschreibung die Voraussetzungen vorliegen, um bereits erteilte Zuschläge nach § 82 Absatz 3 zu widerrufen oder Netzanbindungskapazitäten nach § 17g Absatz 6 Satz 3 des Energiewirtschaftsgesetzes in der vor dem 1. Januar 2017 geltenden Fassung zu entziehen, oder die auflösende Bedingung nach § 20 Absatz 1 Satz 2 oder § 54 Absatz 1 Satz 2 eingetreten ist, sollen die Bundesnetzagentur und das Bundesamt für Seeschifffahrt und Hydrographie nach gegenseitiger Abstimmung das Ausschreibungsvolumen erhöhen, wenn und soweit die Erreichung der Ausbauziele nach § 1 Absatz 2 andernfalls gefährdet ist. Dies ist auch auf Fälle anzuwenden, in denen die zentrale Voruntersuchung der Flächen, die nach dem Flächenentwicklungsplan in dem Kalenderjahr zur Ausschreibung kommen sollen, nicht rechtzeitig abgeschlossen ist. Bei der Auswahl der Flächen, die nach diesem Absatz ausnahmsweise abweichend vom Flächenentwicklungsplan zur Ausschreibung kommen, sind zu beachten
 
 - 1\. die übrigen Festlegungen im Flächenentwicklungsplan sowie
 - 2\. die Kriterien zur Flächenfestlegung und zur zeitlichen Reihenfolge nach § 5 Absatz 4.
@@ -421,7 +421,7 @@ Wird das Ausschreibungsvolumen nach diesem Absatz angepasst, so muss der Fläche
 
 (5) Pilotwindenergieanlagen auf See können abweichend von den Absätzen 1 und 2 einen Zahlungsanspruch nach § 19 Absatz 1 des Erneuerbare-Energien-Gesetzes nach Maßgabe von Teil 5 haben.
 
-<!-- norm id="BJNE008901128" -->
+<!-- norm id="BJNE008902128" -->
 #### § 14a Ergänzende Kapazitätszuweisung
 
 (1) Sofern die Netzanbindungskapazität einer Offshore-Anbindungsleitung nicht vollständig durch zugewiesene Netzanbindungskapazität oder Netzanbindungszusagen nach § 118 Absatz 12 des Energiewirtschaftsgesetzes in der am 28. Dezember 2023 geltenden Fassung gebunden ist, kann die Bundesnetzagentur die auf der Offshore-Anbindungsleitung verbleibende Netzanbindungskapazität den an die Offshore-Anbindungsleitung angeschlossenen Windenergieanlagen auf See proportional zu ihrer zugewiesenen oder zugesagten Netzanbindungskapazität befristet zur zusätzlichen Nutzung zuweisen, sofern
@@ -429,7 +429,7 @@ Wird das Ausschreibungsvolumen nach diesem Absatz angepasst, so muss der Fläche
 - 1\. die Kapazität nach einer Prognose der Bundesnetzagentur mindestens für die Dauer von sechs Monaten ungenutzt wäre und
 - 2\. maximal 15 Prozent der insgesamt auf der Offshore-Anbindungsleitung verfügbaren Netzanbindungskapazität betroffen sind.
 
-Die Zuweisung nach Satz 1 ist befristet bis spätestens zum Ablauf des Zeitpunkts, der in § 17d Absatz 5 Satz 1 des Energiewirtschaftsgesetzes für die jeweiligen Windenergieanlagen auf See festgelegt ist. Auf übereinstimmende Erklärung aller Betreiber der angeschlossenen Windenergieanlagen auf See kann die Bundesnetzagentur eine von der proportionalen Verteilung nach Satz 1 abweichende Verteilung der Kapazität auf die angeschlossenen Windenergieanlagen auf See vornehmen. Die Bundesnetzagentur kann ferner eine von der proportionalen Verteilung nach Satz 1 abweichende Verteilung vornehmen, wenn dies aus technischen Gründen erforderlich ist.
+Die Zuweisung nach Satz 1 ist befristet bis spätestens zum Ablauf des Zeitpunkts, der in § 17g Absatz 5 Satz 1 des Energiewirtschaftsgesetzes für die jeweiligen Windenergieanlagen auf See festgelegt ist. Auf übereinstimmende Erklärung aller Betreiber der angeschlossenen Windenergieanlagen auf See kann die Bundesnetzagentur eine von der proportionalen Verteilung nach Satz 1 abweichende Verteilung der Kapazität auf die angeschlossenen Windenergieanlagen auf See vornehmen. Die Bundesnetzagentur kann ferner eine von der proportionalen Verteilung nach Satz 1 abweichende Verteilung vornehmen, wenn dies aus technischen Gründen erforderlich ist.
 
 (2) Die Bundesnetzagentur entscheidet über einen Antrag auf ergänzende Kapazitätszuweisung innerhalb von drei Monaten, sofern das Repowering nach § 89 nicht zu einer Erhöhung der Kapazität einer Anlage um mehr als 15 Prozent führt. Dies gilt nicht bei begründeten Sicherheitsbedenken oder einer technischen Inkompatibilität mit Netzkomponenten.
 
@@ -554,7 +554,7 @@ Die Zweckbindung der Zahlungen nach § 57 gilt entsprechend.
 
 (2) Der vom bezuschlagten Bieter zu zahlende Gesamtbetrag ergibt sich, indem die zweite Gebotskomponente des bezuschlagten Gebots mit dem Ausschreibungsvolumen der ausgeschriebenen Fläche nach § 16 Satz 2 Nummer 2 multipliziert wird.
 
-<!-- norm id="BJNE002503119" -->
+<!-- norm id="BJNE002504128" -->
 #### § 24 Rechtsfolgen des Zuschlags
 
 (1) Mit der Erteilung des Zuschlags nach § 20 oder § 21 hat der bezuschlagte Bieter
@@ -562,10 +562,10 @@ Die Zweckbindung der Zahlungen nach § 57 gilt entsprechend.
 - 1\. das ausschließliche Recht zur Durchführung eines Planfeststellungsverfahrens nach Teil 4 Abschnitt 1 zur Errichtung und zum Betrieb von Windenergieanlagen auf See auf der jeweiligen Fläche,
 - 2\. Anspruch auf die Marktprämie nach § 19 des Erneuerbare-Energien-Gesetzes für Strom aus Windenergieanlagen auf See im Umfang der bezuschlagten Gebotsmenge auf der jeweiligen Fläche, solange und soweit die weiteren Voraussetzungen für den Anspruch nach § 19 des Erneuerbare-Energien-Gesetzes erfüllt sind, und
 - 3\. im Umfang der bezuschlagten Gebotsmenge Anspruch auf
-  - a) den Anschluss der Windenergieanlagen auf See auf der jeweiligen Fläche an die im Flächenentwicklungsplan festgelegte Offshore-Anbindungsleitung ab dem verbindlichen Fertigstellungstermin nach § 17d Absatz 2 Satz 8 des Energiewirtschaftsgesetzes und
-  - b) eine zugewiesene Netzanbindungskapazität auf der im Flächenentwicklungsplan festgelegten Offshore-Anbindungsleitung ab dem verbindlichen Fertigstellungstermin nach § 17d Absatz 2 Satz 8 des Energiewirtschaftsgesetzes.
+  - a) den Anschluss der Windenergieanlagen auf See auf der jeweiligen Fläche an die im Flächenentwicklungsplan festgelegte Offshore-Anbindungsleitung ab dem verbindlichen Fertigstellungstermin nach § 17g Absatz 2 Satz 8 des Energiewirtschaftsgesetzes und
+  - b) eine zugewiesene Netzanbindungskapazität auf der im Flächenentwicklungsplan festgelegten Offshore-Anbindungsleitung ab dem verbindlichen Fertigstellungstermin nach § 17g Absatz 2 Satz 8 des Energiewirtschaftsgesetzes.
 
-(2) Durch den Zuschlag werden vorbehaltlich des § 69 Absatz 7 und des § 17d Absatz 5 Satz 1 des Energiewirtschaftsgesetzes keine Rechte begründet für die Zeit nach dem Ende des Anspruchs auf die Marktprämie nach § 25 Absatz 1 Satz 1 des Erneuerbare-Energien-Gesetzes. Die bezuschlagte Fläche kann nach Maßgabe des Flächenentwicklungsplans nach § 8 Absatz 3 erneut ausgeschrieben werden.
+(2) Durch den Zuschlag werden vorbehaltlich des § 69 Absatz 7 und des § 17g Absatz 5 Satz 1 des Energiewirtschaftsgesetzes keine Rechte begründet für die Zeit nach dem Ende des Anspruchs auf die Marktprämie nach § 25 Absatz 1 Satz 1 des Erneuerbare-Energien-Gesetzes. Die bezuschlagte Fläche kann nach Maßgabe des Flächenentwicklungsplans nach § 8 Absatz 3 erneut ausgeschrieben werden.
 
 <!-- norm id="BJNE002601119" -->
 #### § 25 Erstattung von Sicherheiten an Bieter ohne Zuschlag
@@ -590,7 +590,7 @@ Die Bundesnetzagentur gibt unverzüglich die hinterlegten Sicherheiten für ein 
   - a) der Nordsee in einem der Cluster 1 bis 8 des Bundesfachplans Offshore für die deutsche ausschließliche Wirtschaftszone der Nordsee 2013/2014 des Bundesamtes für Seeschifffahrt und Hydrographie oder
   - b) der Ostsee in einem der Cluster 1 bis 3 des Bundesfachplans Offshore für die deutsche ausschließliche Wirtschaftszone der Ostsee 2013 des Bundesamtes für Seeschifffahrt und Hydrographie.
 
-<!-- norm id="BJNE002801124" -->
+<!-- norm id="BJNE002802128" -->
 #### § 27 Ausschreibungsvolumen
 
 (1) Das Ausschreibungsvolumen beträgt 1 550 Megawatt pro Gebotstermin.
@@ -607,14 +607,14 @@ Die Bundesnetzagentur gibt unverzüglich die hinterlegten Sicherheiten für ein 
 - 4\. 700 Megawatt im Jahr 2024 und
 - 5\. 700 Megawatt im Jahr 2025.
 
-Diese Verteilung des Zubaus wird umgesetzt durch die Mindestmenge für die Ostsee nach Absatz 3 und die entsprechende Verteilung der Offshore-Anbindungsleitungen im Offshore-Netzentwicklungsplan nach § 17b des Energiewirtschaftsgesetzes.
+Diese Verteilung des Zubaus wird umgesetzt durch die Mindestmenge für die Ostsee nach Absatz 3 und die entsprechende Verteilung der Offshore-Anbindungsleitungen im Offshore-Netzentwicklungsplan.
 
 <!-- norm id="BJNE002900000" -->
 #### § 28 Planung der Offshore-Anbindungsleitungen
 
 Die Errichtung und der Betrieb der Offshore-Anbindungsleitungen zu den Clustern, in denen bestehende Projekte liegen, die nach § 26 Absatz 2 für einen Zuschlag in Betracht kommen, erfolgt nach den §§ 17b und 17c des Energiewirtschaftsgesetzes.
 
-<!-- norm id="BJNE003003119" -->
+<!-- norm id="BJNE003004128" -->
 #### § 29 Bekanntmachung der Ausschreibungen
 
 Die Bundesnetzagentur macht die Ausschreibungen spätestens acht Kalenderwochen vor dem jeweiligen Gebotstermin nach § 98 Nummer 2 bekannt. Die Bekanntmachungen enthalten mindestens folgende Angaben:
@@ -623,14 +623,14 @@ Die Bundesnetzagentur macht die Ausschreibungen spätestens acht Kalenderwochen 
 - 2\. das Ausschreibungsvolumen,
 - 3\. den Höchstwert nach § 33,
 - 4\. den Umfang der Netzanbindungskapazitäten, die in den nach § 26 Absatz 2 Nummer 2 für einen Zuschlag in Betracht kommenden Clustern jeweils zur Verfügung stehen; die zur Verfügung stehenden Netzanbindungskapazitäten pro Cluster berechnen sich
-  - a) aus der Netzanbindungskapazität aller bereits im Betrieb oder im Bau befindlichen und im Offshore-Netzentwicklungsplan nach den §§ 17b und 17c des Energiewirtschaftsgesetzes bestätigten Offshore-Anbindungsleitungen, die für eine Anbindung der bestehenden Projekte nach § 26 Absatz 2 in Betracht kommen,
+  - a) aus der Netzanbindungskapazität aller bereits im Betrieb oder im Bau befindlichen und im Offshore-Netzentwicklungsplan nach bestätigten Offshore-Anbindungsleitungen, die für eine Anbindung der bestehenden Projekte nach § 26 Absatz 2 in Betracht kommen,
   - b) abzüglich des Umfangs der auf diesen Offshore-Anbindungsleitungen bereits zugewiesenen Netzanbindungskapazität
     - aa) von bereits im Betrieb befindlichen Windenergieanlagen auf See,
     - bb) durch unbedingte Netzanbindungszusagen des regelverantwortlichen Übertragungsnetzbetreibers nach § 118 Absatz 12 des Energiewirtschaftsgesetzes in der vor dem 1. Januar 2017 geltenden Fassung,
     - cc) durch Kapazitätszuweisungen nach § 17d Absatz 3 des Energiewirtschaftsgesetzes in der vor dem 1. Januar 2017 geltenden Fassung oder
     - dd) durch Zuschläge nach § 34 Absatz 1 aus dem Gebotstermin 1. April 2017,
-- 5\. in welchen Fällen clusterübergreifende Netzanbindungen im Bundesfachplan Offshore nach § 17a des Energiewirtschaftsgesetzes und im bestätigten Offshore-Netzentwicklungsplan nach den §§ 17b und 17c des Energiewirtschaftsgesetzes ausnahmsweise vorgesehen sind und in welchem Umfang dadurch zusätzliche Netzanbindungskapazität in dem clusterübergreifend anschließbaren Cluster zur Verfügung steht,
-- 6\. das im Offshore-Netzentwicklungsplan nach den §§ 17b und 17c des Energiewirtschaftsgesetzes vorgesehene Jahr der geplanten Fertigstellung der Offshore-Anbindungsleitungen,
+- 5\. in welchen Fällen clusterübergreifende Netzanbindungen im Bundesfachplan Offshore und im bestätigten Offshore-Netzentwicklungsplan ausnahmsweise vorgesehen sind und in welchem Umfang dadurch zusätzliche Netzanbindungskapazität in dem clusterübergreifend anschließbaren Cluster zur Verfügung steht,
+- 6\. das im Offshore-Netzentwicklungsplan vorgesehene Jahr der geplanten Fertigstellung der Offshore-Anbindungsleitungen,
 - 7\. die jeweils nach § 30a Absatz 1 des Erneuerbare-Energien-Gesetzes von der Bundesnetzagentur für die Gebotsabgabe vorgegebenen Formatvorgaben,
 - 8\. die Festlegungen der Bundesnetzagentur nach § 85 Absatz 2 des Erneuerbare-Energien-Gesetzes, soweit sie die jeweilige Gebotsabgabe und das jeweilige Zuschlagsverfahren betreffen, und
 - 9\. einen Hinweis auf die nach § 67 Absatz 6 und § 69 Absatz 3 Satz 1 Nummer 7 erforderliche Verpflichtungserklärung.
@@ -715,17 +715,17 @@ Die Bundesnetzagentur muss den Zuschlag bezogen auf die Fläche erteilen, die si
 
 (2) Der anzulegende Wert ist jeweils der Zuschlagswert.
 
-<!-- norm id="BJNE003803119" -->
+<!-- norm id="BJNE003804128" -->
 #### § 37 Rechtsfolgen des Zuschlags
 
 (1) Mit der Erteilung des Zuschlags nach § 34 hat der bezuschlagte Bieter
 
 - 1\. Anspruch auf die Marktprämie nach § 19 des Erneuerbare-Energien-Gesetzes für Strom aus Windenergieanlagen auf See im Umfang der bezuschlagten Gebotsmenge auf der Fläche nach § 35, solange und soweit die weiteren Voraussetzungen für den Anspruch nach § 19 des Erneuerbare-Energien-Gesetzes erfüllt sind; dieser Anspruch beginnt abweichend von § 25 Absatz 1 Satz 3 des Erneuerbare-Energien-Gesetzes frühestens in dem Kalenderjahr, das die Bundesnetzagentur in dem Zuschlag bestimmt; grundsätzlich bestimmt die Bundesnetzagentur das nach § 29 Satz 2 Nummer 6 bekannt gemachte Kalenderjahr; um die Verteilung des Zubaus in der Übergangsphase zu erreichen, kann die Bundesnetzagentur für die erteilten Zuschläge in absteigender Reihenfolge der Kalenderjahre nach dem dritten Teilsatz, bei selben Kalenderjahren in absteigender Reihenfolge der Zuschlagswerte, ganz oder teilweise abweichende Kalenderjahre bestimmen, wobei sicherzustellen ist, dass der Anspruch auf die Marktprämie in den Jahren 2021 bis 2023 für Windenergieanlagen mit einer installierten Leistung von höchstens 1 700 Megawatt und in den Jahren 2021 bis 2024 für Windenergieanlagen mit einer installierten Leistung von höchstens 2 400 Megawatt beginnt; in diesem Fall kann sie auf Antrag des bezuschlagten Bieters und nach Anhörung des anbindungsverpflichteten Übertragungsnetzbetreibers von § 81 ganz oder teilweise abweichende Realisierungsfristen festsetzen; und
 - 2\. im Umfang der bezuschlagten Gebotsmenge
-  - a) Anspruch auf Anschluss der Windenergieanlagen auf See auf der Fläche nach § 35 an die nach dem Offshore-Netzentwicklungsplan nach den §§ 17b und 17c des Energiewirtschaftsgesetzes vorgesehene Offshore-Anbindungsleitung ab dem Zeitpunkt des Eintritts des verbindlichen Fertigstellungstermins nach § 17d Absatz 2 Satz 8 des Energiewirtschaftsgesetzes und
-  - b) zugewiesene Netzanbindungskapazität auf der nach dem Offshore-Netzentwicklungsplan nach den §§ 17b und 17c des Energiewirtschaftsgesetzes vorgesehenen Offshore-Anbindungsleitung ab dem verbindlichen Fertigstellungstermin nach § 17d Absatz 2 Satz 8 des Energiewirtschaftsgesetzes.
+  - a) Anspruch auf Anschluss der Windenergieanlagen auf See auf der Fläche nach § 35 an die nach dem Offshore-Netzentwicklungsplan vorgesehene Offshore-Anbindungsleitung ab dem Zeitpunkt des Eintritts des verbindlichen Fertigstellungstermins nach § 17g Absatz 2 Satz 8 des Energiewirtschaftsgesetzes und
+  - b) zugewiesene Netzanbindungskapazität auf der nach dem Offshore-Netzentwicklungsplan vorgesehenen Offshore-Anbindungsleitung ab dem verbindlichen Fertigstellungstermin nach § 17g Absatz 2 Satz 8 des Energiewirtschaftsgesetzes.
 
-(2) Durch den Zuschlag werden vorbehaltlich des § 69 Absatz 7 und des § 17d Absatz 5 Satz 1 des Energiewirtschaftsgesetzes keine Rechte begründet für die Zeit nach dem Ende des Anspruchs auf die Marktprämie nach § 25 Absatz 1 Satz 1 des Erneuerbare-Energien-Gesetzes. Die Fläche nach § 35 kann nach Maßgabe des Flächenentwicklungsplans nach § 8 Absatz 3 erneut ausgeschrieben werden.
+(2) Durch den Zuschlag werden vorbehaltlich des § 69 Absatz 7 und des § 17g Absatz 5 Satz 1 des Energiewirtschaftsgesetzes keine Rechte begründet für die Zeit nach dem Ende des Anspruchs auf die Marktprämie nach § 25 Absatz 1 Satz 1 des Erneuerbare-Energien-Gesetzes. Die Fläche nach § 35 kann nach Maßgabe des Flächenentwicklungsplans nach § 8 Absatz 3 erneut ausgeschrieben werden.
 
 <!-- norm id="BJNE003900000" -->
 #### § 38 Erstattung von Sicherheiten an Bieter ohne Zuschlag
@@ -865,19 +865,19 @@ Der Zuschlag wird erteilt unter dem Vorbehalt des Widerrufs nach § 82 Absatz 3 
 
 (3) Die zuständige Stelle erfasst für jedes Gebot die vom Bieter übermittelten Angaben und Nachweise sowie für das Gebot mit der höchsten Bewertungspunktzahl zusätzlich den Zuschlag.
 
-<!-- norm id="BJNE010800119" -->
+<!-- norm id="BJNE010801128" -->
 ##### § 55 Rechtsfolgen des Zuschlags
 
 (1) Mit der Erteilung des Zuschlags nach § 54 hat der bezuschlagte Bieter
 
 - 1\. das ausschließliche Recht zur Durchführung eines Plangenehmigungsverfahrens nach Teil 4 Abschnitt 1 zur Errichtung und zum Betrieb von Windenergieanlagen auf See auf der jeweiligen Fläche, wobei die Informationen und die Eignungsfeststellung der Voruntersuchung dem bezuschlagten Bieter zugutekommen,
 - 2\. im Umfang der bezuschlagten Gebotsmenge Anspruch auf
-  - a) den Anschluss der Windenergieanlagen auf See auf der jeweiligen Fläche an die im Flächenentwicklungsplan festgelegte Offshore-Anbindungsleitung ab dem verbindlichen Fertigstellungstermin nach § 17d Absatz 2 Satz 8 des Energiewirtschaftsgesetzes und
-  - b) eine zugewiesene Netzanbindungskapazität auf der im Flächenentwicklungsplan festgelegten Offshore-Anbindungsleitung ab dem verbindlichen Fertigstellungstermin nach § 17d Absatz 2 Satz 8 des Energiewirtschaftsgesetzes.
+  - a) den Anschluss der Windenergieanlagen auf See auf der jeweiligen Fläche an die im Flächenentwicklungsplan festgelegte Offshore-Anbindungsleitung ab dem verbindlichen Fertigstellungstermin nach § 17g Absatz 2 Satz 8 des Energiewirtschaftsgesetzes und
+  - b) eine zugewiesene Netzanbindungskapazität auf der im Flächenentwicklungsplan festgelegten Offshore-Anbindungsleitung ab dem verbindlichen Fertigstellungstermin nach § 17g Absatz 2 Satz 8 des Energiewirtschaftsgesetzes.
 
 (2) Im Plangenehmigungsverfahren ist der bezuschlagte Bieter an seine Angaben nach § 51 aus dem Gebot gebunden. Weichen Angaben in den Planunterlagen von den Angaben aus dem Gebot, die für die Erteilung des Zuschlags wesentlich waren, ab und hat der Bieter dies zu vertreten, beendet das Bundesamt für Seeschifffahrt und Hydrographie das Verfahren durch ablehnenden Bescheid. In diesem Fall hat der bezuschlagte Bieter an den Bundeshaushalt eine Pönale in Höhe von 100 Prozent der nach § 52 Absatz 1 zu leistenden Sicherheit zu zahlen.
 
-(3) Durch den Zuschlag werden vorbehaltlich des § 69 Absatz 7 und des § 17d Absatz 5 Satz 1 des Energiewirtschaftsgesetzes keine Rechte begründet für die Zeit nach dem Ende der Befristung der Plangenehmigung. Die bezuschlagte Fläche kann nach Maßgabe des Flächenentwicklungsplans nach § 8 Absatz 3 erneut ausgeschrieben werden.
+(3) Durch den Zuschlag werden vorbehaltlich des § 69 Absatz 7 und des § 17g Absatz 5 Satz 1 des Energiewirtschaftsgesetzes keine Rechte begründet für die Zeit nach dem Ende der Befristung der Plangenehmigung. Die bezuschlagte Fläche kann nach Maßgabe des Flächenentwicklungsplans nach § 8 Absatz 3 erneut ausgeschrieben werden.
 
 (4) Die zuständige Stelle gibt den Zuschlag mit den folgenden Angaben auf seiner Internetseite bekannt:
 
@@ -1262,10 +1262,10 @@ Ist das Planfeststellungsverfahren oder das Plangenehmigungsverfahren eingeleite
 > (+++ Teil 4 (§§ 65 bis 92 außer Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 95 Abs. 3 Satz 2 +++)  
 > (+++ Teil 4 (§§ 65 bis 92 außer § 67 u. Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 102 Abs. 1 Satz 2 +++)
 
-<!-- norm id="BJNE005204128" -->
+<!-- norm id="BJNE005205128" -->
 #### § 72 Umweltverträglichkeitsprüfung; marine Biotope
 
-(1) Die Prüfung der Umweltverträglichkeit von Windenergieanlagen auf See oder von sonstigen Energiegewinnungsanlagen nach den Bestimmungen des Gesetzes über die Umweltverträglichkeitsprüfung ist aufgrund einer nach den §§ 5 bis 12 beim Flächenentwicklungsplan oder der Voruntersuchung bereits durchgeführten Strategischen Umweltprüfung auf zusätzliche oder andere erhebliche Umweltauswirkungen sowie auf erforderliche Aktualisierungen und Vertiefungen zu beschränken. Gleiches gilt, soweit eine Windenergieanlage auf See oder eine sonstige Energiegewinnungsanlage in einem vom Bundesfachplan Offshore nach § 17a des Energiewirtschaftsgesetzes festgelegten Cluster oder einem Vorrang-, Vorbehalts- oder Eignungsgebiet eines Raumordnungsplans nach § 17 Absatz 1 Satz 1 des Raumordnungsgesetzes liegt.
+(1) Die Prüfung der Umweltverträglichkeit von Windenergieanlagen auf See oder von sonstigen Energiegewinnungsanlagen nach den Bestimmungen des Gesetzes über die Umweltverträglichkeitsprüfung ist aufgrund einer nach den §§ 5 bis 12 beim Flächenentwicklungsplan oder der Voruntersuchung bereits durchgeführten Strategischen Umweltprüfung auf zusätzliche oder andere erhebliche Umweltauswirkungen sowie auf erforderliche Aktualisierungen und Vertiefungen zu beschränken. Gleiches gilt, soweit eine Windenergieanlage auf See oder eine sonstige Energiegewinnungsanlage in einem vom Bundesfachplan Offshore festgelegten Cluster oder einem Vorrang-, Vorbehalts- oder Eignungsgebiet eines Raumordnungsplans nach § 17 Absatz 1 Satz 1 des Raumordnungsgesetzes liegt.
 
 (1a) Ist eine Umweltverträglichkeitsprüfung nach Absatz 1 erforderlich, so wird diese in einem einzigen Verfahren durchgeführt, in dem alle relevanten Prüfungen kombiniert werden. Das Bundesamt für Seeschifffahrt und Hydrographie gibt unter Berücksichtigung der vom Träger des Vorhabens vorgelegten Informationen eine Stellungnahme zum Umfang und zum Detaillierungsgrad der Informationen ab, die der Träger des Vorhabens in den Bericht zu den voraussichtlichen Umweltauswirkungen des Vorhabens aufnehmen muss, wobei dessen Umfang anschließend nicht erweitert werden darf. Bei Durchführung eines Verfahrens nach § 66 für die Errichtung und den Betrieb von Windenergieanlagen auf See, die nach § 5 Absatz 2c Satz 2 im Flächenentwicklungsplan als Pilotprojekt vorgesehen sind, ist § 44 Absatz 1 und 5 des Bundesnaturschutzgesetzes mit der Maßgabe anzuwenden, dass auch neuartige Maßnahmen für einen begrenzten Zeitraum als Schutz- und Vermeidungsmaßnahmen anerkannt werden können, sofern die Wirksamkeit dieser Minderungsmaßnahmen genau überwacht wird und unverzüglich geeignete Schritte unternommen werden, falls sie sich als nicht wirksam erweisen sollten.
 
@@ -1296,13 +1296,13 @@ Ist das Planfeststellungsverfahren oder das Plangenehmigungsverfahren eingeleite
 
 Vorhaben nach § 65 Absatz 1 sind nach Artikel 6 Absatz 1 Satz 2 der Verordnung (EU) 2024/1991 von der Anforderung ausgenommen, dass keine weniger schädlichen Alternativlösungen nach Artikel 5 Absatz 11 und 12 der Verordnung (EU) 2024/1991 zur Verfügung stehen, sofern eine der in Artikel 6 Absatz 1 Satz 2 der Verordnung (EU) 2024/1991 genannten Prüfungen durchgeführt wurde. Als Prüfung im Sinne von Artikel 6 Absatz 1 Satz 2 Buchstabe a der Verordnung (EU) 2024/1991 gilt die Strategische Umweltprüfung. Als Prüfung im Sinne von Artikel 6 Absatz 1 Satz 2 Buchstabe b der Verordnung (EU) 2024/1991 gilt die Umweltverträglichkeitsprüfung.
 
-<!-- norm id="BJNE005302119" -->
+<!-- norm id="BJNE005303128" -->
 #### § 73 Veränderungssperre
 
 (1) Das Bundesamt für Seeschifffahrt und Hydrographie kann in der ausschließlichen Wirtschaftszone der Bundesrepublik Deutschland Seegebiete festlegen, in denen bestimmte Einrichtungen vorübergehend nicht planfestgestellt oder plangenehmigt werden (Veränderungssperre). Diese Seegebiete müssen ernsthaft in Betracht kommen für die Errichtung von:
 
 - 1\. Windenergieanlagen auf See oder sonstigen Energiegewinnungsanlagen nach den Festlegungen des Flächenentwicklungsplans nach § 5 oder
-- 2\. Offshore-Anbindungsleitungen, einschließlich Standorten und Suchräumen, grenzüberschreitenden Seekabelsystemen oder Verbindungen der Netzanbindungssysteme untereinander nach den Festlegungen des Bundesfachplans Offshore nach § 17a des Energiewirtschaftsgesetzes oder des Flächenentwicklungsplans nach § 5.
+- 2\. Offshore-Anbindungsleitungen, einschließlich Standorten und Suchräumen, grenzüberschreitenden Seekabelsystemen oder Verbindungen der Netzanbindungssysteme untereinander nach den Festlegungen des Bundesfachplans Offshore oder des Flächenentwicklungsplans nach § 5.
 
 Die Veränderungssperre darf nur solche Einrichtungen erfassen, die die Errichtung von Windenergieanlagen auf See oder sonstigen Energiegewinnungsanlagen behindern können oder Offshore-Anbindungsleitungen, grenzüberschreitende Seekabelsysteme oder Verbindungen der Netzanbindungssysteme untereinander behindern können.
 
@@ -1468,22 +1468,22 @@ Abweichende Zustände sind von den verantwortlichen Personen unverzüglich dem B
 > (+++ Teil 4 (§§ 65 bis 92): Zur Anwendung vgl. § 65 Abs. 1 +++)  
 > (+++ Teil 4 Abschn. 2 UAbschn. 2 (§§ 81 bis 91) mit Ausnahme von § 87 Abs. 1 Satz 1 Nr. 1 u. § 91: Zur Anwendung vgl. § 65 Abs. 2 +++)
 
-<!-- norm id="BJNE006003128" -->
+<!-- norm id="BJNE006004128" -->
 ##### § 81 Realisierungsfristen
 
-(1) Die Fristen für bezuschlagte Bieter, ihre Windenergieanlagen auf See technisch betriebsbereit herzustellen, werden in Abhängigkeit vom Zeitpunkt des Zuschlags und von den Fertigstellungsterminen für die Offshore-Anbindungsleitung bestimmt. Die Fertigstellungstermine bestimmen sich nach dem in § 17d Absatz 2 des Energiewirtschaftsgesetzes festgelegten Verfahren.
+(1) Die Fristen für bezuschlagte Bieter, ihre Windenergieanlagen auf See technisch betriebsbereit herzustellen, werden in Abhängigkeit vom Zeitpunkt des Zuschlags und von den Fertigstellungsterminen für die Offshore-Anbindungsleitung bestimmt. Die Fertigstellungstermine bestimmen sich nach dem in § 17g Absatz 2 des Energiewirtschaftsgesetzes festgelegten Verfahren.
 
 (2) Bezuschlagte Bieter müssen
 
 - 1\. innerhalb von
   - a) zwölf Monaten nach Erteilung der Zuschläge nach § 54 den Antrag auf Erteilung einer Plangenehmigung nach § 66 Absatz 1 Satz 2 stellen und die für die Plangenehmigung erforderlichen Unterlagen beim Bundesamt für Seeschifffahrt und Hydrographie einreichen oder
   - b) 24 Monaten nach Erteilung der Zuschläge nach § 20 oder § 21 die zur Durchführung des Anhörungsverfahrens über den Plan nach § 73 Absatz 1 des Verwaltungsverfahrensgesetzes erforderlichen Unterlagen beim Bundesamt für Seeschifffahrt und Hydrographie einreichen,
-- 2\. spätestens zwei Monate nachdem der Fertigstellungstermin nach § 17d Absatz 2 Satz 8 verbindlich geworden ist, gegenüber der Bundesnetzagentur den Nachweis über eine bestehende Finanzierung für die Errichtung von Windenergieanlagen auf See in dem Umfang der bezuschlagten Gebotsmenge erbringen; für den Nachweis über eine bestehende Finanzierung sind verbindliche Verträge über die Bestellung der Windenergieanlagen, der Fundamente, sofern für das gewählte Anbindungskonzept erforderlich, der für die Windenergieanlagen vorgesehenen Umspannanlage und der parkinternen Verkabelung vorzulegen,
+- 2\. spätestens zwei Monate nachdem der Fertigstellungstermin nach § 17g Absatz 2 Satz 8 verbindlich geworden ist, gegenüber der Bundesnetzagentur den Nachweis über eine bestehende Finanzierung für die Errichtung von Windenergieanlagen auf See in dem Umfang der bezuschlagten Gebotsmenge erbringen; für den Nachweis über eine bestehende Finanzierung sind verbindliche Verträge über die Bestellung der Windenergieanlagen, der Fundamente, sofern für das gewählte Anbindungskonzept erforderlich, der für die Windenergieanlagen vorgesehenen Umspannanlage und der parkinternen Verkabelung vorzulegen,
 - 3\. spätestens sechs Monate vor dem verbindlichen Fertigstellungstermin gegenüber der Bundesnetzagentur den Nachweis erbringen, dass mit der Errichtung der Windenergieanlagen auf See begonnen worden ist,
 - 4\. spätestens zum verbindlichen Fertigstellungstermin gegenüber der Bundesnetzagentur den Nachweis erbringen, dass die technische Betriebsbereitschaft mindestens einer Windenergieanlage auf See einschließlich der zugehörigen parkinternen Verkabelung hergestellt worden ist, und
 - 5\. innerhalb von zwölf Monaten nach dem verbindlichen Fertigstellungstermin gegenüber der Bundesnetzagentur den Nachweis erbringen, dass die technische Betriebsbereitschaft der Windenergieanlagen auf See insgesamt hergestellt worden ist; diese Anforderung ist erfüllt, wenn die installierte Leistung der betriebsbereiten Anlagen mindestens zu 95 Prozent der bezuschlagten Gebotsmenge entspricht,
 
-vorbehaltlich der ausnahmsweisen Festsetzung abweichender Realisierungsfristen in der Übergangsphase nach § 37 Absatz 1 Nummer 1 fünfter Halbsatz. Auf Zuschläge nach § 34 sind die Realisierungsfristen des § 59 Absatz 2 Satz 1 in der am 9. Dezember 2020 geltenden Fassung anzuwenden. Auf Zuschläge nach § 23 in der Fassung vom 10. Dezember 2020 sind die Realisierungsfristen des § 59 Absatz 2 Satz 1 und die Sanktionen nach § 60 jeweils in der am 10. Dezember 2020 geltenden Fassung anzuwenden.
+vorbehaltlich der ausnahmsweisen Festsetzung abweichender Realisierungsfristen in der Übergangsphase nach § 37 Absatz 1 Nummer 1 fünfter Teilsatz. Auf Zuschläge nach § 34 sind die Realisierungsfristen des § 59 Absatz 2 Satz 1 in der am 9. Dezember 2020 geltenden Fassung anzuwenden. Auf Zuschläge nach § 23 in der Fassung vom 10. Dezember 2020 sind die Realisierungsfristen des § 59 Absatz 2 Satz 1 und die Sanktionen nach § 60 jeweils in der am 10. Dezember 2020 geltenden Fassung anzuwenden.
 
 (2a) Der Bieter kann eine Verlängerung der Realisierungsfristen nach Absatz 2 Satz 1 Nummer 3, 4 und 5 bei der Bundesnetzagentur beantragen. Der Antrag muss vor Ablauf der Frist nach Absatz 2 Satz 1 Nummer 5 gestellt werden. Die Bundesnetzagentur verlängert die Realisierungsfristen einmalig, wenn
 
@@ -1726,7 +1726,7 @@ Die Bundesnetzagentur stellt im Einvernehmen mit dem Bundesamt für Seeschifffah
 
 (5) Der Nachweis, dass eine Anlage eine Pilotwindenergieanlage nach § 3 Nummer 6 ist, ist vom Anlagenbetreiber durch eine Bescheinigung der Bundesnetzagentur zu führen. Die Bundesnetzagentur kann die Bescheinigung auf Antrag des Anlagenbetreibers ausstellen, wenn der Antragsteller geeignete Unterlagen einreicht, die nachweisen, dass es sich bei einer Windenergieanlage auf See in der ausschließlichen Wirtschaftszone oder im Küstenmeer um eine Pilotwindenergieanlage handelt.
 
-<!-- norm id="BJNE007103119" -->
+<!-- norm id="BJNE007104128" -->
 ### § 95 Netzanbindungskapazität; Zulassung, Errichtung, Betrieb und Beseitigung
 
 (1) Zur Anbindung einer Pilotwindenergieanlage auf See kann der Betreiber die zugewiesene Netzanbindungskapazität nutzen, die er
@@ -1746,7 +1746,7 @@ Zur Anbindung einer Pilotwindenergieanlage auf See, die sich in einem nach § 5 
 
 (4) Der Betreiber hat nach Errichtung und Inbetriebnahme der Pilotwindenergieanlagen auf See zu einem vom Bundesamt für Seeschifffahrt und Hydrographie gesetzten Termin einen Erfahrungsbericht über die Erprobung der Innovation und die gewonnenen Erkenntnisse einzureichen.
 
-(5) Einem Testfeldbetreiber von einem nach § 5 Absatz 2 festgelegten Testfeld wird die Netzanbindungskapazität auf der im Flächenentwicklungsplan festgelegten Testfeld-Anbindungsleitung ab dem verbindlichen Fertigstellungstermin nach § 17d Absatz 2 Satz 8 des Energiewirtschaftsgesetzes zugewiesen.
+(5) Einem Testfeldbetreiber von einem nach § 5 Absatz 2 festgelegten Testfeld wird die Netzanbindungskapazität auf der im Flächenentwicklungsplan festgelegten Testfeld-Anbindungsleitung ab dem verbindlichen Fertigstellungstermin nach § 17g Absatz 2 Satz 8 des Energiewirtschaftsgesetzes zugewiesen.
 
 (6) Die Einzelheiten und Rahmenbedingungen der Nutzung von Testfeldern im Küstenmeer werden vom zuständigen Land im Rahmen der gesetzlichen Regelungen festgelegt.
 
@@ -1870,7 +1870,7 @@ Die nach diesem Gesetz erforderlichen Bekanntmachungen und Unterrichtungen müss
 
 (2) Das Bundesministerium für Wirtschaft und Energie kann die Ermächtigung zum Erlass einer Rechtsverordnung nach Absatz 1 durch Rechtsverordnung ohne Zustimmung des Bundesrates auf die Bundesnetzagentur oder das Bundesamt für Seeschifffahrt und Hydrographie übertragen.
 
-<!-- norm id="BJNE007803128" -->
+<!-- norm id="BJNE007804128" -->
 ### § 102 Übergangsbestimmungen
 
 (1) Auf Einrichtungen im Sinn des § 65 Absatz 1, die
@@ -1891,6 +1891,8 @@ sind die bisherigen Bestimmungen der Seeanlagenverordnung so lange weiter anzuwe
 (6) Auf Beschleunigungsflächen nach § 8a werden Verfahren zur zentralen Voruntersuchung, die nach § 12 Absatz 1 zum Stichtag 23. Dezember 2025 bereits eingeleitet worden sind, fortgesetzt. Ergibt die Eignungsprüfung, dass die Fläche zur Ausschreibung geeignet ist, wird die Eignungsfeststellung nach § 12 Absatz 5 abgeschlossen und die Fläche als zentral voruntersuchte Fläche nach Teil 3 Abschnitt 5 ausgeschrieben. Für die Zulassungsverfahren ist § 70a anzuwenden.
 
 (7) § 69 Absatz 9 ist für alle Anlagen unabhängig von dem Zeitpunkt des Zuschlags, der Zulassungsentscheidung oder dem Erhebungszeitraum der Daten anzuwenden. Die Absätze 1 bis 4 sind insoweit nicht anzuwenden.
+
+(8) Abweichend von § 2a Absatz 4 werden nicht zentral voruntersuchte Flächen im Jahr 2027 zum Gebotstermin am 1. August entsprechend den Festlegungen des Flächenentwicklungsplans ausgeschrieben.
 
 <!-- norm id="BJNE007901119" -->
 ### § 103 Wahrnehmung von Aufgaben durch die Bundesnetzagentur

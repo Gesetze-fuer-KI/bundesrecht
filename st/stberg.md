@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 1 G v. 29.6.2026 I Nr. 197
 ausfertigung: '1961-08-16'
 quelle: https://www.gesetze-im-internet.de/stberg/
 doknr: BJNR013010961
-builddate: '20260831215509'
+builddate: '20261231220103'
 ---
 
 # Steuerberatungsgesetz (StBerG)
@@ -720,12 +720,12 @@ Lohnsteuerhilfevereine sind Selbsthilfeeinrichtungen von Arbeitnehmern, die für
 
 Steuerberater, Steuerbevollmächtigte und Berufsausübungsgesellschaften haben die Aufgabe, im Rahmen ihres Auftrags ihre Auftraggeber in Steuersachen zu beraten, sie zu vertreten und ihnen bei der Bearbeitung ihrer Steuerangelegenheiten und bei der Erfüllung ihrer steuerlichen Pflichten Hilfe zu leisten. Dazu gehören auch die Hilfeleistung in Steuerstrafsachen und in Bußgeldsachen wegen einer Steuerordnungswidrigkeit sowie die Hilfeleistung bei der Erfüllung von Buchführungspflichten, die auf Grund von Steuergesetzen bestehen, insbesondere die Aufstellung von Abschlüssen, die für die Besteuerung von Bedeutung sind, und deren steuerrechtliche Beurteilung.
 
-<!-- norm id="BJNE007309140" -->
+<!-- norm id="BJNE007310123" -->
 #### § 34 Berufliche Niederlassung, weitere Beratungsstellen
 
 (1) Steuerberater und Steuerbevollmächtigte müssen unmittelbar nach der Bestellung eine berufliche Niederlassung begründen und eine solche unterhalten. Berufliche Niederlassung eines selbständigen Steuerberaters oder Steuerbevollmächtigten ist die eigene Praxis, von der aus er seinen Beruf überwiegend ausübt. Als berufliche Niederlassung eines ausschließlich nach § 58 angestellten Steuerberaters oder Steuerbevollmächtigten gilt seine regelmäßige, bei mehreren Anstellungsverhältnissen seine zuerst begründete Arbeitsstätte.
 
-(2) Weitere Beratungsstellen können unterhalten werden, soweit dadurch die Erfüllung der Berufspflichten nicht beeinträchtigt wird. Leiter der weiteren Beratungsstelle muss jeweils ein anderer Steuerberater oder Steuerbevollmächtigter sein, der seine berufliche Niederlassung am Ort der Beratungsstelle oder in deren Nahbereich hat. Satz 2 gilt nicht, wenn die weitere Beratungsstelle in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz liegt. Die für die berufliche Niederlassung zuständige Steuerberaterkammer kann auf Antrag eine Ausnahme von Satz 2 zulassen. Liegt die weitere Beratungsstelle in einem anderen Kammerbezirk, ist vor der Erteilung der Ausnahmegenehmigung die für die weitere Beratungsstelle zuständige Steuerberaterkammer zu hören. Eine Ausnahmegenehmigung ist nur für eine weitere Beratungsstelle des Steuerberaters oder Steuerbevollmächtigten zulässig.
+(2) Steuerberater und Steuerbevollmächtigte können weitere Beratungsstellen unterhalten, soweit die Erfüllung ihrer Berufspflichten dadurch nicht beeinträchtigt wird.
 
 <!-- gliederung id="BJNG001500319" ebene="2" -->
 ### Zweiter Abschnitt Voraussetzungen für die Berufsausübung

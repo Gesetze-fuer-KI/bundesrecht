@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 3 Abs. 5 G v. 20.4.2013 I 868
 ausfertigung: '1973-12-12'
 quelle: https://www.gesetze-im-internet.de/asig/
 doknr: BJNR018850973
-builddate: '20261222215536'
+builddate: '20261231220108'
 ---
 
 # Gesetz über Betriebsärzte, Sicherheitsingenieure und andere Fachkräfte für Arbeitssicherheit (ASiG)
@@ -42,10 +42,10 @@ Der Arbeitgeber hat nach Maßgabe dieses Gesetzes Betriebsärzte und Fachkräfte
 <!-- gliederung id="BJNG000200319" ebene="1" -->
 ## Zweiter Abschnitt Betriebsärzte
 
-<!-- norm id="BJNE000701308" -->
+<!-- norm id="BJNE000702131" -->
 ### § 2 Bestellung von Betriebsärzten
 
-(1) Der Arbeitgeber hat Betriebsärzte schriftlich zu bestellen und ihnen die in § 3 genannten Aufgaben zu übertragen, soweit dies erforderlich ist im Hinblick auf
+(1) Der Arbeitgeber hat Betriebsärzte in Textform zu bestellen und ihnen die in § 3 genannten Aufgaben zu übertragen, soweit dies erforderlich ist im Hinblick auf
 
 - 1\. die Betriebsart und die damit für die Arbeitnehmer verbundenen Unfall- und Gesundheitsgefahren,
 - 2\. die Zahl der beschäftigten Arbeitnehmer und die Zusammensetzung der Arbeitnehmerschaft und
@@ -88,10 +88,10 @@ Der Arbeitgeber darf als Betriebsärzte nur Personen bestellen, die berechtigt s
 <!-- gliederung id="BJNG000300319" ebene="1" -->
 ## Dritter Abschnitt Fachkräfte für Arbeitssicherheit
 
-<!-- norm id="BJNE001001308" -->
+<!-- norm id="BJNE001002131" -->
 ### § 5 Bestellung von Fachkräften für Arbeitssicherheit
 
-(1) Der Arbeitgeber hat Fachkräfte für Arbeitssicherheit (Sicherheitsingenieure, -techniker, -meister) schriftlich zu bestellen und ihnen die in § 6 genannten Aufgaben zu übertragen, soweit dies erforderlich ist im Hinblick auf
+(1) Der Arbeitgeber hat Fachkräfte für Arbeitssicherheit (Sicherheitsingenieure, -techniker, -meister) in Textform zu bestellen und ihnen die in § 6 genannten Aufgaben zu übertragen, soweit dies erforderlich ist im Hinblick auf
 
 - 1\. die Betriebsart und die damit für die Arbeitnehmer verbundenen Unfall- und Gesundheitsgefahren,
 - 2\. die Zahl der beschäftigten Arbeitnehmer und die Zusammensetzung der Arbeitnehmerschaft,
@@ -130,14 +130,14 @@ Die Fachkräfte für Arbeitssicherheit haben die Aufgabe, den Arbeitgeber beim A
 <!-- gliederung id="BJNG000400319" ebene="1" -->
 ## Vierter Abschnitt Gemeinsame Vorschriften
 
-<!-- norm id="BJNE001301308" -->
+<!-- norm id="BJNE001302131" -->
 ### § 8 Unabhängigkeit bei der Anwendung der Fachkunde
 
 (1) Betriebsärzte und Fachkräfte für Arbeitssicherheit sind bei der Anwendung ihrer arbeitsmedizinischen und sicherheitstechnischen Fachkunde weisungsfrei. Sie dürfen wegen der Erfüllung der ihnen übertragenen Aufgaben nicht benachteiligt werden. Betriebsärzte sind nur ihrem ärztlichen Gewissen unterworfen und haben die Regeln der ärztlichen Schweigepflicht zu beachten.
 
 (2) Betriebsärzte und Fachkräfte für Arbeitssicherheit oder, wenn für einen Betrieb mehrere Betriebsärzte oder Fachkräfte für Arbeitssicherheit bestellt sind, der leitende Betriebsarzt und die leitende Fachkraft für Arbeitssicherheit, unterstehen unmittelbar dem Leiter des Betriebs.
 
-(3) Können sich Betriebsärzte oder Fachkräfte für Arbeitssicherheit über eine von ihnen vorgeschlagene arbeitsmedizinische oder sicherheitstechnische Maßnahme mit dem Leiter des Betriebs nicht verständigen, so können sie ihren Vorschlag unmittelbar dem Arbeitgeber und, wenn dieser eine juristische Person ist, dem zuständigen Mitglied des zur gesetzlichen Vertretung berufenen Organs unterbreiten. Ist für einen Betrieb oder ein Unternehmen ein leitender Betriebsarzt oder eine leitende Fachkraft für Arbeitssicherheit bestellt, steht diesen das Vorschlagsrecht nach Satz 1 zu. Lehnt der Arbeitgeber oder das zuständige Mitglied des zur gesetzlichen Vertretung berufenen Organs den Vorschlag ab, so ist dies den Vorschlagenden schriftlich mitzuteilen und zu begründen; der Betriebsrat erhält eine Abschrift.
+(3) Können sich Betriebsärzte oder Fachkräfte für Arbeitssicherheit über eine von ihnen vorgeschlagene arbeitsmedizinische oder sicherheitstechnische Maßnahme mit dem Leiter des Betriebs nicht verständigen, so können sie ihren Vorschlag unmittelbar dem Arbeitgeber und, wenn dieser eine juristische Person ist, dem zuständigen Mitglied des zur gesetzlichen Vertretung berufenen Organs unterbreiten. Ist für einen Betrieb oder ein Unternehmen ein leitender Betriebsarzt oder eine leitende Fachkraft für Arbeitssicherheit bestellt, steht diesen das Vorschlagsrecht nach Satz 1 zu. Lehnt der Arbeitgeber oder das zuständige Mitglied des zur gesetzlichen Vertretung berufenen Organs den Vorschlag ab, so ist dies den Vorschlagenden in Textform mitzuteilen und zu begründen; der Betriebsrat erhält eine Abschrift.
 
 <!-- norm id="BJNE001400319" -->
 ### § 9 Zusammenarbeit mit dem Betriebsrat
@@ -162,7 +162,7 @@ Soweit in einer sonstigen Rechtsvorschrift nichts anderes bestimmt ist, hat der 
 
 Der Arbeitsschutzausschuß hat die Aufgabe, Anliegen des Arbeitsschutzes und der Unfallverhütung zu beraten. Der Arbeitsschutzausschuß tritt mindestens einmal vierteljährlich zusammen.
 
-<!-- norm id="BJNE001700319" -->
+<!-- norm id="BJNE001701131" -->
 ### § 12 Behördliche Anordnungen
 
 (1) Die zuständige Behörde kann im Einzelfall anordnen, welche Maßnahmen der Arbeitgeber zur Erfüllung der sich aus diesem Gesetz und den die gesetzlichen Pflichten näher bestimmenden Rechtsverordnungen und Unfallverhütungsvorschriften ergebenden Pflichten, insbesondere hinsichtlich der Bestellung von Betriebsärzten und Fachkräften für Arbeitssicherheit, zu treffen hat.
@@ -174,7 +174,7 @@ Der Arbeitsschutzausschuß hat die Aufgabe, Anliegen des Arbeitsschutzes und der
 
 (3) Die zuständige Behörde hat dem Arbeitgeber zur Ausführung der Anordnung eine angemessene Frist zu setzen.
 
-(4) Die zuständige Behörde hat den Betriebsrat über eine gegenüber dem Arbeitgeber getroffene Anordnung schriftlich in Kenntnis zu setzen.
+(4) Die zuständige Behörde hat den Betriebsrat über eine gegenüber dem Arbeitgeber getroffene Anordnung schriftlich oder elektronisch in Kenntnis zu setzen.
 
 <!-- norm id="BJNE001800319" -->
 ### § 13 Auskunfts- und Besichtigungsrechte

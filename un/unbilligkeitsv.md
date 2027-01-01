@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 1 V v. 18.12.2026 I Nr. 416
 ausfertigung: '2008-04-14'
 quelle: https://www.gesetze-im-internet.de/unbilligkeitsv/
 doknr: BJNR073400008
-builddate: '20261223215518'
+builddate: '20261231220135'
 ---
 
 # Verordnung zur Vermeidung unbilliger Härten durch Inanspruchnahme einer vorgezogenen Altersrente (UnbilligkeitsV)
@@ -61,7 +61,9 @@ Unbillig ist die Inanspruchnahme, solange Hilfebedürftige sozialversicherungspf
 
 Unbillig ist die Inanspruchnahme, wenn Leistungsberechtigte dadurch hilfebedürftig im Sinne der Grundsicherung im Alter und bei Erwerbsminderung nach dem Vierten Kapitel des Zwölften Buches Sozialgesetzbuch werden würden. Dies ist insbesondere anzunehmen, wenn der Betrag in Höhe von 70 Prozent der bei Erreichen der Altersgrenze (§ 7a des Zweiten Buches Sozialgesetzbuch) zu erwartenden monatlichen Regelaltersrente niedriger ist als der zum Zeitpunkt der Entscheidung über die Unbilligkeit maßgebende Bedarf der leistungsberechtigten Person nach dem Zweiten Buch Sozialgesetzbuch.
 
-<!-- norm id="BJNE000701119" -->
-## § 7 Inkrafttreten
+<!-- norm id="BJNE000702126" -->
+## § 7 Bevorstehende gesetzliche Regelung
 
-Diese Verordnung tritt mit Wirkung vom 1. Januar 2008 in Kraft.
+(1) Unbillig ist die Inanspruchnahme bis einschließlich 30. Juni 2027 für Hilfebedürftige, die auf Grund des § 12a Satz 3 des Zweiten Buches Sozialgesetzbuch bis einschließlich 31. Dezember 2026 nicht verpflichtet waren, eine Rente wegen Alters vorzeitig in Anspruch zu nehmen.
+
+(2) Unbillig ist die Inanspruchnahme in der Zeit vom 1. Januar 2027 bis einschließlich 30. Juni 2027 für Hilfebedürftige, die nach dem 31. Dezember 2026 erstmalig Leistungen nach dem Zweiten Buch Sozialgesetzbuch beziehen oder nach dem 31. Dezember 2026 im Leistungsbezug das 63. Lebensjahr vollenden.

@@ -7,7 +7,7 @@ stand: zuletzt geändert durch Art. 72 Abs. 6 G v. 23.10.2024 I Nr. 323
 ausfertigung: '1954-10-13'
 quelle: https://www.gesetze-im-internet.de/seelotg/
 doknr: BJNR210350954
-builddate: '20261215215503'
+builddate: '20261231220237'
 ---
 
 # Gesetz über das Seelotswesen (SeeLG)
@@ -42,12 +42,12 @@ Quelle: <https://www.gesetze-im-internet.de/seelotg/>
 
 (2) Seelotsinnen und Seelotsen gehören nicht zur Schiffsbesatzung.
 
-<!-- norm id="BJNE001501119" -->
+<!-- norm id="BJNE001502119" -->
 ### § 2 Begriffsbestimmungen
 
 Im Sinne dieses Gesetzes ist oder sind:
 
-- 1\. „Seelotsin oder Seelotse“, wer nach behördlicher Zulassung berufsmäßig auf Seeschifffahrtsstraßen außerhalb der Häfen oder über See Schiffe als orts- und schifffahrtskundige Beraterin oder orts- und schifffahrtskundiger Berater geleitet,
+- 1\. „Seelotsin oder Seelotse“, wer nach behördlicher Zulassung und Bestallung berufsmäßig innerhalb eines Seelotsreviers, auf Seeschifffahrtsstraßen oder über See Schiffe als orts- und schifffahrtskundige Beraterin oder orts- und schifffahrtskundiger Berater geleitet,
 - 2\. „Seelotsenanwärterin oder Seelotsenanwärter“, wer zur Ausbildung für den Beruf der Seelotsin oder des Seelotsen behördlich zugelassen, aber noch nicht bestallt worden ist,
 - 3\. „Bestallung“ die durch hoheitlichen Akt verliehene Befugnis zur Ausübung des Lotsberufes in einem bestimmten Seelotsrevier,
 - 4\. „Seelotsreviere“ Fahrtstrecken und Seegebiete, für die zur Sicherheit der Schifffahrt die Bereitstellung einheitlicher, ständiger Lotsdienste angeordnet ist,

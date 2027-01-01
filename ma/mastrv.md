@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 426
 ausfertigung: '2017-04-10'
 quelle: https://www.gesetze-im-internet.de/mastrv/
 doknr: BJNR084210017
-builddate: '20261223215520'
+builddate: '20261231220139'
 ---
 
 # Verordnung über das zentrale elektronische Verzeichnis energiewirtschaftlicher Daten (MaStRV)
@@ -94,10 +94,10 @@ Ein Marktakteur, der in mehr als einer der in Satz 1 genannten Marktfunktionen a
 
 Behörden, die zur Nutzung von Daten aus dem Marktstammdatenregister nach § 16 Absatz 3 berechtigt sind, müssen sich im Marktstammdatenregister registrieren.
 
-<!-- norm id="BJNE000605377" -->
+<!-- norm id="BJNE000606129" -->
 ### § 5 Registrierung von Einheiten und von EEG- und KWK-Anlagen
 
-(1) Betreiber müssen ihre Einheiten, ihre EEG- und KWK-Anlagen im Marktstammdatenregister registrieren. Einheiten von Solaranlagen, die von demselben Betreiber am selben Standort gleichzeitig in Betrieb genommen werden, sind summarisch als eine Einheit zu registrieren; § 38b Absatz 2 Satz 1 des Erneuerbare-Energien-Gesetzes ist entsprechend anzuwenden. Betreiber von Strom- und Gasverbrauchseinheiten und Gaserzeugungseinheiten können Einheiten, die sich in derselben technischen Lokation befinden, zusammengefasst als eine Einheit registrieren.
+(1) Betreiber müssen ihre Einheiten, ihre EEG- und KWK-Anlagen im Marktstammdatenregister registrieren. Einheiten von Solaranlagen, die von demselben Betreiber am selben Standort gleichzeitig in Betrieb genommen werden, sind summarisch als eine Einheit zu registrieren; § 38b Absatz 1 des Erneuerbare-Energien-Gesetzes ist entsprechend anzuwenden. Betreiber von Strom- und Gasverbrauchseinheiten und Gaserzeugungseinheiten können Einheiten, die sich in derselben technischen Lokation befinden, zusammengefasst als eine Einheit registrieren.
 
 (2) Die Pflicht zur Registrierung nach den Absätzen 1, 3 und 4 Satz 1 entfällt
 

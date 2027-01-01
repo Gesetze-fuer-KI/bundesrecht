@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 1 V v. 14.12.2026 I Nr. 376
 ausfertigung: '2015-12-03'
 quelle: https://www.gesetze-im-internet.de/minuhv/
 doknr: BJNR218800015
-builddate: '20261214215507'
+builddate: '20261231220238'
 ---
 
 # Verordnung zur Festlegung des Mindestunterhalts minderjähriger Kinder nach § 1612a Absatz 1 des Bürgerlichen Gesetzbuchs (MinUhV)
@@ -27,14 +27,14 @@ Quelle: <https://www.gesetze-im-internet.de/minuhv/>
 
 Auf Grund des § 1612a Absatz 4 des Bürgerlichen Gesetzbuchs, der durch Artikel 1 Nummer 3 des Gesetzes vom 20. November 2015 (BGBl. I S. 2018) eingefügt worden ist, verordnet das Bundesministerium der Justiz und für Verbraucherschutz:
 
-<!-- norm id="BJNE000207360" -->
+<!-- norm id="BJNE000208360" -->
 ## § 1 Festlegung des Mindestunterhalts
 
 Der monatliche Mindestunterhalt minderjähriger Kinder gemäß § 1612a Absatz 1 des Bürgerlichen Gesetzbuchs beträgt
 
-- 1\. in der ersten Altersstufe (§ 1612a Absatz 1 Satz 3 Nummer 1 des Bürgerlichen Gesetzbuchs) 482 Euro ab dem 1. Januar 2025 und 486 Euro ab dem 1. Januar 2026,
-- 2\. in der zweiten Altersstufe (§ 1612a Absatz 1 Satz 3 Nummer 2 des Bürgerlichen Gesetzbuchs) 554 Euro ab dem 1. Januar 2025 und 558 Euro ab dem 1. Januar 2026,
-- 3\. in der dritten Altersstufe (§ 1612a Absatz 1 Satz 3 Nummer 3 des Bürgerlichen Gesetzbuchs) 649 Euro ab dem 1. Januar 2025 und 653 Euro ab dem 1. Januar 2026.
+- 1\. in der ersten Altersstufe (§ 1612a Absatz 1 Satz 3 Nummer 1 des Bürgerlichen Gesetzbuchs) 497 Euro ab dem 1. Januar 2027 und 507 Euro ab dem 1. Januar 2028,
+- 2\. in der zweiten Altersstufe (§ 1612a Absatz 1 Satz 3 Nummer 2 des Bürgerlichen Gesetzbuchs) 571 Euro ab dem 1. Januar 2027 und 582 Euro ab dem 1. Januar 2028,
+- 3\. in der dritten Altersstufe (§ 1612a Absatz 1 Satz 3 Nummer 3 des Bürgerlichen Gesetzbuchs) 669 Euro ab dem 1. Januar 2027 und 681 Euro ab dem 1. Januar 2028.
 
 <!-- norm id="BJNE000300000" -->
 ## § 2 Inkrafttreten

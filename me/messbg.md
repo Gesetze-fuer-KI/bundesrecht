@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 426
 ausfertigung: '2016-08-29'
 quelle: https://www.gesetze-im-internet.de/messbg/
 doknr: BJNR203410016
-builddate: '20261230215612'
+builddate: '20261231220236'
 ---
 
 # Gesetz über den Messstellenbetrieb und die Datenkommunikation in intelligenten Energienetzen (MsbG)
@@ -46,7 +46,7 @@ Zweck dieses Gesetzes ist die beschleunigte Digitalisierung der Energiewende im 
 - 5\. zur energiewirtschaftlichen Datenkommunikation und zur allgemeinen Datenkommunikation mit Smart-Meter-Gateways,
 - 6\. zur Verarbeitung von Messwerten und weiteren personenbezogenen Daten zur Erfüllung von vorvertraglichen Verpflichtungen, von Verträgen, rechtlichen Verpflichtungen und zur Erfüllung von Aufgaben im öffentlichen Interesse.
 
-<!-- norm id="BJNE000305123" -->
+<!-- norm id="BJNE000306129" -->
 ### § 2 Begriffsbestimmungen
 
 Im Sinne dieses Gesetzes ist oder sind:
@@ -69,6 +69,10 @@ Im Sinne dieses Gesetzes ist oder sind:
 - 14a\. Messwertweiterverarbeiter: jeder Marktakteur, dem durch eine Festlegung der Bundesnetzagentur nach den §§ 47 und 75 die Aufgabe der Aufbereitung abrechnungsrelevanter Messwerte, insbesondere in Bezug auf Entnahmestellen, Einspeisestellen oder Netzübergabestellen zugewiesen worden ist,
 - 15\. moderne Messeinrichtung eine Messeinrichtung, die in tatsächlicher Hinsicht mindestens Elektrizitätsverbrauch und Nutzungszeit sowie spätestens, wenn eine Messung der eingespeisten Strommengen erforderlich ist, auch die Elektrizitätserzeugung widerspiegelt und über ein Smart-Meter-Gateway sicher in ein Kommunikationsnetz eingebunden werden kann,
 - 16\. Netzzustandsdaten: Spannungs- und Stromwerte und Phasenwinkel sowie daraus errechenbare oder herleitbare Werte, die zur Ermittlung des Netzzustandes verarbeitet werden können,
+- 16a\. Nulleinspeiseanlage: jede Anlage,
+  - a) bei der der erzeugte Strom nicht oder nur in technisch nicht vermeidbaren und geringfügigen Mengen in das Netz eingespeist wird und
+  - b) für die der Anlagenbetreiber gegenüber dem Netzbetreiber erklärt hat, dass er die Anlage als Nulleinspeiseanlage betreiben will,
+  wobei das Vorliegen von technisch nicht vermeidbaren und geringfügigen Mengen vorbehaltlich sonstiger Rechtsvorschriften nach den allgemein anerkannten Regeln der Technik zu ermitteln und § 49 Absatz 2 Satz 1 Nummer 1 des Energiewirtschaftsgesetzes entsprechend anzuwenden ist,
 - 17\. Plausibilisierung und Ersatzwertbildung: im Rahmen der Aufbereitung von Messwerten rechnerische Vorgänge, die ausgefallene Messwerte oder Messwertreihen überbrücken oder unplausible Messwerte korrigieren,
 - 18\. Schaltprofil: eine Einstellung zum Stromeinspeise- oder -entnahmeverhalten an Erzeugungs- und Verbrauchsanlagen,
 - 19\. Smart-Meter-Gateway: die Kommunikationseinheit eines intelligenten Messsystems, die ein oder mehrere moderne Messeinrichtungen und weitere technische Einrichtungen wie insbesondere Erzeugungsanlagen nach dem Erneuerbare-Energien-Gesetz und dem Kraft-Wärme-Kopplungsgesetz zur Gewährleistung des Datenschutzes, der Datensicherheit und Interoperabilität unter Beachtung der besonderen Anforderungen von Schutzprofilen und Technischen Richtlinien nach § 22 Absatz 1 und 2 sicher in ein Kommunikationsnetz einbinden kann und über Funktionalitäten zur Erfassung, Verarbeitung und Versendung von Daten verfügt,
@@ -534,7 +538,7 @@ Das Bundesamt für Sicherheit in der Informationstechnik ist Inhaber der Wurzelz
 <!-- gliederung id="BJNG000600000" ebene="2" -->
 ### Kapitel 4 Ergänzende Rechte und Pflichten im Zusammenhang mit dem Messstellenbetrieb mit modernen Messeinrichtungen und intelligenten Messsystemen
 
-<!-- norm id="BJNE003004123" -->
+<!-- norm id="BJNE003005129" -->
 #### § 29 Ausstattung von Messstellen mit intelligenten Messsystemen, Steuerungseinrichtungen und modernen Messeinrichtungen
 
 (1) Der grundzuständige Messstellenbetreiber hat, soweit dies nach § 30 wirtschaftlich vertretbar ist, Messstellen an ortsfesten Zählpunkten zu den in § 45 genannten Zeitpunkten wie folgt auszustatten:
@@ -542,7 +546,7 @@ Das Bundesamt für Sicherheit in der Informationstechnik ist Inhaber der Wurzelz
 - 1\. mit intelligenten Messsystemen bei Letztverbrauchern mit einem Jahresstromverbrauch von mehr als 6 000 Kilowattstunden sowie
 - 2\. mit intelligenten Messystemen und einer Steuerungseinrichtung am Netzanschlusspunkt
   - a) bei Letztverbrauchern, mit denen eine Vereinbarung nach § 14a des Energiewirtschaftsgesetzes besteht,
-  - b) bei Betreibern von Anlagen mit einer installierten Leistung von mehr als 7 Kilowatt, soweit dies erforderlich ist, um jeweils bis zum Ablauf der gesetzlichen Zieljahre Anlagen zu den nach § 45 Absatz 1 gebotenen Anteilen an der installierten Leistung auszustatten.
+  - b) bei Betreibern von Anlagen mit einer installierten Leistung von mehr als 2 Kilowatt.
 
 (2) Ein grundzuständiger Messstellenbetreiber kann, soweit dies nach § 30 wirtschaftlich vertretbar ist, Messstellen an ortsfesten Zählpunkten in allen nicht von Absatz 1 genannten Fällen (optionale Einbaufälle) mit intelligenten Messsystemen ausstatten.
 
@@ -550,12 +554,9 @@ Das Bundesamt für Sicherheit in der Informationstechnik ist Inhaber der Wurzelz
 
 (4) § 21 Absatz 3 sowie § 9 Absatz 3 des Erneuerbare-Energien-Gesetzes sind zu beachten.
 
-(5) Die Ausstattungspflicht nach Absatz 1 Nummer 2 ist im Hinblick auf die Steuerungseinrichtung nicht für Anlagen anzuwenden, wenn der Anlagenbetreiber
+(5) Die Ausstattungspflicht nach Absatz 1 Nummer 2 ist im Hinblick auf die Steuerungseinrichtung nicht für Anlagen anzuwenden, wenn der Anlagenbetreiber seine Anlage als Nulleinspeiseanlage betreibt. Der Anlagenbetreiber kann den Betrieb als Nulleinspeiseanlage nach Satz 1 frühestens vier Jahre nach Zugang der Erklärung nach § 2 Nummer 16a Buchstabe b und nur nach Zugang einer Mitteilung über die beabsichtigte Aufhebung an den grundzuständigen Messstellenbetreiber aufheben. Ab der Ausstattung der Messstelle mit einer Steuerungseinrichtung nach Absatz 1 Nummer 2 kann das Recht des Anlagenbetreibers nach Satz 1 frühestens nach vier Jahren wieder ausgeübt werden. Bis zum Ablauf dieser Frist ist weder der Anschlussnehmer noch der Anschlussnutzer berechtigt, die Ausstattung der Messstelle mit einer Steuerungseinrichtung nach Absatz 1 Nummer 2 nachträglich abzuändern oder abändern zu lassen. Der Netzbetreiber informiert den grundzuständigen Messstellenbetreiber über eine Erklärung nach § 2 Nummer 16a Buchstabe b.
 
-- 1\. am Verknüpfungspunkt seiner Anlage mit dem Elektrizitätsversorgungsnetz die maximale Wirkleistungseinspeisung dauerhaft auf 0 Prozent der installierten Leistung begrenzt und
-- 2\. gegenüber dem grundzuständigen Messstellenbetreiber in Textform erklärt hat, sicherzustellen, dass seine Anlage dauerhaft keinen Strom in die Elektrizitätsversorgungsnetze einspeist. Der Anlagenbetreiber kann die Begrenzung der Wirkleistungseinspeisung nach Satz 1 Nummer 1 frühestens vier Jahre nach Zugang der Erklärung nach Satz 1 Nummer 2 und nur nach Zugang einer Mitteilung über die beabsichtigte Aufhebung an den grundzuständigen Messstellenbetreiber aufheben. Ab der Ausstattung der Messstelle mit einer Steuerungseinrichtung nach Absatz 1 Nummer 2 kann das Recht des Anlagenbetreibers nach Satz 1 frühestens nach vier Jahren wieder ausgeübt werden. Bis zum Ablauf dieser Frist ist weder der Anschlussnehmer noch der Anschlussnutzer berechtigt, die Ausstattung der Messstelle mit einer Steuerungseinrichtung nach Absatz 1 Nummer 2 nachträglich abzuändern oder abändern zu lassen.
-
-<!-- norm id="BJNE003104123" -->
+<!-- norm id="BJNE003105129" -->
 #### § 30 Wirtschaftliche Vertretbarkeit der Ausstattung von Messstellen mit intelligenten Messsystemen und Steuerungseinrichtungen; Preisobergrenzen; Festlegungskompetenz
 
 (1) Die Ausstattung einer Messstelle mit einem intelligenten Messsystem nach § 29 Absatz 1 ist für die Zeit ab dem 1. Januar 2025 wirtschaftlich vertretbar, wenn vom grundzuständigen Messstellenbetreiber
@@ -569,7 +570,7 @@ Das Bundesamt für Sicherheit in der Informationstechnik ist Inhaber der Wurzelz
 - 3\. an Messstellen an Zählpunkten mit einem Jahresstromverbrauch von über 20 000 Kilowattstunden bis einschließlich 50 000 Kilowattstunden oder an Messstellen an Zählpunkten von Anlagen mit einer installierten Leistung über 15 Kilowatt bis einschließlich 25 Kilowatt für den Messstellenbetrieb für jeden Zählpunkt insgesamt brutto jährlich nicht mehr als 190 Euro in Rechnung gestellt werden, davon nicht mehr als
   - a) 80 Euro brutto jährlich dem Anschlussnetzbetreiber sowie
   - b) 110 Euro brutto jährlich dem Anschlussnutzer,
-- 4\. an Messstellen an Zählpunkten mit einem Jahresstromverbrauch von über 10 000 Kilowattstunden bis einschließlich 20 000 Kilowattstunden, an Messstellen an Zählpunkten mit einer steuerbaren Verbrauchseinrichtung, über die eine Vereinbarung nach § 14a des Energiewirtschaftsgesetzes besteht, oder an Messstellen an Zählpunkten von Anlagen mit einer installierten Leistung von mehr als 7 Kilowatt bis einschließlich 15 Kilowatt für den Messstellenbetrieb für jeden Zählpunkt insgesamt brutto jährlich nicht mehr als 130 Euro in Rechnung gestellt werden, davon nicht mehr als
+- 4\. an Messstellen an Zählpunkten mit einem Jahresstromverbrauch von über 10 000 Kilowattstunden bis einschließlich 20 000 Kilowattstunden, an Messstellen an Zählpunkten mit einer steuerbaren Verbrauchseinrichtung, über die eine Vereinbarung nach § 14a des Energiewirtschaftsgesetzes besteht, oder an Messstellen an Zählpunkten von Anlagen mit einer installierten Leistung von mehr als 2 Kilowatt bis einschließlich 15 Kilowatt für den Messstellenbetrieb für jeden Zählpunkt insgesamt brutto jährlich nicht mehr als 130 Euro in Rechnung gestellt werden, davon nicht mehr als
   - a) 80 Euro brutto jährlich dem Anschlussnetzbetreiber sowie
   - b) 50 Euro brutto jährlich dem Anschlussnutzer,
 - 5\. an Messstellen an Zählpunkten mit einem Jahresstromverbrauch von über 6 000 Kilowattstunden bis einschließlich 10 000 Kilowattstunden für den Messstellenbetrieb für jeden Zählpunkt insgesamt brutto jährlich nicht mehr als 120 Euro in Rechnung gestellt werden, davon nicht mehr als
@@ -778,20 +779,20 @@ Anstehende Verfahren zur Übertragung der Grundzuständigkeit nach § 41 Absatz 
 
 Wurde kein Angebot abgegeben, das den Voraussetzungen nach den §§ 41 und 42 entspricht oder scheitert ein Übertragungsverfahren aus anderem Grund, geht die Grundzuständigkeit auf den Auffangmessstellenbetreiber nach § 11 Absatz 2 und 3 Satz 1 über; § 11 Absatz 4 ist entsprechend anzuwenden.
 
-<!-- norm id="BJNE004604123" -->
+<!-- norm id="BJNE004605129" -->
 #### § 45 Ausstattungsverpflichtungen des grundzuständigen Messstellenbetreibers
 
 (1) Der grundzuständige Messstellenbetreiber erfüllt seine Ausstattungsverpflichtungen nach § 29 Absatz 1, wenn er
 
 - 1\. bei Anlagenbetreibern in den Fällen nach § 30 Absatz 1 Nummer 1 spätestens ab dem Jahr 2028 mit der erforderlichen Ausstattung beginnt und
-  - a) die bis zum Ablauf des 31. Dezember 2028 ausgestatteten Messstellen mindestens 90 Prozent der im Zeitraum vom 1. Oktober 2027 bis zum Ablauf des 30. September 2028 neu in Betrieb genommenen installierten Leistung erfassen,
-  - b) die im Zeitraum bis zum Ablauf des 31. Dezember 2030 ausgestatteten Messstellen mindestens 90 Prozent der im Zeitraum vom 1. Oktober 2028 bis zum Ablauf des 30. September 2030 neu in Betrieb genommenen installierten Leistung erfassen und
-  - c) die bis zum Ablauf des 31. Dezember 2032 ausgestatteten Messstellen mindestens 90 Prozent der insgesamt installierten Leistung erfassen,
+  - a) die bis zum Ablauf des 31. Dezember 2028 ausgestatteten Messstellen mindestens 90 Prozent der im Zeitraum vom 1. Oktober 2027 bis zum Ablauf des 30. September 2028 neu auszustattenden Messstellen erfassen,
+  - b) die im Zeitraum bis zum Ablauf des 31. Dezember 2030 ausgestatteten Messstellen mindestens 90 Prozent der im Zeitraum vom 1. Oktober 2028 bis zum Ablauf des 30. September 2030 neu auszustattenden Messstellen erfassen und
+  - c) die bis zum Ablauf des 31. Dezember 2032 ausgestatteten Messstellen mindestens 90 Prozent der insgesamt auszustattenden Messstellen erfassen,
 - 2\. bei Anlagenbetreibern in den nicht von Nummer 1 erfassten Fällen nach § 30 Absatz 1 spätestens ab dem Jahr 2025 mit der erforderlichen Ausstattung beginnt und
-  - a) die bis zum Ablauf des 31. Dezember 2026 ausgestatteten Messstellen mindestens 90 Prozent der im Zeitraum vom 25. Februar 2025 bis zum Ablauf des 30. September 2026 neu in Betrieb genommenen installierten Leistung erfassen,
-  - b) die bis zum Ablauf des 31. Dezember 2028 ausgestatteten Messstellen mindestens 90 Prozent der im Zeitraum vom 1. Oktober 2026 bis zum Ablauf des 30. September 2028 sowie mindestens 50 Prozent der im Zeitraum vom 1. Januar 2018 bis zum Ablauf des 25. Februar 2025 neu in Betrieb genommenen installierten Leistung erfassen,
-  - c) die bis zum Ablauf des 31. Dezember 2030 ausgestatteten Messstellen mindestens 90 Prozent der im Zeitraum vom 1. Oktober 2028 bis zum Ablauf des 30. September 2030 neu in Betrieb genommenen installierten Leistung erfassen und
-  - d) die bis zum Ablauf des 31. Dezember 2032 ausgestatteten Messstellen mindestens 90 Prozent der insgesamt installierten Leistung erfassen,
+  - a) die bis zum Ablauf des 31. Dezember 2026 ausgestatteten Messstellen mindestens 90 Prozent der im Zeitraum vom 25. Februar 2025 bis zum Ablauf des 30. September 2026 neu in Betrieb genommenen installierten Leistung oder nach Wahl des grundzuständigen Messstellenbetreibers der in diesem Zeitraum neu auszustattenden Messstellen erfassen,
+  - b) die bis zum Ablauf des 31. Dezember 2028 ausgestatteten Messstellen mindestens 90 Prozent der im Zeitraum vom 1. Oktober 2026 bis zum Ablauf des 30. September 2028 neu auszustattenden Messstellen sowie mindestens 50 Prozent der auszustattenden Messstellen mit Anlagen, die im Zeitraum vom 1. Januar 2018 bis zum Ablauf des 25. Februar 2025 neu in Betrieb genommen wurden, erfassen,
+  - c) die bis zum Ablauf des 31. Dezember 2030 ausgestatteten Messstellen mindestens 90 Prozent der im Zeitraum vom 1. Oktober 2028 bis zum Ablauf des 30. September 2030 neu auszustattenden Messstellen erfassen und
+  - d) die bis zum Ablauf des 31. Dezember 2032 ausgestatteten Messstellen mindestens 90 Prozent der insgesamt auszustattenden Messstellen erfassen,
 - 3\. bei Letztverbrauchern in den Fällen nach § 30 Absatz 1 Nummer 1 spätestens ab dem Jahr 2028 mit der erforderlichen Ausstattung beginnt und diese
   - a) im Zeitraum bis zum Ablauf des 31. Dezember 2028 bei mindestens 90 Prozent der in diesem Zeitraum je Einbaufallgruppe neu auszustattenden Messstellen,
   - b) im Zeitraum bis zum Ablauf des 31. Dezember 2030 bei mindestens 90 Prozent der in diesem Zeitraum je Einbaufallgruppe neu auszustattenden Messstellen und

@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 8 Abs. 4 G v. 12.5.2026 I Nr. 137
 ausfertigung: '2009-04-20'
 quelle: https://www.gesetze-im-internet.de/aentg_2009/
 doknr: BJNR079900009
-builddate: '20261229215551'
+builddate: '20261231220137'
 ---
 
 # Gesetz über zwingende Arbeitsbedingungen für grenzüberschreitend entsandte und für regelmäßig im Inland beschäftigte Arbeitnehmer und Arbeitnehmerinnen (AEntG)
@@ -406,16 +406,10 @@ Für die Prüfung der Einhaltung der Pflichten eines Arbeitgebers nach § 8, sow
 >
 > (+++ Abschn. 6 (§§ 16 bis 23): Zur Anwendung vgl. §§ 13 u. 13a +++)
 
-<!-- norm id="BJNE001803126" -->
+<!-- norm id="BJNE001804126" -->
 ### § 17 Befugnisse der Behörden der Zollverwaltung und anderer Behörden
 
-Die §§ 2, 3 bis 7, 13, 14, 15 bis 20, 22 und 23 des Schwarzarbeitsbekämpfungsgesetzes sind entsprechend anzuwenden mit der Maßgabe, dass
-
-- 1\. die dort genannten Behörden auch Einsicht in Arbeitsverträge, Niederschriften nach § 2 des Nachweisgesetzes und andere Geschäftsunterlagen nehmen können, die mittelbar oder unmittelbar Auskunft über die Einhaltung der Arbeitsbedingungen nach § 8 geben,
-- 2\. die nach § 5 Abs. 1 des Schwarzarbeitsbekämpfungsgesetzes zur Mitwirkung Verpflichteten diese Unterlagen vorzulegen haben, und
-- 3\. die Behörden der Zollverwaltung zur Prüfung von Arbeitsbedingungen nach § 5 Satz 1 Nummer 4 befugt sind, bei einer dringenden Gefahr für die öffentliche Sicherheit und Ordnung die vom Arbeitgeber zur Verfügung gestellten Unterkünfte für Arbeitnehmer und Arbeitnehmerinnen zu jeder Tages- und Nachtzeit zu betreten.
-
-Entsandte Arbeitnehmer und Arbeitnehmerinnen können im Rahmen der Prüfungen nach dem Schwarzarbeitsbekämpfungsgesetz auch nach dem Abschluss der Entsendung kontaktiert werden. Für die Datenverarbeitung, die dem in § 16 genannten Zweck oder der Zusammenarbeit mit den Behörden des Europäischen Wirtschaftsraums nach § 20 Abs. 2 dient, findet § 67 Absatz 3 Nummer 4 des Zehnten Buches Sozialgesetzbuch keine Anwendung. Das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) wird durch Satz 1 Nummer 3 eingeschränkt.
+Die §§ 2, 3 bis 7, 13, 14, 15 bis 20, 22 und 23 des Schwarzarbeitsbekämpfungsgesetzes sind entsprechend anzuwenden mit der Maßgabe, dass die Behörden der Zollverwaltung zur Prüfung von Arbeitsbedingungen nach § 5 Satz 1 Nummer 4 befugt sind, bei einer dringenden Gefahr für die öffentliche Sicherheit und Ordnung die vom Arbeitgeber zur Verfügung gestellten Unterkünfte für Arbeitnehmer und Arbeitnehmerinnen zu jeder Tages- und Nachtzeit zu betreten. Entsandte Arbeitnehmer und Arbeitnehmerinnen können im Rahmen der Prüfungen nach dem Schwarzarbeitsbekämpfungsgesetz auch nach dem Abschluss der Entsendung kontaktiert werden. Für die Datenverarbeitung, die dem in § 16 genannten Zweck oder der Zusammenarbeit mit den Behörden des Europäischen Wirtschaftsraums nach § 20 Abs. 2 dient, findet § 67 Absatz 3 Nummer 4 des Zehnten Buches Sozialgesetzbuch keine Anwendung. Das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) wird durch Satz 1 eingeschränkt.
 
 <!-- norm id="BJNE001905126" -->
 ### § 18 Meldepflicht
@@ -532,7 +526,7 @@ Soweit eine Anmeldung nach § 18 Absatz 2 nicht zugeleitet wurde, obwohl eine Be
 <!-- norm id="BJNE002301377" -->
 ### § 22 (weggefallen)
 
-<!-- norm id="BJNE002406126" -->
+<!-- norm id="BJNE002407126" -->
 ### § 23 Bußgeldvorschriften
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
@@ -542,7 +536,7 @@ Soweit eine Anmeldung nach § 18 Absatz 2 nicht zugeleitet wurde, obwohl eine Be
 - 3\. entgegen § 17 Satz 1 in Verbindung mit § 5 Abs. 1 Satz 1 Nummer 2 des Schwarzarbeitsbekämpfungsgesetzes das Betreten eines Grundstücks oder Geschäftsraums nicht duldet,
 - 4\. entgegen § 17 Satz 1 in Verbindung mit § 5 Absatz 1 Satz 1 Nummer 3 Buchstabe a des Schwarzarbeitsbekämpfungsgesetzes eine dort genannte Auskunft nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig erteilt,
 - 5\. entgegen § 17 Satz 1 in Verbindung mit § 5 Absatz 1 Satz 1 Nummer 3 Buchstabe b des Schwarzarbeitsbekämpfungsgesetzes eine dort genannte Unterlage nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig bereitstellt oder nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt,
-- 6\. entgegen § 17 Satz 1 in Verbindung mit § 5 Absatz 1 Satz 1 Nummer 4 des Schwarzarbeitsbekämpfungsgesetzes die Einsicht in eine dort genannte Unterlage nicht, nicht richtig oder nicht rechtzeitig ermöglicht,
+- 6\. (weggefallen)
 - 7\. entgegen § 18 Absatz 1 Satz 1, Absatz 2 Satz 1 oder Absatz 3 Satz 1 eine Anmeldung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig vorlegt oder nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig zuleitet,
 - 8\. entgegen § 18 Absatz 1 Satz 3, auch in Verbindung mit Absatz 2 Satz 2 oder Absatz 3 Satz 2, eine Änderungsmeldung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig macht,
 - 9\. entgegen § 19 Absatz 1 Satz 1, auch in Verbindung mit Satz 2, eine Aufzeichnung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstellt oder nicht oder nicht mindestens zwei Jahre aufbewahrt,
@@ -562,10 +556,6 @@ Soweit eine Anmeldung nach § 18 Absatz 2 nicht zugeleitet wurde, obwohl eine Be
 
 (5) Für die Vollstreckung zugunsten der Behörden des Bundes und der bundesunmittelbaren juristischen Personen des öffentlichen Rechts sowie für die Vollziehung des Vermögensarrestes nach § 111e der Strafprozessordnung in Verbindung mit § 46 des Gesetzes über Ordnungswidrigkeiten durch die in § 16 genannten Behörden gilt das Verwaltungs-Vollstreckungsgesetz des Bundes.
 
-> **Fußnote**
->
-> (+++ Abschn. 6 (§§ 16 bis 23): Zur Anwendung vgl. §§ 13 u. 13a +++)
-
 <!-- gliederung id="BJNG001100126" ebene="1" -->
 ## Abschnitt 7 Grenzüberschreitende Durchsetzung
 
@@ -579,10 +569,10 @@ Dieser Abschnitt regelt die Behandlung von Ersuchen eines anderen Mitgliedstaats
 
 Regelungen zur Behandlung von Ersuchen um Zustellung von Dokumenten oder um Vollstreckung von finanziellen Verwaltungssanktionen oder Geldbußen in anderen Gesetzen oder völkerrechtlichen Verträgen gehen vor.
 
-<!-- norm id="BJNE004900126" -->
+<!-- norm id="BJNE004901126" -->
 ### § 25 Zuständigkeit
 
-(1) Zentrale Behörde im Sinne dieses Abschnitts ist die Bundesstelle Vollstreckung Zoll beim Hauptzollamt Hannover.
+(1) Zentrale Behörde im Sinne dieses Abschnitts ist die Generalzolldirektion.
 
 (2) Die für die Zustellung und Vollstreckung im Inland zuständigen Behörden (Vollstreckungsbehörden) im Sinne dieses Abschnitts sind für eingehende Ersuchen die nach § 23 Absatz 4 zuständigen Stellen. Für ausgehende Ersuchen gilt die jeweilige Zuständigkeit.
 
@@ -666,10 +656,10 @@ Ausgehende Ersuchen müssen mindestens folgende Angaben enthalten:
 <!-- gliederung id="BJNG001001126" ebene="1" -->
 ## Abschnitt 8 Arbeits- und Sozialrechtliche Beratung
 
-<!-- norm id="BJNE003603126" -->
+<!-- norm id="BJNE003604126" -->
 ### § 31 Leistungsanspruch
 
-(1) Der Deutsche Gewerkschaftsbund hat für den Aufbau und die Unterhaltung von Beratungsstellen zu arbeits- und sozialrechtlichen Themen sowie für die in diesem Zusammenhang erfolgende Entwicklung und Bereitstellung von Fortbildungsangeboten und Informationsmaterialien einen kalenderjährlichen Anspruch in Höhe von bis zu 4,2 Millionen Euro aus Mitteln des Bundes.
+(1) Der Deutsche Gewerkschaftsbund hat für den Aufbau und die Unterhaltung von Beratungsstellen zu arbeits- und sozialrechtlichen Themen sowie für die in diesem Zusammenhang erfolgende Entwicklung und Bereitstellung von Fortbildungsangeboten und Informationsmaterialien einen kalenderjährlichen Anspruch in Höhe von bis zu 4,2 Millionen Euro aus Mitteln des Bundes. Abweichend von Satz 1 beträgt der kalenderjährliche Anspruch für die Jahre 2027, 2028 und 2029 jeweils bis zu 4,35 Millionen Euro aus Mitteln des Bundes.
 
 (2) Der Anspruch besteht nur, wenn die Beratung
 

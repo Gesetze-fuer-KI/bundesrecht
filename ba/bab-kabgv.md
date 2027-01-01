@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 12 Abs. 1 G v. 21.12.2026 I Nr. 412
 ausfertigung: '1997-06-24'
 quelle: https://www.gesetze-im-internet.de/bab-kabgv/
 doknr: BJNR151300997
-builddate: '20261222215559'
+builddate: '20261231220214'
 ---
 
 # Verordnung über Höhe und Erhebung der Konzessionsabgabe für das Betreiben eines Nebenbetriebs an der Bundesautobahn (BAB-KAbgV)
@@ -57,10 +57,10 @@ Der Konzessionsinhaber hat dem Bundesamt für Logistik und Mobilität auf Verlan
 
 Zur Sicherung der Ansprüche auf Zahlung der Konzessionsabgabe kann das Bundesamt für Logistik und Mobilität vom Konzessionsinhaber Sicherheit im Form einer unbefristeten selbstschuldnerischen Bankbürgschaft verlangen. Anstelle der Bürgschaft kann auch eine gleichwertige Sicherheit anderer Art geleistet werden.
 
-<!-- norm id="BJNE000600311" -->
+<!-- norm id="BJNE000601119" -->
 ## § 5 Anwendung der Abgabenordnung
 
-Auf die Konzessionsabgabe sind ergänzend die Vorschriften der Abgabenordnung über die Führung von Büchern und Aufzeichnungen (§§ 140 bis 148), über Steuererklärungen (§§ 149 bis 153), über die Steuerfestsetzung (§§ 155 bis 168), über die Festsetzungsverjährung (§ 169 Abs. 1, 2 Satz 1 Nr. 2, Satz 2 und 3, §§ 170 und 171), über die Bestandskraft (§§ 172 bis 177), über das Erhebungsverfahren (§§ 218 bis 222, 224, 234, 240 bis 248), über die Vollstreckung (§§ 249 bis 346) und des Umsatzsteuergesetzes über Aufzeichnungspflichten (§ 22) sinngemäß anzuwenden.
+Auf die Konzessionsabgabe sind ergänzend die Vorschriften der Abgabenordnung über die Führung von Büchern und Aufzeichnungen (§§ 140 bis 146 und 147), über Steuererklärungen (§§ 149 bis 153), über die Steuerfestsetzung (§§ 155 bis 168), über die Festsetzungsverjährung (§ 169 Abs. 1, 2 Satz 1 Nr. 2, Satz 2 und 3, §§ 170 und 171), über die Bestandskraft (§§ 172 bis 177), über das Erhebungsverfahren (§§ 218 bis 222, 224, 234, 240 bis 248), über die Vollstreckung (§§ 249 bis 346) und des Umsatzsteuergesetzes über Aufzeichnungspflichten (§ 22) sinngemäß anzuwenden.
 
 <!-- norm id="BJNE000700311" -->
 ## § 6 Inkrafttreten

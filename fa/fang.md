@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 16 G v. 22.12.2025 I Nr. 355
 ausfertigung: '1960-02-25'
 quelle: https://www.gesetze-im-internet.de/fang/
 doknr: BJNR000939960
-builddate: '20260113215001'
+builddate: '20261231220003'
 ---
 
 # Gesetz zur Neuregelung des Fremdrenten- und Auslandsrentenrechts und zur Anpassung der Berliner Rentenversicherung an die Vorschriften des Arbeiterrentenversicherungs-Neuregelungsgesetzes und des Angestelltenversicherungs-Neuregelungsgesetzes (FANG)
@@ -106,7 +106,7 @@ Für Berechtigte nach Satz 1 Buchstabe b findet § 8a des Fremdrentengesetzes ke
 <!-- gliederung id="BJNG000400319" ebene="2" -->
 ### II. Gesetzliche Rentenversicherungen
 
-<!-- gliederung id="BJNE001311360" ebene="2" -->
+<!-- gliederung id="BJNE001312126" ebene="2" -->
 ### Art 6
 
 (1) § 15 Abs. 1 Satz 3 des Fremdrentengesetzes ist nicht anzuwenden, wenn hierdurch eine besondere Härte vermieden wird. Mögliche Leistungen eines fremden Trägers stehen den bereits anerkannten Ansprüchen für Berechtigte nach § 1 Buchstabe b des Fremdrentengesetzes nicht entgegen, solange sie ihren gewöhnlichen Aufenthalt im Inland haben. § 31 des Fremdrentengesetzes bleibt unberührt.
@@ -121,7 +121,7 @@ Für Berechtigte nach Satz 1 Buchstabe b findet § 8a des Fremdrentengesetzes ke
 
 (4) Hat der Berechtigte nach dem 30. Juni 1990 seinen gewöhnlichen Aufenthalt im Gebiet der Bundesrepublik Deutschland ohne das Beitrittsgebiet genommen und besteht ein Anspruch auf Zahlung einer Rente für einen Zeitraum vor dem 1. Januar 1992, ist das Fremdrentengesetz mit der Maßgabe anzuwenden, daß der Zahlbetrag der Rente, der sich nach § 22 Abs. 1 des Fremdrentengesetzes für Zeiten bis zum 31. Dezember 1991 ergibt, begrenzt wird auf den Betrag, der sich auf der Grundlage einer Berechnung der Rente nach § 5 ergeben würde. Der so ermittelte Rentenbetrag wird auch für Zeiten eines weiteren Rentenbezugs zugrunde gelegt, wenn sich die Rentenbezugszeiten ununterbrochen aneinander anschließen.
 
-(4a) Ist eine bereits vorher geleistete Rente neu festzustellen und sind dabei die persönlichen Entgeltpunkte neu zu ermitteln, sind die Vorschriften des Fremdrentengesetzes maßgebend, die bei erstmaliger Feststellung der Rente anzuwenden waren, soweit § 317 Abs. 2a des Sechsten Buches Sozialgesetzbuch nichts anderes bestimmt.
+(4a) Ist eine bereits vorher geleistete Rente neu festzustellen und sind dabei die persönlichen Entgeltpunkte neu zu ermitteln, sind die Vorschriften des Fremdrentengesetzes maßgebend, die bei erstmaliger Feststellung der Rente anzuwenden waren.
 
 (5) § 22 Abs. 3 des Fremdrentengesetzes in der bis zum 31. Dezember 1991 geltenden Fassung und § 22 Abs. 4 des Fremdrentengesetzes in der ab 1. Januar 1992 sowie in der vom 7. Mai 1996 an geltenden Fassung finden keine Anwendung auf Berechtigte, die nach Maßgabe des Abkommens vom 8. Dezember 1990 zwischen der Bundesrepublik Deutschland und der Republik Polen über Soziale Sicherheit Ansprüche und Anwartschaften auf der Grundlage des Abkommens vom 9. Oktober 1975 zwischen der Bundesrepublik Deutschland und der Volksrepublik Polen über Renten- und Unfallversicherung haben.
 

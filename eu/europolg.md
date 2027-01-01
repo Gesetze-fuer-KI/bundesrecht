@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 1 G v. 3.2.2026 I Nr. 26
 ausfertigung: '1997-12-16'
 quelle: https://www.gesetze-im-internet.de/europolg/
 doknr: BJNR215029997
-builddate: '20261229215636'
+builddate: '20261231220237'
 ---
 
 # Gesetz zur Anwendung der Verordnung (EU) 2016/794 des Europäischen Parlaments und des Rates vom 11. Mai 2016 über die Agentur der Europäischen Union für die Zusammenarbeit auf dem Gebiet der Strafverfolgung (Europol) und zur Ersetzung und Aufhebung der Beschlüsse 2009/371/JI, 2009/934/JI, 2009/935/JI, 2009/936/JI und 2009/968/JI des Rates (EuropolG)
@@ -38,7 +38,7 @@ Das Bundeskriminalamt ist zuständige Behörde im Rahmen der Verordnung (EU) 201
 
 Trägt nach § 2 Absatz 2 innerstaatlich eine andere Stelle für die von einem Antrag auf Auskunftserteilung betroffenen Daten die datenschutzrechtliche Verantwortung, nimmt das Bundeskriminalamt die nach Artikel 36 Absatz 5 der Verordnung (EU) 2016/794 vorgesehene Mitwirkung im Einvernehmen mit dieser Stelle wahr.
 
-<!-- gliederung id="BJNG000503125" ebene="1" -->
+<!-- gliederung id="BJNG000504125" ebene="1" -->
 ## § 2 Gemeinsame Vorschriften für die Informationsverarbeitung im Zusammenhang mit Europol
 
 (1) Polizei- und Zollbehörden sowie die mit der Steuerfahndung betrauten Dienststellen der Landesfinanzbehörden sind nach Maßgabe des entsprechend anzuwendenden § 32 Absatz 1 und 3 des Bundeskriminalamtgesetzes verpflichtet, Informationen an das Bundeskriminalamt zu übermitteln, soweit dies zur Erfüllung seiner Aufgaben als nationale Stelle erforderlich ist; § 3 Absatz 3 Satz 2, Absatz 5 des Bundeskriminalamtgesetzes bleibt unberührt. Das Bundeskriminalamt unterrichtet die Strafverfolgungsbehörden des Bundes und der Länder unverzüglich über die sie betreffenden Informationen und die in Erfahrung gebrachten Zusammenhänge von Straftaten, über die es durch Europol gemäß Artikel 22 der Verordnung (EU) 2016/794 Kenntnis erhält. § 28 des Bundeskriminalamtgesetzes gilt entsprechend.
@@ -48,8 +48,8 @@ Trägt nach § 2 Absatz 2 innerstaatlich eine andere Stelle für die von einem A
 (3) Zur Unterstützung des Informationsaustausches im Rahmen der Verhütung und Verfolgung von Straftaten können die folgenden Behörden unmittelbar mit den deutschen Verbindungsbeamten bei Europol gemäß Artikel 8 Absatz 3 und 4 der Verordnung (EU) 2016/794 Daten austauschen, soweit dies zur Beschleunigung des Geschäftsganges erforderlich und ein nationaler Koordinierungsbedarf nicht erkennbar ist:
 
 - 1\. die Behörden der Bundespolizei,
-- 2\. die Behörden des Zollfahndungsdienstes nach § 1 des Zollfahndungsdienstgesetzes,
-- 3\. die Hauptzollämter nach § 1 Nummer 3 des Finanzverwaltungsgesetzes,
+- 2\. die Behörden der Zollverwaltung, soweit sie Aufgaben nach dem Zollkriminalitätsbekämpfungsgesetz wahrnehmen,
+- 3\. die Zolldirektionen,
 - 4\. weitere Ermittlungsbehörden der Bundesfinanzverwaltung, soweit diese für die Verhütung und Bekämpfung von Straftaten nach Artikel 3 der Verordnung (EU) 2016/794 zuständig sind,
 - 5\. die Polizeien der Länder sowie
 - 6\. die mit der Steuerfahndung betrauten Dienststellen der Landesfinanzbehörden.

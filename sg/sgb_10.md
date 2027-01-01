@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 2 G v. 15.10.2026 I Nr. 307
 ausfertigung: '1980-08-18'
 quelle: https://www.gesetze-im-internet.de/sgb_10/
 doknr: BJNR114690980
-builddate: '20261230215547'
+builddate: '20261231220154'
 ---
 
 # Zehntes Buch Sozialgesetzbuch - Sozialverwaltungsverfahren und Sozialdatenschutz - (SGB X)
@@ -1038,7 +1038,7 @@ Die in Absatz 1 Satz 3 zweite Alternative genannte andere öffentliche Stelle da
 
 Eine Übermittlung von Sozialdaten ist zulässig, soweit sie zur Erfüllung der gesetzlichen Aufgaben der für den Arbeitsschutz zuständigen staatlichen Behörden oder der Bergbehörden bei der Durchführung des Arbeitsschutzes erforderlich ist und schutzwürdige Interessen der betroffenen Person nicht beeinträchtigt werden oder das öffentliche Interesse an der Durchführung des Arbeitsschutzes das Geheimhaltungsinteresse der betroffenen Person erheblich überwiegt.
 
-<!-- norm id="BJNE017154131" -->
+<!-- norm id="BJNE017155126" -->
 #### § 71 Übermittlung für die Erfüllung besonderer gesetzlicher Pflichten und Mitteilungsbefugnisse
 
 (1) Eine Übermittlung von Sozialdaten ist zulässig, soweit sie erforderlich ist für die Erfüllung der gesetzlichen Mitteilungspflichten
@@ -1062,7 +1062,7 @@ Eine Übermittlung von Sozialdaten ist zulässig, soweit sie zur Erfüllung der 
 - 15\. nach § 4 des Sozialdienstleister-Einsatzgesetzes für die Feststellung des nachträglichen Erstattungsanspruchs oder
 - 16\. nach § 5 Absatz 1 des Rentenübersichtsgesetzes zur Erfüllung der Aufgaben der Zentralen Stelle für die Digitale Rentenübersicht.
 
-Erklärungspflichten als Drittschuldner, welche das Vollstreckungsrecht vorsieht, werden durch Bestimmungen dieses Gesetzbuches nicht berührt. Eine Übermittlung von Sozialdaten ist zulässig, soweit sie erforderlich ist für die Erfüllung der gesetzlichen Pflichten zur Sicherung und Nutzung von Archivgut des Bundes nach § 1 Nummer 8 und 9, § 3 Absatz 4, nach den §§ 5 bis 7 sowie nach den §§ 10 bis 13 des Bundesarchivgesetzes oder nach entsprechenden gesetzlichen Vorschriften der Länder, die die Schutzfristen dieses Gesetzes nicht unterschreiten. Eine Übermittlung von Sozialdaten ist auch zulässig, soweit sie erforderlich ist, Meldebehörden nach § 6 Absatz 2 des Bundesmeldegesetzes über konkrete Anhaltspunkte für die Unrichtigkeit oder Unvollständigkeit von diesen auf Grund Melderechts übermittelter Daten zu unterrichten. Zur Überprüfung des Anspruchs auf Kindergeld ist die Übermittlung von Sozialdaten gemäß § 68 Absatz 7 des Einkommensteuergesetzes an die Familienkassen zulässig. Eine Übermittlung von Sozialdaten ist auch zulässig, soweit sie zum Schutz des Kindeswohls nach § 4 Absatz 1 und 5 des Gesetzes zur Kooperation und Information im Kinderschutz erforderlich ist. Eine Übermittlung von Sozialdaten ist zulässig, soweit sie für die Qualitätssicherung nach § 10 des Identifikationsnummerngesetzes erforderlich ist.
+Erklärungspflichten als Drittschuldner, welche das Vollstreckungsrecht vorsieht, werden durch Bestimmungen dieses Gesetzbuches nicht berührt. Eine Übermittlung von Sozialdaten ist zulässig, soweit sie erforderlich ist für die Erfüllung der gesetzlichen Pflichten zur Sicherung und Nutzung von Archivgut des Bundes nach § 1 Nummer 8 und 9, § 3 Absatz 4, nach den §§ 5 bis 7 sowie nach den §§ 10 bis 13 des Bundesarchivgesetzes oder nach entsprechenden gesetzlichen Vorschriften der Länder, die die Schutzfristen dieses Gesetzes nicht unterschreiten. Eine Übermittlung von Sozialdaten ist auch zulässig, soweit sie erforderlich ist, Meldebehörden nach § 6 Absatz 2 des Bundesmeldegesetzes über konkrete Anhaltspunkte für die Unrichtigkeit oder Unvollständigkeit von diesen auf Grund Melderechts übermittelter Daten zu unterrichten. Zur Überprüfung der im Zehnten Abschnitt des Einkommensteuergesetzes geregelten Ansprüche ist die Übermittlung von Sozialdaten gemäß § 68 Absatz 7 und § 69 Satz 5 des Einkommensteuergesetzes an die Familienkassen zulässig. Eine Übermittlung von Sozialdaten ist auch zulässig, soweit sie zum Schutz des Kindeswohls nach § 4 Absatz 1 und 5 des Gesetzes zur Kooperation und Information im Kinderschutz erforderlich ist. Eine Übermittlung von Sozialdaten ist zulässig, soweit sie für die Qualitätssicherung nach § 10 des Identifikationsnummerngesetzes erforderlich ist.
 
 (2) Eine Übermittlung von Sozialdaten eines Ausländers ist auch zulässig, soweit sie erforderlich ist
 
@@ -1275,7 +1275,7 @@ und soweit die betroffene Person kein schutzwürdiges Interesse an dem Ausschlus
 
 (5) Die Absätze 1 bis 4 gelten nicht für den Abruf aus Dateisystemen, die mit Einwilligung der betroffenen Personen angelegt werden und die jedermann, sei es ohne oder nach besonderer Zulassung, zur Benutzung offenstehen.
 
-<!-- norm id="BJNE010208126" -->
+<!-- norm id="BJNE010209126" -->
 #### § 80 Verarbeitung von Sozialdaten im Auftrag
 
 (1) Die Erteilung eines Auftrags im Sinne des Artikels 28 der Verordnung (EU) 2016/679 zur Verarbeitung von Sozialdaten ist nur zulässig, wenn der Verantwortliche seiner Rechts- oder Fachaufsichtsbehörde rechtzeitig vor der Auftragserteilung
@@ -1295,6 +1295,8 @@ schriftlich oder elektronisch anzeigt. Soll eine öffentliche Stelle mit der Ver
 - 2\. die übertragenen Arbeiten beim Auftragsverarbeiter erheblich kostengünstiger besorgt werden können.
 
 Dies gilt nicht, wenn Dienstleister in der Informationstechnik, deren absolute Mehrheit der Anteile oder deren absolute Mehrheit der Stimmen dem Bund oder den Ländern zusteht, mit vorheriger Genehmigung der obersten Dienstbehörde des Verantwortlichen beauftragt werden.
+
+(3a) Bei der Verarbeitung von Sozialdaten durch digitale Dienste, die auf Abruf die Verwaltung eines skalierbaren und elastischen Pools gemeinsam nutzbarer Rechenressourcen sowie den umfassenden Fernzugang zu diesem Pool ermöglichen, auch wenn die Rechenressourcen auf mehrere Standorte verteilt sind (Cloud-Computing-Dienste), muss ergänzend ein aktuelles C5-Testat der datenverarbeitenden Stelle im Hinblick auf die C5-Basiskriterien für die im Rahmen des Cloud-Computing-Dienstes eingesetzten Cloud-Systeme und die eingesetzte Technik vorliegen und die im Prüfbericht des Testats enthaltenen, korrespondierenden Kriterien müssen umgesetzt sein. Die C5-Basiskriterien ergeben sich aus dem Cloud Computing Compliance Criteria Catalogue des Bundesamtes für Sicherheit in der Informationstechnik in der jeweils aktuellen Fassung. Die jeweils geltende Fassung wird vom Bundesamt für Sicherheit in der Informationstechnik auf seiner Internetseite veröffentlicht. Innerhalb der ersten 18 Monate der Verarbeitung durch Cloud-Computing-Dienste gilt als aktuelles C5-Testat im Sinne des Satzes 1 ein C5-Typ1-Testat. Nach Ablauf von 18 Monaten gilt als aktuelles C5-Testat im Sinne des Satzes 1 ein aktuelles C5-Typ2-Testat. Eine Verarbeitung ist auch zulässig, soweit ein Testat oder Zertifikat nach einem Standard vorliegt, dessen Befolgung ein im Vergleich zum C5-Standard vergleichbares oder höheres Sicherheitsniveau sicherstellt.
 
 (4) Ist der Auftragsverarbeiter eine in § 35 des Ersten Buches genannte Stelle, gelten neben den §§ 85 und 85a die §§ 9, 13, 14 und 16 des Bundesdatenschutzgesetzes. Bei den in § 35 des Ersten Buches genannten Stellen, die nicht solche des Bundes sind, tritt anstelle des oder der Bundesbeauftragten insoweit die nach Landesrecht für die Kontrolle des Datenschutzes zuständige Stelle. Ist der Auftragsverarbeiter eine nicht-öffentliche Stelle, unterliegt dieser der Aufsicht der gemäß § 40 des Bundesdatenschutzgesetzes zuständigen Behörde.
 

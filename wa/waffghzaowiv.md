@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 24 Abs. 6 G v. 21.12.2026 I Nr. 432
 ausfertigung: '1976-06-01'
 quelle: https://www.gesetze-im-internet.de/waffghzaowiv/
 doknr: BJNR016160976
-builddate: '20261229215531'
+builddate: '20261231220106'
 ---
 
 # Verordnung über die Zuständigkeit der Zolldirektionen zur Verfolgung und Ahndung bestimmter Ordnungswidrigkeiten nach dem Waffengesetz und dem Sprengstoffgesetz (WaffGHZAOWiV)
@@ -28,10 +28,10 @@ Quelle: <https://www.gesetze-im-internet.de/waffghzaowiv/>
 
 Auf Grund des § 36 Abs. 3 des Gesetzes über Ordnungswidrigkeiten in der Fassung der Bekanntmachung vom 2. Januar 1975 (Bundesgesetzbl. I S. 80, 520), geändert durch das Gesetz zur Änderung des Gerichtskostengesetzes, des Gesetzes über Kosten der Gerichtsvollzieher, der Bundesgebührenordnung für Rechtsanwälte und anderer Vorschriften vom 20. August 1975 (Bundesgesetzbl. I S. 2189), wird verordnet:
 
-<!-- norm id="BJNE000201377" -->
+<!-- norm id="BJNE000202129" -->
 ## § 1
 
-Die Zuständigkeit zur Verfolgung und Ahndung von Ordnungswidrigkeiten nach § 53 Abs. 1 Nr. 15 des Waffengesetzes und nach § 41 Abs. 1 Nr. 5 des Sprengstoffgesetzes vom 13. September 1976 (BGBl. I S. 2737) wird auf die Hauptzollämter übertragen, soweit § 33 Abs. 1 des Waffengesetzes und § 15 Abs. 3 des Sprengstoffgesetzes durch Behörden der Zollverwaltung ausgeführt werden.
+Die Zuständigkeit zur Verfolgung und Ahndung von Ordnungswidrigkeiten nach § 53 Abs. 1 Nr. 15 des Waffengesetzes und nach § 41 Abs. 1 Nr. 5 des Sprengstoffgesetzes vom 13. September 1976 (BGBl. I S. 2737) wird auf die Zolldirektionen übertragen, soweit § 33 Abs. 1 des Waffengesetzes und § 15 Abs. 3 des Sprengstoffgesetzes durch Behörden der Zollverwaltung ausgeführt werden.
 
 <!-- norm id="BJNE000300304" -->
 ## § 2

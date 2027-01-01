@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 5 G v. 21.12.2026 I Nr. 393
 ausfertigung: '1969-08-19'
 quelle: https://www.gesetze-im-internet.de/bho/
 doknr: BJNR012840969
-builddate: '20261221215511'
+builddate: '20261231220102'
 ---
 
 # Bundeshaushaltsordnung (BHO)
@@ -78,10 +78,10 @@ Bei Aufstellung und Ausführung des Haushaltsplans sind nur die Ausgaben und die
 
 Alle Einnahmen dienen als Deckungsmittel für alle Ausgaben. Auf die Verwendung für bestimmte Zwecke dürfen Einnahmen beschränkt werden, soweit dies durch Gesetz vorgeschrieben oder im Haushaltsplan zugelassen ist.
 
-<!-- norm id="BJNE001800319" -->
+<!-- norm id="BJNE001801123" -->
 ### § 9 Beauftragter für den Haushalt
 
-(1) Bei jeder Dienststelle, die Einnahmen oder Ausgaben bewirtschaftet, ist ein Beauftragter für den Haushalt zu bestellen, soweit der Leiter der Dienststelle diese Aufgabe nicht selbst wahrnimmt. Der Beauftragte soll dem Leiter der Dienststelle unmittelbar unterstellt werden.
+(1) Bei jeder Dienststelle, die Einnahmen oder Ausgaben bewirtschaftet, ist ein Beauftragter für den Haushalt zu bestellen, soweit der Leiter der Dienststelle diese Aufgabe nicht selbst wahrnimmt. Der Beauftragte soll dem Leiter der Dienststelle unmittelbar unterstellt werden. Werden durch eine Dienststelle mehrere Einzelpläne oder Sondervermögen bewirtschaftet, kann dafür jeweils gesondert ein Beauftragter für den Haushalt bestellt werden.
 
 (2) Dem Beauftragten obliegen die Aufstellung der Unterlagen für die Finanzplanung und der Unterlagen für den Entwurf des Haushaltsplans (Voranschläge) sowie die Ausführung des Haushaltsplans. Im übrigen ist der Beauftragte bei allen Maßnahmen von finanzieller Bedeutung zu beteiligen. Er kann Aufgaben bei der Ausführung des Haushaltsplans übertragen.
 
@@ -426,14 +426,16 @@ Auf Nachträge zum Haushaltsgesetz und zum Haushaltsplan sind die Teile I und II
 <!-- gliederung id="BJNG000300319" ebene="1" -->
 ## Teil III Ausführung des Haushaltsplans
 
-<!-- norm id="BJNE004300319" -->
+<!-- norm id="BJNE004301123" -->
 ### § 34 Erhebung der Einnahmen, Bewirtschaftung der Ausgaben
 
 (1) Einnahmen sind rechtzeitig und vollständig zu erheben.
 
 (2) Ausgaben dürfen nur soweit und nicht eher geleistet werden, als sie zur wirtschaftlichen und sparsamen Verwaltung erforderlich sind. Die Ausgabemittel sind so zu bewirtschaften, daß sie zur Deckung aller Ausgaben ausreichen, die unter die einzelne Zweckbestimmung fallen.
 
-(3) Absatz 2 gilt für die Inanspruchnahme von Verpflichtungsermächtigungen entsprechend.
+(3) Das Bundesministerium der Finanzen ist berechtigt, für die Durchführung von Aufrechnungen Ident-Nummern in den Haushaltsverfahren des Bundes zu erfassen, zu verarbeiten und zu speichern.
+
+(4) Absatz 2 gilt für die Inanspruchnahme von Verpflichtungsermächtigungen entsprechend.
 
 <!-- norm id="BJNE004400319" -->
 ### § 35 Bruttonachweis, Einzelnachweis
@@ -498,10 +500,10 @@ Das Bundesministerium der Finanzen kann auf seine Befugnisse verzichten.
 
 Von der Ausbedingung eines Prüfungsrechts kann ausnahmsweise mit Einwilligung des Bundesministeriums der Finanzen abgesehen werden.
 
-<!-- norm id="BJNE004901301" -->
+<!-- norm id="BJNE004902123" -->
 ### § 40 Andere Maßnahmen von finanzieller Bedeutung
 
-(1) Der Erlaß von Rechtsverordnungen und Verwaltungsvorschriften, der Abschluß von Tarifverträgen und die Gewährung von über- oder außertariflichen Leistungen sowie die Festsetzung oder Änderung von Entgelten für Verwaltungsleistungen bedürfen der Einwilligung des Bundesministeriums der Finanzen, wenn diese Regelungen zu Einnahmeminderungen oder zu zusätzlichen Ausgaben im laufenden Haushaltsjahr oder in künftigen Haushaltsjahren führen können. Satz 1 ist auf sonstige Maßnahmen von grundsätzlicher oder erheblicher finanzieller Bedeutung anzuwenden, wenn sie zu Einnahmeminderungen im laufenden Haushaltsjahr oder in künftigen Haushaltsjahren führen können.
+(1) Der Erlaß von Rechtsverordnungen und Verwaltungsvorschriften, der Abschluß von Tarifverträgen und die Gewährung von über- oder außertariflichen Leistungen sowie die Festsetzung oder Änderung von Entgelten für Verwaltungsleistungen bedürfen der Einwilligung des Bundesministeriums der Finanzen, wenn diese Regelungen zu Einnahmeminderungen oder zu zusätzlichen Ausgaben im laufenden Haushaltsjahr oder in künftigen Haushaltsjahren ab 1 Million Euro Jahreswirkung führen können. Satz 1 ist auf sonstige Maßnahmen von grundsätzlicher oder erheblicher finanzieller Bedeutung anzuwenden, wenn sie zu Einnahmeminderungen im laufenden Haushaltsjahr oder in künftigen Haushaltsjahren führen können.
 
 (2) Auf die Mitwirkung des Bundes an Maßnahmen überstaatlicher oder zwischenstaatlicher Einrichtungen ist Absatz 1 Satz 1 entsprechend anzuwenden.
 

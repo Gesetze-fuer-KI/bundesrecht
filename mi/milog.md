@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 8 Abs. 3 G v. 12.5.2026 I Nr. 137
 ausfertigung: '2014-08-11'
 quelle: https://www.gesetze-im-internet.de/milog/
 doknr: BJNR134810014
-builddate: '20261229215609'
+builddate: '20261231220209'
 ---
 
 # Gesetz zur Regelung eines allgemeinen Mindestlohns (MiLoG)
@@ -179,15 +179,10 @@ Die übrigen Verfahrensregelungen trifft die Mindestlohnkommission in einer Gesc
 
 Für die Prüfung der Einhaltung der Pflichten eines Arbeitgebers nach § 20 sind die Behörden der Zollverwaltung zuständig.
 
-<!-- norm id="BJNE001601125" -->
+<!-- norm id="BJNE001602131" -->
 ### § 15 Befugnisse der Behörden der Zollverwaltung und anderer Behörden; Mitwirkungspflichten des Arbeitgebers
 
-Die §§ 2 bis 7, 13, 14, 15 bis 20, 22 und 23 des Schwarzarbeitsbekämpfungsgesetzes sind entsprechend anzuwenden mit der Maßgabe, dass
-
-- 1\. die dort genannten Behörden auch Einsicht in Arbeitsverträge, Niederschriften nach § 2 des Nachweisgesetzes und andere Geschäftsunterlagen nehmen können, die mittelbar oder unmittelbar Auskunft über die Einhaltung des Mindestlohns nach § 20 geben, und
-- 2\. die nach § 5 Absatz 1 des Schwarzarbeitsbekämpfungsgesetzes zur Mitwirkung Verpflichteten diese Unterlagen vorzulegen haben.
-
-Entsandte Arbeitnehmerinnen und Arbeitnehmer können im Rahmen der Prüfungen nach dem Schwarzarbeitsbekämpfungsgesetz auch nach dem Abschluss der Entsendung kontaktiert werden.
+Die §§ 2, 3 bis 7, 13, 14, 15 bis 20, 22 und 23 des Schwarzarbeitsbekämpfungsgesetzes sind entsprechend anzuwenden. Entsandte Arbeitnehmerinnen und Arbeitnehmer können im Rahmen der Prüfungen nach dem Schwarzarbeitsbekämpfungsgesetz auch nach dem Abschluss der Entsendung kontaktiert werden.
 
 <!-- norm id="BJNE001702125" -->
 ### § 16 Meldepflicht
@@ -302,7 +297,7 @@ Soweit eine Anmeldung nach § 16 Absatz 2 nicht zugeleitet wurde, obwohl eine Be
 
 Arbeitgeber mit Sitz im In- oder Ausland sind verpflichtet, ihren im Inland beschäftigten Arbeitnehmerinnen und Arbeitnehmern ein Arbeitsentgelt mindestens in Höhe des Mindestlohns nach § 1 Absatz 2 spätestens zu dem in § 2 Absatz 1 Satz 1 Nummer 2 genannten Zeitpunkt zu zahlen.
 
-<!-- norm id="BJNE002204125" -->
+<!-- norm id="BJNE002205131" -->
 ### § 21 Bußgeldvorschriften
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
@@ -311,7 +306,7 @@ Arbeitgeber mit Sitz im In- oder Ausland sind verpflichtet, ihren im Inland besc
 - 2\. entgegen § 15 in Verbindung mit § 5 Absatz 1 Satz 1 Nummer 2 des Schwarzarbeitsbekämpfungsgesetzes das Betreten eines Grundstücks oder Geschäftsraums nicht duldet,
 - 3\. entgegen § 15 in Verbindung mit § 5 Absatz 1 Satz 1 Nummer 3 Buchstabe a des Schwarzarbeitsbekämpfungsgesetzes eine dort genannte Auskunft nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig erteilt,
 - 4\. entgegen § 15 in Verbindung mit § 5 Absatz 1 Satz 1 Nummer 3 Buchstabe b des Schwarzarbeitsbekämpfungsgesetzes eine dort genannte Unterlage nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig bereitstellt oder nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt,
-- 5\. entgegen § 15 in Verbindung mit § 5 Absatz 1 Satz 1 Nummer 4 des Schwarzarbeitsbekämpfungsgesetzes die Einsicht in eine dort genannte Unterlage nicht, nicht richtig oder nicht rechtzeitig ermöglicht,
+- 5\. (weggefallen)
 - 6\. entgegen § 16 Absatz 1 Satz 1, Absatz 2 Satz 1 oder Absatz 3 Satz 1 eine Anmeldung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig vorlegt oder nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig zuleitet,
 - 7\. entgegen § 16 Absatz 1 Satz 3, auch in Verbindung mit Absatz 2 Satz 2 oder Absatz 3 Satz 2, eine Änderungsmeldung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig macht,
 - 8\. entgegen § 17 Absatz 1 Satz 1, auch in Verbindung mit Satz 2, eine Aufzeichnung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstellt oder nicht oder nicht mindestens zwei Jahre aufbewahrt,

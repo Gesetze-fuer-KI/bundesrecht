@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 7 V v. 19.12.2025 I Nr. 372
 ausfertigung: '1979-12-21'
 quelle: https://www.gesetze-im-internet.de/ustdv_1980/
 doknr: BJNR023590979
-builddate: '20261229215532'
+builddate: '20261231220117'
 ---
 
 # Umsatzsteuer-Durchführungsverordnung (UStDV)
@@ -702,10 +702,10 @@ Vergütungszeitraum ist nach Wahl des Unternehmers ein Zeitraum von mindestens d
 >
 > (+++ § 61: Zur Anwendung vgl. § 74a +++)
 
-<!-- norm id="BJNE011604123" -->
+<!-- norm id="BJNE011605123" -->
 #### § 61a Vergütungsverfahren für nicht im Gemeinschaftsgebiet ansässige Unternehmer
 
-(1) Der nicht im Gemeinschaftsgebiet ansässige Unternehmer hat den Vergütungsantrag nach amtlich vorgeschriebenem Datensatz über die amtlich bestimmte Schnittstelle an das Bundeszentralamt für Steuern zu übermitteln. Auf Antrag kann das Bundeszentralamt für Steuern zur Vermeidung von unbilligen Härten auf eine elektronische Übermittlung verzichten. In diesem Fall hat der nicht im Gemeinschaftsgebiet ansässige Unternehmer die Vergütung nach amtlich vorgeschriebenem Vordruck beim Bundeszentralamt für Steuern zu beantragen und den Vergütungsantrag eigenhändig zu unterschreiben. Der Bescheid über die Vergütung von Vorsteuerbeträgen ist durch Bereitstellung zum Datenabruf nach § 122a in Verbindung mit § 87a Absatz 8 der Abgabenordnung bekannt zu geben. Abweichend von § 122a Absatz 2 der Abgabenordnung kann das Bundeszentralamt für Steuern nur zur Vermeidung von unbilligen Härten einem Antrag auf einmalige postalischer Bekanntgabe nach § 122a Absatz 2 der Abgabenordnung entsprechen und den Bescheid, bis zum Widerruf des Antrags, postalisch bekannt geben.
+(1) Der nicht im Gemeinschaftsgebiet ansässige Unternehmer hat den Vergütungsantrag nach amtlich vorgeschriebenem Datensatz über die amtlich bestimmte Schnittstelle an das Bundeszentralamt für Steuern zu übermitteln. Auf Antrag kann das Bundeszentralamt für Steuern zur Vermeidung von unbilligen Härten auf eine elektronische Übermittlung verzichten. In diesem Fall hat der nicht im Gemeinschaftsgebiet ansässige Unternehmer die Vergütung nach amtlich vorgeschriebenem Vordruck beim Bundeszentralamt für Steuern zu beantragen und den Vergütungsantrag eigenhändig zu unterschreiben. Der Bescheid über die Vergütung von Vorsteuerbeträgen ist durch Bereitstellung zum Datenabruf nach § 122a in Verbindung mit § 87a Absatz 8 der Abgabenordnung bekannt zu geben. § 122a Absatz 1 Satz 2 Nummer 2 der Abgabenordnung findet keine Anwendung. Abweichend von § 122a Absatz 2 der Abgabenordnung kann das Bundeszentralamt für Steuern nur zur Vermeidung von unbilligen Härten einem Antrag auf einmalige postalischer Bekanntgabe nach § 122a Absatz 2 der Abgabenordnung entsprechen und den Bescheid, bis zum Widerruf des Antrags, postalisch bekannt geben.
 
 (2) Die Vergütung ist binnen sechs Monaten nach Ablauf des Kalenderjahres, in dem der Vergütungsanspruch entstanden ist, zu beantragen. Der Unternehmer hat die Vergütung selbst zu berechnen. In dem Antrag sind die Vorsteuerbeträge, deren Vergütung beantragt wird, im Einzelnen aufzuführen (Einzelaufstellung). Die Vorsteuerbeträge sind
 

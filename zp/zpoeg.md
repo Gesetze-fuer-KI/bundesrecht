@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 9 G v. 22.10.2026 I Nr. 321
 ausfertigung: '1877-01-30'
 quelle: https://www.gesetze-im-internet.de/zpoeg/
 doknr: BJNR002440877
-builddate: '20261109215503'
+builddate: '20261231220023'
 ---
 
 # Gesetz, betreffend die Einführung der Zivilprozeßordnung (ZPOEG)
@@ -391,7 +391,7 @@ Wurde der Sachverständige vor dem 15. Oktober 2016 ernannt, ist § 411 Absatz 1
 
 Die Länder übermitteln dem Bundesministerium der Justiz und für Verbraucherschutz auf Anfrage die Informationen nach Artikel 53 Absatz 2 der Verordnung (EU) Nr. 655/2014 des Europäischen Parlaments und des Rates vom 15. Mai 2014 zur Einführung eines Verfahrens für einen Europäischen Beschluss zur vorläufigen Kontenpfändung im Hinblick auf die Erleichterung der grenzüberschreitenden Eintreibung von Forderungen in Zivil- und Handelssachen (ABl. L 189 vom 27.6.2014, S. 59).
 
-<!-- norm id="BJNE004713131" -->
+<!-- norm id="BJNE004714131" -->
 ## § 43 Übergangsregelung zum Gesetz zur Einführung der elektronischen Akte in der Justiz und zur weiteren Förderung des elektronischen Rechtsverkehrs; Verordnungsermächtigung
 
 (1) Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von den §§ 130a bis 130d und 298a der Zivilprozessordnung in Papierform erstellt, geführt und übermittelt werden. Akten, in denen Dokumente und Aktenteile enthalten sind, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis einschließlich 31. Dezember 2035 abweichend von den §§ 130a bis 130d und 298a der Zivilprozessordnung in Papierform erstellt, geführt und übermittelt werden, wenn eine teilweise elektronische Aktenführung nur mit unverhältnismäßigem Aufwand möglich wäre. Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von den §§ 130a bis 130d und 298a der Zivilprozessordnung in Papierform übermittelt werden. Die für die Handhabung von Verschlusssachen geltenden Geheimschutzvorschriften bleiben unberührt.

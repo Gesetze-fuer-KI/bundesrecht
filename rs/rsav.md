@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 6 G v. 24.7.2026 I Nr. 228
 ausfertigung: '1994-01-03'
 quelle: https://www.gesetze-im-internet.de/rsav/
 doknr: BJNR005500994
-builddate: '20261217215502'
+builddate: '20261231220036'
 ---
 
 # Verordnung über das Verfahren zum Risikostrukturausgleich in der gesetzlichen Krankenversicherung (RSAV)
@@ -414,10 +414,10 @@ Das Bundesamt für Soziale Sicherung kann die Schätzung nach Satz 1 Nummer 2 au
 <!-- gliederung id="BJNG000401126" ebene="1" -->
 ## Abschnitt 4 Aufbringung der Finanzmittel für den Innovationsfonds bei den Krankenkassen
 
-<!-- norm id="BJNE003003311" -->
+<!-- norm id="BJNE003004126" -->
 ### § 23 Aufzubringende Mittel der Krankenkassen für den Innovationsfonds
 
-(1) Das Bundesamt für Soziale Sicherung ermittelt jährlich für jede Krankenkasse den von dieser zu tragenden Anteil zur Finanzierung des Innovationsfonds, indem es jeweils den sich aus § 92a Absatz 4 Satz 1 des Fünften Buches Sozialgesetzbuch für die Krankenkassen ergebenden Betrag durch die Summe der nach § 7 Absatz 1 Satz 1 Nummer 1 von den Krankenkassen übermittelten Versicherungszeiten aller Krankenkassen teilt und danach das Ergebnis mit den Versicherungszeiten der Krankenkasse vervielfacht.
+(1) Das Bundesamt für Soziale Sicherung ermittelt jährlich und letztmalig für das Jahr 2025 für jede Krankenkasse den von dieser zu tragenden Anteil zur Finanzierung des Innovationsfonds, indem es jeweils den sich aus § 92a Absatz 4 Satz 1 des Fünften Buches Sozialgesetzbuch in der bis zum 31. Dezember 2025 geltenden Fassung für die Krankenkassen ergebenden Betrag durch die Summe der nach § 7 Absatz 1 Satz 1 Nummer 1 von den Krankenkassen übermittelten Versicherungszeiten aller Krankenkassen teilt und danach das Ergebnis mit den Versicherungszeiten der Krankenkasse vervielfacht.
 
 (2) Das Bundesamt für Soziale Sicherung hat für jede Krankenkasse das Ergebnis nach Absatz 1 von den Zuweisungen an die Krankenkasse nach § 266 Absatz 1 Satz 1 des Fünften Buches Sozialgesetzbuch für das jeweilige Jahr abzusetzen. § 18 gilt entsprechend.
 

@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 9 G v. 21.12.2026 I Nr. 412
 ausfertigung: '1948-11-05'
 quelle: https://www.gesetze-im-internet.de/kredanstwiag/
 doknr: BJNR701230948
-builddate: '20261222215612'
+builddate: '20261231220307'
 ---
 
 # Gesetz über die Kreditanstalt für Wiederaufbau (KredAnstWiAG)
@@ -235,6 +235,13 @@ Bei der Bestimmung der entsprechend anzuwendenden bankaufsichtsrechtlichen Vorsc
 ## § 12b Finanzierungen durch ein rechtlich selbständiges Unternehmen
 
 Finanzierungen gemäß § 2 Abs. 1 Nr. 4 Satz 3 sind spätestens ab dem 1. Januar 2008 von einem rechtlich selbstständigen Unternehmen ohne öffentliche Unterstützung durchzuführen. Zu diesem Zeitpunkt bereits vereinbarte Finanzierungen dürfen in der Anstalt noch abgewickelt werden.
+
+<!-- norm id="BJNE001900128" -->
+## § 12c Verordnungsermächtigung zur Übertragung der Durchführung von Aufgaben und Geschäften auf die Anstalt zur ausschließlichen Wahrnehmung
+
+(1) Die Bundesministerien werden jeweils ermächtigt, durch Rechtsverordnung der Anstalt die Durchführung von Aufgaben und Geschäften nach § 2, die im Geschäftsbereich des jeweiligen Bundesministeriums liegen, zur ausschließlichen Wahrnehmung für den Bund zu übertragen. Rechtsverordnungen nach Satz 1 bedürfen nicht der Zustimmung des Bundesrates.
+
+(2) Rechtsverordnungen eines Bundesministeriums nach Absatz 1 ergehen jeweils im Benehmen mit dem Bundesministerium der Finanzen und dem Bundesministerium für Wirtschaft und Energie, soweit diese nicht selbst Verordnungsgeber sind.
 
 <!-- norm id="BJNE001302360" -->
 ## § 13 Auflösung

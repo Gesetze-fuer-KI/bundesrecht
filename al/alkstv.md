@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 10 G v. 24.10.2022 I 1838
 ausfertigung: '2017-03-06'
 quelle: https://www.gesetze-im-internet.de/alkstv/
 doknr: BJNR043100017
-builddate: '20261229215541'
+builddate: '20261231220129'
 ---
 
 # Verordnung zur Durchführung des Alkoholsteuergesetzes (AlkStV)
@@ -573,12 +573,12 @@ Die im vereinfachten Lohnbrennen in einem Kalenderjahr gewonnene Alkoholmenge in
 
 (4) Steuerschuldner ist der Kontingentgeber.
 
-<!-- norm id="BJNE002901123" -->
+<!-- norm id="BJNE002902123" -->
 ## § 27 Stoffbesitzer
 
 (1) Stoffbesitzer dürfen Alkohol nur in einer nach § 20 Absatz 1 zugelassenen Abfindungsbrennerei gewinnen oder reinigen. Das Hauptzollamt kann zulassen, dass Stoffbesitzer Alkohol in einer Verschlussbrennerei gewinnen.
 
-(2) § 23 Absatz 1 bis 4 gilt für Stoffbesitzer entsprechend. Die Abfindungsanmeldung ist vom Stoffbesitzer eigenhändig zu unterschreiben. Mit der Abgabe der Abfindungsanmeldung tritt der Stoffbesitzer in die Rechte und Pflichten des Abfindungsbrenners, in dessen Brennerei der Alkohol gewonnen wird, ein. Steuerschuldner ist der Stoffbesitzer.
+(2) § 23 Absatz 1 bis 4 gilt für Stoffbesitzer entsprechend. Die Abfindungsanmeldung ist vom Stoffbesitzer eigenhändig zu unterschreiben. Bei der Übermittlung einer Abfindungsanmeldung durch den Stoffbesitzer mittels amtlich vorgeschriebenem Datensatz durch Datenfernübertragung ist eine Datenübermittlung im Auftrag ausgeschlossen. Werden dabei nicht rohstoffbezogene Daten des Brennbetriebs vom Abfindungsbrenner bereitgestellt, gelten diese als Angaben des Stoffbesitzers. Mit der Abgabe der Abfindungsanmeldung tritt der Stoffbesitzer in die Rechte und Pflichten des Abfindungsbrenners, in dessen Brennerei der Alkohol gewonnen wird, ein. Steuerschuldner ist der Stoffbesitzer.
 
 (3) Personen, die ihre Eigenschaft als Stoffbesitzer auf Grund von § 11 Absatz 4 des Gesetzes verloren haben, kann das Hauptzollamt die Eigenschaft als Stoffbesitzer wiederzuerkennen.
 

@@ -7,7 +7,7 @@ stand: zuletzt geändert durch Art. 23 Abs. 62 G v. 21.12.2026 I Nr. 432
 ausfertigung: '1972-08-31'
 quelle: https://www.gesetze-im-internet.de/mog/
 doknr: BJNR016170972
-builddate: '20261229215532'
+builddate: '20261231220107'
 ---
 
 # Gesetz zur Durchführung der gemeinsamen Marktorganisationen und der Direktzahlungen (MOG)
@@ -684,10 +684,10 @@ zu regeln, soweit dies erforderlich ist, um Anforderungen in Regelungen in § 1 
 
 (2) In Rechtsverordnungen nach Absatz 1 können insbesondere die Häufigkeit sowie Inhalt und Form der Meldungen und die Art der Übermittlung geregelt werden.
 
-<!-- norm id="BJNE004711124" -->
+<!-- norm id="BJNE004712129" -->
 ### § 33 Allgemeine Prüfungsrechte und Auskunftspflichten
 
-(1) Das Bundesministerium, der Bundesrechnungshof, das Hauptzollamt, die Marktordnungsstelle und, wenn die Länder Regelungen im Sinne des § 1 Absatz 2 durchführen oder an der Durchführung dieser Regelungen mitwirken, die nach Landesrecht zuständigen Behörden können Auskünfte verlangen, soweit dies erforderlich ist, um die Einhaltung von unmittelbar geltenden Regelungen im Sinne des § 1 Absatz 2 hinsichtlich Marktordnungswaren oder Direktzahlungen sowie die Einhaltung dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen zu überwachen. Zu diesem Zweck können sie verlangen, dass ihnen die geschäftlichen Unterlagen vorgelegt werden. Sie können zu dem genannten Zweck auch Prüfungen bei den Auskunftspflichtigen vornehmen. Zur Vornahme der Prüfungen können die in Satz 1 genannten Stellen, die Mitglieder ihrer Organe und ihre Bediensteten und Beauftragten Grundstücke, Geschäftsräume und zur Verhütung dringender Gefahren für die öffentliche Sicherheit und Ordnung auch Wohnräume des Auskunftspflichtigen betreten; das Grundrecht des Artikels 13 des Grundgesetzes wird insoweit eingeschränkt.
+(1) Das Bundesministerium, der Bundesrechnungshof, die Zolldirektion, die Marktordnungsstelle und, wenn die Länder Regelungen im Sinne des § 1 Absatz 2 durchführen oder an der Durchführung dieser Regelungen mitwirken, die nach Landesrecht zuständigen Behörden können Auskünfte verlangen, soweit dies erforderlich ist, um die Einhaltung von unmittelbar geltenden Regelungen im Sinne des § 1 Absatz 2 hinsichtlich Marktordnungswaren oder Direktzahlungen sowie die Einhaltung dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen zu überwachen. Zu diesem Zweck können sie verlangen, dass ihnen die geschäftlichen Unterlagen vorgelegt werden. Sie können zu dem genannten Zweck auch Prüfungen bei den Auskunftspflichtigen vornehmen. Zur Vornahme der Prüfungen können die in Satz 1 genannten Stellen, die Mitglieder ihrer Organe und ihre Bediensteten und Beauftragten Grundstücke, Geschäftsräume und zur Verhütung dringender Gefahren für die öffentliche Sicherheit und Ordnung auch Wohnräume des Auskunftspflichtigen betreten; das Grundrecht des Artikels 13 des Grundgesetzes wird insoweit eingeschränkt.
 
 (2) Auskunftspflichtig ist, wer Marktordnungswaren erzeugt, gewinnt, be- oder verarbeitet, verbringt, ein- oder ausführt, besitzt oder besessen hat oder wer unmittelbar oder mittelbar am Geschäftsverkehr mit solchen Waren teilnimmt oder teilgenommen hat oder Direktzahlungen beantragt hat, erhält oder erhalten hat.
 
@@ -817,7 +817,7 @@ geahndet werden.
 >
 > (+++ § 36: Zur Anwendung vgl. § 2 Nr. 1 LwErzgSchulproG +++)
 
-<!-- norm id="BJNE005109124" -->
+<!-- norm id="BJNE005110129" -->
 ### § 37 Befugnisse der Zollbehörden
 
 (1) Die Staatsanwaltschaft kann bei
@@ -826,22 +826,22 @@ geahndet werden.
 - 2\. Straftaten nach den §§ 263 und 264 des Strafgesetzbuches, die sich beziehen auf Vergünstigungen (§ 6) und Leistungen der Interventionsstelle im Rahmen von Interventionen (§ 7), die im Zusammenhang mit Regelungen im Sinne des § 1 Absatz 2 zu Zwecken der gemeinsamen Marktorganisationen gewährt werden, sowie auf Ausgleichsbeträge nach § 39 und
 - 3\. Begünstigung einer Person, die eine Straftat nach Nummer 1 oder 2 begangen hat,
 
-Ermittlungen (§ 161 Absatz 1 Satz 1 Strafprozessordnung) auch durch die Hauptzollämter oder die Zollfahndungsämter vornehmen lassen. Satz 1 gilt für die Verwaltungsbehörde bei Ordnungswidrigkeiten nach den in § 35 bezeichneten Bußgeldvorschriften und bei Ordnungswidrigkeiten nach § 36 entsprechend.
+Ermittlungen (§ 161 Absatz 1 Satz 1 Strafprozessordnung) auch durch die Zolldirektionen vornehmen lassen. Satz 1 gilt für die Verwaltungsbehörde bei Ordnungswidrigkeiten nach den in § 35 bezeichneten Bußgeldvorschriften und bei Ordnungswidrigkeiten nach § 36 entsprechend.
 
-(2) Die Hauptzollämter und die Zollfahndungsämter sowie deren Beamte haben auch ohne Ersuchen der Staatsanwaltschaft oder der Verwaltungsbehörde Straftaten und Ordnungswidrigkeiten der in Absatz 1 bezeichneten Art zu erforschen und zu verfolgen, wenn diese das Verbringen in den oder aus dem Geltungsbereich dieses Gesetzes, die Einfuhr oder Ausfuhr, die Herstellung, Verwendung oder Behandlung von Marktordnungswaren betreffen, die der amtlichen Überwachung durch die Bundesfinanzverwaltung nach diesem Gesetz oder den auf Grund dieses Gesetzes erlassenen Rechtsverordnungen unterliegen. Dasselbe gilt für die sonstigen Straftaten und Ordnungswidrigkeiten, soweit Gefahr im Verzug ist. § 163 der Strafprozessordnung und § 53 des Gesetzes über Ordnungswidrigkeiten bleiben unberührt.
+(2) Die Zolldirektionen sowie deren Beamte haben auch ohne Ersuchen der Staatsanwaltschaft oder der Verwaltungsbehörde Straftaten und Ordnungswidrigkeiten der in Absatz 1 bezeichneten Art zu erforschen und zu verfolgen, wenn diese das Verbringen in den oder aus dem Geltungsbereich dieses Gesetzes, die Einfuhr oder Ausfuhr, die Herstellung, Verwendung oder Behandlung von Marktordnungswaren betreffen, die der amtlichen Überwachung durch die Bundesfinanzverwaltung nach diesem Gesetz oder den auf Grund dieses Gesetzes erlassenen Rechtsverordnungen unterliegen. Dasselbe gilt für die sonstigen Straftaten und Ordnungswidrigkeiten, soweit Gefahr im Verzug ist. § 163 der Strafprozessordnung und § 53 des Gesetzes über Ordnungswidrigkeiten bleiben unberührt.
 
-(3) In den Fällen der Absätze 1 und 2 haben die Beamten der Hauptzollämter und der Zollfahndungsämter die Rechte und Pflichten der Polizeibeamten nach den Vorschriften der Strafprozessordnung und des Gesetzes über Ordnungswidrigkeiten. Sie sind insoweit Ermittlungspersonen der Staatsanwaltschaft.
+(3) In den Fällen der Absätze 1 und 2 haben die Beamten der Zolldirektionen die Rechte und Pflichten der Polizeibeamten nach den Vorschriften der Strafprozessordnung und des Gesetzes über Ordnungswidrigkeiten. Sie sind insoweit Ermittlungspersonen der Staatsanwaltschaft.
 
-(4) In diesen Fällen können die Hauptzollämter und Zollfahndungsämter sowie deren Beamte im Bußgeldverfahren Beschlagnahmen, Durchsuchungen, Untersuchungen und sonstige Maßnahmen nach den für Ermittlungspersonen der Staatsanwaltschaft geltenden Vorschriften der Strafprozessordnung vornehmen; unter den Voraussetzungen des § 111p Absatz 2 Satz 2 der Strafprozessordnung können auch die Hauptzollämter die Notveräußerung anordnen.
+(4) In diesen Fällen können die Zolldirektionen sowie deren Beamte im Bußgeldverfahren Beschlagnahmen, Durchsuchungen, Untersuchungen und sonstige Maßnahmen nach den für Ermittlungspersonen der Staatsanwaltschaft geltenden Vorschriften der Strafprozessordnung vornehmen; unter den Voraussetzungen des § 111p Absatz 2 Satz 2 der Strafprozessordnung können auch die Zolldirektionen die Notveräußerung anordnen.
 
-<!-- norm id="BJNE005213124" -->
+<!-- norm id="BJNE005214129" -->
 ### § 38 Straf- und Bußgeldverfahren
 
 (1) Soweit für Straftaten der in § 37 Absatz 1 Satz 1 bezeichneten Art das Amtsgericht sachlich zuständig ist, ist örtlich zuständig das Amtsgericht, in dessen Bezirk das Landgericht seinen Sitz hat. Die Landesregierung kann durch Rechtsverordnung die örtliche Zuständigkeit des Amtsgerichts abweichend regeln, soweit dies mit Rücksicht auf die Wirtschafts- oder Verkehrsverhältnisse, den Aufbau der Verwaltung oder andere örtliche Bedürfnisse zweckmäßig erscheint. Die Landesregierung kann diese Ermächtigung auf die Landesjustizverwaltung übertragen.
 
 (2) Im Strafverfahren gelten die §§ 49, 63 Absatz 2, 3 Satz 1 und § 76 Absatz 1, 4 des Gesetzes über Ordnungswidrigkeiten über die Beteiligung der Verwaltungsbehörde im Verfahren der Staatsanwaltschaft und im gerichtlichen Verfahren entsprechend.
 
-(3) Verwaltungsbehörde im Sinne dieses Gesetzes und des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist das Hauptzollamt. Das Bundesministerium der Finanzen kann durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die örtliche Zuständigkeit des Hauptzollamts als Verwaltungsbehörde gemäß Satz 1 abweichend regeln, soweit dies mit Rücksicht auf die Wirtschafts- oder Verkehrsverhältnisse, den Aufbau der Verwaltung oder andere örtliche Bedürfnisse zweckmäßig erscheint. Soweit Regelungen im Sinne des § 1 Absatz 2, dieses Gesetz oder Rechtsverordnungen auf Grund dieses Gesetzes
+(3) Verwaltungsbehörde im Sinne dieses Gesetzes und des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist die Zolldirektion. Das Bundesministerium der Finanzen kann durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die örtliche Zuständigkeit der Zolldirektion als Verwaltungsbehörde gemäß Satz 1 abweichend regeln, soweit dies mit Rücksicht auf die Wirtschafts- oder Verkehrsverhältnisse, den Aufbau der Verwaltung oder andere örtliche Bedürfnisse zweckmäßig erscheint. Soweit Regelungen im Sinne des § 1 Absatz 2, dieses Gesetz oder Rechtsverordnungen auf Grund dieses Gesetzes
 
 - 1\. von den Ländern durchgeführt werden, kann das Bundesministerium im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesministerium für Wirtschaft und Energie durch Rechtsverordnung mit Zustimmung des Bundesrates die zuständige oberste Landesbehörde als Verwaltungsbehörde im Sinne dieses Gesetzes und des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten bestimmen,
 - 2\. von der Bundesanstalt durchgeführt werden, kann das Bundesministerium im Einvernehmen mit dem Bundesministerium der Finanzen durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die Bundesanstalt auch als Verwaltungsbehörde im Sinne dieses Gesetzes und des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten bestimmen,

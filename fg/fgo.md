@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 24 G v. 21.12.2026 I Nr. 408
 ausfertigung: '1965-10-06'
 quelle: https://www.gesetze-im-internet.de/fgo/
 doknr: BJNR014770965
-builddate: '20261229215529'
+builddate: '20261231220105'
 ---
 
 # Finanzgerichtsordnung (FGO)
@@ -1457,10 +1457,10 @@ Die Anfechtung der Entscheidung über die Kosten ist unzulässig, wenn nicht geg
 <!-- gliederung id="BJNG002101301" ebene="2" -->
 ### Abschnitt II Vollstreckung
 
-<!-- norm id="BJNE016502310" -->
+<!-- norm id="BJNE016503131" -->
 #### § 150
 
-Soll zugunsten des Bundes, eines Landes, eines Gemeindeverbands, einer Gemeinde oder einer Körperschaft, Anstalt oder Stiftung des öffentlichen Rechts als Abgabenberechtigte vollstreckt werden, so richtet sich die Vollstreckung nach den Bestimmungen der Abgabenordnung, soweit nicht durch Gesetz etwas anderes bestimmt ist. Vollstreckungsbehörden sind die Finanzämter und Hauptzollämter. Für die Vollstreckung gilt § 69 sinngemäß.
+Soll zugunsten des Bundes, eines Landes, eines Gemeindeverbands, einer Gemeinde oder einer Körperschaft, Anstalt oder Stiftung des öffentlichen Rechts als Abgabenberechtigte vollstreckt werden, so richtet sich die Vollstreckung nach den Bestimmungen der Abgabenordnung, soweit nicht durch Gesetz etwas anderes bestimmt ist. Vollstreckungsbehörden sind die Finanzämter und Zolldirektionen. Für die Vollstreckung gilt § 69 sinngemäß.
 
 <!-- norm id="BJNE016602126" -->
 #### § 151

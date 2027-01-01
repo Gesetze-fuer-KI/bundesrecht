@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 3 G v. 8.12.2024 I Nr. 405
 ausfertigung: '2016-04-04'
 quelle: https://www.gesetze-im-internet.de/tabakerzg/
 doknr: BJNR056910016
-builddate: '20261229215542'
+builddate: '20261231220130'
 ---
 
 # Gesetz über Tabakerzeugnisse und verwandte Erzeugnisse (TabakerzG)
@@ -43,7 +43,7 @@ Quelle: <https://www.gesetze-im-internet.de/tabakerzg/>
 
 (2) Bestimmungen über den Schutz der menschlichen Gesundheit oder zum Schutz der Verbraucherinnen und Verbraucher vor Täuschung aufgrund anderer Gesetze und der aufgrund dieser Gesetze erlassenen Rechtsverordnungen bleiben unberührt.
 
-<!-- norm id="BJNE000302116" -->
+<!-- norm id="BJNE000303130" -->
 ### § 2 Sonstige Begriffsbestimmungen
 
 Im Sinne dieses Gesetzes und der aufgrund dieses Gesetzes erlassenen Rechtsverordnungen ist oder sind:
@@ -57,7 +57,7 @@ Im Sinne dieses Gesetzes und der aufgrund dieses Gesetzes erlassenen Rechtsveror
 - 7\. Dienste der Informationsgesellschaft: Dienste im Sinne des Artikels 1 Absatz 1 Buchstabe b der Richtlinie (EU) 2015/1535 des Europäischen Parlaments und des Rates vom 9. September 2015 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft (ABl. L 241 vom 17.9.2015, S. 1),
 - 8\. Bedarfsgegenstände: Packungen, Behältnisse oder sonstige Umhüllungen, die dazu bestimmt sind, mit Erzeugnissen in Berührung zu kommen,
 - 9\. Außenwerbung: jede Werbung außerhalb geschlossener Räume einschließlich Schaufensterwerbung,
-- 10\. Zollbehörden: die Hauptzollämter und Zollfahndungsämter.
+- 10\. Zollbehörden: die Zolldirektionen.
 
 <!-- norm id="BJNE000401116" -->
 ### § 3 Verantwortliche Personen

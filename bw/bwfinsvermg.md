@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 6 G v. 21.12.2026 I Nr. 393
 ausfertigung: '2022-07-01'
 quelle: https://www.gesetze-im-internet.de/bwfinsvermg/
 doknr: BJNR103010022
-builddate: '20261221215523'
+builddate: '20261231220145'
 ---
 
 # Gesetz zur Finanzierung der Bundeswehr und zur Errichtung eines „Sondervermögens Bundeswehr“ (BwFinSVermG)
@@ -88,12 +88,12 @@ Das Bundesministerium der Finanzen legt jährlich zum Stichtag 31. Dezember Rech
 
 Die Kosten für die Verwaltung des Sondervermögens trägt der Bund.
 
-<!-- norm id="BJNE000900000" -->
+<!-- norm id="BJNE000901123" -->
 ## § 8 Auflösung, Tilgungsplan
 
 (1) Das Sondervermögen gilt am 31. Dezember des Jahres als aufgelöst, in dem der Kreditrahmen nach § 4 vollständig ausgeschöpft wurde. Verbleibendes Vermögen fällt dem Bund zu. Verbleibende Schulden des Sondervermögens werden in die allgemeine Bundesschuld integriert.
 
-(2) Nach vollständiger Inanspruchnahme der Kreditermächtigung im Sondervermögen, spätestens ab dem 1. Januar 2031, sind die vom Sondervermögen aufgenommenen Kredite innerhalb eines angemessenen Zeitraums zurückzuführen.
+(2) Ab dem 1. Januar 2033 sind die vom Sondervermögen aufgenommenen Kredite innerhalb eines angemessenen Zeitraums zurückzuführen.
 
 <!-- norm id="BJNE001000000" -->
 ## Anlage (zu § 5 Absatz 1)Wirtschaftsplan 2022 des „Sondervermögens Bundeswehr“

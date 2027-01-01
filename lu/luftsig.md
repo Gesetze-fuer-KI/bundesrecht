@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 12 Abs. 16 G v. 22.10.2026 I Nr. 318
 ausfertigung: '2005-01-11'
 quelle: https://www.gesetze-im-internet.de/luftsig/
 doknr: BJNR007810005
-builddate: '20261230215514'
+builddate: '20261231220048'
 ---
 
 # Luftsicherheitsgesetz (LuftSiG)
@@ -102,7 +102,7 @@ Die Luftsicherheitsbehörde hat die Aufgabe, Angriffe auf die Sicherheit des Luf
 
 (2) Unbeschadet einer sich aus Absatz 1 ergebenden Übermittlungsbefugnis dürfen die Luftsicherheitsbehörden personenbezogene Daten an öffentliche Stellen außerhalb des Geltungsbereichs dieses Gesetzes übermitteln, wenn dies zur Abwehr unmittelbar drohender erheblicher Gefahren für die Sicherheit des Luftverkehrs, insbesondere bei erfolgten oder drohenden terroristischen Angriffen, erforderlich ist.
 
-<!-- norm id="BJNE000805124" -->
+<!-- norm id="BJNE000806119" -->
 ### § 7 Zuverlässigkeitsüberprüfungen
 
 (1) Zum Schutz vor Angriffen auf die Sicherheit des zivilen Luftverkehrs (§ 1) hat die Luftsicherheitsbehörde die Zuverlässigkeit folgender Personen zu überprüfen:
@@ -146,7 +146,7 @@ Auf Antrag der betroffenen Person entfällt die Überprüfung, wenn die betroffe
 (3) Zur Überprüfung der Zuverlässigkeit darf die Luftsicherheitsbehörde
 
 - 1\. die Identität der betroffenen Person überprüfen,
-- 2\. Anfragen bei den Polizeivollzugs- und den Verfassungsschutzbehörden der Länder, der Bundespolizei und dem Zollkriminalamt sowie, soweit im Einzelfall erforderlich, dem Bundeskriminalamt, dem Bundesamt für Verfassungsschutz, dem Bundesnachrichtendienst, dem Militärischen Abschirmdienst und der Bundesbeauftragten für die Unterlagen des Staatssicherheitsdienstes der ehemaligen Deutschen Demokratischen Republik nach vorhandenen, für die Beurteilung der Zuverlässigkeit bedeutsamen Informationen stellen,
+- 2\. Anfragen bei den Polizeivollzugs- und den Verfassungsschutzbehörden der Länder, der Bundespolizei und der Generalzolldirektion sowie, soweit im Einzelfall erforderlich, dem Bundeskriminalamt, dem Bundesamt für Verfassungsschutz, dem Bundesnachrichtendienst, dem Militärischen Abschirmdienst und der Bundesbeauftragten für die Unterlagen des Staatssicherheitsdienstes der ehemaligen Deutschen Demokratischen Republik nach vorhandenen, für die Beurteilung der Zuverlässigkeit bedeutsamen Informationen stellen,
 - 3\. unbeschränkte Auskünfte aus dem Bundeszentralregister, eine Auskunft aus dem Erziehungsregister und eine Auskunft aus dem Zentralen Staatsanwaltschaftlichen Verfahrensregister einholen,
 - 4\. bei ausländischen betroffenen Personen um eine Auskunft aus dem Ausländerzentralregister ersuchen und, soweit im Einzelfall erforderlich, Anfragen an die zuständigen Ausländerbehörden nach Anhaltspunkten für eine Beeinträchtigung der öffentlichen Sicherheit durch die betroffene Person richten,
 - 5\. soweit im Einzelfall erforderlich, Anfragen an die Flugplatzbetreiber und Luftfahrtunternehmen sowie an die Arbeitgeber der letzten fünf Jahre und den gegenwärtigen Arbeitgeber der betroffenen Person nach dort vorhandenen, für die Beurteilung der Zuverlässigkeit bedeutsamen Informationen richten,
@@ -160,7 +160,7 @@ Die betroffene Person ist verpflichtet, an ihrer Überprüfung mitzuwirken. Sowe
 
 (6) Ohne eine abgeschlossene Zuverlässigkeitsüberprüfung, bei der keine Zweifel an der Zuverlässigkeit der betroffenen Person verbleiben, darf dieser kein Zugang zum Sicherheitsbereich des Flugplatzgeländes gewährt werden (Absatz 1 Satz 1 Nummer 1 und 5) oder sie darf ihre Tätigkeiten (Absatz 1 Satz 1 Nummer 2 bis 4) nicht aufnehmen. Zweifel an der Zuverlässigkeit der betroffenen Person verbleiben auch dann, wenn sie die ihr nach Absatz 3 Satz 2 und 3 obliegenden Mitwirkungspflichten nicht erfüllt.
 
-(7) Die Luftsicherheitsbehörde darf die nach den Absätzen 3 und 4 erhobenen Daten nur zum Zwecke der Überprüfung der Zuverlässigkeit verarbeiten. Sie unterrichtet die betroffene Person, deren gegenwärtigen Arbeitgeber, das Flugplatz-, das Luftfahrtunternehmen oder die Flugsicherungsorganisation sowie die beteiligten Polizei- und Verfassungsschutzbehörden des Bundes und der Länder und das Zollkriminalamt über das Ergebnis der Überprüfung; dem gegenwärtigen Arbeitgeber dürfen die dem Ergebnis zugrunde liegenden Erkenntnisse nicht mitgeteilt werden. Weitere Informationen dürfen dem gegenwärtigen Arbeitgeber mitgeteilt werden, soweit sie für die Durchführung eines gerichtlichen Verfahrens im Zusammenhang mit der Zuverlässigkeitsüberprüfung erforderlich sind. § 161 der Strafprozessordnung bleibt unberührt.
+(7) Die Luftsicherheitsbehörde darf die nach den Absätzen 3 und 4 erhobenen Daten nur zum Zwecke der Überprüfung der Zuverlässigkeit verarbeiten. Sie unterrichtet die betroffene Person, deren gegenwärtigen Arbeitgeber, das Flugplatz-, das Luftfahrtunternehmen oder die Flugsicherungsorganisation sowie die beteiligten Polizei- und Verfassungsschutzbehörden des Bundes und der Länder und die Generalzolldirektion über das Ergebnis der Überprüfung; dem gegenwärtigen Arbeitgeber dürfen die dem Ergebnis zugrunde liegenden Erkenntnisse nicht mitgeteilt werden. Weitere Informationen dürfen dem gegenwärtigen Arbeitgeber mitgeteilt werden, soweit sie für die Durchführung eines gerichtlichen Verfahrens im Zusammenhang mit der Zuverlässigkeitsüberprüfung erforderlich sind. § 161 der Strafprozessordnung bleibt unberührt.
 
 (8) Die Luftsicherheitsbehörden unterrichten sich gegenseitig über die Durchführung von Zuverlässigkeitsüberprüfungen, soweit dies im Einzelfall erforderlich ist. Absatz 7 Satz 1 gilt entsprechend.
 

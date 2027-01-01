@@ -6,7 +6,7 @@ stand: Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 393
 ausfertigung: '2013-06-21'
 quelle: https://www.gesetze-im-internet.de/alkstg/
 doknr: BJNR165100013
-builddate: '20261229215615'
+builddate: '20261231220217'
 ---
 
 # Alkoholsteuergesetz (AlkStG)
@@ -48,15 +48,15 @@ Quelle: <https://www.gesetze-im-internet.de/alkstg/>
 
 (4) Kombinierte Nomenklatur im Sinn dieses Gesetzes ist die Warennomenklatur nach Artikel 1 der Verordnung (EWG) Nr. 2658/87 des Rates vom 23. Juli 1987 über die zolltarifliche und statistische Nomenklatur sowie den Gemeinsamen Zolltarif (ABl. L 256 vom 7.9.1987, S. 1; L 341 vom 3.12.1987, S. 38; L 378 vom 31.12.1987, S. 120; L 130 vom 26.5.1988, S. 42; L 151 vom 8.6.2016, S. 22) in der durch die Durchführungsverordnung (EU) 2018/1602 (ABl. L 273 vom 31.10.2018, S. 1) geänderten, am 1. Januar 2019 geltenden Fassung.
 
-<!-- norm id="BJNE000203123" -->
+<!-- norm id="BJNE000204123" -->
 ### § 2 Steuertarif
 
-(1) Die Steuer bemisst sich nach der im Alkoholerzeugnis enthaltenen Alkoholmenge. Sie beträgt für einen Hektoliter reinen Alkohols (hl A), gemessen bei einer Temperatur von 20 Grad Celsius, als Regelsatz 1 303 Euro.
+(1) Die Steuer bemisst sich nach der im Alkoholerzeugnis enthaltenen Alkoholmenge. Sie beträgt für einen Hektoliter reinen Alkohols (hl A), gemessen bei einer Temperatur von 20 Grad Celsius, als Regelsatz 1 564 Euro.
 
 (2) Die Steuer ermäßigt sich für Alkohol, der
 
-- 1\. in einer Abfindungsbrennerei (§ 9) oder von einem Stoffbesitzer (§ 11) innerhalb der zulässigen Jahreserzeugung gewonnen worden ist, auf 1 022 Euro je hl A,
-- 2\. in einer Verschlussbrennerei mit einer Jahreserzeugung von bis zu 4 hl A gewonnen worden ist, zum Ausgleich der in einer Abfindungsbrennerei zulässigen steuerfreien Überausbeute, auf 730 Euro je hl A.
+- 1\. in einer Abfindungsbrennerei (§ 9) oder von einem Stoffbesitzer (§ 11) innerhalb der zulässigen Jahreserzeugung gewonnen worden ist, auf 1 226 Euro je hl A,
+- 2\. in einer Verschlussbrennerei mit einer Jahreserzeugung von bis zu 4 hl A gewonnen worden ist, zum Ausgleich der in einer Abfindungsbrennerei zulässigen steuerfreien Überausbeute, auf 876 Euro je hl A.
 
 Die Steuerermäßigungen sind auf den Erzeuger des Alkohols beschränkt und setzen voraus, dass die Brennerei rechtlich und wirtschaftlich unabhängig von einer anderen Brennerei und kein Lizenznehmer ist.
 

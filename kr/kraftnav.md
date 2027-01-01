@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 5 G v. 21.12.2026 I Nr. 425
 ausfertigung: '2007-06-26'
 quelle: https://www.gesetze-im-internet.de/kraftnav/
 doknr: BJNR118700007
-builddate: '20261223215525'
+builddate: '20261231220155'
 ---
 
 # Verordnung zur Regelung des Netzanschlusses von Anlagen zur Erzeugung von elektrischer Energie (KraftNAV)
@@ -163,14 +163,14 @@ verfügt.
 
 (3) Der Anspruch auf bevorzugten Netzzugang nach Absatz 1 ist auf zehn Jahre ab dem Datum der ersten Netzeinspeisung, spätestens jedoch ab dem 31. Dezember 2012, befristet. Er hat zum Inhalt, dass abweichend von § 15 Abs. 2 der Stromnetzzugangsverordnung von dem Netzbetreiber im Fall eines Engpasses die Bereitstellung von Leitungskapazität ohne die Erhebung von zusätzlichen Entgelten verlangt werden kann. Würde durch die Ausübung von Rechten nach Absatz 1 mehr als die Hälfte der verfügbaren Leitungskapazität in Anspruch genommen, so sind die bevorzugten Netzzugangsrechte anteilig zu kürzen.
 
-<!-- norm id="BJNE001000000" -->
+<!-- norm id="BJNE001001129" -->
 ### § 8 Kostentragung
 
 (1) Der Anschlussnehmer trägt die Kosten für die Verbindung zwischen der Erzeugungsanlage und dem Netzanschlusspunkt.
 
 (2) Vorbehaltlich des Satzes 3 hat der Anschlussnehmer Kosten, die im Zuge einer erforderlichen Ertüchtigung des Netzanschlusspunktes anfallen, insoweit zu tragen, als sie durch ausschließlich vom Anschlussnehmer genutzte Betriebsmittel verursacht sind. Satz 1 gilt für Kosten von Maßnahmen zum Ausbau des Netzes bis zum nächsten Netzknoten im Sinne von § 6 Abs. 1 Satz 1 entsprechend. Anschaffungs- und Herstellungskosten von Betriebsmitteln, die in das Eigentum des Netzbetreibers oder von Dritten übergehen, hat der Anschlussnehmer nicht zu tragen.
 
-(3) Kosten zur Verstärkung des Netzes sowie einen Baukostenzuschuss hat der Anschlussnehmer nicht zu tragen.
+(3) Kosten zur Verstärkung des Netzes hat der Anschlussnehmener nicht zu tragen. Regelungen zu Baukostenzuschüssen bleiben hiervon unbe- rührt.
 
 > **Fußnote**
 >

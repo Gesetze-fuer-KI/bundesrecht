@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 422
 ausfertigung: '2023-08-17'
 quelle: https://www.gesetze-im-internet.de/tierhaltkennzg/
 doknr: BJNR0DC0A0023
-builddate: '20261223215520'
+builddate: '20261231220142'
 ---
 
 # Gesetz zur Kennzeichnung von Lebensmitteln mit der Haltungsform der Tiere, von denen die Lebensmittel gewonnen wurden (TierHaltKennzG)
@@ -218,10 +218,10 @@ so sind die Anteile der einzelnen Haltungsformen, die in der Verpackung enthalte
 <!-- gliederung id="BJNG000400000" ebene="2" -->
 ### Unterabschnitt 2 Mitteilungspflichten und Registrierung inländischer Haltungseinrichtungen
 
-<!-- norm id="BJNE001401119" -->
+<!-- norm id="BJNE001402129" -->
 #### § 12 Mitteilung von Haltungseinrichtungen inländischer Betriebe
 
-(1) Ein Inhaber eines tierhaltenden Betriebs muss die Haltung von Tieren, von denen nach § 3 Absatz 1 kennzeichnungspflichtige Lebensmittel gewonnen werden, in einer Haltungseinrichtung der zuständigen Behörde nach Maßgabe der Absätze 2 und 4 Satz 2 schriftlich oder elektronisch mitteilen, sobald er in dieser Haltungseinrichtung mit der Haltung von Tieren beginnt. Ein Inhaber eines tierhaltenden Betriebs kann die Haltung von Tieren einer in Anlage 2 genannten Tierart, von denen Lebensmittel nach Anlage 1 gewonnen werden, die nicht nach Satz 1 mitgeteilt werden muss, der zuständigen Behörde freiwillig nach Maßgabe der Absätze 2 und 4 Satz 2 schriftlich oder elektronisch mitteilen.
+(1) Ein Inhaber eines tierhaltenden Betriebs muss die Haltung von Tieren, von denen nach § 3 Absatz 1 kennzeichnungspflichtige Lebensmittel gewonnen werden, in einer Haltungseinrichtung der zuständigen Behörde nach Maßgabe der Absätze 2 und 4 Satz 2 schriftlich oder elektronisch mitteilen, sobald er in dieser Haltungseinrichtung mit der Haltung von Tieren beginnt. Abweichend von Satz 1 muss ein Inhaber eines tierhaltenden Betriebs die Haltung von Tieren in einer Haltungseinrichtung nicht mitteilen, wenn mit dieser nicht die Haltungsform „Stall+Platz“, „Frischluftstall“ oder „Auslauf/Weide“ umgesetzt wird. Ein Inhaber eines tierhaltenden Betriebs kann die Haltung von Tieren einer in Anlage 2 genannten Tierart, von denen Lebensmittel nach Anlage 1 gewonnen werden, die nicht nach Satz 1 mitgeteilt werden muss, der zuständigen Behörde freiwillig nach Maßgabe der Absätze 2 und 4 Satz 2 schriftlich oder elektronisch mitteilen.
 
 (2) Die Mitteilung nach Absatz 1 hat zu enthalten:
 
@@ -550,7 +550,7 @@ Vorbehaltlich anderer gesetzlicher Regelungen sind personenbezogene und nicht pe
   - b) verpflichten, über die in § 19 Absatz 1 und § 32 Absatz 1 vorgeschriebenen Aufzeichnungen hinausgehende Aufzeichnungen anzufertigen,
 - 2\. anordnen, die Kennzeichnung von Lebensmitteln vor dem Inverkehrbringen zu ändern oder dem Endverbraucher berichtigte Informationen bereitzustellen, wenn das Lebensmittel bereits in Verkehr gebracht wurde.
 
-<!-- norm id="BJNE003601119" -->
+<!-- norm id="BJNE003602129" -->
 ### § 34 Durchführung der Überwachung
 
 (1) Soweit es zur Überwachung der Einhaltung der Vorschriften dieses Gesetzes notwendig ist, sind die von der zuständigen Behörde mit der Überwachung beauftragten Personen befugt,
@@ -565,9 +565,14 @@ Vorbehaltlich anderer gesetzlicher Regelungen sind personenbezogene und nicht pe
 
 (2) Die Aufnahmen oder Aufzeichnungen nach Absatz 1 sind zu vernichten, sobald sie nicht mehr erforderlich sind, spätestens jedoch mit Ablauf des dritten Jahres nach dem Tag ihrer Aufnahme oder Aufzeichnung. Die Frist nach Satz 1 gilt nicht, wenn wegen eines anhängigen Bußgeldverfahrens, eines staatsanwaltlichen Ermittlungsverfahrens oder eines gerichtlichen Verfahrens eine längere Aufbewahrung erforderlich ist. In diesem Fall sind die Aufnahmen oder Aufzeichnungen mit rechtskräftigem Abschluss des Verfahrens zu vernichten.
 
-(3) Absatz 1 Nummer 1 gilt nicht für Wohnräume.
+(3) Absatz 1 gilt nicht gegenüber dem Inhaber eines tierhaltenden Betriebs in Bezug auf eine Haltungseinrichtung, wenn
 
-<!-- norm id="BJNE003701119" -->
+- 1\. für diese eine Zertifizierung nach Artikel 35 Absatz 1 Satz 1 der Verordnung (EU) 2018/848 in der Fassung vom 13. Dezember 2024 vorliegt oder
+- 2\. mit dieser nicht die Haltungsform „Stall+Platz“, „Frischluftstall“ oder „Auslauf /Weide“ umgesetzt wird.
+
+(4) Absatz 1 Nummer 1 gilt nicht für Wohnräume.
+
+<!-- norm id="BJNE003702129" -->
 ### § 35 Mitwirkungspflichten
 
 (1) Die Inhaber des tierhaltenden Betriebs und Lebensmittelunternehmer und die vom Inhaber des tierhaltenden Betriebs oder Lebensmittelunternehmer benannten Personen, die die in § 34 Absatz 1 Nummer 1 bezeichneten Grundstücke, Haltungseinrichtungen und Betriebsräume innehaben, sind verpflichtet, die Maßnahmen nach § 34 Absatz 1 und 2 zu dulden und die mit der Überwachung beauftragten Personen bei der Erfüllung ihrer Aufgaben zu unterstützen. Insbesondere müssen sie den mit der Überwachung beauftragten Personen auf Verlangen
@@ -576,7 +581,7 @@ Vorbehaltlich anderer gesetzlicher Regelungen sind personenbezogene und nicht pe
 - 2\. Haltungseinrichtungen, Räume und Geräte bezeichnen sowie
 - 3\. Räume und Behältnisse öffnen.
 
-(2) Die nach Absatz 1 Satz 2 Nummer 1 zur Auskunft verpflichtete Person kann die Auskunft auf solche Fragen verweigern, deren Beantwortung sie selbst oder einen der in § 383 Absatz 1 Nummer 1 bis 3 der Zivilprozessordnung bezeichneten Angehörigen der Gefahr strafgerichtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde.
+(2) Die nach Absatz 1 Satz 2 Nummer 1 zur Auskunft verpflichtete Person kann die Auskunft auf solche Fragen verweigern, deren Beantwortung sie selbst oder einen der in § 383 Absatz 1 Nummer 1 bis 3 der Zivilprozessordnung bezeichneten Angehörigen der Gefahr strafgerichtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde. Die Sätze 1 und 2 gelten nicht im Falle des § 34 Absatz 3.
 
 <!-- norm id="BJNE003800000" -->
 ### § 36 Übertragung von Aufgaben der zuständigen Behörde auf Personen des Privatrechts
@@ -632,12 +637,12 @@ eingezogen werden. § 23 des Gesetzes über Ordnungswidrigkeiten ist anzuwenden.
 <!-- gliederung id="BJNG001100000" ebene="1" -->
 ## Abschnitt 6 Schlussbestimmungen
 
-<!-- norm id="BJNE004202119" -->
+<!-- norm id="BJNE004203129" -->
 ### § 40 Übergangsregelungen
 
 (1) Abweichend von § 12 Absatz 1 sind Haltungseinrichtungen, in denen am 24. August 2023 Tiere gehalten werden, von denen nach § 3 Absatz 1 kennzeichnungspflichtige Lebensmittel gewonnen werden, der zuständigen Behörde durch den Inhaber des tierhaltenden Betriebes bis zum 1. August 2024 mitzuteilen. Auf die Mitteilung ist § 12 Absatz 2 bis 5 anzuwenden.
 
-(2) Nach Maßgabe dieses Gesetzes kennzeichnungspflichtige Lebensmittel, die vor dem 1. Januar 2027 in Verkehr gebracht oder gekennzeichnet werden und die den Anforderungen dieses Gesetzes nicht entsprechen, dürfen weiterhin in Verkehr gebracht werden, bis die jeweiligen Bestände aufgebraucht sind.
+(2) Nach Maßgabe dieses Gesetzes kennzeichnungspflichtige Lebensmittel, die vor dem 1. Oktober 2027 in Verkehr gebracht oder gekennzeichnet werden und die den Anforderungen dieses Gesetzes nicht entsprechen, dürfen weiterhin in Verkehr gebracht werden, bis die jeweiligen Bestände aufgebraucht sind.
 
 <!-- norm id="BJNE004300000" -->
 ### § 41 Verweisungen auf Vorschriften des Rechts der Europäischen Gemeinschaft oder der Europäischen Union

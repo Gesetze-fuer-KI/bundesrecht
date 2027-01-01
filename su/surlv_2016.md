@@ -7,7 +7,7 @@ stand: Zuletzt geändert durch Art. 2 Abs. 3 V v. 11.3.2026 I Nr. 67
 ausfertigung: '2016-06-01'
 quelle: https://www.gesetze-im-internet.de/surlv_2016/
 doknr: BJNR128400016
-builddate: '20260506175419'
+builddate: '20261231220208'
 ---
 
 # Verordnung über den Sonderurlaub für Bundesbeamtinnen und Bundesbeamte sowie für Richterinnen und Richter des Bundes (SUrlV)
@@ -233,7 +233,7 @@ Als Sonderurlaub wird im Kalenderjahr innerhalb eines Zeitraums von zwei Monaten
 
 (5) Dauer und Häufigkeit des Sonderurlaubs nach Absatz 2 Nummer 1 bis 4 und 6 bestimmen sich nach § 35 Absatz 2 Satz 2 Nummer 5 und § 36 Absatz 2 der Bundesbeihilfeverordnung.
 
-<!-- norm id="BJNE002325311" -->
+<!-- norm id="BJNE002326311" -->
 ## § 21 Sonderurlaub aus persönlichen Anlässen
 
 (1) Sonderurlaub unter Fortzahlung der Besoldung ist wie folgt zu gewähren:
@@ -248,10 +248,7 @@ Als Sonderurlaub wird im Kalenderjahr innerhalb eines Zeitraums von zwei Monaten
 | 6. | Fälle, in denen für eine nahe Angehörige oder einen nahen Angehörigen im Sinne des § 7 Absatz 3 des Pflegezeitgesetzes in einer akut auftretenden Pflegesituation eine bedarfsgerechte Pflege organisiert oder eine pflegerische Versorgung sichergestellt werden muss, nach Verlangen unter Vorlage einer ärztlichen Bescheinigung über die Pflegebedürftigkeit im Sinne des § 14 Absatz 1 des Elften Buches Sozialgesetzbuch | für jede pflegebedürftige Person<br>bis zu neun Arbeitstage |
 | 7. | Spende von Organen und Geweben, die nach § 8 des Transplantationsgesetzes erfolgt, oder für eine Blutspende zur Separation von Blutstammzellen oder anderer Blutbestandteile im Sinne von § 1 des Transfusionsgesetzes, soweit eine ärztliche Bescheinigung vorgelegt wird | Dauer der notwendigen Abwesenheit |
 
-(2) Abweichend von Absatz 1 Nummer 4 beträgt die Dauer des gewährten Sonderurlaubs im Jahr 2026
-
-- 1\. für jedes Kind bis zu 13 Arbeitstage im Urlaubsjahr, für alle Kinder zusammen höchstens 30 Arbeitstage im Urlaubsjahr,
-- 2\. bei alleinerziehenden Beamtinnen und Beamten für jedes Kind bis zu 26 Arbeitstage im Urlaubsjahr, für alle Kinder zusammen höchstens 60 Arbeitstage im Urlaubsjahr.
+(2) (weggefallen)
 
 (3) In den Fällen des Absatzes 1 Nummer 3 bis 5 können auch halbe Sonderurlaubstage gewährt werden. Ein halber Sonderurlaubstag entspricht der Hälfte der für den jeweiligen Arbeitstag festgesetzten regelmäßigen Arbeitszeit.
 

@@ -7,7 +7,7 @@ stand: Geändert durch Art. 13 G v. 21.12.2026 I Nr. 393
 ausfertigung: '2013-08-26'
 quelle: https://www.gesetze-im-internet.de/aschulg/
 doknr: BJNR330600013
-builddate: '20261221215544'
+builddate: '20261231220302'
 ---
 
 # Gesetz über die Förderung Deutscher Auslandsschulen (ASchulG)
@@ -135,18 +135,12 @@ Der Bund kann die vollständige oder anteilige Erstattung der finanziellen Förd
 
 (4) Durch Verwaltungsvereinbarung zwischen Bund und Ländern werden Regelungen zur Beurlaubung und Vermittlung von Lehrkräften aus dem Landesdienst festgelegt.
 
-<!-- norm id="BJNE001200000" -->
+<!-- norm id="BJNE001201130" -->
 ### § 12 Finanzielle Förderung
 
-(1) Die finanzielle Förderung berücksichtigt den Aufwand, der für die im Fördervertrag vereinbarten Abschlüsse und Klassenzüge erforderlich ist. Der Aufwand wird pauschaliert berücksichtigt. Für die Höhe der Förderung wird unabhängig von der wirtschaftlichen Situation der Schule und ihrer Eigen- und Drittmittel ein pauschaler Festbetrag pro geförderter Wochenstunde zugrunde gelegt.
+(1) Die finanzielle Förderung berücksichtigt den Aufwand, der für die im Fördervertrag vereinbarten Abschlüsse und Klassenzüge erforderlich ist. Der Aufwand wird pauschaliert berücksichtigt. Näheres regelt eine Verwaltungsvereinbarung im Sinn des § 18.
 
-(2) Um den Festbetrag für eine geförderte Wochenstunde zu berechnen, wird das Inlandsjahresgrundgehalt der Bundesbesoldungsgruppe A 14 Stufe 8 durch 25 dividiert. Für den Förderzeitraum nach § 7 Absatz 2 wird der Festbetrag zugrunde gelegt, der sich zum 1. Januar des Kalenderjahres ergibt, in dem der Förderzeitraum beginnt.
-
-(3) Eine Schule wird für die Wochenstunden zur Vorbereitung oder Durchführung der gemäß dem Fördervertrag geförderten Abschlüsse gefördert, von denen sie in den letzten drei Jahren vor Antragstellung in ein und derselben Kategorie des § 2 Absatz 2 pro Jahr im Durchschnitt mindestens 12 vergeben hat. Dabei ist für deutsche Abschlüsse nach § 2 Absatz 2 Nummer 1 mit Ausnahme der berufsbildenden Abschlüsse ein höherer Anteil anrechenbarer Wochenstunden zu berücksichtigen als für die unter § 2 Absatz 2 Nummer 2 und 3 genannten Abschlüsse. Der Förderbetrag wird auf volle Hundert Euro gerundet.
-
-(4) Die Förderung kann nur für Ausgaben verwendet werden, die zur Finanzierung des regulären Schulbetriebs notwendig sind.
-
-(5) Näheres regelt eine Verwaltungsvorschrift.
+(2) Die Förderung darf nur für Ausgaben verwendet werden, die zur Finanzierung des regulären Schulbetriebs notwendig sind.
 
 <!-- norm id="BJNE001300000" -->
 ### § 13 Übergangsregelung

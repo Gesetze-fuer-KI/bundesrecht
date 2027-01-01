@@ -6,7 +6,7 @@ stand: zuletzt geändert durch Art. 8 G v. 21.12.2026 I Nr. 393
 ausfertigung: '2003-12-24'
 quelle: https://www.gesetze-im-internet.de/sgb_2/
 doknr: BJNR295500003
-builddate: '20261223215542'
+builddate: '20261231220258'
 ---
 
 # Sozialgesetzbuch (SGB) Zweites Buch (II) - Grundsicherung für Arbeitsuchende (SGB 2)
@@ -55,7 +55,7 @@ Quelle: <https://www.gesetze-im-internet.de/sgb_2/>
 
 (2) Erwerbsfähige Leistungsberechtigte und die mit ihnen in einer Bedarfsgemeinschaft lebenden Personen haben in eigener Verantwortung alle Möglichkeiten zu nutzen, ihren Lebensunterhalt aus eigenen Mitteln und Kräften zu bestreiten. Erwerbsfähige Leistungsberechtigte müssen ihre Arbeitskraft in dem Umfang einsetzen, der zur vollständigen Überwindung ihrer Hilfebedürftigkeit und der mit ihnen in einer Bedarfsgemeinschaft lebenden Personen erforderlich ist. Sofern es zu diesem Zweck erforderlich und individuell zumutbar ist, bedeutet dies insbesondere die Aufnahme einer Vollzeittätigkeit.
 
-<!-- norm id="BJNE000412126" -->
+<!-- norm id="BJNE000413126" -->
 ### § 3 Leistungsgrundsätze
 
 (1) Leistungen zur Eingliederung in Arbeit können erbracht werden, soweit sie zur Vermeidung oder Beseitigung, Verkürzung oder Verminderung der Hilfebedürftigkeit für die Eingliederung erforderlich sind. Bei den Leistungen zur Eingliederung in Arbeit sind zu berücksichtigen
@@ -64,6 +64,8 @@ Quelle: <https://www.gesetze-im-internet.de/sgb_2/>
 - 2\. die individuelle Lebenssituation der erwerbsfähigen Leistungsberechtigten, insbesondere ihre familiäre Situation,
 - 3\. die voraussichtliche Dauer der Hilfebedürftigkeit der erwerbsfähigen Leistungsberechtigten und
 - 4\. die Dauerhaftigkeit der Eingliederung der erwerbsfähigen Leistungsberechtigten.
+
+Die Leistungen sind insbesondere darauf auszurichten, dass zukünftig mittels Erwerbstätigkeit die dauerhafte wirtschaftliche Eigenständigkeit der leistungsberechtigten Person auch bei einer möglichen Veränderung ihrer familiären Situation erreicht wird.
 
 (2) Ab der Beantragung von Leistungen nach diesem Buch sollen unverzüglich Leistungen zur Eingliederung in Arbeit nach dem Ersten Abschnitt des Dritten Kapitels erbracht werden.
 
@@ -152,10 +154,10 @@ Für die Antragsberechtigung gilt § 6 Absatz 3 entsprechend. Der Antrag bedarf 
 >
 > § 6a Abs. 2 Satz 3: Nach Maßgabe der Entscheidungsformel mit Art. 28 Abs. 2 iVm Art. 70 Abs. 1 GG unvereinbar gem. BVerfGE v. 7.10.2014 I 1638 - 2 BvR 1641/11 -
 
-<!-- norm id="BJNE007108119" -->
+<!-- norm id="BJNE007109126" -->
 ### § 6b Rechtsstellung der zugelassenen kommunalen Träger
 
-(1) Die zugelassenen kommunalen Träger sind anstelle der Bundesagentur im Rahmen ihrer örtlichen Zuständigkeit Träger der Aufgaben nach § 6 Absatz 1 Satz 1 Nummer 1 mit Ausnahme der sich aus den §§ 44b, 48b, 50, 51a, 51b, 53, 55, 56 Absatz 2, §§ 64 und 65d ergebenden Aufgaben. Sie haben insoweit die Rechte und Pflichten der Agentur für Arbeit.
+(1) Die zugelassenen kommunalen Träger sind anstelle der Bundesagentur im Rahmen ihrer örtlichen Zuständigkeit Träger der Aufgaben nach § 6 Absatz 1 Satz 1 Nummer 1 mit Ausnahme der sich aus den §§ 44b, 48b, 50, 51a, 51b, 53, 55, 56 Absatz 4, §§ 64 und 65d ergebenden Aufgaben. Sie haben insoweit die Rechte und Pflichten der Agentur für Arbeit.
 
 (2) Der Bund trägt die Aufwendungen der Grundsicherung für Arbeitsuchende einschließlich der Verwaltungskosten mit Ausnahme der Aufwendungen für Aufgaben nach § 6 Absatz 1 Satz 1 Nummer 2. § 46 Absatz 1 Satz 4, Absatz 2 und 3 Satz 1 gilt entsprechend. § 46 Absatz 5 bis 11 bleibt unberührt.
 
@@ -526,7 +528,7 @@ Liegt ein Kooperationsplan vor, ist dieser bei dem Erlass des Verwaltungsaktes n
 
 (4) In der Verpflichtung nach Absatz 1 Satz 1 Nummer 1 hat die Agentur für Arbeit zu bestimmen, welche konkreten Eigenbemühungen die erwerbsfähige leistungsberechtigte Person in welcher Häufigkeit zu erbringen hat und in welcher Form und Frist diese nachzuweisen sind. Die nach Satz 1 bestimmte Häufigkeit und Frist müssen angemessen sein.
 
-<!-- norm id="BJNE001833126" -->
+<!-- norm id="BJNE001836126" -->
 #### § 16 Leistungen zur Eingliederung
 
 (1) Zur Eingliederung in Arbeit erbringt die Agentur für Arbeit Leistungen nach § 35 des Dritten Buches. Sie kann folgende Leistungen des Dritten Kapitels des Dritten Buches erbringen:
@@ -544,6 +546,8 @@ Liegt ein Kooperationsplan vor, ist dieser bei dem Erlass des Verwaltungsaktes n
 (3) Abweichend von § 44 Absatz 1 Satz 1 des Dritten Buches können Leistungen auch für die Anbahnung und Aufnahme einer schulischen Berufsausbildung erbracht werden.
 
 (4) Die Agentur für Arbeit als Träger der Grundsicherung für Arbeitsuchende kann die Ausbildungsvermittlung durch die für die Arbeitsförderung zuständigen Stellen der Bundesagentur wahrnehmen lassen. Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates das Nähere über die Höhe, Möglichkeiten der Pauschalierung und den Zeitpunkt der Fälligkeit der Erstattung von Aufwendungen bei der Ausführung des Auftrags nach Satz 1 festzulegen.
+
+(5) Für die Durchführung von Leistungen nach § 16d, § 16f, § 16h oder § 16k, die sich an junge Menschen richten, gilt in Bezug auf das vom Träger eingesetzte Personal § 186 des Dritten Buches entsprechend.
 
 <!-- norm id="BJNE009304377" -->
 #### § 16a Kommunale Eingliederungsleistungen
@@ -1846,19 +1850,29 @@ Satz 1 gilt entsprechend für nicht leistungsberechtigte Personen, die mit Perso
 <!-- gliederung id="BJNG001601308" ebene="1" -->
 ## Kapitel 8 Mitwirkungspflichten
 
-<!-- norm id="BJNE006010126" -->
+<!-- norm id="BJNE006011126" -->
 ### § 56 Anzeige- und Bescheinigungspflicht bei Arbeitsunfähigkeit
 
 (1) Erwerbsfähige Leistungsberechtigte, die Leistungen zur Sicherung des Lebensunterhalts beantragt haben oder beziehen, sind verpflichtet,
 
-- 1\. eine eingetretene Arbeitsunfähigkeit und deren voraussichtliche Dauer unverzüglich anzuzeigen und
-- 2\. spätestens vor Ablauf des dritten Kalendertages nach Eintritt der Arbeitsunfähigkeit eine ärztliche Bescheinigung über die Arbeitsunfähigkeit und deren voraussichtliche Dauer vorzulegen.
+- 1\. eine eingetretene Arbeitsunfähigkeit und deren voraussichtliche Dauer
+  - a) unverzüglich anzuzeigen und
+  - b) spätestens vor Ablauf des dritten Kalendertages nach Eintritt der Arbeitsunfähigkeit eine ärztliche Bescheinigung über die Arbeitsunfähigkeit und deren voraussichtliche Dauer vorzulegen;
+- 2\. eine stationäre Behandlung auf Kosten der Krankenkasse unverzüglich anzuzeigen und deren Beginn und Ende nachzuweisen.
 
 § 31 Absatz 1 findet keine Anwendung. Die Agentur für Arbeit ist berechtigt, die Vorlage der ärztlichen Bescheinigung früher zu verlangen. Dauert die Arbeitsunfähigkeit länger als in der Bescheinigung angegeben, so ist der Agentur für Arbeit eine neue ärztliche Bescheinigung vorzulegen. Die Bescheinigungen müssen einen Vermerk des behandelnden Arztes darüber enthalten, dass dem Träger der Krankenversicherung unverzüglich eine Bescheinigung über die Arbeitsunfähigkeit mit Angaben über den Befund und die voraussichtliche Dauer der Arbeitsunfähigkeit übersandt wird. Zweifelt die Agentur für Arbeit an der Arbeitsunfähigkeit der oder des erwerbsfähigen Leistungsberechtigten, so gilt § 275 Absatz 1 Nummer 3b und Absatz 1a des Fünften Buches entsprechend. Zweifel an der Arbeitsunfähigkeit sind insbesondere anzunehmen, wenn Leistungsberechtigte Arbeitsunfähigkeitsbescheinigungen wiederholt zur Entschuldigung der Nichtwahrnehmung von Meldeterminen nach § 59 oder von Terminen bei potenziellen Arbeitgebern vorlegen.
 
-(2) Absatz 1 Satz 1 gilt nicht für erwerbsfähige Leistungsberechtigte, die einen Anspruch auf Arbeitslosengeld oder Teilarbeitslosengeld haben. Die Agentur für Arbeit kann erwerbsfähige Leistungsberechtigte im Einzelfall von der Verpflichtung nach Absatz 1 Satz 1 befreien. Sie soll erwerbsfähige Leistungsberechtigte befreien, sofern die Eingliederung in Arbeit oder Ausbildung hierdurch nicht gefährdet wird.
+(2) Die Pflicht zur Vorlage einer ärztlichen Bescheinigung nach Absatz 1 Satz 1 Nummer 1 Buchstabe b, Nummer 2 und Satz 4 entfällt, wenn
 
-(3) Die Bundesagentur erstattet den Krankenkassen die Kosten für die Begutachtung durch den Medizinischen Dienst nach Absatz 1 Satz 6. Die Bundesagentur und der Spitzenverband Bund der Krankenkassen vereinbaren das Nähere über das Verfahren und die Höhe der Kostenerstattung; der Medizinische Dienst Bund ist zu beteiligen. In der Vereinbarung kann auch eine pauschale Abgeltung der Kosten geregelt werden.
+- 1\. die in § 295 Absatz 1 Satz 1 Nummer 1 des Fünften Buches genannten Arbeitsunfähigkeitsdaten nach § 295 Absatz 1 Satz 10 des Fünften Buches elektronisch an die Krankenkasse zu übermitteln sind,
+- 2\. die in § 301 Absatz 1 Satz 1 Nummer 3 und 7 des Fünften Buches genannten Daten zur stationären Behandlung elektronisch an die Krankenkasse zu übermitteln sind oder
+- 3\. die Arbeitsunfähigkeitsdaten nach § 201 Absatz 2 des Siebten Buches elektronisch an die Krankenkassen zu übermitteln sind.
+
+(3) Absatz 2 gilt entsprechend auch für Teilnehmende an Maßnahmen der beruflichen Weiterbildung nach § 16 Absatz 1 Satz 2 Nummer 4 oder Teilnehmende einer Maßnahme nach § 16 Absatz 1 Satz 2 Nummer 2 in Verbindung mit § 45 des Dritten Buches oder Teilnehmende an einer Maßnahme nach § 16f oder § 16k, auch sofern diese keine Leistungen zur Sicherung des Lebensunterhalts erhalten.
+
+(4) Absatz 1 Satz 1 gilt nicht für erwerbsfähige Leistungsberechtigte, die einen Anspruch auf Arbeitslosengeld oder Teilarbeitslosengeld haben. Die Agentur für Arbeit kann erwerbsfähige Leistungsberechtigte im Einzelfall von der Verpflichtung nach Absatz 1 Satz 1 befreien. Sie soll erwerbsfähige Leistungsberechtigte befreien, sofern die Eingliederung in Arbeit oder Ausbildung hierdurch nicht gefährdet wird.
+
+(5) Die Bundesagentur erstattet den Krankenkassen die Kosten für die Begutachtung durch den Medizinischen Dienst nach Absatz 1 Satz 6. Die Bundesagentur und der Spitzenverband Bund der Krankenkassen vereinbaren das Nähere über das Verfahren und die Höhe der Kostenerstattung; der Medizinische Dienst Bund ist zu beteiligen. In der Vereinbarung kann auch eine pauschale Abgeltung der Kosten geregelt werden.
 
 <!-- norm id="BJNE006101308" -->
 ### § 57 Auskunftspflicht von Arbeitgebern
